@@ -9,7 +9,7 @@ guide("check-bis-hallmark-huid", "BIS Hallmark on Gold: 3 Marks and How to Check
     ["Purity grade", "Karat and fineness, for example 22K916", "Matches the karat on your bill"],
     ["HUID", "A six character code of letters and numbers, unique to the piece", "Clear and complete, six characters"]], "The marks in a BIS hallmark")}
 <p>Older hallmarks had four marks, including the jeweller's mark, the assay centre's mark and a year letter. The six character HUID replaced that system on 1 July 2021. Since 1 April 2023, jewellers may only sell hallmarked gold jewellery that carries a HUID, according to the Ministry of Consumer Affairs. Hallmarked jewellery that consumers already own under the old schemes stays valid.</p>
-<p>Hallmarking is compulsory in a set list of districts rather than the whole country: 373 districts as of December 2025, up from 256 when it began on 23 June 2021, according to the Ministry of Consumer Affairs. More than 56 crore pieces had been hallmarked by then.</p>
+<p>Hallmarking is compulsory in a set list of districts rather than the whole country. It began in 256 districts on 23 June 2021 and reached 373 districts by December 2025, when the Ministry of Consumer Affairs said more than 56 crore pieces had been hallmarked. The sixth phase, in force from 2 March 2026, added 7 districts and took the total to 380, according to the Ministry (Press Information Bureau, 13 March 2026). The Bureau of Indian Standards' phase-wise district list adds 5 more districts by an order of 28 April 2026 and 7 more by an order of 3 August 2026, which makes 392 districts. The government amends the list every few months, so check whether your district is covered in the current list on the BIS website before you rely on a figure.</p>
 
 <h2>Reading the purity grade</h2>
 <p>The grade states the karat and the fineness in parts per thousand. The common jewellery grades are:</p>
@@ -57,6 +57,8 @@ guide("check-bis-hallmark-huid", "BIS Hallmark on Gold: 3 Marks and How to Check
       keyfigs=[("HUID length", "6 characters"), ("HUID started", "1 July 2021"), ("HUID only sales", "from 1 April 2023")],
       sources=[("Press Information Bureau, 4 March 2023: six-digit HUID compulsory for sale of hallmarked gold jewellery (Verify HUID, compensation)", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262"),
                ("Press Information Bureau, 4 December 2025: update on mandatory HUID (373 districts, 56 crore pieces, BIS CARE app, silver HUID from 1 September 2025 and seven silver grades)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
+               ("Press Information Bureau, 13 March 2026: 7 additional districts in the sixth phase of mandatory hallmarking (380 districts)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239540&reg=48&lang=2"),
+               ("Bureau of Indian Standards: phase-wise coverage of districts under mandatory gold hallmarking (phases to 3 August 2026)", "https://www.bis.gov.in/wp-content/uploads/2026/09/Phase-wise-coverage-of-districts-under-gold-mandatory-hallmarking.pdf"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
                ("Business Standard, 21 July 2025: 9 carat gold gets BIS hallmarking approval", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html")],
-      updated="2026-12-18", date="2026-12-06")
+      updated="2026-12-28", date="2026-12-06")

@@ -452,7 +452,7 @@ guide("gold-hallmarks-explained", "Gold Stamp Numbers: What 375, 585, 750, 916 a
 <p>A date letter, a traditional fineness symbol and a Convention mark are optional extras. Dealers in the UK must display the official Dealer's Notice that explains these marks.</p>
 {diagram("gold-hallmark-parts", "Schematic of a full UK gold hallmark: sponsor's mark ABC in a shield, fineness mark 750, assay office symbol and an optional date letter", "The parts of a full UK gold hallmark: sponsor's mark, fineness mark and assay office mark are compulsory, the date letter is optional. Schematic drawing; the initials and letter are examples.")}
 <h2>India</h2>
-<p>Hallmarked gold jewellery in India is certified under the Bureau of Indian Standards (BIS) scheme. The mark has three parts: the BIS logo, the purity grade (for example 22K916 or 18K750), and a six-digit alphanumeric HUID code unique to the piece. Since 1 April 2023, hallmarked gold jewellery may only be sold with a HUID, and hallmarking is compulsory in 373 districts according to the Ministry of Consumer Affairs (December 2025). 9K (375) was added to the hallmarking grades in July 2025. You can check a HUID with "Verify HUID" in the official BIS Care app before you buy; our guide on <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a> shows each step.</p>
+<p>Hallmarked gold jewellery in India is certified under the Bureau of Indian Standards (BIS) scheme. The mark has three parts: the BIS logo, the purity grade (for example 22K916 or 18K750), and a six-digit alphanumeric HUID code unique to the piece. Since 1 April 2023, hallmarked gold jewellery may only be sold with a HUID, and hallmarking is compulsory in a list of districts that the government extends every few months: 380 districts from 2 March 2026 according to the Ministry of Consumer Affairs, and 392 in the Bureau of Indian Standards' phase-wise list after the order of 3 August 2026. 9K (375) was added to the hallmarking grades in July 2025. You can check a HUID with "Verify HUID" in the official BIS Care app before you buy; our guide on <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a> shows each step.</p>
 <h2>United States and Canada</h2>
 <p>There is no compulsory independent hallmarking in the United States. Makers stamp a quality mark such as 14K or 585. The Federal Trade Commission's Jewelry Guides (16 CFR 23.3) say gold may only be described as "gold" with a correct karat designation, such as 14 Karat or 14K, and federal law requires a karat mark to be accompanied by the registered trademark of the company responsible for it. Canada has a similar framework under its Precious Metals Marking Act.</p>
 <h2>The Gulf and the wider Middle East</h2>
@@ -477,14 +477,15 @@ guide("gold-hallmarks-explained", "Gold Stamp Numbers: What 375, 585, 750, 916 a
                ("The Assay Office London: Dealer's Notice, 2025 (compulsory and optional marks, Common Control Mark)", "https://assayofficelondon.co.uk/media/3205/london-dealers-notice-2025-a4.pdf"),
                ("GOV.UK: Hallmarking, how businesses can comply with the law", "https://www.gov.uk/guidance/hallmarking-how-businesses-can-comply-with-the-law"),
                ("Press Information Bureau, 4 March 2023: six-digit HUID compulsory for sale of hallmarked gold jewellery", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262"),
-               ("Press Information Bureau, 4 December 2025: update on mandatory HUID (373 districts)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
+               ("Press Information Bureau, 13 March 2026: 7 additional districts in the sixth phase of mandatory hallmarking (380 districts)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239540&reg=48&lang=2"),
+               ("Bureau of Indian Standards: phase-wise coverage of districts under mandatory gold hallmarking (phases to 3 August 2026)", "https://www.bis.gov.in/wp-content/uploads/2026/09/Phase-wise-coverage-of-districts-under-gold-mandatory-hallmarking.pdf"),
                ("Business Standard, 21 July 2025: 9 carat gold gets BIS hallmarking approval", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html"),
                ("eCFR: 16 CFR 23.3, misrepresentation as to gold content", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3"),
                ("The Goldsmiths' Company Assay Office: History of Hallmarking (1854 standards, 1932 Order in Council)", "https://www.assayofficelondon.co.uk/about-us/history-of-hallmarking"),
                ("Birmingham Assay Office: 1932, 15 and 12 carat gold discontinued and 14 carat introduced", "https://www.theassayoffice.co.uk/timeline-post/1932/"),
                ("Press Information Bureau, 30 April 2022: second phase of mandatory hallmarking adds 20, 23 and 24 carats from 1 June 2022", "https://pib.gov.in/PressReleasePage.aspx?PRID=1821626"),
                ("Bureau of Indian Standards: IS 1417:2016, gold and gold alloys, fineness and marking", "https://consumerhelpline.gov.in/public/assets/docs/bis/1417.pdf")],
-      updated="2026-12-19")
+      updated="2026-12-28")
 
 # 4 ---------------------------------------------------------------
 def _tola_dated():
