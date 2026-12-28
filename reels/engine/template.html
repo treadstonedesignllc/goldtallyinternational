@@ -30241,16 +30241,16 @@ function render(t) {
       if (s.pr && s.sc.prop.type === "tolabal") { // hook and loop prop (154.json): 1 TOLA bar on the left pan from frame 1, beam leaning left; coin drops onto the right pan on silver_cue; beam swings level; SAME WEIGHT pill on coin_cue
         const p = s.sc.prop, d0 = cueT(s.sc, p.silver_cue, null), c0 = cueT(s.sc, p.coin_cue, null), q = (c) => s.pr.querySelector(c);
         const bm = q(".tbbeam"), pl = q(".tbpl"), pr = q(".tbpr"), cn = q(".tbcoin"), gl = q(".tbglow"), sm = q(".tbsame"), L = 132, X = 200, Y = 150;
-        const land = d0 == null ? null : d0 + .25, dq = d0 == null ? 0 : prog(lt, d0 - .1, .35);
-        const deg = tlSwing(lt, land, -13, 0) + (land == null || lt < land ? .8 * Math.sin(lt * 2.4) : 0), r = deg * Math.PI / 180;
+        const land = d0 == null ? null : d0 + .05, dq = d0 == null ? 0 : prog(lt, d0 - .25, .3);
+        const deg = (land == null || lt < land ? -13 : -13 * Math.exp(-7 * (lt - land)) * Math.cos(10 * (lt - land))) + (land == null || lt < land ? .8 * Math.sin(lt * 2.4) : 0), r = deg * Math.PI / 180;
         const lx = X - L * Math.cos(r), ly = Y - L * Math.sin(r), rx = X + L * Math.cos(r), ry = Y + L * Math.sin(r);
         if (bm) bm.setAttribute("transform", "translate(" + X + " " + Y + ") rotate(" + deg.toFixed(2) + ")");
         if (pl) pl.setAttribute("transform", "translate(" + lx.toFixed(1) + " " + ly.toFixed(1) + ")");
         if (pr) pr.setAttribute("transform", "translate(" + rx.toFixed(1) + " " + ry.toFixed(1) + ")");
-        if (cn) { const ty = ry + L * .62 - 46, y = dq < 1 ? -60 + (ty + 60) * dq * dq : ty; cn.setAttribute("opacity", d0 != null && lt >= d0 - .1 ? 1 : 0); cn.setAttribute("transform", "translate(" + rx.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + (dq < 1 ? 300 * (1 - dq) : 0).toFixed(1) + ")"); }
+        if (cn) { const ty = ry + L * .62 - 46, y = dq < 1 ? -60 + (ty + 60) * dq * dq : ty; cn.setAttribute("opacity", d0 != null && lt >= d0 - .25 ? 1 : 0); cn.setAttribute("transform", "translate(" + rx.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + (dq < 1 ? 300 * (1 - dq) : 0).toFixed(1) + ")"); }
         const hit = c0 == null ? 0 : Math.max(0, 1 - Math.abs(lt - c0 - .05) / .35);
         if (gl) gl.setAttribute("opacity", (.5 + .15 * Math.sin(lt * 4) + .35 * hit).toFixed(2));
-        if (sm) { const k = c0 == null ? 0 : eb(prog(lt, c0 - .1, .35)); sm.setAttribute("opacity", clamp(k * 1.6, 0, 1).toFixed(2)); sm.setAttribute("transform", "translate(200 35) scale(" + (.3 + .7 * k).toFixed(3) + ") translate(-200 -35)"); } }
+        if (sm) { const k = c0 == null ? 0 : eb(prog(lt, Math.max(c0, land == null ? c0 : land + .3) - .05, .35)); sm.setAttribute("opacity", clamp(k * 1.6, 0, 1).toFixed(2)); sm.setAttribute("transform", "translate(200 35) scale(" + (.3 + .7 * k).toFixed(3) + ") translate(-200 -35)"); } }
       if (s.pr && s.sc.prop.type === "dogwatch") { // hook and loop prop (147.json): plain gold watch face up; flips to its case back on flip_cue; a magnifier pops over the tiny dog's head hallmark on dog_cue; green tick and OFFICIAL MARK pill on tick_cue
         const p = s.sc.prop, f0 = cueT(s.sc, p.flip_cue, null), d0 = cueT(s.sc, p.dog_cue, null), k0 = cueT(s.sc, p.tick_cue, null);
         const q_ = (c) => s.pr.querySelector(c), all = q_(".dwall"), w = q_(".dwwatch"), fr = q_(".dwfront"), bk = q_(".dwback"), ln = q_(".dwlens"), gl = q_(".dwglow"), tk = q_(".dwtick"), of = q_(".dwoff"), st = q_(".dwstamp");
