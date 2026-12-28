@@ -146,7 +146,8 @@
     }
    ],
    "visual_note": "Three balances labelled 1 tola, level at first; little towns pop under them on 'everywhere'; each settles at a different tilt on 'change'; red ≠ signs and 'not the same everywhere' on 'town'.",
-   "say": "But a tola wasn't the same everywhere. It could change from town to town."
+   "say": "But a tola wasn't the same everywhere. It could change from town to town.",
+   "hold": 0.6
   },
   {
    "type": "tola",
@@ -324,5 +325,5 @@
   "StoneX Bullion glossary, 'Tola' (opened 2026-12-28): 'now standardised as 180 troy grains (11.663 8038 grams) or exactly 3/8 troy ounce'; 'still a popular denomination for gold bullion bars in India, Pakistan and Singapore'. https://stonexbullion.com/en/glossary/tola/",
   "StoneX Bullion glossary, 'Tola bar' (opened 2026-12-28): 'The 10 Tola Gold Bar is one of the most popular with investors in countries like India and Pakistan.' https://stonexbullion.com/en/glossary/tola-bar/"
  ],
- "notes": "Built 2026-12-28 slot 4 (practical, D56/D94) from READY draft 2026-12-25-tola-silver-coin-weight.json (A36, checked by A39). Builder searched, then fetched Wikipedia Tola (unit) and both StoneX glossary pages; every voice line confirmed. Changes: scene 4 'But seeds aren't all the same' became 'But a tola wasn't the same everywhere' (sources say the weight varied by locality, not why); scene 7 'the ten tola bar is the most traded size' became 'ten tola bars are still among the most popular' (Wikipedia's 'most commonly traded' cites a 1970 book; StoneX today says 'one of the most popular'). Statement and rows cards replaced by new scene type tola (ask, seeds, towns, rupee, today, twist, check) and hook prop tolabal; generic coin, no real design."
+ "notes": "Built 2026-12-28 slot 4 (practical, D56/D94) from READY draft 2026-12-25-tola-silver-coin-weight.json (A36, checked by A39). Builder searched, then fetched Wikipedia Tola (unit) and both StoneX glossary pages; every voice line confirmed. Changes: scene 4 'But seeds aren't all the same' became 'But a tola wasn't the same everywhere' (sources say the weight varied by locality, not why); scene 7 'the ten tola bar is the most traded size' became 'ten tola bars are still among the most popular' (Wikipedia's 'most commonly traded' cites a 1970 book; StoneX today says 'one of the most popular'). Statement and rows cards replaced by new scene type tola (ask, seeds, towns, rupee, today, twist, check) and hook prop tolabal; generic coin, no real design. Second render: towns scene hold so 'not the same everywhere' reads before the cut."
 }
