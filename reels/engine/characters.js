@@ -1824,6 +1824,17 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    eagle20: (() => { // hook prop (151.json): see the eagle33 block in template.html. A generic gold coin marked $20 and 1933 (never the real Saint-Gaudens design) glowing on dark velvet under a price tag, all from frame 1
+      const ok = typeof e3Coin === "function";
+      return `<defs><linearGradient id="e2g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="e2h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse cx="200" cy="350" rx="190" ry="46" fill="#5A0E1E" stroke="#2A0610" stroke-width="5"/><ellipse cx="200" cy="342" rx="170" ry="34" fill="#7A1A2E"/>` +
+        `<ellipse class="e2glow" cx="200" cy="215" rx="180" ry="170" fill="url(#e2h)" opacity=".7"/>` +
+        `<circle class="e2ring" cx="200" cy="215" r="120" fill="none" stroke="#FFE27A" stroke-width="10" opacity="0"/>` +
+        `<g class="e2coin" transform="translate(200 215)">${ok ? e3Coin(120, "e2g") : '<circle r="120" fill="#F0C75A"/>'}</g>` +
+        `<g class="e2tag"><rect x="30" y="6" width="340" height="80" rx="40" fill="#F0C75A" stroke="#1B120C" stroke-width="6"/><text class="e2num" x="200" y="64" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#1B120C">$20</text></g>` +
+        `<g class="e2lock" opacity="0"><rect x="40" y="326" width="320" height="68" rx="34" fill="#1F3A68" stroke="#FFE7A0" stroke-width="5"/><text x="200" y="372" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFE7A0">10 LOCKED AWAY</text></g>` +
+        `<g class="e2q" opacity="0"><text x="330" y="190" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="#E5534B" stroke="#FFFFFF" stroke-width="5">?</text></g>`;
+    })(),
     escortrock: (() => { // hook prop (150.json): see the eugowra block in template.html. A red coach with its horses and a glowing treasure box on a dusk road, beside a huge boulder, all from frame 1; eight slouch hats rise behind the rock and an 8 BUSHRANGERS tag pops on eight_cue; muzzle flashes burst from the rock on rob_cue; a THE GOLD ESCORT tag replaces the first on gold_cue
       const ok = typeof bbCoach === "function" && typeof egRock === "function";
       return `<defs>${ok ? bbDefs("per") : ""}<linearGradient id="egrockper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A8988A"/><stop offset=".55" stop-color="#7A6A5C"/><stop offset="1" stop-color="#4E4238"/></linearGradient></defs>` +
