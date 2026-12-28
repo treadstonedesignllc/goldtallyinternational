@@ -1,25 +1,25 @@
 {
- "run_utc": "2026-12-28T01:52Z",
+ "run_utc": "2026-12-28T10:55Z",
  "channels": {
   "instagram": {
    "id": "cmxkai45n14acmx07d27gx30a",
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 5114.0,
-     "last": 365.0,
+     "sum": 5751.0,
+     "last": 1487.0,
      "change_pct": 5,
-     "days": 7
+     "days": 6
     },
     "Likes": {
-     "sum": 34.0,
-     "last": 34.0,
+     "sum": 48.0,
+     "last": 48.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 5941.0,
-     "last": 5941.0,
+     "sum": 6657.0,
+     "last": 6657.0,
      "change_pct": 5,
      "days": 1
     },
@@ -30,14 +30,14 @@
      "days": 1
     },
     "Shares": {
-     "sum": 0.0,
-     "last": 0.0,
+     "sum": 2.0,
+     "last": 2.0,
      "change_pct": 5,
      "days": 1
     },
     "Saves": {
-     "sum": 3.0,
-     "last": 3.0,
+     "sum": 5.0,
+     "last": 5.0,
      "change_pct": 5,
      "days": 1
     },
@@ -48,8 +48,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 37.0,
-     "last": 37.0,
+     "sum": 53.0,
+     "last": 53.0,
      "change_pct": 5,
      "days": 1
     },
@@ -60,28 +60,28 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 41.0,
-     "last": 41.0,
+     "sum": 58.0,
+     "last": 58.0,
      "change_pct": 5,
      "days": 1
     }
    },
    "last_30_days": {
     "Reach": {
-     "sum": 10279.0,
-     "last": 365.0,
+     "sum": 11401.0,
+     "last": 1487.0,
      "change_pct": 5,
-     "days": 30
+     "days": 29
     },
     "Likes": {
-     "sum": 60.0,
-     "last": 60.0,
+     "sum": 77.0,
+     "last": 77.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 11649.0,
-     "last": 11649.0,
+     "sum": 12904.0,
+     "last": 12904.0,
      "change_pct": 5,
      "days": 1
     },
@@ -92,14 +92,14 @@
      "days": 1
     },
     "Shares": {
-     "sum": 3.0,
-     "last": 3.0,
+     "sum": 5.0,
+     "last": 5.0,
      "change_pct": 5,
      "days": 1
     },
     "Saves": {
-     "sum": 9.0,
-     "last": 9.0,
+     "sum": 11.0,
+     "last": 11.0,
      "change_pct": 5,
      "days": 1
     },
@@ -110,8 +110,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 79.0,
-     "last": 79.0,
+     "sum": 99.0,
+     "last": 99.0,
      "change_pct": 5,
      "days": 1
     },
@@ -122,8 +122,8 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 84.0,
-     "last": 84.0,
+     "sum": 105.0,
+     "last": 105.0,
      "change_pct": 5,
      "days": 1
     }
@@ -137,31 +137,31 @@
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Impressions": {
-     "sum": 36.0,
-     "last": 9.0,
+     "sum": 38.0,
+     "last": 2.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Pin Clicks": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Engagement": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Saves": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     }
    },
    "last_30_days": {
@@ -169,31 +169,31 @@
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 13
+     "days": 14
     },
     "Impressions": {
-     "sum": 45.0,
-     "last": 9.0,
+     "sum": 47.0,
+     "last": 2.0,
      "change_pct": null,
-     "days": 13
+     "days": 14
     },
     "Pin Clicks": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 13
+     "days": 14
     },
     "Engagement": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 13
+     "days": 14
     },
     "Saves": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 13
+     "days": 14
     }
    }
   },
@@ -449,6 +449,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 4.0,
+      "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 48.3,
+      "last": 48.3,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxkd9hku15xwmx075b5s5dow": {
@@ -543,6 +567,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.0,
+      "last": 50.0,
       "change_pct": 0,
       "days": 1
      }
@@ -641,6 +689,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 61.9,
+      "last": 61.9,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxkd9hku15xwmx075b5s5dow": {
@@ -735,6 +807,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 4.0,
+      "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 60.0,
+      "last": 60.0,
       "change_pct": 0,
       "days": 1
      }
@@ -833,6 +929,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 60.0,
+      "last": 60.0,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxkd9hku15xwmx075b5s5dow": {
@@ -927,6 +1047,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 66.7,
+      "last": 66.7,
       "change_pct": 0,
       "days": 1
      }
@@ -1077,6 +1221,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 61.9,
+      "last": 61.9,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -1171,6 +1339,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 19.0,
+      "last": 19.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 51.7,
+      "last": 51.7,
       "change_pct": 0,
       "days": 1
      }
@@ -1269,6 +1461,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 61.2,
+      "last": 61.2,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -1363,6 +1579,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 23.0,
+      "last": 23.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 42.2,
+      "last": 42.2,
       "change_pct": 0,
       "days": 1
      }
@@ -1461,6 +1701,30 @@
       "last": 1.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 156.0,
+      "last": 156.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 49.0,
+      "last": 49.0,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -1555,6 +1819,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 17.0,
+      "last": 17.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 63.6,
+      "last": 63.6,
       "change_pct": 0,
       "days": 1
      }
@@ -1712,6 +2000,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 47.8,
+      "last": 47.8,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -1806,6 +2118,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 20.0,
+      "last": 20.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 36.4,
+      "last": 36.4,
       "change_pct": 0,
       "days": 1
      }
@@ -1904,6 +2240,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 4.0,
+      "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 54.5,
+      "last": 54.5,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -1998,6 +2358,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 66.7,
+      "last": 66.7,
       "change_pct": 0,
       "days": 1
      }
@@ -2096,6 +2480,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 66.7,
+      "last": 66.7,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -2190,6 +2598,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 33.0,
+      "last": 33.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 4.0,
+      "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.0,
+      "last": 50.0,
       "change_pct": 0,
       "days": 1
      }
@@ -2288,6 +2720,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.0,
+      "last": 50.0,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -2382,6 +2838,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 55.6,
+      "last": 55.6,
       "change_pct": 0,
       "days": 1
      }
@@ -2480,6 +2960,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 75.0,
+      "last": 75.0,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -2574,6 +3078,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 47.1,
+      "last": 47.1,
       "change_pct": 0,
       "days": 1
      }
@@ -2672,6 +3200,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 75.0,
+      "last": 75.0,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -2764,6 +3316,30 @@
       "days": 1
      },
      "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 22.0,
+      "last": 22.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
       "sum": 0.0,
       "last": 0.0,
       "change_pct": 0,
@@ -2864,6 +3440,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 100.0,
+      "last": 100.0,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -2958,6 +3558,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 81.8,
+      "last": 81.8,
       "change_pct": 0,
       "days": 1
      }
@@ -3056,6 +3680,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 71.4,
+      "last": 71.4,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -3150,6 +3798,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 91.0,
+      "last": 91.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 80.0,
+      "last": 80.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.9,
+      "last": 50.9,
       "change_pct": 0,
       "days": 1
      }
@@ -3274,6 +3946,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 60.0,
+      "last": 60.0,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -3394,6 +4090,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 83.3,
+      "last": 83.3,
       "change_pct": 0,
       "days": 1
      }
@@ -3518,6 +4238,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 38.0,
+      "last": 38.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 32.7,
+      "last": 32.7,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -3638,6 +4382,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 75.0,
+      "last": 75.0,
       "change_pct": 0,
       "days": 1
      }
@@ -3762,6 +4530,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 72.7,
+      "last": 72.7,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -3882,6 +4674,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 46.2,
+      "last": 46.2,
       "change_pct": 0,
       "days": 1
      }
@@ -4258,6 +5074,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.0,
+      "last": 50.0,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -4464,6 +5304,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 46.7,
+      "last": 46.7,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -4584,6 +5448,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 27.0,
+      "last": 27.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 4.0,
+      "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 37.5,
+      "last": 37.5,
       "change_pct": 0,
       "days": 1
      }
@@ -4960,6 +5848,30 @@
       "last": 1.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 59.0,
+      "last": 59.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 45.4,
+      "last": 45.4,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -5022,8 +5934,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 41.0,
-      "last": 41.0,
+      "sum": 42.0,
+      "last": 42.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5166,6 +6078,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 14.0,
+      "last": 14.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 29.0,
+      "last": 29.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 49.2,
+      "last": 49.2,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -5228,8 +6164,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 37.0,
-      "last": 37.0,
+      "sum": 39.0,
+      "last": 39.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5286,6 +6222,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 25.0,
+      "last": 25.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.4,
+      "last": 50.4,
       "change_pct": 0,
       "days": 1
      }
@@ -5662,6 +6622,30 @@
       "last": 1.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 17.0,
+      "last": 17.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 57.0,
+      "last": 57.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 46.5,
+      "last": 46.5,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -5868,6 +6852,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 55.7,
+      "last": 55.7,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -5956,14 +6964,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 24.0,
-      "last": 24.0,
+      "sum": 25.0,
+      "last": 25.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 21.0,
-      "last": 21.0,
+      "sum": 22.0,
+      "last": 22.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5988,6 +6996,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.0,
+      "last": 50.0,
       "change_pct": 0,
       "days": 1
      }
@@ -6110,6 +7142,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 29.0,
+      "last": 29.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 48.7,
+      "last": 48.7,
       "change_pct": 0,
       "days": 1
      }
@@ -6258,8 +7314,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 7.0,
+      "last": 7.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6342,8 +7398,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 7.0,
-      "last": 7.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6426,8 +7482,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 109.0,
-      "last": 109.0,
+      "sum": 110.0,
+      "last": 110.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6484,6 +7540,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 16.0,
+      "last": 16.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 43.0,
+      "last": 43.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 35.4,
+      "last": 35.4,
       "change_pct": 0,
       "days": 1
      }
@@ -6692,6 +7772,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 67.5,
+      "last": 67.5,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -6812,6 +7916,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 39.4,
+      "last": 39.4,
       "change_pct": 0,
       "days": 1
      }
@@ -6936,6 +8064,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 17.0,
+      "last": 17.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 47.5,
+      "last": 47.5,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -7056,8 +8208,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 5.0,
-      "last": 5.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7173,14 +8325,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 329.0,
-      "last": 329.0,
+      "sum": 330.0,
+      "last": 330.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 301.0,
-      "last": 301.0,
+      "sum": 302.0,
+      "last": 302.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7205,6 +8357,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 16.0,
+      "last": 16.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 79.0,
+      "last": 79.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 34.8,
+      "last": 34.8,
       "change_pct": 0,
       "days": 1
      }
@@ -7327,8 +8503,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 35.0,
-      "last": 35.0,
+      "sum": 38.0,
+      "last": 38.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7385,6 +8561,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 4.0,
+      "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 48.4,
+      "last": 48.4,
       "change_pct": 0,
       "days": 1
      }
@@ -7540,6 +8740,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 24.0,
+      "last": 24.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 35.9,
+      "last": 35.9,
       "change_pct": 0,
       "days": 1
      }
@@ -7838,6 +9062,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 41.4,
+      "last": 41.4,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -8018,6 +9266,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 54.2,
+      "last": 54.2,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -8114,6 +9386,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 49.0,
+      "last": 49.0,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -8208,6 +9504,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 65.0,
+      "last": 65.0,
       "change_pct": 0,
       "days": 1
      }
@@ -8330,6 +9650,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 14.0,
+      "last": 14.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 46.4,
+      "last": 46.4,
       "change_pct": 0,
       "days": 1
      }
@@ -8510,8 +9854,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 21.0,
-      "last": 21.0,
+      "sum": 23.0,
+      "last": 23.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8568,8 +9912,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 23.0,
-      "last": 23.0,
+      "sum": 24.0,
+      "last": 24.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8626,6 +9970,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 76.0,
+      "last": 76.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 31.7,
+      "last": 31.7,
       "change_pct": 0,
       "days": 1
      }
@@ -8808,6 +10176,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 42.9,
+      "last": 42.9,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -8904,6 +10296,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 75.0,
+      "last": 75.0,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -8998,6 +10414,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 26.0,
+      "last": 26.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 112.0,
+      "last": 112.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 33.3,
+      "last": 33.3,
       "change_pct": 0,
       "days": 1
      }
@@ -9120,6 +10560,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 43.8,
+      "last": 43.8,
       "change_pct": 0,
       "days": 1
      }
@@ -9418,6 +10882,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 17.0,
+      "last": 17.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 338.0,
+      "last": 338.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 36.6,
+      "last": 36.6,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -9480,8 +10968,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 87.0,
-      "last": 87.0,
+      "sum": 88.0,
+      "last": 88.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9598,6 +11086,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 65.0,
+      "last": 65.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 38.7,
+      "last": 38.7,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -9694,6 +11206,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 17.0,
+      "last": 17.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 30.0,
+      "last": 30.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 30.5,
+      "last": 30.5,
+      "change_pct": 0,
+      "days": 1
      }
     }
    }
@@ -9730,8 +11266,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 98.0,
-      "last": 98.0,
+      "sum": 111.0,
+      "last": 111.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9788,6 +11324,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 12.0,
+      "last": 12.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 111.0,
+      "last": 111.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 37.7,
+      "last": 37.7,
       "change_pct": 0,
       "days": 1
      }
@@ -9912,6 +11472,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 18.0,
+      "last": 18.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 42.6,
+      "last": 42.6,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -9974,8 +11558,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 48.0,
-      "last": 48.0,
+      "sum": 50.0,
+      "last": 50.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10182,6 +11766,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 47.0,
+      "last": 47.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 44.6,
+      "last": 44.6,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -10276,8 +11884,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 37.0,
-      "last": 37.0,
+      "sum": 39.0,
+      "last": 39.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10302,14 +11910,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 194.0,
-      "last": 194.0,
+      "sum": 195.0,
+      "last": 195.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 172.0,
-      "last": 172.0,
+      "sum": 173.0,
+      "last": 173.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10334,6 +11942,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 66.0,
+      "last": 66.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 186.0,
+      "last": 186.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 39.4,
+      "last": 39.4,
       "change_pct": 0,
       "days": 1
      }
@@ -10404,6 +12036,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 24.0,
+      "last": 24.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 30.6,
+      "last": 30.6,
       "change_pct": 0,
       "days": 1
      }
@@ -10502,6 +12158,30 @@
       "last": 0.0,
       "change_pct": 0,
       "days": 1
+     },
+     "Interactions": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 29.0,
+      "last": 29.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 108.0,
+      "last": 108.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 37.6,
+      "last": 37.6,
+      "change_pct": 0,
+      "days": 1
      }
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
@@ -10564,8 +12244,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10622,6 +12302,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.0,
+      "last": 50.0,
       "change_pct": 0,
       "days": 1
      }
@@ -10686,8 +12390,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10744,8 +12448,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 7.0,
+      "last": 7.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10776,8 +12480,8 @@
    "stats": {
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 10.0,
-      "last": 10.0,
+      "sum": 16.0,
+      "last": 16.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10860,14 +12564,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 26.0,
-      "last": 26.0,
+      "sum": 44.0,
+      "last": 44.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 22.0,
-      "last": 22.0,
+      "sum": 38.0,
+      "last": 38.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10892,6 +12596,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 34.2,
+      "last": 34.2,
       "change_pct": 0,
       "days": 1
      }
@@ -10930,8 +12658,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 79.0,
-      "last": 79.0,
+      "sum": 89.0,
+      "last": 89.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10962,8 +12690,8 @@
       "days": 1
      },
      "Reach": {
-      "sum": 222.0,
-      "last": 222.0,
+      "sum": 223.0,
+      "last": 223.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10988,6 +12716,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 12.0,
+      "last": 12.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 45.0,
+      "last": 45.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 36.8,
+      "last": 36.8,
       "change_pct": 0,
       "days": 1
      }
@@ -11052,8 +12804,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 24.0,
-      "last": 24.0,
+      "sum": 26.0,
+      "last": 26.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11110,6 +12862,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 65.0,
+      "last": 65.0,
       "change_pct": 0,
       "days": 1
      }
@@ -11174,8 +12950,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11232,8 +13008,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11290,8 +13066,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11348,8 +13124,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 7.0,
+      "last": 7.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11374,26 +13150,26 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 245.0,
-      "last": 245.0,
+      "sum": 1359.0,
+      "last": 1359.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 174.0,
-      "last": 174.0,
+      "sum": 1227.0,
+      "last": 1227.0,
       "change_pct": 0,
       "days": 1
      },
      "Saves": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 2.0,
+      "last": 2.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 18.0,
+      "last": 18.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11404,8 +13180,32 @@
       "days": 1
      },
      "Shares": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 22.0,
+      "last": 22.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 19.0,
+      "last": 19.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 389.0,
+      "last": 389.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 40.0,
+      "last": 40.0,
       "change_pct": 0,
       "days": 1
      }
@@ -11432,6 +13232,304 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "146": {
+   "title": "Thieves stole Sweden's royal crowns and fled by speedboat",
+   "posted_dhaka": "2026-12-28 09:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "147": {
+   "title": "This tiny dog on your gold watch means it was checked",
+   "posted_dhaka": "2026-12-28 12:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 148.0,
+      "last": 148.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 136.0,
+      "last": 136.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 12.0,
+      "last": 12.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 27.0,
+      "last": 27.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 34.8,
+      "last": 34.8,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "148": {
+   "title": "On Christmas, two students stole 94 gold treasures",
+   "posted_dhaka": "2026-12-28 15:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 15.0,
+      "last": 15.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 12.0,
+      "last": 12.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 20.0,
+      "last": 20.0,
       "change_pct": 0,
       "days": 1
      }
@@ -11470,8 +13568,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 27.0,
-      "last": 27.0,
+      "sum": 47.0,
+      "last": 47.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11496,14 +13594,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 138.0,
-      "last": 138.0,
+      "sum": 167.0,
+      "last": 167.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 125.0,
-      "last": 125.0,
+      "sum": 149.0,
+      "last": 149.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11528,6 +13626,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 29.0,
+      "last": 29.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 44.4,
+      "last": 44.4,
       "change_pct": 0,
       "days": 1
      }
@@ -11566,8 +13688,8 @@
    "stats": {
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 7.0,
+      "last": 7.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11592,14 +13714,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 9.0,
+      "last": 9.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11624,6 +13746,30 @@
      "Shares": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 21.0,
+      "last": 21.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 33.3,
+      "last": 33.3,
       "change_pct": 0,
       "days": 1
      }
@@ -12902,6 +15048,68 @@
    "title": "What affects the price of gold? The main drivers",
    "board": "gold-basics",
    "posted_dhaka": "2026-12-28 07:30",
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
+  },
+  "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/|a": {
+   "title": "Gold facts: troy ounce and tola in grams, karats, density, melting point",
+   "board": "gold-facts",
+   "posted_dhaka": "2026-12-28 11:30",
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
+  },
+  "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-singapore/|a": {
+   "title": "How to Buy Gold in Singapore: GST, 916 Jewellery, Dealers",
+   "board": "gold-buying-guide",
+   "posted_dhaka": "2026-12-28 15:30",
    "stats": {
     "Impressions": {
      "sum": 0.0,
