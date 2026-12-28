@@ -154,3 +154,4 @@
 - Your tola of gold weighs the same as an old silver coin (154.json, delivered 2026-12-28 slot 4)
 - Robbers broke into King Tut's tomb and left gold rings behind (155.json, delivered 2026-12-28 slot 5)
 - Your gold ring can be scratched by toothpaste (156.json, delivered 2026-12-28 slot 6)
+- IN PROGRESS 2026-12-28 slot 7: Guarrazar crown stolen 1921 (#203)
