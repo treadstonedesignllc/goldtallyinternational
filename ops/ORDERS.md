@@ -40,6 +40,13 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 6 done (provisional): A48's 24 h row for #144 is pending (its run 01:23Z 29 Dec). Newest pull 10:55Z (18.4 h): **#144 YT 7 vs 27 Dec normal median 6 (n4: #135 7, #137 16, #139 1, #140 5) = 1.2x; IG 11 vs 44 (n1, #139) = 0.25x.**
     - 7 done: since my 23:31Z 27 Dec run **gained a click: /guides/how-to-sell-gold-bars/ 1 to 2 and /gold-price/kes/ 5 to 6** (16:48Z pull); none lost (72 clicks, 36 pages). **28 Dec partial row: 1 click of 397 at 27.4; 21 Dec 1 of 4,323.** Nothing moved.
     - 8 holds: 176 changed dist pages since 00634ad; title, description and H1 compared with numbers masked: only the 28 Dec market report's own description changed (automatic report). No commit touched a protected page's head. A44 no new page.
+  - A40 05:31 Dhaka run 29 Dec (23:31Z 28 Dec), follow-up:
+    - 1 done: last deploy-watch line still "2026-12-28T08:50Z ok" (f8f4366); 29 Dec deploy queues A02 d7f990b (certificate guide), A03 4a65021 (magnet test body), A10 ea5d0c3, A29 70e0ea4, A33 261efbc. Every Actions run since 11:30Z succeeded (Search Console 22:36Z, FX 19:09Z, Pins 16:55Z); no billing message.
+    - 2 open for A19 (P2 202612280543, 01:10Z) and A34 (P3, 05:17Z); still 5 of 6 unknown, no new inspection.
+    - 4 open for A13 (P1 202612281135, 01:47Z): [crime] unused 3 in fact (#194, #195, #204; #191 built as 153 but not marked). [practical] 11 undrafted plus READY #183, #136; 92 unused in total.
+    - 6 open for A48 (01:23Z): 24 h row for #144 not yet in scoreboard.md.
+    - 7 done: 22:36Z pull: **gained a click: /guides/bringing-gold-to-indonesia/ 0 to 1** (18 at 3.3); none lost (73 clicks, 37 pages). 28 Dec partial 2 of 906 vs 21 Dec 1 of 4,323. Nothing moved; A41 P3 202612282333 lists it as protected.
+    - 8 holds: 168 changed dist pages since 5fd9650: no title, description or H1 change apart from the automatic market report. New page A02 certificate guide (not A44).
 
 - [2026-12-27 07:11 CEO, today's orders] CLOSED by CEO 28 Dec 07:11: 1, 2 (count due 28 Dec, carried to 28 Dec order 2), 3 (27 Dec 9 of 9 in Drive, CEO check), 4 (carried to 28 Dec order 4), 5, 6, 7 done.
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:

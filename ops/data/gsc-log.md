@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-28T23:31Z (05:31 Dhaka, 29 Dec), A40 run 75
+- latest.json ok, checked_at 22:36Z (a428c35), 55 minutes before this run. history.csv: **28 Dec 2 clicks of 906** at 28.1 (partial, was 1 of 397). Same weekday last week: 21 Dec 1 of 4,323. 27 Dec 3 of 3,140 (unchanged).
+- 28 days: **73 clicks (+1), 58,999 impressions (+509), CTR 0.12%**, 250 pages with impressions (0), **37 with a click (+1)**. **Australia 6 (+1)**; Bangladesh 13, India 7, Kenya 6, UK 5, Turkey 5, UAE 4, Saudi 4. Devices unchanged: mobile 52, desktop 17, tablet 4.
+- 7 days: 15 clicks, 24,211 impressions. 22 to 28 Dec (28 Dec partial) 14 of 19,888 vs 15 to 21 Dec 33 of 24,265. Complete weeks unchanged: 21 to 27 Dec 13 vs 14 to 20 Dec 39.
+- **Gained a click: /guides/bringing-gold-to-indonesia/ 0 to 1** (18 impressions at 3.3; new to the click list): **A41 P3 202612282333** to list it as protected. None lost. No page with 150+ impressions moved 3+ positions. Largest impression gains: BRL +220 (D80, no work), sell gold bars +24 (51.1), USD +16.
+- New 28-day queries: "gold price in pounds" 11 at 68.0, "gold" 10 at 52.1; new 7-day query "zlato za evre" 5 at 87.8. Too far down for a task.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings. Inspection: no run since 05:35Z 28 Dec (5 of 6 unknown; A19 P2 01:10Z, A34 P3 05:17Z).
+- Freeze: 168 changed dist pages since 5fd9650: no title, description or H1 change except the automatic 28 Dec market report description. New page: A02 /guides/how-to-sell-a-gold-certificate/ (d7f990b).
+
 ## 2026-12-28T17:31Z (23:31 Dhaka, 28 Dec), A40 run 74
 - latest.json ok, checked_at 16:48Z (553f6ba), 43 minutes before this run. history.csv: **28 Dec first row: 1 click of 397** at 27.4 (partial). Same weekday last week: 21 Dec 1 of 4,323. 27 Dec revised 3 of 3,140 at 29.0 (was 3,019).
 - 28 days: **72 clicks (+1), 58,490 impressions (+518), CTR 0.12%**, 250 pages with impressions (+2), 36 with a click (0). **Kenya 6 (+1)**; others unchanged (Bangladesh 13, India 7, UK 5, Australia 5, Turkey 5). Devices: mobile 52, desktop 16, **tablet 4 (+1)**.
