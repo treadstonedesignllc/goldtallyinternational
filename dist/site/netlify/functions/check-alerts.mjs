@@ -15,10 +15,11 @@ export default async () => {
       const when = new Date(snap.updated).toUTCString();
       const price = perGram.toLocaleString("en-US", { style: "currency", currency: a.currency });
       try {
-        await sendEmail({ to: a.email, subject: `Gold has reached your ${a.currency} alert price`,
+        const unsub = `${SITE}/.netlify/functions/unsubscribe?id=${a.id}`;
+        await sendEmail({ to: a.email, headers: { "List-Unsubscribe": `<${unsub}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" }, subject: `Gold has reached your ${a.currency} alert price`,
           html: emailShell("Your price alert", `<p>24K gold is now <b>${price}</b> per gram, ${side} your target of ${a.target}.</p>
 <p style="font-size:13px;color:#5A5246">Source: ${snap.source}. Updated ${when}. Spot-based price before tax and making charges.</p>
-<p><a href="${SITE}/gold-price/">See today's prices</a> · <a href="${SITE}/.netlify/functions/unsubscribe?id=${a.id}">Unsubscribe</a></p>`) });
+<p><a href="${SITE}/gold-price/">See today's prices</a> · <a href="${unsub}">Unsubscribe</a></p>`) });
         a.target = null; // one alert, sent once
       } catch (e) { console.log("send failed", e.message); }
     }
