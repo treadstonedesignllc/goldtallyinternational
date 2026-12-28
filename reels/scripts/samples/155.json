@@ -1,1 +1,129 @@
-{}
+{
+ "id": "sample-155",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "rise",
+ "title": "Robbers broke into King Tut's tomb and left gold rings behind",
+ "lesson": "Tutankhamun's tomb was not untouched: robbers broke in twice soon after the burial and got away with small, portable things; scholars now believe they took more than half the royal jewellery. But a knotted linen scarf holding a handful of solid gold rings never left the tomb. The thieves may have been caught in the act or scared off by guards. When the tomb was resealed, the bundle was hastily packed into a box, and it stayed there until Howard Carter's team untangled the scarf and found the rings, about 3,200 years later.",
+ "surprise": "Robbers who looted Tutankhamun's tomb left a knotted scarf full of gold rings behind, and it sat in a box for about 3,200 years.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.4,
+   "title": "Robbers left gold rings behind in King Tut's tomb.",
+   "highlight": ["gold", "rings", "behind"],
+   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+   "prop": {"type": "tutbundle", "pos": "left", "size": 560, "left": 30, "top": 560, "broke_cue": "broke", "left_cue": "left"},
+   "sfx": [{"at": "Robbers", "s": "whoosh"}, {"at": "broke", "s": "impact"}, {"at": "left", "s": "impact"}, {"at": "behind!", "s": "ding"}],
+   "say": "Robbers broke into King Tut's tomb, and left gold rings behind!"
+  },
+  {
+   "type": "tutrings",
+   "mode": "ask",
+   "title": "Why leave gold?",
+   "with": {"who": "tally", "expr": "thinking", "pose": "think", "emote": "question"},
+   "q_cue": "drop",
+   "egypt_cue": "Egypt,",
+   "date_cue": "3,000",
+   "in_cue": "broke",
+   "twice_cue": "Twice!",
+   "sfx": [{"at": "drop", "s": "pop"}, {"at": "Egypt,", "s": "whoosh2"}, {"at": "3,000", "s": "pop"}, {"at": "broke", "s": "impact"}, {"at": "Twice!", "s": "impact"}],
+   "hold": 0.3,
+   "say": "So why would a thief drop gold? Egypt, over 3,000 years ago. Soon after Tutankhamun was buried, robbers broke in. Twice!"
+  },
+  {
+   "type": "tutrings",
+   "mode": "grab",
+   "title": "What they took",
+   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "grab_cue": "grabbed",
+   "small_cue": "small",
+   "half_cue": "half",
+   "sfx": [{"at": "grabbed", "s": "whoosh"}, {"at": "small", "s": "pop"}, {"at": "jewellery.", "s": "coin"}, {"at": "half", "s": "impact"}],
+   "hold": 0.3,
+   "say": "They grabbed small things they could carry, like gold jewellery. Scholars think they took more than half of the royal jewellery."
+  },
+  {
+   "type": "tutrings",
+   "mode": "scarf",
+   "title": "One little bundle",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "rings_cue": "handful",
+   "knot_cue": "scarf.",
+   "never_cue": "never",
+   "sfx": [{"at": "knotted", "s": "whoosh2"}, {"at": "handful", "s": "coin"}, {"at": "gold", "s": "coin"}, {"at": "scarf.", "s": "pop"}, {"at": "never", "s": "impact"}],
+   "hold": 0.3,
+   "say": "The robbers knotted a handful of solid gold rings into a linen scarf. But that bundle never left the tomb."
+  },
+  {
+   "type": "tutrings",
+   "mode": "caught",
+   "title": "What happened?",
+   "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
+   "caught_cue": "caught",
+   "scared_cue": "scared",
+   "nobody_cue": "Nobody",
+   "sfx": [{"at": "caught", "s": "impact"}, {"at": "scared", "s": "whoosh"}, {"at": "Nobody", "s": "ding"}],
+   "hold": 0.3,
+   "say": "Maybe the robbers were caught in the act. Maybe guards scared them off. Nobody knows."
+  },
+  {
+   "type": "tutrings",
+   "mode": "box",
+   "title": "Here's the twist",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "seal_cue": "resealed,",
+   "pack_cue": "packed",
+   "knot_cue": "knotted.",
+   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "resealed,", "s": "impact"}, {"at": "packed", "s": "whoosh2"}, {"at": "box,", "s": "impact"}, {"at": "knotted.", "s": "pop"}],
+   "hold": 0.3,
+   "say": "Here's the twist. When the tomb was resealed, the bundle was hastily packed into a box, still knotted."
+  },
+  {
+   "type": "tutrings",
+   "mode": "carter",
+   "title": "Found!",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer", "emote": "sparkle"},
+   "year_cue": "1922,",
+   "carter_cue": "Howard",
+   "untie_cue": "untangled",
+   "rings_cue": "rings",
+   "sfx": [{"at": "1922,", "s": "pop"}, {"at": "Howard", "s": "whoosh"}, {"at": "untangled", "s": "riser"}, {"at": "rings", "s": "coin"}, {"at": "inside!", "s": "ding"}],
+   "hold": 0.3,
+   "say": "In 1922, Howard Carter found the tomb. His team untangled the scarf, and found gold rings inside!"
+  },
+  {
+   "type": "tutrings",
+   "mode": "payoff",
+   "title": "The loot that stayed",
+   "with": {"who": "tally", "expr": "happy", "pose": "point", "emote": "idea"},
+   "lost_cue": "lost",
+   "years_cue": "3,200",
+   "sfx": [{"at": "lost", "s": "whoosh2"}, {"at": "3,200", "s": "coin"}, {"at": "years.", "s": "ding"}],
+   "hold": 0.4,
+   "say": "The robbers lost their loot. That box kept it safe for about 3,200 years."
+  },
+  {
+   "type": "end",
+   "line": "The robbers lost. The box kept the gold.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Robbers broke into King Tut's tomb, and left gold rings behind.\n\nTutankhamun's tomb was not untouched when Howard Carter found it in 1922. Robbers had broken in twice, soon after the young king was buried, and got away with small things they could carry. Scholars now believe they took more than half of the royal jewellery.\n\nBut one bundle never made it out: a knotted linen scarf holding a handful of solid gold rings. The robbers may have been caught in the act, or scared off by guards. Nobody knows. When the tomb was resealed, the bundle was hastily packed into a box, and it waited there until Carter's team untangled the scarf and found the rings inside, about 3,200 years later.\n\nWhat would you have done with that box? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#tutankhamun", "#ancientegypt", "#truecrime", "#history", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-egypt/?utm_source=instagram&utm_medium=social&utm_campaign=tally-tut-robbers-rings",
+ "sources": [
+  "National Geographic, Tom Mueller, How was King Tut's tomb discovered 100 years ago? Grit and luck, 18 Oct 2022 (opened 2026-12-28 via search then fetch): Alfred Lucas 'concluded that two break-ins had occurred in antiquity, soon after Tut was laid to rest'; robbers 'managed to get away only with smaller, portable items'; '(Scholars now believe the thieves made off with more than half the royal jewelry.)'; on 26 November 1922 Carter 'peered into Tutankhamun's tomb'. https://www.nationalgeographic.com/magazine/article/how-was-king-tuts-tomb-discovered-100-years-ago-grit-and-luck-feature",
+  "History.com, Dave Roos, 9 Fascinating Finds From King Tut's Tomb, 1 Nov 2022, updated 30 Oct 2026 (opened 2026-12-28): 'Thieves must have broken in soon after the tomb was sealed'; 'made off with the smallest and most valuable items they could carry, like gold jewelry'; 'a knotted up linen scarf'; 'When the archeologists untangled the scarf, they found several gold rings inside'; 'It was hastily packed into a box when the tomb was resealed, not to be opened for another 3,200 years'; thieves 'may have even been caught in the act or scared off by guards and left their loot behind'; 'on November 4, 1922' Carter's team found the stairway. https://www.history.com/articles/king-tut-tomb-artifacts",
+  "Popular Archaeology, Eric Vasallo, 100 Years of Knowing Tut (opened 2026-12-28): 'Two separate bands of tomb robbers'; 'A knotted scarf of fine linen containing a handful of solid gold rings' tossed into 'one of the boxes of the Antechamber'; 'They quickly reseal the tomb entrance'. https://popular-archaeology.com/100-years-of-knowing-tut"
+ ]
+}

@@ -1648,6 +1648,35 @@ function trFigurine() { // plain wooden figurine standing on a base, base centre
     '<path d="M-30 -190 Q0 -176 30 -190 M-32 -120 Q0 -108 32 -120 M-30 -60 Q0 -50 30 -60" stroke="#7A4E26" stroke-width="4" fill="none"/>' +
     '<rect class="trhole" x="-14" y="-170" width="28" height="90" rx="6" fill="#2A1808"/>';
 }
+// ---------- tutrings (155.json): generic drawings for the robbers of Tutankhamun's tomb and the knotted linen scarf of gold rings they left behind (National Geographic 2022: two break-ins soon after Tut was laid to rest, "smaller, portable items", "more than half the royal jewelry"; History.com 2022/2026: "a knotted up linen scarf", "several gold rings inside", "hastily packed into a box when the tomb was resealed", thieves "may have even been caught in the act or scared off by guards"; Popular Archaeology: "a handful of solid gold rings"). No real likeness: plain gold bands, a plain linen bundle, a plain dark wooden box, faceless silhouettes; no real objects from the tomb are drawn.
+function ttRing(r, id) { // a plain gold band seen at an angle, centre 0,0, outer radius r
+  const G = id ? "url(#" + id + ")" : "#F0C75A";
+  return '<ellipse rx="' + r + '" ry="' + (r * .62).toFixed(1) + '" fill="none" stroke="#7A5210" stroke-width="' + (r * .46).toFixed(1) + '"/>' +
+    '<ellipse rx="' + r + '" ry="' + (r * .62).toFixed(1) + '" fill="none" stroke="' + G + '" stroke-width="' + (r * .32).toFixed(1) + '"/>' +
+    '<path d="M' + (-r * .75).toFixed(1) + ' ' + (-r * .4).toFixed(1) + ' Q0 ' + (-r * .78).toFixed(1) + ' ' + (r * .75).toFixed(1) + ' ' + (-r * .4).toFixed(1) + '" fill="none" stroke="#FFF6D0" stroke-width="' + (r * .1).toFixed(1) + '" stroke-linecap="round" opacity=".85"/>';
+}
+function ttGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>'; }
+function ttBundle(id) { // knotted linen bundle, base centre 0,0, about 230 wide, 200 tall; gold rings peek out of the gathered neck (class ttpeek); the knot ears are class ttknot
+  return '<path d="M-112 -8 Q-128 -80 -70 -118 Q-30 -132 -22 -140 L22 -140 Q30 -132 70 -118 Q128 -80 112 -8 Q0 14 -112 -8 Z" fill="#EDE3C8" stroke="#8A7A58" stroke-width="7" stroke-linejoin="round"/>' +
+    '<path d="M-80 -30 Q-60 -80 -30 -116 M80 -30 Q60 -80 30 -116 M-20 -10 Q-10 -60 -8 -120 M24 -12 Q14 -60 10 -120" stroke="#C9BC98" stroke-width="5" fill="none"/>' +
+    '<g class="ttpeek">' + [[-30, -150, 18], [4, -158, 20], [34, -148, 17]].map(p => '<g transform="translate(' + p[0] + ' ' + p[1] + ') rotate(' + (p[0] / 2) + ')">' + ttRing(p[2], id) + '</g>').join("") + '</g>' +
+    '<path d="M-30 -136 Q0 -122 30 -136 L26 -150 Q0 -140 -26 -150 Z" fill="#E2D6B4" stroke="#8A7A58" stroke-width="6" stroke-linejoin="round"/>' +
+    '<g class="ttknot"><path d="M-6 -150 Q-60 -200 -84 -168 Q-70 -140 -6 -146 Z" fill="#EDE3C8" stroke="#8A7A58" stroke-width="6" stroke-linejoin="round"/><path d="M6 -150 Q60 -200 84 -168 Q70 -140 6 -146 Z" fill="#EDE3C8" stroke="#8A7A58" stroke-width="6" stroke-linejoin="round"/><circle cy="-148" r="16" fill="#E2D6B4" stroke="#8A7A58" stroke-width="6"/></g>';
+}
+function ttCloth() { // a linen scarf laid flat, centre 0,0, about 360 wide
+  return '<path d="M-180 -10 Q-170 -70 -100 -76 L110 -80 Q176 -70 184 -8 Q176 60 104 70 L-100 74 Q-172 64 -180 -10 Z" fill="#EDE3C8" stroke="#8A7A58" stroke-width="7" stroke-linejoin="round"/>' +
+    '<path d="M-150 -40 L150 -44 M-156 30 L156 26" stroke="#D6CAA6" stroke-width="4"/><path d="M-180 -10 l-22 -8 M-180 -10 l-24 8 M184 -8 l22 -10 M184 -8 l24 6" stroke="#8A7A58" stroke-width="5" stroke-linecap="round"/>';
+}
+function ttBox(open) { // plain dark wooden box, base centre 0,0, about 300 wide, 170 tall; the lid is class ttlid (hinged at its back, open = tipped back)
+  return '<rect x="-150" y="-150" width="300" height="150" rx="10" fill="#3A2416" stroke="#1A0E06" stroke-width="7"/>' +
+    '<rect x="-132" y="-132" width="264" height="114" rx="6" fill="none" stroke="#6A4A2E" stroke-width="5"/><path d="M-150 -10 L150 -10" stroke="#1A0E06" stroke-width="5"/>' +
+    '<rect x="-160" y="-10" width="20" height="16" rx="3" fill="#2A1A0C"/><rect x="140" y="-10" width="20" height="16" rx="3" fill="#2A1A0C"/>' +
+    '<g class="ttlid"' + (open ? ' transform="translate(0 -150) rotate(-62 -150 0) translate(0 150)"' : '') + '><rect x="-158" y="-180" width="316" height="34" rx="8" fill="#4A3020" stroke="#1A0E06" stroke-width="7"/><rect x="-14" y="-160" width="28" height="22" rx="4" fill="#C9A24B" stroke="#6A4A14" stroke-width="4"/></g>';
+}
+function ttTorch() { // hand-held oil lamp with a flame (class ttflame), centre of the bowl at 0,0
+  return '<path d="M-46 0 Q-40 30 0 32 Q40 30 52 4 L66 -4 L50 -6 Q20 -14 -46 0 Z" fill="#9A6A3A" stroke="#4A2E14" stroke-width="5" stroke-linejoin="round"/>' +
+    '<g class="ttflame"><path d="M58 -6 Q46 -40 64 -70 Q82 -40 70 -6 Z" fill="#FFC93C"/><path d="M62 -10 Q56 -32 64 -48 Q74 -30 68 -10 Z" fill="#FFF3B0"/></g>';
+}
 // ---------- goldhelm (149.json): generic drawings for the January 2025 theft of a Dacian gold helmet and three gold armbands from the Drents Museum in Assen (PBS/AP, Smithsonian, DutchNews, OM, CBS). No real likeness: a rounded gold helmet with two big eyes under curved brows above a face opening, rows of studs and zigzag cheek bands; spiral-ended gold armbands; a museum door; faceless silhouettes only, no names.
 function ghGrad(id) { return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>'; }
 function ghHelmet(id, dent) { // bottom centre 0,0, about 250 wide, 290 tall. Includes its own gradient. Eyes are class ghEye (for blinking); dent adds a small dent mark (class ghDent)
@@ -2021,6 +2050,19 @@ function prop(type, label) {
         `<g class="ckstamp" opacity="0"><rect x="194" y="206" width="136" height="66" rx="12" fill="#FFFFFF" stroke="#E5534B" stroke-width="7"/><text x="262" y="256" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#E5534B">999</text></g>` +
         `<rect class="ckflash" x="152" y="34" width="220" height="252" rx="22" fill="#FFFFFF" opacity="0"/></g></g></g>` +
         `<g class="cklaw" opacity="0"><rect x="6" y="10" width="146" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="79" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF">BY LAW</text></g>`;
+    })(),
+    tutbundle: (() => { // hook prop (155.json): see the tutrings block in template.html. A knotted linen bundle of plain gold rings glows in a dark tomb corner with two rings spilled in front, from frame 1, under a KING TUT'S TOMB tag; on broke_cue the stones shake and dust falls; on left_cue a red LEFT BEHIND stamp slams and the rings flash
+      const ok = typeof ttBundle === "function";
+      return `<defs>${ok ? ttGrad("tbpg") : ""}<radialGradient id="tbph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<rect x="10" y="80" width="380" height="310" rx="30" fill="#2A2016"/>` + [0, 1, 2].map(k => `<path d="M10 ${150 + k * 70} L390 ${150 + k * 70}" stroke="#3A2C1E" stroke-width="4"/>`).join("") +
+        `<rect x="10" y="330" width="380" height="60" fill="#1A140E"/>` +
+        `<ellipse class="tbglow" cx="200" cy="270" rx="190" ry="120" fill="url(#tbph)" opacity=".65"/>` +
+        `<g class="tbdust" opacity="0">` + [60, 120, 190, 260, 330].map((x, k) => `<circle cx="${x}" cy="${100 + k * 12}" r="${4 + k % 3}" fill="#C9B48A"/>`).join("") + `</g>` +
+        `<g class="tbbundle"><g transform="translate(200 340) scale(.95)">${ok ? ttBundle("tbpg") : ""}</g></g>` +
+        (ok ? `<g class="tbrings"><g transform="translate(92 352) rotate(-14)">${ttRing(24, "tbpg")}</g><g transform="translate(312 356) rotate(10)">${ttRing(22, "tbpg")}</g></g>` : "") +
+        `<rect x="10" y="80" width="380" height="310" rx="30" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="tbtag"><rect x="50" y="8" width="300" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">KING TUT'S TOMB</text></g>` +
+        `<g class="tbstamp" opacity="0"><rect x="60" y="176" width="280" height="70" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="8"/><text x="200" y="226" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#E5534B">LEFT BEHIND</text></g>`;
     })(),
     tolabal: (() => {
       // hook and loop prop (154.json): a brass balance; a gold bar stamped 1 TOLA sits on the left pan from frame 1 and the beam leans to it; on silver_cue a generic silver coin (RUPEE, 180 grains) drops onto the right pan; the beam swings and settles dead level; SAME WEIGHT pill on coin_cue
