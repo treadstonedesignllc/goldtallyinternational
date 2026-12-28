@@ -62,7 +62,7 @@ guide("how-to-buy-gold-in-kenya", "How to Buy Gold in Kenya: Dealers, 16% VAT an
 <h2>The three ways to buy gold in Kenya</h2>
 {tbl(["Route", "Where", "Tax on purchase", "Main rule", "Source"], [
     ["Jewellery", "Jewellers and goldsmiths (Eastleigh, CBD, malls)", "16% VAT if the seller is VAT registered", "Seller needs a dealer's or jeweller's licence; ID checked", "VAT Act s. 5(2)(b); Mining (Dealings in Minerals) Regulations"],
-    ["Bars and coins", "Licensed mineral dealers; bars bought abroad", "16% VAT on a taxable sale; 25% duty plus VAT if imported", "Most fake gold fraud happens here: test before paying", "VAT Act; EAC Common External Tariff"],
+    ["Bars and coins", "Licensed mineral dealers; bars bought abroad", "16% VAT on a taxable sale; imported bars pay 25% duty plus VAT (gold coins 0% duty)", "Most fake gold fraud happens here: test before paying", "VAT Act; EAC Common External Tariff"],
     ["Gold ETF (NewGold, code GLD)", "Nairobi Securities Exchange, through a licensed stockbroker", "Broker commission and levies", "Fully backed by physical gold; held in a Central Securities Depository account", "CMA approval, 17 Feb 2017; NSE ETF rules"],
 ], "Ways to buy gold in Kenya, as of 28 December 2026")}
 
