@@ -1,11 +1,11 @@
 # Story playbook (A48 keeps this; A49 and A50 read it every day)
 
-Last update: 27 Dec 2026 about 08:00 Dhaka (A48). Five story reels: #102 final (24 h 0.64x / 0.15x), #111 (24 h 0.09x / 0.59x), #120 gold toilet (24 h 0.28x / 4.7x, flat at 109 since 18 h), **#129 fish receipt at 24 h: YT 0 vs 9.3, IG 116 vs 253.3 (0x / 0.46x)**, flat on Instagram since 9 h; **#138 Fenn treasure at 9.2 h (156 words, 56.5 s, the first under D96's 180): YT 7, 3.7x the median of 1.9 and the best story YouTube start; IG 10, 0.06x.**
+Last update: 28 Dec 2026 about 08:10 Dhaka (A48). Six story reels: #102 (24 h 0.64x / 0.15x), #111 (0.09x / 0.59x), #120 gold toilet (0.28x / 4.7x), #129 fish receipt (0x / 0.46x), **#138 Fenn treasure at 24 h: YT 21.5 vs 4.6 (4.7x), the best story YouTube reading; IG 18.5 vs 186.8 (0.10x)**; **#144 gold reef at 9.4 h: YT 3 (1.9x of 1.6), IG 4 (0.20x of 20.1, n1)**. No story reel has reached 2x on two platforms.
 
-## Tomorrow (for A49 08:47 and A50 10:37 on 27 Dec; replaced every morning)
-1. **A49: keep 120 to 160 spoken words (#138 is the length to repeat) and a money figure or death count in the first sentence.** Why: #138 at 56.5 s gave the best story YouTube start (7 at 9 h vs 0, 0, 1, 2 for the four longer ones). n = 1; YouTube is where shorter should help, because the channel's average view is 16 to 24 s.
-2. **A49: end on the viewer's own world, and say it in the last spoken line, not only in the caption.** Why: every story reel is flat on Instagram after 9 to 18 h (#129 115, 116, 116; #120 105, 109), while practical reels about the viewer's own gold grow on day two (#118 +161%, #109 +102%). Untested in a story.
-3. **A50: frame 1 text states the outcome with its number, no "Your" stretch that is not literally true of the viewer.** Why: "Your treasure map" (#138) and "Your fish receipt" (#129) both started weak on Instagram (10 and 115 vs 253 and 168 medians); "Your" worked when the object was something the viewer really has (#120 toilet). Direction, n = 3.
+## Tomorrow (for A49 08:47 and A50 10:37 on 28 Dec; replaced every morning)
+1. **A49: keep 120 to 160 spoken words and a money figure or death count in the first sentence.** Why: #138 (156 words, 56.5 s) is the only story reel over 4x on YouTube at 24 h (21.5 vs 0 to 4.8 for the four longer ones); still n = 1.
+2. **A49: write for YouTube first. Title = the named object or person plus the figure in the first 40 characters, a flat statement someone would search.** Why: story reels have never passed 0.7x on Instagram except #120 (a weak median), while #138 and the slot 8 practical reels keep growing on YouTube for two to three days (#136 19, 41, 79).
+3. **A50: frame 1 text states the outcome with its number; use "Your" only when the object is literally the viewer's.** Why: "Your treasure map" (#138) and "Your fish receipt" (#129) were weak on Instagram (0.10x, 0.46x); "Your toilet" (#120) worked. Direction, n = 3.
 
 Note: decision 86 is closed (no second story slot); scoring continues in ops/viral/scoreboard.md, section "Story reels (slot 9)". #129's 24 h reading comes on 27 Dec.
 
