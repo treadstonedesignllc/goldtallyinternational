@@ -4,7 +4,7 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-06-20",
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
@@ -1563,6 +1563,32 @@
     }
    ],
    "note": "22K down Tk 1,575 from Tk 202,079 (24 Dec), back to the 22 Dec rates. Effective Sunday, 27 Dec; no clock time reported (Ajker Patrika: the pricing committee met at 9 am). Bangla Tribune gives 22K Tk 200,504 a bhori and Tk 17,190 a gram, matching DesheBideshe's table (21K down Tk 1,458, 18K down Tk 1,283, traditional down Tk 1,049); Ajker Patrika prints 22K as Tk 200,500 with the same 21K, 18K and traditional rates. Silver unchanged."
+  },
+  {
+   "effective": "2026-12-28",
+   "time": "10:00",
+   "k22": 199454,
+   "k21": 190473,
+   "k18": 163646,
+   "trad": 133378,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold slips back below Tk 200,000 a Bhori in Bangladesh",
+     "url": "https://bdnews24.com/business/ib9x9zg7cy"
+    },
+    {
+     "publisher": "Barlekha Today",
+     "title": "Gold price falls for second straight time, 22-carat drops below Tk 200,000 per bhori",
+     "url": "https://barlekhatoday.com/en/news/bn-20261228-27698"
+    },
+    {
+     "publisher": "Ajker Patrika",
+     "title": "Gold falls again, under Tk 2 lakh a bhori (in Bangla)",
+     "url": "https://www.ajkerpatrika.com/business/ajp3za1ve6ckq"
+    }
+   ],
+   "note": "22K down Tk 1,050 from Tk 200,504 (27 Dec); 21K down Tk 1,050, 18K down Tk 875, traditional down Tk 700, per bdnews24. Effective 10:00 Monday, 28 Dec, per Barlekha Today and Ajker Patrika. Same rates as the 2 Dec morning cut. 22K Tk 17,100 a gram (bdnews24). Silver unchanged."
   }
  ]
 }
