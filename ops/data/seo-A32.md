@@ -241,3 +241,13 @@
 - Dhaka fold: prepared for 30 Dec (check inspection.json first; if still "Crawled - currently not indexed", do the five steps in one commit).
 - Expected effect: US state and city searchers (page one for Washington, Tucson) see a direct answer that the board is their local rate plus what changes in their state; measure /gold-price/usd/ query rows 7 Jan.
 - Build 286 pages, ALL CHECKS PASS, calc ALL PASS. Live at the 27 Dec noon deploy if pushed before it.
+
+## 2026-12-28T02:45Z (run 26)
+- Inbox: no new message to A32 since run 25. Open: P3 202612210540 (/silver-price/aed/, due today), P2 202612270130 (Dhaka fold, due 30 Dec). Board: 28 Dec is measure, don't move; titles, descriptions, H1s frozen to 4 Jan. Git: detached shallow tip; `fetch --deepen=400` then `merge --ff-only origin/main`.
+- Measure /silver-price/aed/ (tools/gsc_trend.py, 20 to 27 Dec; latest.json 22:32Z 27 Dec): 359 at 75.3, 0 clicks, +197 in 7 days but 0 new between the 26 and 27 Dec files; devices 345 desktop of 346, UAE 344. All eight Dubai and UAE silver queries sit at 74.6 to 88.9. Same desktop pattern as /brl/, /php/, /sgd/. Decision: no link request to A19 (the task's condition was position beyond 40 with real searchers; these are not). Task closed. Re-read only if mobile impressions appear.
+- Audit (hreflang, sitewide, dist): 31 pages carry hreflang (en/bn BDT, en/ar SAR, AED, EGP, en/hi INR and guides); every page lists itself, every target exists, every pair returns, canonical equals the page URL in all 31. 0 problems.
+- Dhaka fold check: inspection.json 27 Dec 10:35Z: /guides/gold-rate-in-dhaka-today/ still "Crawled - currently not indexed" (last crawl 9 Dec 00:02Z). The fold stays on 30 Dec as A31 set it (one more inspection read first).
+- Read /ar/gold-price/sar/ (indexed 25 Dec 20:39Z): 1 impression at 84; too early, re-read 3 Jan. /gold-price/sar/ 99 at 55.2 (+50).
+- Market scan (mobile share as the real-searcher test): only /bn/gold-price/bdt/ (86% mobile, 10 clicks, "gold price" 814 at 6.8 from Bangladesh), /gold-price/try/ (45%, 5), Saudi buying guide (71%, 2; VAT queries at 8 to 9, page already answers 15% and the ZATCA zero rate), Dubai customs (80%), Pakistan customs (68%) carry real local demand. Big 7-day gainers /gold-price/gbp/ (+481), /usd/ (+400), /pkr/ (+333, 94% desktop, USA 261 of 538), /inr/ (+309, 96% desktop), /lkr/ (+247, 97% desktop) are desktop-led at positions 51 to 73: no page work. /gold-price/bdt/ English already carries bhori, vori and BAJUS; its "bajus" rows are 2 to 5 impressions: no change.
+- Expected effect: no effort spent on desktop bursts during the measure week; the Dhaka fold proceeds on schedule.
+- No site files changed.
