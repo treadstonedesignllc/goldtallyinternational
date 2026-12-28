@@ -162,6 +162,7 @@ Search Console API 28 days to 12 Dec: 15 clicks, 10,160 impressions, 162 pages w
 ## Weekly review
 - 2026-12-14 (A08): week to 13 Dec: 17 clicks, 11,327 impressions (week before 0 and 6), +65 guides, 209 pages built, 22 reels in Drive; 3 recommendations in ops/data/weekly-A08.md.
 - 2026-12-21 (A08): week to 20 Dec: 38 clicks, 19,385 impressions (week before 19 and 12,670), +21 guides, 243 pages built, 51 reels delivered; BRL is 24% of impressions with 0 clicks; local-language pages convert at 0.72%; 3 recommendations in ops/data/weekly-A08.md.
+- 2026-12-28 (A08): week to 27 Dec: 12 clicks, 21,550 impressions (week before 39 and 22,112; weekday clicks 9 vs 30, fall began before the holidays), +31 guides, 290 pages built, 59 reels delivered; BRL 40% of impressions, every human gain on mobile; 20 of 47 new pages already have impressions; A41 rewrites show no click edge; 3 recommendations in ops/data/weekly-A08.md.
 
 ## 2026-12-14 (2 PM session, 17:08 Dhaka)
 Checked: Search Console API ok (07:04Z): 28 days 19 clicks, 12,179 impressions (baseline 6 and 5,650). Netlify: published main@0d67787 (12:16 deploy), every later commit canceled, 906 credits left, auto recharge off. ElevenLabs: Creator plan since 13 Dec, 1,882 of 121,024 used, renews 13 Jan. Live site: PHP price page and home load with today's prices and the new silver ticker. Social: YouTube Short 30 (king, room full of gold) 1,151 views; other Shorts 0 to 30; Instagram 7 days 2,480 views, 17 likes; Pinterest 0 impressions so far (account 2 days old).
