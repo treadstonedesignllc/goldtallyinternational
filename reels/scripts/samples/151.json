@@ -107,7 +107,7 @@
    "saved_cue": "saved.",
    "sfx": [
     {
-     "at": "order:",
+     "at": "order.",
      "s": "riser"
     },
     {
@@ -124,7 +124,7 @@
     }
    ],
    "hold": 0.2,
-   "say": "Then the order: melt them all. Two were saved."
+   "say": "Then came the order. Melt them all. Two were saved."
   },
   {
    "type": "eagle33",
