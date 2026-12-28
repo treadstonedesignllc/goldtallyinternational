@@ -19,6 +19,14 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-28T14:46Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-28-guarrazar-crown-stolen-1921 | 9 | 8 | 8 | 8.5 | 8.5 | 8.4 | USED (157.json, slot 7, built before this check) | Searched, then fetched Wikipedia Treasure of Guarrazar ('Suinthila's crown was stolen in 1921 and never recovered'; 'stolen from the Royal Palace of Madrid in 1921'; 'never meant to be worn ... hung above the altar'; 'blue sapphires from Sri Lanka'), The History Blog (25 Aug 1858, Guarrazar spring, Cluny 1859, 'returned most of the treasure' 1941, Suintila r. 621 to 631), Google Arts and Culture MAN ('reccesvinthvs rex offeret hang from the lower edge'), The Vintage News. Fixed in the draft: 'hung on chains' (no source), 'King Recceswinth offers this' (no source translates it; now the king's name), 'Most of them' to 'Most of the treasure', 'stayed' to 'was kept'. Delivered 157.json already says neither chains nor the translation: no correction needed. LBMA refused from the shell. 152 words. |
+
+- Note: a voice line that translates an inscription needs a source that gives the translation (Guarrazar, 28 Dec).
+
 ## Drafts, checked 2026-12-28T09:45Z
 
 | draft | H | S | St | C | A | total | status | notes |
