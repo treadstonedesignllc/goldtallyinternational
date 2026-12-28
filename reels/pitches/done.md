@@ -146,4 +146,4 @@
 - Thieves stole Sweden's royal crowns and fled by speedboat (146.json, delivered 2026-12-27 slot 5)
 - This tiny dog on your gold watch means it was checked (147.json, delivered 2026-12-27 slot 6)
 - On Christmas, two students stole 94 gold treasures (148.json, delivered 2026-12-27 slot 7)
-- IN PROGRESS 2026-12-28 slot 1: Thieves bombed a Dutch museum door for Romania's golden helmet
+- Thieves used a bomb to steal a 2,500-year-old gold helmet (149.json, delivered 2026-12-28 slot 1)
