@@ -1,1 +1,321 @@
-{}
+{
+ "id": "sample-157",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "curious",
+ "title": "A king's gold crown was stolen in 1921. It's still missing",
+ "lesson": "From 1858, near Toledo in Spain, a hoard of gold votive crowns and crosses offered by Visigoth kings in the 7th century was dug up at Guarrazar. The crowns were never worn: they were gifts to the church, hung above the altar. King Recceswinth's crown has hanging gold letters spelling his name and blue sapphires from Sri Lanka. The treasure was split between a museum in Paris and Madrid. The crown of King Suintila, in the Royal Palace of Madrid, was stolen in 1921 and has never been recovered.",
+ "surprise": "A gold crown that survived more than 1,200 years vanished from a royal palace in 1921 and has never been seen again.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.4,
+   "title": "A king's gold crown was stolen in 1921. Still missing.",
+   "highlight": [
+    "stolen",
+    "missing."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "emptycrown",
+    "pos": "left",
+    "size": 560,
+    "left": 30,
+    "top": 560,
+    "crown_cue": "crown",
+    "stolen_cue": "stolen",
+    "miss_cue": "missing!"
+   },
+   "sfx": [
+    {
+     "at": "crown",
+     "s": "whoosh"
+    },
+    {
+     "at": "stolen",
+     "s": "impact"
+    },
+    {
+     "at": "missing!",
+     "s": "pop"
+    }
+   ],
+   "say": "A king's gold crown was stolen from a palace in 1921. It's still missing!"
+  },
+  {
+   "type": "guarrazar",
+   "mode": "ask",
+   "title": "Whose crown?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "q_cue": "whose",
+   "spain_cue": "Spain,",
+   "year_cue": "1858.",
+   "sfx": [
+    {
+     "at": "whose",
+     "s": "pop"
+    },
+    {
+     "at": "Spain,",
+     "s": "whoosh"
+    },
+    {
+     "at": "1858.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "So whose crown was it? Let's go back to Spain, in 1858."
+  },
+  {
+   "type": "guarrazar",
+   "mode": "find",
+   "title": "Struck gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "spring_cue": "spring",
+   "gold_cue": "gold.",
+   "crowns_cue": "Crowns",
+   "kings_cue": "Visigoth",
+   "age_cue": "1,300",
+   "sfx": [
+    {
+     "at": "spring",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "ding"
+    },
+    {
+     "at": "Crowns",
+     "s": "coin"
+    },
+    {
+     "at": "crosses,",
+     "s": "pop"
+    },
+    {
+     "at": "1,300",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Near Toledo, a family digging by a spring struck gold. Crowns and crosses, given by Visigoth kings over 1,300 years ago."
+  },
+  {
+   "type": "guarrazar",
+   "mode": "altar",
+   "title": "Clue 1: never worn",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "worn_cue": "worn.",
+   "gift_cue": "gifts",
+   "hung_cue": "hung",
+   "sfx": [
+    {
+     "at": "worn.",
+     "s": "impact"
+    },
+    {
+     "at": "gifts",
+     "s": "pop"
+    },
+    {
+     "at": "hung",
+     "s": "whoosh"
+    }
+   ],
+   "hold": 0.3,
+   "say": "But these crowns were never worn. They were gifts to the church, hung above the altar."
+  },
+  {
+   "type": "guarrazar",
+   "mode": "letters",
+   "title": "Clue 2: a name in gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "letters_cue": "letters:",
+   "name_cue": "Recceswinth.",
+   "sap_cue": "sapphires",
+   "sfx": [
+    {
+     "at": "letters:",
+     "s": "whoosh"
+    },
+    {
+     "at": "Recceswinth.",
+     "s": "ding"
+    },
+    {
+     "at": "sapphires",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.3,
+   "say": "One crown spells its king's name in hanging gold letters: Recceswinth. It's set with blue sapphires from Sri Lanka."
+  },
+  {
+   "type": "guarrazar",
+   "mode": "split",
+   "title": "Clue 3: split up",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "split_cue": "split",
+   "paris_cue": "Paris.",
+   "madrid_cue": "Madrid.",
+   "sfx": [
+    {
+     "at": "split",
+     "s": "whoosh"
+    },
+    {
+     "at": "Paris.",
+     "s": "pop"
+    },
+    {
+     "at": "Madrid.",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Then the treasure was split up. Some crowns went to a museum in Paris. Others stayed in Madrid."
+  },
+  {
+   "type": "guarrazar",
+   "mode": "theft",
+   "title": "The twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "palace_cue": "Royal",
+   "year_cue": "1921,",
+   "stolen_cue": "stolen.",
+   "never_cue": "never",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "Royal",
+     "s": "pop"
+    },
+    {
+     "at": "1921,",
+     "s": "whoosh"
+    },
+    {
+     "at": "stolen.",
+     "s": "impact"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. King Suintila's crown sat in the Royal Palace in Madrid. In 1921, it was stolen. It has never been found."
+  },
+  {
+   "type": "guarrazar",
+   "mode": "payoff",
+   "title": "Where did it go?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "years_cue": "1,200",
+   "vanish_cue": "vanished",
+   "where_cue": "Where",
+   "sfx": [
+    {
+     "at": "1,200",
+     "s": "whoosh"
+    },
+    {
+     "at": "vanished",
+     "s": "impact"
+    },
+    {
+     "at": "Where",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.4,
+   "say": "It survived over 1,200 years, then vanished from a royal palace. Where do you think it went?"
+  },
+  {
+   "type": "end",
+   "line": "A king's gold crown, missing since 1921",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A king's gold crown was stolen from a palace in 1921. It is still missing.\n\nIn 1858 a family digging by the Guarrazar spring near Toledo, Spain, struck gold: crowns and crosses given by Visigoth kings in the 7th century. The crowns were never meant to be worn. They were gifts to the church, hung above the altar. One spells out its king's name in hanging gold letters: RECCESVINTHVS REX, and it is set with blue sapphires from Sri Lanka.\n\nThe treasure was split up between a museum in Paris and Madrid. The crown of King Suintila was in the Royal Palace in Madrid. In 1921 it was stolen, and it has never been recovered.\n\nWhere do you think it went? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#history",
+  "#spain",
+  "#crown",
+  "#losttreasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/gold-price/eur/?utm_source=instagram&utm_medium=social&utm_campaign=tally-guarrazar-crown",
+ "sources": [
+  "Wikipedia, Treasure of Guarrazar (opened 2026-12-28 by the slot 7 builder via search then fetch): 'dug up between 1858 and 1861 in an orchard called Guarrazar, in Guadamur, very close to Toledo'; 'twenty-six votive crowns and gold crosses'; 'The crowns were never meant to be worn by the kings. They were gifts to the church, to be hung above the altar.'; Recceswinth's crown 'with its blue sapphires from Sri Lanka'; 'some objects going to the Musee de Cluny in Paris and the rest to the armouries of the Palacio Real in Madrid'; 'Suinthila's crown was stolen in 1921 and never recovered'; 'A crown ... stolen from the Royal Palace of Madrid in 1921 and its whereabouts are still unknown.' https://en.wikipedia.org/wiki/Treasure_of_Guarrazar",
+  "The History Blog, 21 Jan 2019 (opened 2026-12-28): 'August 25th, 1858'; Francisco Morales, Maria Perez and daughter Escolastica 'reached the Guarrazar spring six miles outside Toledo'; Suintila (r. 621 to 631); 'The cabochon sapphires are from Sri Lanka.'; 'The Royal Palace in Madrid has one crown left.'; 'The Suintila crown was stolen in 1921 and has never been found.' https://www.thehistoryblog.com/?p=53993",
+  "Google Arts and Culture, Museo Arqueologico Nacional, Guarrazar hoard (opened 2026-12-28): 'discovered by chance in 1858 near Guarrazar fountain by locals in Guadamur'; 7th century; 'Letters that make up the legend + [r]eccesvinthvs rex offeret hang from the lower edge.'; part of the hoard held at the Musee de Cluny in Paris. https://artsandculture.google.com/asset/guarrazar-hoard/jQHtdEQFsMPA-w?hl=en",
+  "LBMA Alchemist 111, Simon Rostron, The Votive Crown and the Unification of the Hispanic Peoples (opened 2026-12-28): 'twenty-six crowns and gold crosses dating from the seventh century CE that had been offered to the Roman Catholic church by the kings of the Visigoths'; Recceswinth's crown 'features hanging letters spelling out the latinised version of the king's name: RECCESVINTHUS REX' and 'is decorated with Sri Lankan blue sapphires'. https://www.lbma.org.uk/alchemist/alchemist-111/the-votive-crown-and-the-unification-of-the-hispanic-peoples",
+  "The Vintage News, 8 Apr 2017 (opened 2026-12-28): 'They were gifts for the church which were never meant to be worn. These crown were hung over the altar of the church.'; 'in 1921 the crown of King Suinthila was stolen and had never been recovered.' https://www.thevintagenews.com/2017/04/08/the-treasure-of-guarrazar-one-of-the-most-important-visigothic-treasures-in-the-iberian-peninsula"
+ ],
+ "notes": "Built by the slot 7 builder, 28 Dec 2026, from A36's draft of backlog #203 and A37's storyboard. Builder searched, then fetched all five sources. Voice changes from the draft: scene 4 drops 'on chains' (no source says it); scene 5 says the letters spell the king's name (LBMA) instead of translating 'offeret' (no opened page translates it), adds 'from Sri Lanka' (Wikipedia, History Blog, LBMA); scene 6 drops the 1859 sale and the 1941 return (History Blog only) for 'split up ... Paris ... Madrid' (Wikipedia, Google Arts, History Blog); scene 7 'sat in the Royal Palace in Madrid' (Wikipedia: a crown stolen from the Royal Palace of Madrid in 1921; Suinthila's crown stolen in 1921). New scene type guarrazar (ask, find, altar, letters, split, theft, payoff) and hook prop emptycrown; generic votive crown drawings gzCrown, gzDots, gzCross, gzIcon in characters.js."
+}

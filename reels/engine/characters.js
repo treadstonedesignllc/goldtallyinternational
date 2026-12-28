@@ -1677,6 +1677,33 @@ function ttTorch() { // hand-held oil lamp with a flame (class ttflame), centre 
   return '<path d="M-46 0 Q-40 30 0 32 Q40 30 52 4 L66 -4 L50 -6 Q20 -14 -46 0 Z" fill="#9A6A3A" stroke="#4A2E14" stroke-width="5" stroke-linejoin="round"/>' +
     '<g class="ttflame"><path d="M58 -6 Q46 -40 64 -70 Q82 -40 70 -6 Z" fill="#FFC93C"/><path d="M62 -10 Q56 -32 64 -48 Q74 -30 68 -10 Z" fill="#FFF3B0"/></g>';
 }
+// ---------- guarrazar (157.json): generic drawings for the Treasure of Guarrazar, the 7th-century Visigoth votive crowns found near Toledo in 1858, and King Suintila's crown stolen in 1921 (Wikipedia, History Blog, Google Arts and Culture / Museo Arqueologico Nacional, LBMA Alchemist 111, The Vintage News). No real likeness: an open gold band with a row of blue and pearl stones, three chains to a ring above and short pendants below (a votive crown); a plain gold cross; no religious figures. Distinct from egCrownSvg, hcCrownSvg and edCrownSvg (closed crowns with arches).
+function gzGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>'; }
+function gzCrown(id, w, o) { // votive crown, band centre 0,0, band w wide (default 300), 64 tall; chains rise to a ring at y -(w*.62); o.noPend drops the pendants, o.noChains drops the chains. Stones are class gzStone (blue ones also gzSap)
+  w = w || 300; o = o || {}; const G = id ? "url(#" + id + ")" : "#F0C75A", h = 64, hw = w / 2, top = -w * .62;
+  let s = '';
+  if (!o.noChains) s += [[-hw + 18, -h / 2 + 4], [0, -h / 2 - 4], [hw - 18, -h / 2 + 4]].map(p => '<path d="M' + p[0] + ' ' + p[1] + ' L0 ' + (top + 14) + '" stroke="#8A5E12" stroke-width="9" stroke-dasharray="10 6" stroke-linecap="round"/><path d="M' + p[0] + ' ' + p[1] + ' L0 ' + (top + 14) + '" stroke="#F0C75A" stroke-width="4" stroke-dasharray="10 6" stroke-linecap="round"/>').join("") +
+    '<circle cx="0" cy="' + top + '" r="15" fill="none" stroke="#8A5E12" stroke-width="10"/><circle cx="0" cy="' + top + '" r="15" fill="none" stroke="#F0C75A" stroke-width="5"/>';
+  if (!o.noPend) { const n = Math.max(5, Math.round(w / 36)); for (let k = 0; k < n; k++) { const x = -hw + 20 + k * (w - 40) / (n - 1), y = h / 2 - 2; s += '<path d="M' + x.toFixed(1) + ' ' + y + ' l0 26" stroke="#B07D22" stroke-width="4"/><path d="M' + x.toFixed(1) + ' ' + (y + 24) + ' q-11 14 0 28 q11 -14 0 -28 Z" fill="' + (k % 2 ? "#3D6FD6" : G) + '" stroke="#5E3F0A" stroke-width="3" class="gzStone' + (k % 2 ? " gzSap" : "") + '"/>'; } }
+  s += '<path d="M' + (-hw) + ' ' + (-h / 2) + ' Q0 ' + (-h / 2 + 14) + ' ' + hw + ' ' + (-h / 2) + ' L' + hw + ' ' + (h / 2) + ' Q0 ' + (h / 2 + 14) + ' ' + (-hw) + ' ' + (h / 2) + ' Z" fill="' + G + '" stroke="#7A5210" stroke-width="6" stroke-linejoin="round"/>' +
+    '<path d="M' + (-hw + 8) + ' ' + (-h / 2 + 12) + ' Q0 ' + (-h / 2 + 26) + ' ' + (hw - 8) + ' ' + (-h / 2 + 12) + '" stroke="#FFF6D0" stroke-width="4" fill="none" opacity=".8"/>' +
+    '<path d="M' + (-hw + 8) + ' ' + (h / 2 - 10) + ' Q0 ' + (h / 2 + 4) + ' ' + (hw - 8) + ' ' + (h / 2 - 10) + '" stroke="#B07D22" stroke-width="4" fill="none"/>';
+  const m = Math.max(5, Math.round(w / 44)); for (let k = 0; k < m; k++) { const x = -hw + 26 + k * (w - 52) / (m - 1), y = 4 + 5 * (1 - Math.pow(x / hw, 2)), blue = k % 2 === 0; s += blue ? '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + (h * .2).toFixed(1) + '" fill="#2E5FC9" stroke="#14306E" stroke-width="3" class="gzStone gzSap"/><circle cx="' + (x - 3).toFixed(1) + '" cy="' + (y - 4).toFixed(1) + '" r="3.5" fill="#CFE0FF"/>' : '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + (h * .13).toFixed(1) + '" fill="#F4EEE2" stroke="#9A8E78" stroke-width="3" class="gzStone"/>'; }
+  return s;
+}
+function gzDots(w, col) { // the same crown as a dashed gold outline (missing), band centre 0,0
+  w = w || 300; const h = 64, hw = w / 2, top = -w * .62, c = col || "#F0C75A", st = 'fill="none" stroke="' + c + '" stroke-width="6" stroke-dasharray="12 9" stroke-linecap="round"';
+  return '<path d="M' + (-hw) + ' ' + (-h / 2) + ' Q0 ' + (-h / 2 + 14) + ' ' + hw + ' ' + (-h / 2) + ' L' + hw + ' ' + (h / 2) + ' Q0 ' + (h / 2 + 14) + ' ' + (-hw) + ' ' + (h / 2) + ' Z" ' + st + '/>' +
+    [[-hw + 18, -h / 2 + 4], [0, -h / 2 - 4], [hw - 18, -h / 2 + 4]].map(p => '<path d="M' + p[0] + ' ' + p[1] + ' L0 ' + (top + 14) + '" ' + st + '/>').join("") + '<circle cx="0" cy="' + top + '" r="15" ' + st + '/>' +
+    Array.from({ length: 7 }, (_, k) => { const x = -hw + 20 + k * (w - 40) / 6; return '<path d="M' + x.toFixed(1) + ' ' + (h / 2 + 4) + ' l0 34" ' + st + '/>'; }).join("");
+}
+function gzCross(id, z) { // plain gold cross with stones, centre 0,0, about 120*z tall
+  z = z || 1; const G = id ? "url(#" + id + ")" : "#F0C75A";
+  return '<g transform="scale(' + z + ')"><path d="M-14 -62 L14 -62 L14 -26 L46 -26 L46 2 L14 2 L14 62 L-14 62 L-14 2 L-46 2 L-46 -26 L-14 -26 Z" fill="' + G + '" stroke="#7A5210" stroke-width="6" stroke-linejoin="round"/><circle cx="0" cy="-12" r="9" fill="#2E5FC9" stroke="#14306E" stroke-width="3"/><circle cx="0" cy="30" r="6" fill="#F4EEE2" stroke="#9A8E78" stroke-width="2"/><circle cx="-30" cy="-12" r="5" fill="#F4EEE2" stroke="#9A8E78" stroke-width="2"/><circle cx="30" cy="-12" r="5" fill="#F4EEE2" stroke="#9A8E78" stroke-width="2"/></g>';
+}
+function gzIcon(id) { // tiny crown icon for the split map, band centre 0,0, about 90 wide
+  return '<g transform="scale(.3)">' + gzCrown(id, 300, {}) + '</g>';
+}
 // ---------- goldhelm (149.json): generic drawings for the January 2025 theft of a Dacian gold helmet and three gold armbands from the Drents Museum in Assen (PBS/AP, Smithsonian, DutchNews, OM, CBS). No real likeness: a rounded gold helmet with two big eyes under curved brows above a face opening, rows of studs and zigzag cheek bands; spiral-ended gold armbands; a museum door; faceless silhouettes only, no names.
 function ghGrad(id) { return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>'; }
 function ghHelmet(id, dent) { // bottom centre 0,0, about 250 wide, 290 tall. Includes its own gradient. Eyes are class ghEye (for blinking); dent adds a small dent mark (class ghDent)
@@ -2560,6 +2587,16 @@ function prop(type, label) {
         `<g class="gbdub" style="display:none"><rect x="70" y="326" width="260" height="46" rx="10" fill="#F0C75A" stroke="#7A5210" stroke-width="4"/><text x="200" y="358" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#1B120C">DUBLIN</text></g>` +
         `<g class="gbtick" opacity="0"><circle cx="340" cy="70" r="40" fill="#2FA36B" stroke="#FFFFFF" stroke-width="6"/><path d="M322 70 L336 86 L360 56" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` +
         `<g class="gbq" opacity="0"><text x="70" y="300" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
+    })(),
+    emptycrown: (() => { // hook prop (157.json): see the guarrazar block in template.html. An EMPTY glass case on a palace plinth from frame 1, a dashed gold outline of a hanging votive crown inside where the crown should be, a 1921 plaque; on crown_cue the outline glows; on stolen_cue it flickers off and on twice and the case shakes; on miss_cue a red MISSING tag swings onto the case on a string
+      const ok = typeof gzDots === "function";
+      return `<defs><radialGradient id="gzpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="gzglow" cx="200" cy="215" rx="190" ry="150" fill="url(#gzpg)" opacity=".35"/>` +
+        `<g class="gzcase"><rect x="56" y="58" width="288" height="268" rx="10" fill="#9CC4E8" fill-opacity=".10" stroke="#CFE3F4" stroke-width="5"/><path d="M78 80 L122 300" stroke="#FFFFFF" stroke-width="6" opacity=".22"/>` +
+        `<g class="gzdots"><g transform="translate(200 220) scale(.68)">${ok ? gzDots(300) : ""}</g></g>` +
+        `<rect x="40" y="320" width="320" height="20" rx="5" fill="#6A5A48" stroke="#2A2016" stroke-width="4"/><rect x="66" y="338" width="268" height="58" rx="6" fill="#4A3E52" stroke="#1A1424" stroke-width="4"/>` +
+        `<rect x="140" y="348" width="120" height="38" rx="6" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/><text x="200" y="377" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#1B120C">1921</text></g>` +
+        `<g class="gztag" opacity="0"><path d="M200 -6 L200 32" stroke="#FFFFFF" stroke-width="4"/><rect x="70" y="30" width="260" height="76" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="83" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">MISSING</text></g>`;
     })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
