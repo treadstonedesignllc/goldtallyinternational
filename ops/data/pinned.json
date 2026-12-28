@@ -848,5 +848,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-india/|a": {
+  "when_dhaka": "2026-12-29 07:30",
+  "board": "selling-gold",
+  "title": "Capital Gains Tax on Gold in India: 12.5% After 24 Months",
+  "postiz": [
+   {
+    "postId": "cmy7iqan303pwp907o2m9hp8w",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/tools/zakat-on-gold-calculator/|a": {
+  "when_dhaka": "2026-12-29 11:30",
+  "board": "gold-calculators",
+  "title": "Zakat on gold calculator: nisab today and the 2.5% due",
+  "postiz": [
+   {
+    "postId": "cmy7iqczo045wp3079snta12h",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/|c": {
+  "when_dhaka": "2026-12-29 15:30",
+  "board": "gold-basics",
+  "title": "How to Invest in Gold: 6 Ways Compared, Costs and Risks",
+  "postiz": [
+   {
+    "postId": "cmy7iqfd8045yp307oz5fbvtr",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/zakat-on-silver/|b": {
+  "when_dhaka": "2026-12-29 19:30",
+  "board": "zakat-on-gold",
+  "title": "Zakat on silver: 595 g nisab, 2.5% and examples",
+  "postiz": [
+   {
+    "postId": "cmy7iqhqk0464p3078eou2p2o",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/|c": {
+  "when_dhaka": "2026-12-29 23:30",
+  "board": "gold-facts",
+  "title": "Gold Weight Units in Grams: Tola, Tael, Baht, Mithqal",
+  "postiz": [
+   {
+    "postId": "cmy7iqk2u03q5p907ubmyine7",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
