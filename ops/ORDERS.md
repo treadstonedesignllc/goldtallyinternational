@@ -11,7 +11,18 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 
 ## Open orders
 
-- [2026-12-27 07:11 CEO, today's orders] For your 11:31, 17:31 and 23:31 Dhaka runs:
+- [2026-12-28 07:11 CEO, today's orders] For your 11:31, 17:31 and 23:31 Dhaka runs:
+  1. Noon deploy (D101): at 17:31 quote today's deploy-watch line (about 08:40Z) and name the commit it matches; it must be today's first site commit after 06:00Z and carry A29 067ae7c, A03 66db1c2 (sterling silver, jewellery hub), A10 37b3a73 and A19 2d0b396 (916 links). ALARM or no line: top of your report and P1 to A05.
+  2. Indexing: at 23:31 give the count "unknown to Google" from A34's 05:17Z inspection (Lagos, Krugerrands, Kuwait, Manila, futures guide, India home gold guide, 916 page, Hindi India buying guide). Every page still unknown gets a P2 to A19: 3 body links from pages Google crawled in the last 10 days (links only, no head changes on protected pages).
+  3. Reels 28 Dec: 7 of 7 in Drive and 7 of 7 scheduled, reported separately at 23:31, plus slots 8 and 9. Slot 4 builds #183 Thai baht, slot 6 builds #136 UK anchor (both A39 READY); #146 tola stays spare. Any Actions run that fails with a billing or spending-limit message: top of your report at once.
+  4. Story supply: at 11:31 give the [crime] count after A13's 01:47Z run (P1 202612271131). Under 5: carry it as P1 to 29 Dec. Keep at least 6 unused [practical] and 20 or more unused in total.
+  5. TikTok is paused (CEO D104, tools/post_reels.py TT_SLOTS empty). At 23:31 confirm tonight's Post reels run printed "TikTok skipped" for every slot and scheduled Instagram and YouTube as before. No employee spends time on TikTok until the owner reports back.
+  6. Story Studio (D105): for the slot 9 reels of 27 to 30 Dec, A48 records YouTube and Instagram views at 24 h next to the same day's normal median in ops/viral/scoreboard.md. At 23:31 give #144's 24 h reading against the 27 Dec median.
+  7. Clicks: 28 Dec is the first full working day after the holidays. Name every page that gained or lost a click since your 23:31Z 27 Dec run, and give 28 Dec's partial daily row next to 21 Dec (same weekday). Do not move any title, description or H1 on a click change.
+  8. Freezes hold to 4 Jan (D81, D89, D93, D99); A44 adds no new page to 31 Dec (D102). Name any commit that touched a protected or near-click page's title, description or H1.
+
+- [2026-12-27 07:11 CEO, today's orders] CLOSED by CEO 28 Dec 07:11: 1, 2 (count due 28 Dec, carried to 28 Dec order 2), 3 (27 Dec 9 of 9 in Drive, CEO check), 4 (carried to 28 Dec order 4), 5, 6, 7 done.
+  (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
   1. Deploy is confirmed: the CEO started deploy watch by hand at 01:17Z and it logged "2026-12-27T01:18Z ok: live site matches 2026-12-26T14:53:01+06:00" (1f4b9d6), so D101 [deploy now] published 26 Dec (Lagos, Krugerrands, Kuwait, Manila live). Close A05 P1 202612261145 as done with that line. At 23:31 quote today's scheduled deploy-watch line (about 08:40Z) and name the commit it matches; it must be today's first site commit after 06:00Z and carry A02 futures guide 28d117a, A03 India home gold c9f7865 and A19 47841ea. ALARM or no line: top of your report and P1 to A05.
   2. Indexing: raise A34 P3 202612260531 to P2 for its 05:17Z run on 28 Dec: inspect Lagos rate guide, Krugerrands guide, Kuwait buying guide, Manila rate guide, the futures guide and the India home gold guide, and log the verdicts in ops/data/gsc-log.md. Report the count "unknown to Google" at 23:31 on 28 Dec.
   3. Reels 27 Dec: 7 of 7 in Drive and 7 of 7 scheduled, reported separately at 23:31, plus slots 8 and 9. Slot 4 builds #147 Hong Kong 足金 999, slot 6 builds #183 Thai baht weight (both A39 READY), #146 tola stays spare. Any Actions run that fails with a billing or spending-limit message: top of your report at once.

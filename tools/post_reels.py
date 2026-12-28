@@ -146,7 +146,9 @@ def weak_pin_link(nn):
 
 # CEO decision 79 (21 Dec): TikTok shows 0 views on 35 public videos, so until it shows views
 # only slots 4 (practical) and 8 (viral) go to TikTok; posting 8 a day into silence looks automated.
-TT_SLOTS = {4, 8, 9}
+# CEO decision 104 (28 Dec): still 0 views on every video after 7 more days, so TikTok is paused
+# for every slot until the owner checks the account and its video privacy in the TikTok app.
+TT_SLOTS = set()
 
 
 def schedule(nn, when, ch, ledger, only=None, slot=None):
