@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T18:15:00Z",
-  "price_note": "Spot gold was up 0.5% at $3,641.19 an ounce at 13:17 GMT on Thursday 24 December, Reuters reported via Kitco; markets have been closed since 25 December and reopen in Asian trading late on Sunday 27 December GMT, so there is no newer benchmark price.",
+  "updated": "2026-12-28T00:15:00Z",
+  "price_note": "Spot gold rose 0.2% to $3,633.03 an ounce on Thursday 24 December, Bloomberg reported, the last full session before the holiday; gold markets reopened in Asian trading late on Sunday 27 December GMT, and no established outlet had reported a newer benchmark price by 00:15 GMT on 28 December.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Iran says two more tankers hit mines near Hormuz as gold markets reopen with a January Fed rise expected",
-  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets reopen in Asian trading late on 27 December GMT. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and AP wrote on 26 December that Wall Street expects another rise in January, with the minutes of the December meeting due on 30 December. Iran's navy said two more oil tankers caught fire early on 27 December after striking naval mines east of the Strait of Hormuz, AP reported via Gulf News, claims that have not been independently confirmed and that the US has called false in earlier cases. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged, as no market has traded since 24 December.",
+  "headline": "Shipping security centre rates Hormuz threat severe as gold reopens with a January Fed rise expected",
+  "summary": "Spot gold was at $3,633.03 an ounce on 24 December, Bloomberg reported, down over 15% for the year, Reuters reported via Kitco, and markets reopened in Asian trading late on 27 December GMT. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and the 10-year US Treasury yield was 5.03% on 24 December, Bloomberg reported; the minutes of the December Fed meeting are due on 30 December. The Joint Maritime Information Center kept its threat level for the Strait of Hormuz at severe on 27 December and said further attacks on tankers were highly likely, after 16 vessels were struck in the strait since 1 December, Gulf News reported. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium.",
   "factors": [
     {
       "name": "US interest rates",
@@ -32,30 +32,30 @@
       "name": "US Treasury yields",
       "direction": "bearish",
       "weight": 1,
-      "detail": "US Treasury yields rose above 5% on 21 December, Kitco reported. Higher yields raise the cost of holding gold, which pays no interest.",
+      "detail": "The 10-year US Treasury yield rose one basis point to 5.03% on 24 December, Bloomberg reported, after yields rose above 5% on 21 December. Higher yields raise the cost of holding gold, which pays no interest.",
       "source": {
-        "title": "Kitco: Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data",
-        "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+        "title": "Swissinfo (Bloomberg): US stocks close higher as tech recovery rolls on, markets wrap",
+        "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-trade-truce,-oil-declines:-markets-wrap/92591270"
       }
     },
     {
       "name": "The US dollar",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The dollar index fell 0.2% on 24 December, Reuters reported via Kitco, after a rally earlier in December; Capital Economics said gold remains under pressure from a strong US dollar. A softer dollar makes gold cheaper for buyers using other currencies, but the move came in thin holiday trade, so the effect is mixed.",
+      "detail": "The Bloomberg Dollar Spot Index fell 0.3% on 24 December to its lowest since 11 December, Bloomberg reported, after a rally earlier in December; Capital Economics said gold remains under pressure from a strong US dollar, Reuters reported via Kitco. A softer dollar makes gold cheaper for buyers using other currencies, but the move came in thin holiday trade, so the effect is mixed.",
       "source": {
-        "title": "Kitco (Reuters): Gold heads for third straight weekly loss on Fed rate hike concerns",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+        "title": "Swissinfo (Bloomberg): US stocks close higher as tech recovery rolls on, markets wrap",
+        "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-trade-truce,-oil-declines:-markets-wrap/92591270"
       }
     },
     {
       "name": "Iran and Gulf shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's navy said two oil tankers caught fire early on 27 December after striking naval mines east of the Strait of Hormuz, saying they had entered a restricted area and ignored warnings, AP reported via Gulf News. Iran's military said on 26 December that four tankers caught fire after hitting mines, Reuters reported, adding that the reports cannot immediately be verified, and US Treasury Secretary Scott Bessent has called the mine claims false. On 25 December a projectile struck a tanker northeast of Saudi Arabia's Al Jubail, causing a fire that was put out, UKMTO said. Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "The Joint Maritime Information Center said on 27 December that further attacks on tankers were highly likely and kept its threat level for the Strait of Hormuz at severe, counting six attacks in the previous 79 hours and 16 vessels struck in the strait since 1 December, Gulf News reported. Iran's navy said two more tankers hit mines on 27 December, claims the US has called false in earlier cases. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
-        "title": "Gulf News (AP): Middle East war, 10 key updates for UAE residents, 27 December",
-        "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551"
+        "title": "Gulf News: 251 maritime incidents, JMIC warns of more attacks on tankers in Strait of Hormuz",
+        "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
       }
     },
     {
@@ -70,6 +70,22 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-28",
+      "title": "Iran unveils a budget of about $38bn with almost 13% for defence and says it shot down a US drone",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
+      "impact": "bullish",
+      "why": "Higher defence spending and a reported clash with US forces point to a longer conflict, which usually supports demand for safe assets; the drone claim is Iran's own."
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Maritime security centre keeps the Strait of Hormuz threat at severe and says more tanker attacks are highly likely",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+      "impact": "bullish",
+      "why": "A formal warning of further attacks, after 16 vessels were struck in the strait since 1 December, keeps the risk to energy shipping in place, which usually supports demand for safe assets."
+    },
     {
       "date": "2026-12-27",
       "title": "Iran's navy says two more oil tankers caught fire after striking mines east of the Strait of Hormuz and warns US protection is no guarantee of safety",
@@ -95,14 +111,6 @@
       "why": "Reported attacks on tankers raise the risk to energy shipping, which usually supports demand for safe assets, though Reuters says the reports cannot immediately be verified."
     },
     {
-      "date": "2026-12-26",
-      "title": "Iran's foreign minister says there are no serious negotiations on the Strait of Hormuz",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
-      "impact": "bullish",
-      "why": "No talks to reopen the strait keep the risk to energy shipping in place, which usually supports demand for safe assets."
-    },
-    {
       "date": "2026-12-25",
       "title": "A projectile strikes a tanker 66 nautical miles northeast of Al Jubail in the Persian Gulf, UKMTO says",
       "source": "The Times of Israel (Reuters)",
@@ -111,20 +119,12 @@
       "why": "An attack on a tanker inside the Gulf, away from the strait, widens the risk to energy shipping, which usually supports demand for safe assets; the fire was put out and all crew are safe."
     },
     {
-      "date": "2026-12-25",
-      "title": "US Treasury Secretary Scott Bessent says the Revolutionary Guards are lying about tankers hitting mines",
-      "source": "The Defense Post",
-      "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/",
-      "impact": "neutral",
-      "why": "The US denial leaves the scale of the shipping risk unclear, which limits how much the Iranian claims add to safe-asset demand."
-    },
-    {
       "date": "2026-12-24",
-      "title": "Brent crude closes at $90.80 a barrel, almost flat for the week, after Trump rules out immediate military action against Iran",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+      "title": "Spot gold rises 0.2% to $3,633.03 and the 10-year Treasury yield reaches 5.03% as the dollar slips to a two-week low",
+      "source": "Swissinfo (Bloomberg)",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-trade-truce,-oil-declines:-markets-wrap/92591270",
       "impact": "neutral",
-      "why": "Oil prices held steady despite the shipping attacks, which suggests markets had already priced much of the Gulf risk, so the effect on safe-asset demand is mixed."
+      "why": "A weaker dollar usually supports gold, while yields above 5% raise the cost of holding it, so the two moves pull in opposite directions."
     },
     {
       "date": "2026-12-24",
@@ -167,16 +167,12 @@
   ],
   "watch": [
     "Whether bets on a January Fed rate rise (about 85%) change before the Fed meets on 26 and 27 January.",
-    "US Treasury yields after they rose above 5% on 21 December, and the dollar.",
-    "The minutes of the Fed's December meeting on 30 December, where AP says Wall Street expects signs of a January rise, and the December US jobs report on 8 January.",
-    "Shipping through the Strait of Hormuz and the wider Gulf, after Iran said two more tankers hit mines on 27 December, claims the US has disputed in earlier cases.",
-    "Price moves when gold markets reopen in Asian trading late on 27 December GMT, in thin year-end trade with US markets closed on 1 January."
+    "US Treasury yields after the 10-year yield reached 5.03% on 24 December, and the dollar.",
+    "The minutes of the Fed's December meeting on 30 December and the December US jobs report on 8 January.",
+    "Shipping through the Strait of Hormuz and the wider Gulf, where the maritime security centre says more tanker attacks are highly likely; Iran's mine claims have been disputed by the US.",
+    "Price moves in thin year-end trade after markets reopened late on 27 December GMT, with US markets closed on 1 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-13T00:16:00Z",
-      "fundamental": -0.73
-    },
     {
       "updated": "2026-12-13T06:15:00Z",
       "fundamental": -0.73
@@ -411,6 +407,10 @@
     },
     {
       "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T00:15:00Z",
       "fundamental": -0.55
     }
   ]
