@@ -1,0 +1,450 @@
+{
+ "id": "story-2026-12-28",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-28",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: a ticking clock and a phone ringing under a tense low pulse; a bright chime on 'Forty', a heavy hit on 'stolen'",
+  "2": "rise: a dark drum pattern under the arrest and the trial, cell door clangs on the sentences, near silence before 'made them up'",
+  "3": "release then quiet: warm strings on 'quashes', a lone piano under 'And the gold?'; the last note hangs on 'kept fighting?'"
+ },
+ "title": "49 gold bars stolen from the Perth Mint. Wrong men jailed",
+ "title_options": [
+  {
+   "text": "49 gold bars stolen from the Perth Mint. Wrong men jailed",
+   "pick": true
+  },
+  {
+   "text": "Perth Mint gold swindle: 3 brothers jailed, then cleared",
+   "pick": false
+  },
+  {
+   "text": "Police faked their confessions. Who took the gold?",
+   "pick": false
+  }
+ ],
+ "on_screen_hook": "49 gold bars. Three brothers. Fake confessions.",
+ "lesson": "On 22 June 1982 the Perth Mint in Western Australia released 49 gold bars, about 68 kg, worth A$653,000 at the time, to guards in armoured vans carrying building society cheques; the next day it found the cheques were stolen and the money did not exist. Police charged Ray, Peter and Brian Mickelberg (Ray had helped fake the Yellow Rose of Texas nugget bought by Alan Bond for $350,000). In 1983 they were convicted, largely on confessions detectives said they made, and jailed for 20, 16 and 12 years; seven appeals failed. In 2002 retired detective Tony Lewandowski swore in an affidavit that the confessions of all three were fabricated by him and his late superior Don Hancock. In 2004 the WA Court of Criminal Appeal overturned the convictions; in 2008 the state offered each brother A$500,000. The case remains unsolved.",
+ "surprise": "The confessions that sent three brothers to prison for a gold swindle were, by a detective's own sworn word, made up by him and his boss.",
+ "acts": {
+  "1": "scenes 1 to 3: 49 bars leave the Mint, the phone orders and the armoured vans, the A$653,000 and the stolen cheques",
+  "2": "scenes 4 to 7: the brothers and the fake nugget, the confessions and the sentences, seven failed appeals, the detective's affidavit (twist, about 56%)",
+  "3": "scenes 8 to 11: convictions quashed and the payout, the gold never traced to anyone, the question to the viewer, sign-off"
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Forty",
+     "s": "coin"
+    },
+    {
+     "at": "walk",
+     "s": "whoosh"
+    },
+    {
+     "at": "stolen",
+     "s": "impact"
+    }
+   ],
+   "say": "Forty nine gold bars walk out of the Perth Mint, paid for with stolen cheques.",
+   "visual_note": "A bright mint counter in Perth, 1982. Forty nine small gold bars slide off the counter into steel cases and out the door; a cheque left on the counter turns grey and cracks. Tally at the right, wide eyed, pointing.",
+   "camera": "punch",
+   "title": "49 gold bars. Three brothers. Fake confessions.",
+   "highlight": [
+    "49",
+    "Fake"
+   ]
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "1982.",
+     "s": "ding"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "vans",
+     "s": "whoosh"
+    },
+    {
+     "at": "cheques.",
+     "s": "pop"
+    }
+   ],
+   "say": "Perth, Australia, June 1982. Three callers order gold. Armoured vans collect it with building society cheques.",
+   "visual_note": "Winter morning in a sunny Australian city street. A telephone rings on a mint clerk's desk three times; three armoured vans pull up one after another, and three uniformed guards walk in, each holding out a cheque. Tally watches from the kerb, explaining."
+  },
+  {
+   "type": "number",
+   "act": 1,
+   "label": "Australian dollars of gold, 1982",
+   "value": 653000,
+   "prefix": "$",
+   "suffix": "",
+   "sub": "68 kilos, 49 bars",
+   "cue": "Sixty",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Sixty",
+     "s": "coin"
+    },
+    {
+     "at": "Next",
+     "s": "whoosh2"
+    },
+    {
+     "at": "stolen.",
+     "s": "impact"
+    }
+   ],
+   "say": "Sixty eight kilos, worth six hundred and fifty three thousand dollars. Next day, the cheques turn out stolen.",
+   "visual_note": "The counter spins up to $653,000 beside a stack of 49 bars. Then a bank clerk stamps a cheque STOLEN and the figures on it fade to nothing. Tally cheers, then freezes."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "brothers,",
+     "s": "impact"
+    },
+    {
+     "at": "Mickelbergs.",
+     "s": "pop"
+    },
+    {
+     "at": "fake",
+     "s": "whoosh"
+    },
+    {
+     "at": "nugget.",
+     "s": "coin"
+    }
+   ],
+   "say": "Police close in on three brothers, the Mickelbergs. Ray had already helped fake a giant gold nugget.",
+   "visual_note": "Night. Police car headlights sweep across a suburban house; three brothers (shown, never voiced) stand on the porch squinting into the light. A thought bubble shows a huge lumpy gold nugget being handed to a man in a suit. Tally points, worried."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "sad",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "confessed.",
+     "s": "impact"
+    },
+    {
+     "at": "jailed.",
+     "s": "impact"
+    },
+    {
+     "at": "twenty",
+     "s": "pop"
+    },
+    {
+     "at": "sixteen.",
+     "s": "pop"
+    },
+    {
+     "at": "twelve.",
+     "s": "pop"
+    }
+   ],
+   "say": "Detectives say all three confessed. In 1983 they're jailed. Ray, twenty years. Peter, sixteen. Brian, twelve.",
+   "visual_note": "A dim police interview room: a typed confession slides across a table to an empty chair. Cut to a courtroom gavel, then three cell doors closing one after another, each with a number stencilled on it: 20, 16, 12. Tally lowers its head."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "swear",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Seven",
+     "s": "impact"
+    },
+    {
+     "at": "losses.",
+     "s": "impact"
+    }
+   ],
+   "say": "They swear they never did it. Seven appeals. Seven losses.",
+   "visual_note": "A prison cell wall covered in tally marks, the marks multiplying as calendar pages fly past. Seven appeal letters stamped DISMISSED pile up on a bunk. Tally sits on the bunk, thinking."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "The turn",
+   "text": "The confessions were fake.",
+   "highlight": [
+    "fake."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "2002.",
+     "s": "whoosh"
+    },
+    {
+     "at": "affidavit.",
+     "s": "pop"
+    },
+    {
+     "at": "up.",
+     "s": "impact"
+    }
+   ],
+   "say": "Then, 2002. A retired detective swears an affidavit. Those confessions? He and his boss made them up.",
+   "visual_note": "Close on an older man's hand signing a sworn statement at a lawyer's desk; the old typed confessions from scene 5 crumble to dust beside it. Tally spins round, shocked.",
+   "hold": 0.8
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "2004,",
+     "s": "ding"
+    },
+    {
+     "at": "quashes",
+     "s": "impact"
+    },
+    {
+     "at": "half",
+     "s": "coin"
+    }
+   ],
+   "say": "In 2004, the court quashes their convictions. Each brother is later offered half a million dollars.",
+   "visual_note": "Courthouse steps in bright sun. A stamp reading QUASHED 2004 slams onto a thick case file. The three brothers, older now, walk down the steps into the light. Tally cheers beside them."
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "The gold",
+   "text": "Never solved.",
+   "highlight": [
+    "Never"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "gold?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "convicted.",
+     "s": "impact"
+    },
+    {
+     "at": "mystery.",
+     "s": "ding"
+    }
+   ],
+   "say": "And the gold? Nobody else is ever convicted. Who took forty nine bars is still a mystery.",
+   "visual_note": "An empty mint counter at night, one cheque fluttering in a draught. Forty nine faint gold outlines of bars glow on the counter, then fade one by one. Tally points at the empty space.",
+   "hold": 1.0
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "Your turn",
+   "text": "Years lost. Words never said.",
+   "highlight": [
+    "Years"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "years",
+     "s": "impact"
+    },
+    {
+     "at": "made.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "fighting?",
+     "s": "ding"
+    }
+   ],
+   "say": "Ray and Peter serve years for confessions they never made. Would you have kept fighting?",
+   "visual_note": "Loops back to frame 1: the mint counter in daylight, the bars gone, a single cell door slowly swinging open. Tally looks straight at the camera."
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "The gold left. The truth took 22 years.",
+   "cta": "A new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves."
+  }
+ ],
+ "caption": "Forty nine gold bars walked out of the Perth Mint in 1982, paid for with stolen cheques. Three brothers went to prison for it.\n\nOn 22 June 1982 callers ordered gold from the Perth Mint in Western Australia, and guards in armoured vans collected 49 bars, about 68 kg, worth A$653,000 at the time, against building society cheques. The next day the Mint learned the cheques were stolen. Police charged Ray, Peter and Brian Mickelberg; Ray had also helped fake the Yellow Rose of Texas nugget that Alan Bond bought for $350,000. In 1983 the brothers were convicted on what detectives said were their confessions and jailed for 20, 16 and 12 years. Seven appeals failed. In 2002 a retired detective, Tony Lewandowski, swore an affidavit that the confessions of all three brothers were fabricated by him and his late superior, Don Hancock. In 2004 the Court of Criminal Appeal overturned the convictions, and in 2008 the state offered each brother A$500,000. Nobody else has been convicted, and the case remains unsolved.\n\nRay and Peter served years for confessions they say they never made. Would you have kept fighting?",
+ "caption_options": [
+  {
+   "text": "Forty nine gold bars walked out of the Perth Mint in 1982, paid for with stolen cheques. Three brothers went to prison for it.\n\nOn 22 June 1982 callers ordered gold from the Perth Mint in Western Australia, and guards in armoured vans collected 49 bars, about 68 kg, worth A$653,000 at the time, against building society cheques. The next day the Mint learned the cheques were stolen. Police charged Ray, Peter and Brian Mickelberg; Ray had also helped fake the Yellow Rose of Texas nugget that Alan Bond bought for $350,000. In 1983 the brothers were convicted on what detectives said were their confessions and jailed for 20, 16 and 12 years. Seven appeals failed. In 2002 a retired detective, Tony Lewandowski, swore an affidavit that the confessions of all three brothers were fabricated by him and his late superior, Don Hancock. In 2004 the Court of Criminal Appeal overturned the convictions, and in 2008 the state offered each brother A$500,000. Nobody else has been convicted, and the case remains unsolved.\n\nRay and Peter served years for confessions they say they never made. Would you have kept fighting?",
+   "pick": true
+  },
+  {
+   "text": "A detective swore he faked three brothers' confessions. By then they had served years for a gold swindle.\n\nIn June 1982 the Perth Mint handed 49 gold bars, worth A$653,000, to guards carrying stolen cheques. Ray, Peter and Brian Mickelberg were convicted in 1983 and lost seven appeals. In 2002 retired detective Tony Lewandowski swore the confessions were fabricated. In 2004 the convictions were overturned. The case is still unsolved.\n\nIf you were in their cell, would you have kept appealing?",
+   "pick": false
+  },
+  {
+   "text": "Australia's great gold swindle: 49 bars, stolen cheques, and the wrong men in prison.\n\nOn 22 June 1982 the Perth Mint released 68 kg of gold against building society cheques that turned out to be stolen. The Mickelberg brothers were jailed in 1983. In 2002 a retired detective swore their confessions were fabricated, and in 2004 the convictions were quashed. Who took the gold is still a mystery.\n\nWhat would you have done if police wrote your confession for you?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#truestory",
+  "#perthmint",
+  "#australia",
+  "#storytime"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truecrime",
+    "#truestory",
+    "#perthmint",
+    "#australia",
+    "#storytime"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#heist",
+    "#wronglyconvicted",
+    "#perth",
+    "#history"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldbars",
+    "#swindle",
+    "#unsolved",
+    "#australianhistory",
+    "#crimestory"
+   ],
+   "pick": false
+  }
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=story-perth-mint-swindle",
+ "sources": [
+  "Wikipedia, Perth Mint Swindle (https://en.wikipedia.org/wiki/Perth_Mint_Swindle): 22 June 1982; cheques stolen from a Perth building society; 49 gold bars, 68 to 69 kg; valued at A$653,000 at that time; Yellow Rose of Texas nugget bought by Alan Bond for $350,000, made by Ray and Brian Mickelberg with Brian Pozzi, Ray and Pozzi pleaded guilty in June 1984; sentences Ray 20, Peter 16, Brian 12 years; seven unsuccessful appeals; Ray served eight years, Peter six; Lewandowski 2002: confessions 'were a fabrication made by Don Hancock and myself'; convictions overturned by the WA Court of Criminal Appeal in July 2004; January 2008 A$500,000 ex gratia offered to each brother; 'the case remains unsolved'",
+  "WA Government media statement, 10 June 2002 (https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/New-evidence-on-Mickelberg-case-referred-to-Police-Royal-Commission-20020610): Lewandowski's sworn affidavit states 'the confessions of all three brothers - Peter, Raymond and Brian Mickelberg - were fabricated' by him and 'the late Don Hancock'",
+  "ABC News via inkl, The other Perth Mint scandal (https://inkl.com/news/the-other-perth-mint-scandal-the-mickelberg-brothers-and-the-great-gold-swindle): three men phoned the Mint on 22 June ordering gold; three guards in separate armoured vehicles each presented a building society cheque; 'It wasn't until the following day that it was discovered the cheques had been stolen and the money didn't exist'; 68 kilograms; $500,000 ex gratia payments in 2008; 'remains a mystery to this day'",
+  "ABC Earshot via inkl (https://www.inkl.com/news/three-brothers-49-gold-bars-police-corruption-and-35-years-of-mystery): Peter served six and a half years; seven appeals; remaining convictions overturned in 2004",
+  "The Press, Christchurch, 10 Nov 1980 (https://paperspast.natlib.govt.nz/newspapers/CHP19801110.2.134): the Yellow Rose of Texas nugget sold to Alan Bond for $350,000"
+ ],
+ "notes": "A49 28 Dec 2026. Playbook 28 Dec: 164 spoken words; figure in the first sentence ('Forty nine gold bars'), the money figure in scene 3; frame 1 states the outcome with its number, no 'Your'; title leads with the named object and figure. Twist (detective's affidavit) in scene 7. Dollars are Australian (on screen 'Australian dollars'). Left out on purpose: the 1989 gold returned to Channel Seven (sources disagree whether it was the Mint gold; Wikipedia 'said to be'), Lewandowski's death, the Hancock bombing, and the assault claim; Brian's conviction was overturned earlier than 2004 per Wikipedia, so scene 8 says 'the brothers' convictions' without a count of who in 2004. The ex gratia payment year (2008) is from Wikipedia and ABC; the police apology year is disputed (2007 or 2008), so it is not spoken. Peter's time: six years (Wikipedia) or six and a half (ABC); spoken 'six years'. Brothers shown, never voiced; Tally the only voice.",
+ "words": 164,
+ "planned_seconds": 63,
+ "twist_at_word": 92
+}
