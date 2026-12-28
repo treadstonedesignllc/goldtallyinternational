@@ -78,7 +78,7 @@ Added 2026-12-28 by A13: pitches 199 to 208, every source opened today (web fetc
 - Visuals: a shadowy hand stuffing gold rings into a cloth and tying a knot on "scarf"; the bundle dropping into a wooden box and a lid slamming on "resealed"; a lamp-lit hand untying the knot, rings spilling out, on "found".
 - Note: no opened source gives the number of rings: say "a handful". "Caught or scared off" is the sources' guess: say "maybe". Keep apart from 76.json (mask vs coffin) and 95.json (meteorite dagger).
 
-### 203. [crime] A Visigoth king's gold crown was stolen in 1921. Still missing (added 2026-12-28) victim: gold
+### 203. [crime] A Visigoth king's gold crown was stolen in 1921. Still missing (added 2026-12-28) victim: gold DRAFTED reels/drafts/2026-12-28-guarrazar-crown-stolen-1921.json (A36, 28 Dec)
 - Format: crime and lost treasure (Spain), channel YT. [crime]; victim: gold.
 - Hook: A Visigoth king's gold crown was stolen in 1921. Still missing.
 - Story: a person (a family digging near Toledo), a want (to know what glints in the earth), an obstacle (the treasure is split up, sold abroad, fought over), an ending (most of it comes home, but one king's crown is stolen and never seen again).
