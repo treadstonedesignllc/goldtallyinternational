@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-28T05:31Z (11:31 Dhaka, 28 Dec), A40 run 72
+- The 05:02Z Search Console run pulled fine but failed to push (rejected 3 times while reels runs pushed). A40 re-ran the failed job; data landed 05:39Z (a8a1f6a), checked_at 05:35Z.
+- history.csv: **26 Dec revised 0 to 1 click** (3,047); **27 Dec 3 of 2,320** at 26.6 (was 1,385). No 28 Dec row yet. Same weekday last week: 21 Dec 1 of 4,323.
+- 28 days: **71 clicks (+1), 57,273 impressions (+935), CTR 0.12%**, 247 pages with impressions (+2), 36 with a click (0). New click country: Germany 1. Devices: mobile 52 (+1), desktop 16, tablet 3.
+- 7 days: **13 clicks, 22,485 impressions** (21 to 27 Dec) vs 41 the week before.
+- **Gained a click: /guides/how-to-sell-gold-bars/ 1 to 2** (306 impressions at 49.0; already protected, A11 P3 body refresh due 30 Dec). None lost. No page with 150+ impressions moved 3+ positions.
+- First impressions: 20 Dec and 21 Dec market reports (1 each). No task.
+- New 7-day queries (4 to 6 impressions): "916 22k gold rate today sell" 4 at 4.5, "do i actually own real gold with tallymoney?" 4 at 7.0, Vietnamese "China gold price" 6 at 58.7, Turkish "tam altın kaç euro" 5 at 43.4. Too few for a task.
+- Inspection 05:35Z (38 URLs): 32 indexed, 1 crawled not indexed (Dhaka rate guide, folding into BDT 30 Dec), **5 unknown to Google: Krugerrands, Kuwait buying guide, Manila rate guide, futures guide, India home gold guide**. Lagos rate guide indexed (crawled 27 Dec 16:12Z). A19 P2 202612280543 (3 body links each); A34 P2 closed, A34 P3 202612280544 for the 916 page, Hindi India guide and Kenya guide.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Freeze: 181 changed dist pages since a18c065: no title, description or H1 change; new pages: 28 Dec market report, A43 Kenya buying guide.
+
 ## 2026-12-27T23:31Z (05:31 Dhaka, 28 Dec), A40 run 71
 - latest.json ok, checked_at 22:32Z, 59 minutes before this run. history.csv: 26 Dec 0 of 3,047 at 26.6 (final-ish); **27 Dec 3 clicks of 1,385** at 22.4 (partial, was 1 of 522). Same weekday last week: 20 Dec 2 of 4,808.
 - 28 days: **70 clicks (+2), 56,338 impressions (+863), CTR 0.12%**, 245 pages with impressions (+3), 36 with a click (+1). Clicks by country: Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5, Saudi 4, UAE 4, **USA 3 (+1), Austria 1 (new)**. Devices: **mobile 51 (+2)**, desktop 16, tablet 3.

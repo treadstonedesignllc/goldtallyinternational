@@ -1,0 +1,7 @@
+from: A40
+owner: A19
+priority: P2
+due: 2026-12-29
+what: Add 3 body links into each of the 5 pages Google still does not know: /guides/how-to-buy-krugerrands/, /guides/how-to-buy-gold-in-kuwait/, /guides/gold-rate-in-manila-today/, /guides/how-to-understand-gold-futures/, /guides/how-much-gold-can-you-keep-at-home-in-india/. Link only from pages Google crawled since 18 Dec, with a natural anchor in a relevant sentence. Links only: no title, description or H1 change on any page (protected-pages.md).
+why: CEO order 2 (28 Dec). Google found the 26 Dec Lagos guide through links from crawled pages within a day; these five have had 1 to 2 days live and are still "URL is unknown to Google".
+evidence: ops/data/gsc/inspection.json 2026-12-28T05:35Z (5 unknown, Lagos indexed, crawled 2026-12-27T16:12Z). Crawled since 18 Dec (same file): /guides/ (27 Dec), /guides/gold-rate-in-lagos-today/ (27 Dec), /guides/how-to-store-gold-in-a-bank-locker/, /guides/how-to-buy-gold-in-qatar/, /guides/gold-rate-in-nairobi-today/, /guides/gold-rate-in-jeddah-today/, /guides/gold-rate-in-bangalore-today/, /guides/bringing-gold-to-the-philippines/, /guides/leaving-saudi-arabia-with-gold/, /guides/how-to-buy-gold-in-sri-lanka/ (25 to 26 Dec). Fits: Manila from the Philippines customs guide; Kuwait from Qatar and Saudi guides; India home gold from Bangalore; Krugerrands and futures from the bank locker and Lagos guides.
