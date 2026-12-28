@@ -169,7 +169,7 @@ simple("/privacy/", "Privacy policy", "How Gold Tally International collects, us
 <h2>How long we keep it</h2>
 <p>Alert and newsletter details are kept until you unsubscribe or delete your alert. Contact messages are kept for up to two years unless we need them longer to resolve an issue. Server logs are kept by our host for a limited period.</p>
 <h2>Your rights</h2>
-<p>Depending on where you live, you can ask to access, correct, delete or export your information, object to its use, or withdraw consent at any time. Every email includes a one-click unsubscribe link. To make a request, email {EMAIL}. You may also complain to your local data protection authority.</p>
+<p>Depending on where you live, you can ask to access, correct, delete or export your information, object to its use, or withdraw consent at any time. Every price alert email includes an unsubscribe link, and mail apps that support it also show a one-click unsubscribe button. To make a request, email {EMAIL}. You may also complain to your local data protection authority.</p>
 <h2>Children</h2>
 <p>Gold Tally International is intended for adults and does not knowingly collect information from children.</p>
 <h2>Changes</h2>
