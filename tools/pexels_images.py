@@ -126,12 +126,19 @@ def search(q):
         cands = [{"id": p["id"], "page": p["url"], "img": p["src"]["large2x"], "alt": p.get("alt") or "", "tags": p.get("alt") or "",
                   "by": p["photographer"], "by_url": p["photographer_url"]} for p in res.get("photos", [])]
     else:
-        res = json.loads(get("https://pixabay.com/api/?" + urllib.parse.urlencode(
-            {"key": PXB, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
-             "min_width": 1200, "per_page": 200})))
+        # A14 28 Dec: 36 guides got "no photo" on 27 Dec because the first 200 hits of common phrases are used up
+        # (119 photos in use, 174 rejects). Read up to 3 pages (Pixabay serves at most 500 hits a search).
+        hits = []
+        for page in (1, 2, 3):
+            if page > 1: time.sleep(0.7)
+            res = json.loads(get("https://pixabay.com/api/?" + urllib.parse.urlencode(
+                {"key": PXB, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
+                 "min_width": 1200, "per_page": 200, "page": page})))
+            hits += res.get("hits", [])
+            if len(hits) >= min(int(res.get("totalHits", 0)), 500) or len(res.get("hits", [])) < 200: break
         cands = [{"id": p["id"], "page": p["pageURL"], "img": p.get("largeImageURL") or p["webformatURL"],
                   "alt": (q[:1].upper() + q[1:]) if q else "", "tags": p.get("tags", ""), "by": p["user"],
-                  "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in res.get("hits", [])]
+                  "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in hits]
     CACHE[q] = cands
     return cands
 
@@ -162,25 +169,31 @@ for slug, title, kind in guides:
     if done >= MAX: break
     if slug in images and (OUT / f"{slug}.webp").exists(): continue
     q0 = queries.get(slug) or queries["_kinds"].get(kind) or queries["_default"]
-    pick = None
-    for q in fallbacks(q0, kind):
+    im = None
+    for attempt in range(4):  # A14 28 Dec: a cut-out or failed download now tries the next candidate
+        pick = None; tally = []
+        for q in fallbacks(q0, kind):
+            try:
+                cands = search(q)
+            except Exception as e:
+                print("search failed", slug, q, e); continue
+            fresh = [p for p in cands if (SOURCE, p["id"]) not in used and p["by"].lower() not in BAD_USERS]
+            pick = next((p for p in fresh
+                         if ok_photo(p["tags"] + ", " + p["page"].rstrip("/").rsplit("/", 1)[-1].replace("-", " "), q)), None)
+            tally.append(f"{q!r} {len(cands)} hits {len(fresh)} unused")
+            if pick: break
+        if not pick: break
         try:
-            cands = search(q)
+            raw = get(pick["img"])
+            im = Image.open(io.BytesIO(raw))
         except Exception as e:
-            print("search failed", slug, q, e); continue
-        pick = next((p for p in cands if (SOURCE, p["id"]) not in used and p["by"].lower() not in BAD_USERS
-                     and ok_photo(p["tags"] + ", " + p["page"].rstrip("/").rsplit("/", 1)[-1].replace("-", " "), q)), None)
-        if pick: break
-    if not pick:
-        print("no photo", slug, q0); continue
+            used.add((SOURCE, pick["id"])); print("download failed", slug, pick["id"], e); im = None; continue
+        if im.mode in ("RGBA", "LA", "P") or "A" in im.getbands():  # cut-out clip art, not a photo
+            used.add((SOURCE, pick["id"])); print("skip cut-out", slug, pick["id"]); im = None; continue
+        break
+    if not pick or im is None:
+        print("no photo", slug, q0, "|", "; ".join(tally)); continue
     if q != q0: print("fallback", slug, repr(q0), "->", repr(q))
-    try:
-        raw = get(pick["img"])
-    except Exception as e:
-        print("download failed", slug, e); continue
-    im = Image.open(io.BytesIO(raw))
-    if im.mode in ("RGBA", "LA", "P") or "A" in im.getbands():  # cut-out clip art, not a photo
-        used.add((SOURCE, pick["id"])); print("skip cut-out", slug, pick["id"]); continue
     im = im.convert("RGB")
     w, h = im.size; tw = 1200; th = 675
     s = max(tw / w, th / h); im = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
