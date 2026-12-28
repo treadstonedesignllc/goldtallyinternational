@@ -152,7 +152,7 @@ def inr_page():
 <tr><th scope="row">18 कैरेट</th><td>75%</td><td>18K750</td></tr>
 <tr><th scope="row">14 कैरेट</th><td>58.5%</td><td>14K585</td></tr>
 </tbody></table></div>
-<p>916 का मतलब और उसकी कीमत समझने के लिए <a href="/guides/what-is-916-gold/">What is 916 gold</a>, और हॉलमार्क जांचने के लिए <a href="/guides/check-bis-hallmark-huid/">How to check a BIS hallmark and HUID</a> देखें (अंग्रेज़ी में)।</p>
+<p>916 का मतलब और उसकी कीमत समझने के लिए <a href="/guides/what-is-916-gold/">What is 916 gold</a>, और हॉलमार्क जांचने के लिए हिंदी में <a href="/hi/guides/check-bis-hallmark-huid/">BIS हॉलमार्क और HUID कैसे चेक करें</a> देखें।</p>
 </div></div></section>
 <section class="band band-cream2"><div class="wrap" style="display:grid;gap:20px">
 <div class="sec-head"><div><h2>रुपये में Gold का लाइव अंतरराष्ट्रीय भाव</h2><p>अंतरराष्ट्रीय स्पॉट भाव भारतीय रुपये में, आयात शुल्क, GST, मेकिंग चार्ज और डीलर के मार्जिन के बिना। यह दुकान का भाव नहीं है।</p></div></div>
@@ -290,7 +290,7 @@ def baggage_page():
 <li><a href="/guides/dubai-gold-customs-allowance/">Dubai gold customs allowance</a>: दुबई से Gold ले जाने के नियम (अंग्रेज़ी में)।</li>
 <li><a href="/guides/is-gold-cheaper-in-dubai/">Is gold cheaper in Dubai</a>: वे ख़र्चे जो बचत ख़त्म कर सकते हैं (अंग्रेज़ी में)।</li>
 <li><a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home calculator</a>: ड्यूटी समेत कुल ख़र्च की तुलना (अंग्रेज़ी में)।</li>
-<li><a href="/guides/check-bis-hallmark-huid/">How to check a BIS hallmark and HUID</a>: भारत में ख़रीदे गहनों की जांच (अंग्रेज़ी में)।</li>
+<li><a href="/hi/guides/check-bis-hallmark-huid/">BIS हॉलमार्क और HUID कैसे चेक करें</a>: भारत में ख़रीदे गहनों की जांच। हिंदी में।</li>
 </ul>
 {sources_html(SRC_BAG_IN)}</div></div></div></section>'''
     title = "विदेश से भारत कितना Gold ला सकते हैं: 2026 के नियम"
@@ -385,7 +385,7 @@ def vault_page():
 <ul>
 <li><a href="/hi/gold-price/inr/">भारत में आज Gold का भाव</a>: 24, 22, 18 और 14 कैरेट का IBJA रेट। हिंदी में।</li>
 <li><a href="/hi/guides/bringing-gold-to-india-from-abroad/">विदेश से भारत कितना Gold ला सकते हैं</a>: विदेश से लाए गहने खज़ाने में जोड़ने से पहले ड्यूटी-फ़्री सीमा जान लें। हिंदी में।</li>
-<li><a href="/guides/check-bis-hallmark-huid/">How to check a BIS hallmark and HUID</a>: हॉलमार्क से कैरेट पहचानें (अंग्रेज़ी में)।</li>
+<li><a href="/hi/guides/check-bis-hallmark-huid/">BIS हॉलमार्क और HUID कैसे चेक करें</a>: हॉलमार्क से कैरेट पहचानें। हिंदी में।</li>
 <li><a href="/tools/zakat-on-gold-calculator/">Zakat calculator</a>: Gold या चांदी के निसाब से विस्तार से हिसाब (अंग्रेज़ी में)।</li>
 <li><a href="/my-gold/">My Gold Vault</a>: इस पेज का अंग्रेज़ी संस्करण। एक ही ब्राउज़र में आपकी सूची दोनों पेजों पर एक जैसी रहती है।</li>
 </ul>
@@ -485,7 +485,7 @@ def buy_page():
 <h2>BIS हॉलमार्क और HUID</h2>
 <p>अधिसूचित ज़िलों में Gold के गहनों पर हॉलमार्किंग 23 जून 2021 से अनिवार्य है। उपभोक्ता मामले मंत्रालय के अनुसार 1 अप्रैल 2023 से हॉलमार्क वाले गहने छह अक्षरों के अल्फ़ान्यूमेरिक HUID (Hallmark Unique Identification) के बिना नहीं बेचे जा सकते। आज के हॉलमार्क में तीन निशान होते हैं: BIS लोगो, शुद्धता ग्रेड और HUID। पुराने चार निशान वाले हॉलमार्क के गहने ग्राहक के पास रखने के लिए मान्य रहते हैं।</p>
 <div class="tbl-wrap"><table class="tbl"><caption>BIS के Gold शुद्धता ग्रेड</caption><thead><tr><th scope="col">BIS ग्रेड</th><th scope="col">कैरेट</th><th scope="col">शुद्ध Gold</th></tr></thead><tbody>{grades}</tbody></table></div>
-<p>किसी भी HUID को BIS CARE ऐप के "verify HUID" फ़ीचर में जांच सकते हैं। ऐप ज्वैलर का पंजीकरण, शुद्धता, गहने का प्रकार और हॉलमार्किंग केंद्र दिखाता है। अगर हॉलमार्क वाला गहना बाद में लिखी शुद्धता से कम निकले, तो BIS नियमों के तहत ग्राहक को कमी के मूल्य का दोगुना और जांच का शुल्क मिलता है। ऐप का पूरा तरीका <a href="/guides/check-bis-hallmark-huid/">How to check a BIS hallmark and HUID</a> (अंग्रेज़ी में) में है।</p>
+<p>किसी भी HUID को BIS CARE ऐप के "verify HUID" फ़ीचर में जांच सकते हैं। ऐप ज्वैलर का पंजीकरण, शुद्धता, गहने का प्रकार और हॉलमार्किंग केंद्र दिखाता है। अगर हॉलमार्क वाला गहना बाद में लिखी शुद्धता से कम निकले, तो BIS नियमों के तहत ग्राहक को कमी के मूल्य का दोगुना और जांच का शुल्क मिलता है। ऐप का पूरा तरीका हमारी हिंदी गाइड <a href="/hi/guides/check-bis-hallmark-huid/">Gold पर BIS हॉलमार्क और HUID कैसे चेक करें</a> में है।</p>
 <h2>Gold पर GST</h2>
 <p>Gold और Gold के गहनों पर GST 3% है। केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड (CBIC) के अनुसार गहनों पर 3% पूरे लेन-देन मूल्य पर लगता है, चाहे मेकिंग चार्ज बिल में अलग लिखा हो या नहीं। यानी ₹1,00,000 के Gold और ₹10,000 के मेकिंग चार्ज वाले गहने पर GST ₹3,300 बनता है।</p>
 <p><b>क्या बिना GST के Gold ख़रीद सकते हैं?</b> पंजीकृत विक्रेता से भौतिक Gold नहीं: गहने, सिक्के और बार माल हैं और बिल पर 3% GST लगता है। Gold ETF यूनिट और सॉवरेन Gold बॉन्ड अलग हैं, क्योंकि CGST अधिनियम, 2017 माल को "पैसे और प्रतिभूतियों के अलावा" चल संपत्ति बताता है (धारा 2(52)), इसलिए यूनिट या बॉन्ड पर GST नहीं लगता। उनसे जुड़ी सेवाएं छूट में नहीं हैं: ब्रोकरेज पर GST लगता है। ऐप पर बिकने वाला डिजिटल Gold आपके लिए रखा गया भौतिक Gold है, इसलिए उसके इनवॉइस पर GST की लाइन देखें।</p>
@@ -533,3 +533,109 @@ def buy_page():
 
 
 buy_page()
+
+
+# Hindi twin of /guides/check-bis-hallmark-huid/ (A12, 28 Dec 2026). Facts and sources mirror the English guide
+# (PIB 4 March 2023 and 4 December 2025, BIS hallmarking FAQ, Business Standard 21 July 2025).
+SRC_HUID = [
+    ("उपभोक्ता मामले मंत्रालय, PIB प्रेस विज्ञप्ति, 4 मार्च 2023: 1 अप्रैल 2023 से छह अंकों का HUID अनिवार्य (Verify HUID, मुआवज़ा)", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262"),
+    ("उपभोक्ता मामले मंत्रालय, PIB प्रेस विज्ञप्ति, 4 दिसंबर 2025: अनिवार्य HUID की स्थिति (373 ज़िले, 56 करोड़ गहने, BIS CARE ऐप, चांदी पर HUID)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
+    ("भारतीय मानक ब्यूरो (BIS): हॉलमार्किंग FAQ (IS 1417 के ग्रेड)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
+    ("Business Standard, 21 जुलाई 2025: 9 कैरेट Gold को BIS हॉलमार्किंग की मंज़ूरी", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html"),
+]
+
+
+def hallmark_page():
+    g = (IN or {}).get("gold", {})
+    when = hi_date(IN_DATE) if IN_DATE else ""
+    example = ('<p>एक उदाहरण: 20 ग्राम का गहना अगर सच में 22K916 है, तो उसमें लगभग 18.3 ग्राम शुद्ध Gold है। अगर वही गहना असल में 18 कैरेट निकले, '
+               'तो उसमें सिर्फ़ 15 ग्राम शुद्ध Gold होगा। यानी 3 ग्राम से ज़्यादा Gold का फ़र्क।</p>')
+    if g.get("22") and g.get("18"):
+        v22, v18 = 20 * g["22"], 20 * g["18"]
+        example += (f'<div class="tbl-wrap"><table class="tbl"><caption>{when} के IBJA रेट पर 20 ग्राम का गहना: 22 कैरेट बनाम 18 कैरेट (उदाहरण के आंकड़े, मेकिंग चार्ज और GST के बिना)</caption>'
+                    f'<thead><tr><th scope="col">शुद्धता</th><th scope="col">IBJA रेट, प्रति ग्राम</th><th scope="col">20 ग्राम की कीमत</th></tr></thead><tbody>'
+                    f'<tr><th scope="row">22K916</th><td>{rs(g["22"])}</td><td>{rs(v22)}</td></tr>'
+                    f'<tr><th scope="row">18K750</th><td>{rs(g["18"])}</td><td>{rs(v18)}</td></tr>'
+                    f'<tr><th scope="row">फ़र्क</th><td></td><td>{rs(v22 - v18)}</td></tr></tbody></table></div>'
+                    f'<p>इस उदाहरण में ग़लत शुद्धता का मतलब {rs(v22 - v18)} कम कीमत का Gold है। यह हिसाब {when} के IBJA रेट पर है, और रेट रोज़ बदलता है। आज का रेट <a href="/hi/gold-price/inr/">भारत में आज Gold का भाव</a> पेज पर है।</p>')
+    steps = [
+        ("BIS CARE ऐप इंस्टॉल करें", "यह भारतीय मानक ब्यूरो का मुफ़्त ऐप है, Google Play Store और Apple App Store दोनों पर।"),
+        ("Verify HUID चुनें", "ऐप खोलें और \"Verify HUID\" विकल्प पर जाएं।"),
+        ("गहने पर HUID पढ़ें", "कोड बहुत छोटा होता है। दुकान का लेंस (लूप) या फ़ोन कैमरे का ज़ूम इस्तेमाल करें।"),
+        ("छह अक्षर टाइप करके भेजें", "अक्षर O और अंक 0 जैसे मिलते-जुलते अक्षरों पर ध्यान दें।"),
+        ("नतीजा गहने और बिल से मिलाएं", "ऐप ज्वैलर का नाम और पंजीकरण नंबर, शुद्धता, गहने का प्रकार और हॉलमार्किंग केंद्र दिखाता है। ये तीनों जगह एक जैसे हों।"),
+    ]
+    faqs = [
+        ("BIS हॉलमार्क क्या है?",
+         "BIS हॉलमार्क भारतीय मानक ब्यूरो की योजना के तहत लगने वाला आधिकारिक निशान है, जो BIS से मान्यता प्राप्त जांच और हॉलमार्किंग केंद्र में जांच के बाद Gold के गहने की शुद्धता प्रमाणित करता है। इसके तीन हिस्से हैं: BIS लोगो, 22K916 जैसा शुद्धता ग्रेड और छह अक्षरों का HUID।"),
+        ("Gold पर HUID क्या होता है?",
+         "HUID का मतलब Hallmark Unique Identification है। यह अक्षरों और अंकों का छह अक्षरों वाला कोड है जो भारत में हॉलमार्क वाले हर गहने पर अलग होता है। इसे BIS CARE ऐप के Verify HUID में डालकर जांचा जाता है।"),
+        ("HUID नंबर कैसे चेक करें?",
+         "BIS CARE ऐप खोलें, Verify HUID चुनें, गहने पर लिखे छह अक्षर टाइप करें और भेजें। ऐप जो ज्वैलर, शुद्धता और गहने का प्रकार दिखाए, उसे गहने और बिल से मिलाएं।"),
+        ("क्या बिना HUID वाला गहना नकली है?",
+         "ज़रूरी नहीं। HUID से पहले ख़रीदे गए या कभी हॉलमार्क न हुए पुराने गहने असली हो सकते हैं। बेचने या बदलने से पहले उनकी शुद्धता की जांच करवाएं।"),
+        ("HUID कब से अनिवार्य है?",
+         "छह अक्षरों वाला HUID 1 जुलाई 2021 से शुरू हुआ। 1 अप्रैल 2023 से सिर्फ़ HUID वाले हॉलमार्क Gold गहने ही बेचे जा सकते हैं।"),
+        ("916 हॉलमार्क का मतलब क्या है?",
+         "916 का मतलब है कि गहने में 1000 में से 916 हिस्से, यानी 91.6%, शुद्ध Gold है। यह 22 कैरेट है, और BIS ग्रेड में 22K916 लिखा जाता है।"),
+    ]
+    grades = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in
+                     [("24K995", "24 कैरेट", "99.5%"), ("23K958", "23 कैरेट", "95.8%"), ("22K916", "22 कैरेट", "91.6%"),
+                      ("20K833", "20 कैरेट", "83.3%"), ("18K750", "18 कैरेट", "75%"), ("14K585", "14 कैरेट", "58.5%"), ("9K375", "9 कैरेट", "37.5%")])
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold पर BIS हॉलमार्क और HUID कैसे चेक करें</h1>
+<p class="lede"><b>BIS हॉलमार्क भारत में बिकने वाले Gold के गहनों पर शुद्धता का आधिकारिक निशान है, और इसके तीन हिस्से होते हैं: BIS लोगो, 22K916 जैसा शुद्धता ग्रेड और छह अक्षरों का HUID, जो हर गहने पर अलग होता है।</b> HUID जांचने के लिए मुफ़्त BIS CARE ऐप खोलें, "Verify HUID" चुनें और कोड डालें: ऐप ज्वैलर, शुद्धता और गहने का प्रकार दिखाता है। अगर कोई रिकॉर्ड न मिले या जानकारी गहने से मेल न खाए, तो भुगतान से पहले ज्वैलर से पूछें।</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
+<h2>हॉलमार्क के तीन निशान</h2>
+<div class="tbl-wrap"><table class="tbl"><caption>BIS हॉलमार्क के तीन निशान</caption><thead><tr><th scope="col">निशान</th><th scope="col">क्या बताता है</th><th scope="col">क्या देखें</th></tr></thead><tbody>
+<tr><th scope="row">BIS लोगो</th><td>गहने की जांच और हॉलमार्किंग भारतीय मानक ब्यूरो की योजना के तहत हुई</td><td>छोटा तिकोना लोगो</td></tr>
+<tr><th scope="row">शुद्धता ग्रेड</th><td>कैरेट और शुद्धता, जैसे 22K916</td><td>बिल पर लिखे कैरेट से मेल खाए</td></tr>
+<tr><th scope="row">HUID</th><td>अक्षरों और अंकों का छह अक्षरों वाला कोड, हर गहने का अलग</td><td>साफ़ और पूरे छह अक्षर</td></tr>
+</tbody></table></div>
+<p>पुराने हॉलमार्क में चार निशान होते थे, जिनमें ज्वैलर का निशान, जांच केंद्र का निशान और साल का अक्षर था। 1 जुलाई 2021 से छह अक्षरों के HUID ने यह तरीका बदल दिया। उपभोक्ता मामले मंत्रालय के अनुसार 1 अप्रैल 2023 से ज्वैलर सिर्फ़ HUID वाले हॉलमार्क Gold गहने ही बेच सकते हैं। ग्राहकों के पास पहले से रखे पुराने हॉलमार्क वाले गहने मान्य रहते हैं।</p>
+<p>हॉलमार्किंग पूरे देश में नहीं, अधिसूचित ज़िलों में अनिवार्य है। मंत्रालय के अनुसार दिसंबर 2025 तक ये 373 ज़िले थे, जबकि 23 जून 2021 को शुरुआत 256 ज़िलों से हुई थी। तब तक 56 करोड़ से ज़्यादा गहनों पर हॉलमार्क लग चुका था।</p>
+<h2>शुद्धता ग्रेड कैसे पढ़ें</h2>
+<p>ग्रेड में पहले कैरेट और फिर हज़ार में शुद्धता लिखी होती है। Gold के गहनों के आम ग्रेड ये हैं:</p>
+<div class="tbl-wrap"><table class="tbl"><caption>BIS के Gold शुद्धता ग्रेड</caption><thead><tr><th scope="col">BIS ग्रेड</th><th scope="col">कैरेट</th><th scope="col">शुद्ध Gold</th></tr></thead><tbody>{grades}</tbody></table></div>
+<p>जुलाई 2025 में 9 कैरेट (375) को हॉलमार्किंग ग्रेड में जोड़ा गया, इसलिए कम कीमत वाले 9 कैरेट गहनों पर भी अब BIS हॉलमार्क लग सकता है। ज़्यादातर पारंपरिक भारतीय गहने 22K916 होते हैं, और हीरे या नग जड़े गहने आम तौर पर 18K750। 22 कैरेट का पूरा मतलब <a href="/guides/what-is-916-gold/">What is 916 gold</a> (अंग्रेज़ी में) में है, और हर ग्रेड का हिसाब <a href="/tools/karat-purity-converter/">karat and purity converter</a> से कर सकते हैं।</p>
+<h2>HUID कैसे चेक करें: क़दम दर क़दम</h2>
+<ol>{"".join(f"<li><b>{a}।</b> {b}</li>" for a, b in steps)}</ol>
+<p>सही रिकॉर्ड यह पक्का करता है कि कोड किसी हॉलमार्क वाले गहने के लिए जारी हुआ था। ऐप बिल का वज़न नहीं दिखाता, इसलिए वज़न दुकान के तराज़ू पर अलग से जांचें।</p>
+<h2>कुछ मेल न खाए तो क्या करें</h2>
+<ul>
+<li>ऐप कोई रिकॉर्ड न दिखाए, तो पहले देखें कि कोड सही टाइप हुआ है।</li>
+<li>शुद्धता या गहने का प्रकार मेल न खाए, तो ज्वैलर से लिखित में कारण लिए बिना न ख़रीदें।</li>
+<li>हॉलमार्किंग से जुड़ी शिकायत BIS CARE ऐप से दर्ज की जा सकती है।</li>
+<li>BIS नियम, 2018 के तहत अगर हॉलमार्क वाला गहना लिखी शुद्धता से कम निकले, तो ग्राहक को उस वज़न पर कमी के मूल्य का दोगुना और जांच का शुल्क मुआवज़े के रूप में मिलता है।</li>
+</ul>
+<h2>हॉलमार्क से कीमत पर क्या फ़र्क पड़ता है</h2>
+<p>Gold के गहने की कीमत इस पर टिकी है कि उसमें कितना शुद्ध Gold है। इसलिए हॉलमार्क की शुद्धता और बिल का कैरेट एक होना ज़रूरी है।</p>
+{example}
+<h2>बिना HUID के पुराने गहने</h2>
+<p>HUID का नियम हॉलमार्क वाले गहने बेचने वाले ज्वैलरों पर लागू होता है। HUID से पहले ख़रीदे गए या कभी हॉलमार्क न हुए अपने पुराने गहने रखने, पहनने या बेचने पर यह रोक नहीं लगाता। ऐसे गहने बेचते या बदलते समय ज्वैलर उनकी शुद्धता जांचेगा, अक्सर XRF मशीन से, और नतीजे पर दाम लगाएगा। जांच का नतीजा देखें और एक से ज़्यादा दुकानों के दाम मिलाएं।</p>
+<h2>चांदी पर भी HUID</h2>
+<p>भारत में चांदी की हॉलमार्किंग स्वैच्छिक है, पर 1 सितंबर 2025 से हॉलमार्क वाली हर चांदी की चीज़ पर भी छह अक्षरों का HUID ज़रूरी है, उपभोक्ता मामले मंत्रालय के अनुसार। उसे भी BIS CARE ऐप के Verify HUID से इसी तरह जांचा जाता है।</p>
+<p>ख़रीदे गए गहनों को <a href="/hi/my-gold/">मेरा Gold खज़ाना</a> में ग्राम या तोला और कैरेट के साथ जोड़ें, तो IBJA रेट पर उनकी आज की कीमत दिखती रहेगी। ख़रीदारी के बाकी क़दम, GST और मेकिंग चार्ज हमारी हिंदी गाइड <a href="/hi/guides/how-to-buy-gold-in-india/">भारत में Gold कैसे ख़रीदें</a> में हैं।</p>
+<p class="small muted">यह पेज सामान्य जानकारी है, क़ानूनी सलाह नहीं। नियम बदल सकते हैं, इसलिए मौजूदा नियम BIS से जांच लें। Gold Tally International भाव का अनुमान नहीं लगाता और किसी को ख़रीदने या बेचने की सलाह नहीं देता।</p>
+</div><div><h2 style="margin-bottom:12px">अक्सर पूछे जाने वाले सवाल</h2>{faq_html(faqs)}
+<div class="prose"><h2 style="margin:28px 0 12px">और पढ़ें</h2>
+<ul>
+<li><a href="/hi/gold-price/inr/">भारत में आज Gold का भाव</a>: 24, 22, 18 और 14 कैरेट का IBJA रेट। हिंदी में।</li>
+<li><a href="/hi/guides/how-to-buy-gold-in-india/">भारत में Gold कैसे ख़रीदें</a>: हॉलमार्क, GST और बिल की जांच। हिंदी में।</li>
+<li><a href="/hi/guides/bringing-gold-to-india-from-abroad/">विदेश से भारत कितना Gold ला सकते हैं</a>: 2026 की ड्यूटी-फ़्री सीमा। हिंदी में।</li>
+<li><a href="/guides/check-bis-hallmark-huid/">BIS hallmark and HUID</a>: इस पेज का अंग्रेज़ी संस्करण।</li>
+<li><a href="/guides/gold-hallmarks-explained/">Gold hallmarks explained</a>: दूसरे देशों के हॉलमार्क (अंग्रेज़ी में)।</li>
+</ul>
+{sources_html(SRC_HUID)}</div></div></div></section>'''
+    title = "Gold पर BIS हॉलमार्क और HUID कैसे चेक करें"
+    desc = "Gold पर BIS हॉलमार्क के तीन निशान, 22K916 जैसे शुद्धता ग्रेड, और BIS CARE ऐप में HUID चेक करने के 5 क़दम। गड़बड़ी मिले तो क्या करें और मुआवज़े का नियम।"
+    url = DOMAIN + "/hi/guides/check-bis-hallmark-huid/"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": title, "url": url, "inLanguage": "hi", "description": desc,
+           "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": ORG_REF, "publisher": ORG_REF, "isPartOf": {"@id": DOMAIN + "/#website"}}
+    howto = {"@context": "https://schema.org", "@type": "HowTo", "name": "BIS CARE ऐप में HUID कैसे चेक करें", "inLanguage": "hi",
+             "step": [{"@type": "HowToStep", "position": i + 1, "name": a, "text": b} for i, (a, b) in enumerate(steps)]}
+    page("/hi/guides/check-bis-hallmark-huid/", title, desc, body, schema=[art, howto, faq_ld(faqs)],
+         crumbs=[(None, "BIS हॉलमार्क और HUID")], nav="guides", og_type="article", priority="0.8", lang="hi",
+         alt_of="/guides/check-bis-hallmark-huid/")
+
+
+hallmark_page()

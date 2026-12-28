@@ -670,3 +670,8 @@ Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.
 | Query (Hindi) | Owner page | Note |
 |---|---|---|
 | सोना कैसे खरीदें, भारत में Gold कहां से खरीदें, हॉलमार्क कैसे चेक करें, HUID नंबर, सोने पर GST कितना है, मेकिंग चार्ज पर GST, ज्वैलर को कितना कैश दे सकते हैं | /hi/guides/how-to-buy-gold-in-india/ | new 27 Dec; English twin /guides/how-to-buy-gold-in-india/; hreflang en, hi, x-default both ways; today's rate stays on /hi/gold-price/inr/ |
+
+## Hindi hallmark terms (A12, 28 Dec)
+| Query (Hindi) | Owner page | Note |
+|---|---|---|
+| HUID कैसे चेक करें, HUID नंबर चेक, हॉलमार्क कैसे चेक करें, BIS हॉलमार्क क्या है, 916 हॉलमार्क का मतलब | /hi/guides/check-bis-hallmark-huid/ | new 28 Dec, Hindi twin of /guides/check-bis-hallmark-huid/ (hreflang both ways); English and Latin-script forms ("huid check") stay on the English guide; price forms stay on /hi/gold-price/inr/ |
