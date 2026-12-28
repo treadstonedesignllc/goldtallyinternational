@@ -1718,6 +1718,32 @@ function ghFlag(nl) { // small flag on a pin, pin foot at 0,0, about 110 tall
     : '<rect x="0" y="-100" width="24" height="48" fill="#002B7F"/><rect x="24" y="-100" width="24" height="48" fill="#FCD116"/><rect x="48" y="-100" width="24" height="48" fill="#CE1126"/>';
   return '<path d="M0 0 L0 -104" stroke="#3A3026" stroke-width="6" stroke-linecap="round"/>' + f + '<rect x="0" y="-100" width="72" height="48" fill="none" stroke="#1B120C" stroke-width="3"/><circle r="9" fill="#E5534B" stroke="#7A1A14" stroke-width="3"/>';
 }
+// ---------- goldcare (156.json): generic drawings for cleaning gold the gentle way (GIA 4Cs 2015: "Gold is a soft metal", abrasives "like those found in some metal polishes or toothpaste" "can erode the metal", "warm water with a few drops of mild dish soap"; GIA 2015: "Chlorine bleach ... can pit or damage gold alloys"; Jewelers Mutual: gold "very soft, making it vulnerable to scratches", "Baking soda is also slightly abrasive", "Old toothbrushes will have toothpaste residue, which will scratch the jewelry", "warm, not hot, water", "a new, baby-size, soft toothbrush", "Pat dry gently with a soft, lint-free cloth"). No brands: plain toothbrush, plain tube, unbranded box and bottle.
+function gkBrush(worn, paste, col) { // toothbrush lying flat, bristle head on the right, centre 0,0, about 300 wide; worn: splayed, flattened bristles; paste: a white blob on top (class gcpaste)
+  const c = col || "#4FA3D9", br = Array.from({ length: 9 }, (_, k) => { const x = 62 + k * 9, sp = worn ? (k - 4) * 3.2 : 0, h = worn ? 30 : 40; return '<path d="M' + x + ' -14 L' + (x + sp).toFixed(1) + ' ' + (-14 - h) + '" stroke="#F4F8FB" stroke-width="7" stroke-linecap="round"/>'; }).join("");
+  return '<path d="M-150 -6 Q-150 -16 -140 -16 L40 -14 Q56 -14 60 -20 L150 -20 Q160 -20 160 -10 L160 4 Q160 12 150 12 L60 12 Q50 6 40 6 L-140 8 Q-150 8 -150 -2 Z" fill="' + c + '" stroke="#1F3A68" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M-130 -8 L30 -7" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".5"/>' + br +
+    (worn ? '<g fill="#FFFFFF" stroke="#C9D3DA" stroke-width="1.5">' + [[70, -30], [88, -40], [104, -26], [120, -36], [140, -30], [96, -50]].map(p => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="4.5"/>').join("") + '</g>' : "") +
+    (paste ? '<g class="gcpaste"><path d="M58 -56 Q60 -74 84 -72 Q96 -92 118 -78 Q144 -82 146 -60 Q150 -48 136 -46 L66 -46 Q52 -46 58 -56 Z" fill="#FFFFFF" stroke="#B9C7D2" stroke-width="4"/><path d="M76 -62 Q100 -70 128 -60" stroke="#7FD0E8" stroke-width="6" fill="none" stroke-linecap="round"/></g>' : "");
+}
+function gkTooth() { // a cartoon tooth, centre 0,0, about 150 wide
+  return '<path d="M-70 -50 Q-78 -96 -36 -98 Q-14 -98 0 -86 Q14 -98 36 -98 Q78 -96 70 -50 Q66 -10 54 30 Q44 80 28 84 Q14 86 10 40 Q4 20 0 20 Q-4 20 -10 40 Q-14 86 -28 84 Q-44 80 -54 30 Q-66 -10 -70 -50 Z" fill="#FFFFFF" stroke="#8FA3B5" stroke-width="7" stroke-linejoin="round"/><path d="M-48 -70 Q-36 -84 -20 -80" stroke="#DDE8F0" stroke-width="9" fill="none" stroke-linecap="round"/>';
+}
+function gkTube() { // a plain toothpaste tube, cap on the left, centre 0,0, about 240 wide
+  return '<path d="M-90 -40 L100 -54 L100 54 L-90 40 Z" fill="#FFFFFF" stroke="#8FA3B5" stroke-width="6" stroke-linejoin="round"/><path d="M-40 -36 L60 -44 L60 44 L-40 36 Z" fill="#4FA3D9"/><rect x="100" y="-58" width="16" height="116" rx="4" fill="#C9D3DA" stroke="#8FA3B5" stroke-width="5"/><rect x="-126" y="-24" width="36" height="48" rx="8" fill="#E5534B" stroke="#8A2A24" stroke-width="5"/>';
+}
+function gkSodaBox(txt) { // a plain unbranded box, centre 0,0, 150 x 200
+  return '<rect x="-75" y="-100" width="150" height="200" rx="10" fill="#F6C84C" stroke="#7A5210" stroke-width="6"/><rect x="-75" y="-100" width="150" height="40" rx="10" fill="#E8A830" stroke="#7A5210" stroke-width="6"/><rect x="-60" y="-20" width="120" height="74" rx="10" fill="#FFFFFF"/><text y="10" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#1B120C">BAKING</text><text y="40" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#1B120C">' + (txt || "SODA") + '</text>';
+}
+function gkBottle() { // a plain bleach jug with a red X badge, base centre 0,0, about 170 wide and 300 tall
+  return '<rect x="-24" y="-300" width="48" height="36" rx="8" fill="#E5534B" stroke="#8A2A24" stroke-width="5"/><path d="M-30 -266 L30 -266 L30 -240 Q86 -226 86 -170 L86 -12 Q86 0 74 0 L-74 0 Q-86 0 -86 -12 L-86 -170 Q-86 -226 -30 -240 Z" fill="#F4F8FB" stroke="#8FA3B5" stroke-width="6" stroke-linejoin="round"/><rect x="-66" y="-150" width="132" height="76" rx="10" fill="#4FA3D9"/><text y="-102" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#FFFFFF">BLEACH</text><g transform="translate(54 -52)"><circle r="26" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><path d="M-11 -11 L11 11 M11 -11 L-11 11" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/></g>';
+}
+function gkTiles(w, h, fill, line) { // bathroom tiles
+  let t = '<rect x="0" y="0" width="' + w + '" height="' + h + '" fill="' + (fill || "#CFE6EA") + '"/>';
+  for (let x = 0; x <= w; x += 78) t += '<path d="M' + x + ' 0 L' + x + ' ' + h + '" stroke="' + (line || "#B3D2D8") + '" stroke-width="4"/>';
+  for (let y = 0; y <= h; y += 78) t += '<path d="M0 ' + y + ' L' + w + ' ' + y + '" stroke="' + (line || "#B3D2D8") + '" stroke-width="4"/>';
+  return t;
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -2063,6 +2089,18 @@ function prop(type, label) {
         `<rect x="10" y="80" width="380" height="310" rx="30" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
         `<g class="tbtag"><rect x="50" y="8" width="300" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">KING TUT'S TOMB</text></g>` +
         `<g class="tbstamp" opacity="0"><rect x="60" y="176" width="280" height="70" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="8"/><text x="200" y="226" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#E5534B">LEFT BEHIND</text></g>`;
+    })(),
+    toothring: (() => { // hook prop (156.json): see the goldcare block in template.html. A plain gold ring lies on a white sink edge against bathroom tiles, with a toothbrush carrying a blob of paste beside it, from frame 1, under a CLEANING HACK tag; on scrub_cue the brush scrubs the band and three fine scratch lines glint; on hack_cue the tag shakes and a red ? pops
+      const ok = typeof ttRing === "function" && typeof gkBrush === "function";
+      return `<defs>${ok ? ttGrad("gcpg") : ""}<clipPath id="gcpclip"><rect x="10" y="80" width="380" height="310" rx="30"/></clipPath></defs>` +
+        `<g clip-path="url(#gcpclip)">${ok ? gkTiles(400, 400) : ""}<rect x="0" y="300" width="400" height="100" fill="#F4F1EA"/><rect x="0" y="296" width="400" height="10" fill="#FFFFFF"/></g>` +
+        `<g class="gcpring"><g transform="translate(150 318)">${ok ? ttRing(78, "gcpg") : ""}</g>` +
+        `<g class="gcpscr" opacity="0"><path d="M98 300 L150 290" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/><path d="M112 352 L178 340" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/><path d="M190 300 L224 318" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/><path d="M80 330 L96 322" stroke="#7A5210" stroke-width="3" stroke-linecap="round"/></g>` +
+        `<g class="gcpglint" opacity="0"><path d="M150 268 l6 18 l18 6 l-18 6 l-6 18 l-6 -18 l-18 -6 l18 -6 z" fill="#FFFFFF"/></g></g>` +
+        `<g class="gcpbrush"><g transform="translate(280 250) rotate(-18) scale(.72)">${ok ? gkBrush(false, true) : ""}</g></g>` +
+        `<rect x="10" y="80" width="380" height="310" rx="30" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="gcptag"><rect x="60" y="8" width="280" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">CLEANING HACK</text></g>` +
+        `<g class="gcpq" opacity="0"><text x="352" y="140" text-anchor="middle" font-family="Inter" font-weight="900" font-size="120" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
     tolabal: (() => {
       // hook and loop prop (154.json): a brass balance; a gold bar stamped 1 TOLA sits on the left pan from frame 1 and the beam leans to it; on silver_cue a generic silver coin (RUPEE, 180 grains) drops onto the right pan; the beam swings and settles dead level; SAME WEIGHT pill on coin_cue

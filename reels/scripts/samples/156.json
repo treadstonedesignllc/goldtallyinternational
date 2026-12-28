@@ -1,1 +1,306 @@
-{}
+{
+ "id": "sample-156",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "Your gold ring can be scratched by toothpaste",
+ "lesson": "Gold is a soft metal (GIA) and, on its own, very soft, making it vulnerable to scratches (Jewelers Mutual). GIA warns against abrasives like those found in some metal polishes or toothpaste, because they can erode the metal; Jewelers Mutual says baking soda is slightly abrasive and could scratch softer metals, and that old toothbrushes carry toothpaste residue that will scratch jewellery. GIA also says chlorine bleach can pit or damage gold alloys. The gentle method: warm, not hot, water with a few drops of mild dish soap, a new soft brush, a rinse, and a soft cloth to pat it dry. Rule: nothing gritty on gold.",
+ "surprise": "The toothpaste hack meant to make gold shine can scratch it, and even an old toothbrush still carries enough toothpaste to do it.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.5,
+   "wall": false,
+   "prop": {
+    "type": "toothring",
+    "pos": "left",
+    "size": 600,
+    "scrub_cue": "scratched",
+    "hack_cue": "hack!"
+   },
+   "title": "Toothpaste can scratch your gold ring",
+   "highlight": [
+    "scratch"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ring",
+     "s": "whoosh"
+    },
+    {
+     "at": "scratched",
+     "s": "impact"
+    },
+    {
+     "at": "hack!",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Hook prop toothring: plain gold ring on a white sink edge with a pasted toothbrush, from frame 1, under CLEANING HACK; the brush scrubs and scratch lines glint on 'scratched'; red ? on 'hack!'.",
+   "say": "Your gold ring can be scratched by toothpaste. Yes, the cleaning hack!"
+  },
+  {
+   "type": "goldcare",
+   "mode": "ask",
+   "title": "Why is it bad for gold?",
+   "teeth_cue": "teeth.",
+   "gold_cue": "gold?",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "teeth.",
+     "s": "pop"
+    },
+    {
+     "at": "gold?",
+     "s": "ding"
+    }
+   ],
+   "say": "But toothpaste cleans teeth. So why is it bad for gold?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   }
+  },
+  {
+   "type": "goldcare",
+   "mode": "soft",
+   "title": "Clue 1: gold is soft",
+   "soft_cue": "soft",
+   "scratch_cue": "scratches",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "soft",
+     "s": "impact"
+    },
+    {
+     "at": "scratches",
+     "s": "whoosh"
+    }
+   ],
+   "say": "First, gold is a soft metal, and it scratches easily.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "goldcare",
+   "mode": "grit",
+   "title": "Clue 2: it's abrasive",
+   "abr_cue": "abrasive.",
+   "gia_cue": "GIA",
+   "erode_cue": "erode",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "abrasive.",
+     "s": "impact"
+    },
+    {
+     "at": "GIA",
+     "s": "pop"
+    },
+    {
+     "at": "erode",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Toothpaste is abrasive. The gem experts at GIA warn that abrasives like the ones in toothpaste can erode the metal.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "goldcare",
+   "mode": "soda",
+   "title": "Clue 3: baking soda too",
+   "soda_cue": "baking",
+   "slight_cue": "slightly",
+   "scratch_cue": "scratch.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "baking",
+     "s": "whoosh"
+    },
+    {
+     "at": "slightly",
+     "s": "pop"
+    },
+    {
+     "at": "scratch.",
+     "s": "ding"
+    }
+   ],
+   "say": "And that other hack, baking soda? It's slightly abrasive too, so it could scratch.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   }
+  },
+  {
+   "type": "goldcare",
+   "mode": "bleach",
+   "title": "Clue 4: bleach",
+   "bleach_cue": "bleach?",
+   "gia_cue": "GIA",
+   "pit_cue": "pit",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "bleach?",
+     "s": "whoosh"
+    },
+    {
+     "at": "GIA",
+     "s": "pop"
+    },
+    {
+     "at": "pit",
+     "s": "impact"
+    }
+   ],
+   "say": "And bleach? GIA says chlorine bleach can pit or damage gold alloys.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   }
+  },
+  {
+   "type": "goldcare",
+   "mode": "oldbrush",
+   "title": "Here's the twist",
+   "old_cue": "old",
+   "holds_cue": "holds",
+   "scratch_cue": "scratch",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "old",
+     "s": "pop"
+    },
+    {
+     "at": "holds",
+     "s": "whoosh"
+    },
+    {
+     "at": "scratch",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist: even an old toothbrush is a risk. It still holds toothpaste, and that can scratch your gold.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "goldcare",
+   "mode": "wash",
+   "title": "The gentle way",
+   "warm_cue": "warm,",
+   "drops_cue": "drops",
+   "new_cue": "new",
+   "rinse_cue": "Rinse,",
+   "cloth_cue": "cloth.",
+   "nothing_cue": "Nothing",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "warm,",
+     "s": "whoosh"
+    },
+    {
+     "at": "drops",
+     "s": "pop"
+    },
+    {
+     "at": "new",
+     "s": "pop"
+    },
+    {
+     "at": "Rinse,",
+     "s": "whoosh"
+    },
+    {
+     "at": "cloth.",
+     "s": "ding"
+    },
+    {
+     "at": "Nothing",
+     "s": "impact"
+    }
+   ],
+   "say": "So use warm, not hot, water, a few drops of mild dish soap, and a new soft brush. Rinse, then pat dry with a soft cloth. Nothing gritty.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   }
+  },
+  {
+   "type": "end",
+   "line": "Warm water, mild soap, soft brush. Nothing gritty.",
+   "cta": "Follow Tally for a new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "caption": "Your gold ring can be scratched by toothpaste.\n\nGold is a soft metal. GIA warns that abrasives like those in some metal polishes or toothpaste can erode the metal, baking soda is slightly abrasive too, and chlorine bleach can pit or damage gold alloys. Even an old toothbrush still holds toothpaste residue that can scratch.\n\nThe gentle way: warm (not hot) water, a few drops of mild dish soap, a new soft brush, a good rinse, then pat dry with a soft cloth.\n\nSave this: warm water, mild soap, soft brush. Nothing gritty on gold.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldjewellery",
+  "#goldring",
+  "#jewellerycare",
+  "#jewellerytips",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-clean-gold-jewellery/?utm_source=instagram&utm_medium=social&utm_campaign=tally-toothpaste-scratches-gold-ring",
+ "sources": [
+  "GIA 4Cs, 'Holiday Buying Guide: How to Clean Jewelry', 3 Dec 2015 (builder searched, then fetched 2026-12-28): 'Gold is a soft metal.'; 'don't use abrasives, like those found in some metal polishes or toothpaste, as they can erode the metal'; 'Avoid harmful chemicals like chlorine and other bleaching agents as they can damage some gemstones and metal alloys.'; 'Using warm water with a few drops of mild dish soap is the safest alternative'. https://4cs.gia.edu/en-us/blog/holiday-buying-guide-clean-jewelry",
+  "GIA, 'Tips on Caring for Jewelry', 10 Dec 2015 (builder searched, then fetched 2026-12-28): 'Chlorine bleach, another common household solvent, can pit or damage gold alloys.'; 'Exposure to chemicals can damage or discolor precious metals'; 'warm water, mild dish soap (no detergents) and a soft brush'; 'Be sure to rinse your jewelry'. https://www.gia.edu/gia-news-research-tips-caring-jewelry",
+  "Jewelers Mutual, 'How to clean gold jewelry the right way', 12 Nov 2026, modified 14 Dec 2026 (builder searched, then fetched 2026-12-28): 'gold on its own is very soft, making it vulnerable to scratches and dents'; 'Avoid harsh chemicals like chlorine and abrasive products like toothpaste.'; 'Rinse thoroughly.'; 'Pat dry gently with a soft, lint-free cloth, or let the piece air-dry completely.' https://www.jewelersmutual.com/the-jewelry-box/how-to-clean-gold-jewelry-the-right-way",
+  "Jewelers Mutual, 'Using a homemade jewelry cleaner? Avoid these 3', 8 Sep 2021, updated 30 Sep 2025 (builder searched, then fetched 2026-12-28): 'Baking soda is also slightly abrasive, which could scratch softer stones and metals.'; 'Old toothbrushes will have toothpaste residue, which will scratch the jewelry.'; 'The safest method: mild dish soap with warm water and a soft brush'; 'warm, not hot, water'; 'a new, baby-size, soft toothbrush'. https://www.jewelersmutual.com/the-jewelry-box/using-homemade-jewelry-cleaner-avoid-these-3"
+ ]
+}
