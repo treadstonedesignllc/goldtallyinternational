@@ -7,14 +7,14 @@
  "date": "2026-12-28",
  "music": "cinematic",
  "music_acts": {
-  "1": "cinematic: a ticking clock and a phone ringing under a tense low pulse; a bright chime on 'Forty', a heavy hit on 'stolen'",
+  "1": "cinematic: a ticking clock and a phone ringing under a tense low pulse; a bright chime on 'Forty', a heavy hit on 'prison' and on 'stolen'",
   "2": "rise: a dark drum pattern under the arrest and the trial, cell door clangs on the sentences, near silence before 'made them up'",
-  "3": "release then quiet: warm strings on 'quashes', a lone piano under 'And the gold?'; the last note hangs on 'kept fighting?'"
+  "3": "release then quiet: warm strings on 'quashed', a lone piano under 'And the gold?'; the last note hangs on 'fighting?'"
  },
- "title": "49 gold bars stolen from the Perth Mint. Wrong men jailed",
+ "title": "49 gold bars stolen from the Perth Mint. Confessions faked",
  "title_options": [
   {
-   "text": "49 gold bars stolen from the Perth Mint. Wrong men jailed",
+   "text": "49 gold bars stolen from the Perth Mint. Confessions faked",
    "pick": true
   },
   {
@@ -26,7 +26,7 @@
    "pick": false
   }
  ],
- "on_screen_hook": "49 gold bars. Three brothers. Fake confessions.",
+ "on_screen_hook": "49 gold bars. 3 brothers jailed. Confessions faked.",
  "lesson": "On 22 June 1982 the Perth Mint in Western Australia released 49 gold bars, about 68 kg, worth A$653,000 at the time, to guards in armoured vans carrying building society cheques; the next day it found the cheques were stolen and the money did not exist. Police charged Ray, Peter and Brian Mickelberg (Ray had helped fake the Yellow Rose of Texas nugget bought by Alan Bond for $350,000). In 1983 they were convicted, largely on confessions detectives said they made, and jailed for 20, 16 and 12 years; seven appeals failed. In 2002 retired detective Tony Lewandowski swore in an affidavit that the confessions of all three were fabricated by him and his late superior Don Hancock. In 2004 the WA Court of Criminal Appeal overturned the convictions; in 2008 the state offered each brother A$500,000. The case remains unsolved.",
  "surprise": "The confessions that sent three brothers to prison for a gold swindle were, by a detective's own sworn word, made up by him and his boss.",
  "acts": {
@@ -57,17 +57,17 @@
      "s": "whoosh"
     },
     {
-     "at": "stolen",
+     "at": "prison",
      "s": "impact"
     }
    ],
-   "say": "Forty nine gold bars walk out of the Perth Mint, paid for with stolen cheques.",
-   "visual_note": "A bright mint counter in Perth, 1982. Forty nine small gold bars slide off the counter into steel cases and out the door; a cheque left on the counter turns grey and cracks. Tally at the right, wide eyed, pointing.",
+   "say": "Forty nine gold bars walk out of the Perth Mint. Three brothers go to prison.",
+   "visual_note": "A bright mint counter in Perth, 1982. Forty nine small gold bars slide off the counter into steel cases and out the door; behind them, three cell doors slam in a row. Tally at the right, wide eyed, pointing.",
    "camera": "punch",
-   "title": "49 gold bars. Three brothers. Fake confessions.",
+   "title": "49 gold bars. 3 brothers jailed. Confessions faked.",
    "highlight": [
     "49",
-    "Fake"
+    "faked."
    ]
   },
   {
@@ -123,7 +123,7 @@
      "s": "coin"
     },
     {
-     "at": "Next",
+     "at": "truth:",
      "s": "whoosh2"
     },
     {
@@ -131,7 +131,7 @@
      "s": "impact"
     }
    ],
-   "say": "Sixty eight kilos, worth six hundred and fifty three thousand dollars. Next day, the cheques turn out stolen.",
+   "say": "Sixty eight kilos, six hundred and fifty three thousand dollars. Next day, the truth: the cheques are stolen.",
    "visual_note": "The counter spins up to $653,000 beside a stack of 49 bars. Then a bank clerk stamps a cheque STOLEN and the figures on it fade to nothing. Tally cheers, then freezes."
   },
   {
@@ -282,7 +282,7 @@
      "s": "ding"
     },
     {
-     "at": "quashes",
+     "at": "quashed.",
      "s": "impact"
     },
     {
@@ -290,8 +290,8 @@
      "s": "coin"
     }
    ],
-   "say": "In 2004, the court quashes their convictions. Each brother is later offered half a million dollars.",
-   "visual_note": "Courthouse steps in bright sun. A stamp reading QUASHED 2004 slams onto a thick case file. The three brothers, older now, walk down the steps into the light. Tally cheers beside them."
+   "say": "By 2004, all three convictions are quashed. Each brother is later offered half a million dollars.",
+   "visual_note": "Courthouse steps in bright sun. Three stamps reading QUASHED slam onto three case files, the last dated 2004. The three brothers, older now, walk down the steps into the light. Tally cheers beside them."
   },
   {
    "type": "statement",
@@ -328,9 +328,9 @@
    "type": "statement",
    "act": 3,
    "kicker": "Your turn",
-   "text": "Years lost. Words never said.",
+   "text": "Ray: 8 years. Peter: 6.",
    "highlight": [
-    "Years"
+    "8"
    ],
    "with": {
     "who": "tally",
@@ -339,20 +339,20 @@
    },
    "sfx": [
     {
-     "at": "years",
+     "at": "eight",
      "s": "impact"
     },
     {
-     "at": "made.",
-     "s": "whoosh2"
+     "at": "six.",
+     "s": "pop"
     },
     {
      "at": "fighting?",
      "s": "ding"
     }
    ],
-   "say": "Ray and Peter serve years for confessions they never made. Would you have kept fighting?",
-   "visual_note": "Loops back to frame 1: the mint counter in daylight, the bars gone, a single cell door slowly swinging open. Tally looks straight at the camera."
+   "say": "Ray lost eight years. Peter, six. Would you have kept fighting?",
+   "visual_note": "Loops back to frame 1: the mint counter in daylight, the bars gone. Two calendars beside it flick through 8 and 6 years; a single cell door slowly swings open. Tally looks straight at the camera."
   },
   {
    "type": "end",
@@ -443,8 +443,8 @@
   "ABC Earshot via inkl (https://www.inkl.com/news/three-brothers-49-gold-bars-police-corruption-and-35-years-of-mystery): Peter served six and a half years; seven appeals; remaining convictions overturned in 2004",
   "The Press, Christchurch, 10 Nov 1980 (https://paperspast.natlib.govt.nz/newspapers/CHP19801110.2.134): the Yellow Rose of Texas nugget sold to Alan Bond for $350,000"
  ],
- "notes": "A49 28 Dec 2026. Playbook 28 Dec: 164 spoken words; figure in the first sentence ('Forty nine gold bars'), the money figure in scene 3; frame 1 states the outcome with its number, no 'Your'; title leads with the named object and figure. Twist (detective's affidavit) in scene 7. Dollars are Australian (on screen 'Australian dollars'). Left out on purpose: the 1989 gold returned to Channel Seven (sources disagree whether it was the Mint gold; Wikipedia 'said to be'), Lewandowski's death, the Hancock bombing, and the assault claim; Brian's conviction was overturned earlier than 2004 per Wikipedia, so scene 8 says 'the brothers' convictions' without a count of who in 2004. The ex gratia payment year (2008) is from Wikipedia and ABC; the police apology year is disputed (2007 or 2008), so it is not spoken. Peter's time: six years (Wikipedia) or six and a half (ABC); spoken 'six years'. Brothers shown, never voiced; Tally the only voice.",
- "words": 164,
- "planned_seconds": 63,
+ "notes": "A49 28 Dec 2026. Playbook 28 Dec: 164 spoken words; figure in the first sentence ('Forty nine gold bars'), the money figure in scene 3; frame 1 states the outcome with its number, no 'Your'; title leads with the named object and figure. Twist (detective's affidavit) in scene 7. Dollars are Australian (on screen 'Australian dollars'). Left out on purpose: the 1989 gold returned to Channel Seven (sources disagree whether it was the Mint gold; Wikipedia 'said to be'), Lewandowski's death, the Hancock bombing, and the assault claim; Brian's conviction was overturned earlier than 2004 per Wikipedia, so scene 8 says 'the brothers' convictions' without a count of who in 2004. The ex gratia payment year (2008) is from Wikipedia and ABC; the police apology year is disputed (2007 or 2008), so it is not spoken. Peter's time: six years (Wikipedia) or six and a half (ABC); spoken 'six years'. Brothers shown, never voiced; Tally the only voice. A50 28 Dec: first line now sets up the wrong-men story (49 bars plus three brothers jailed) instead of spending the con early; scene 3 reveals the stolen cheques; scene 8 says all three convictions were quashed by 2004 (Brian's earlier); scene 10 names the time served (Ray 8 years, Peter 6, Wikipedia) instead of asserting confessions 'never made'; title no longer says 'wrong men' (convictions quashed, innocence never ruled on).",
+ "words": 160,
+ "planned_seconds": 62,
  "twist_at_word": 92
 }
