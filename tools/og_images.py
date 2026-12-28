@@ -165,6 +165,11 @@ def describe(p, guides):
             return "How-to guide · Buying coins", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("7.98 g", "Full sovereign · 22K"), "ink big"
         if g and parts[1] == "how-to-buy-krugerrands":  # a 1 oz coin as the guide states it, not the karat bars (A14, 26 Dec)
             return "How-to guide · Buying coins", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("33.93 g", "1 oz coin · 22K"), "ink big"
+        if g and parts[1] == "sterling-silver-value":  # a silver page: the 925 stamp, not a gold bar on the scale (A14, 28 Dec)
+            return "Guide · Sterling silver", f'{g["minutes"]} min read · {human(g["date"])}', mark_art("925", "Sterling · 92.5% silver"), "ink big"
+        if g and parts[1].startswith("how-to-sell-") and g["kind"] != "sell":  # sell gold bars had "Units and weights" and the tola emblem (A14, 28 Dec)
+            kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Selling gold"
+            return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide("sell"), "ink big"
         if g and parts[1].startswith("how-to-buy-gold-in-") and g["kind"] != "dubai" and parts[1] != "how-to-buy-gold-in-instalments":
             # country buying guides read "Buying gold", not the art kind's label such as "Hallmarks and testing" (A14, 22 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Buying gold"
