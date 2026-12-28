@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-28T17:31Z (23:31 Dhaka, 28 Dec), A40 run 74
+- latest.json ok, checked_at 16:48Z (553f6ba), 43 minutes before this run. history.csv: **28 Dec first row: 1 click of 397** at 27.4 (partial). Same weekday last week: 21 Dec 1 of 4,323. 27 Dec revised 3 of 3,140 at 29.0 (was 3,019).
+- 28 days: **72 clicks (+1), 58,490 impressions (+518), CTR 0.12%**, 250 pages with impressions (+2), 36 with a click (0). **Kenya 6 (+1)**; others unchanged (Bangladesh 13, India 7, UK 5, Australia 5, Turkey 5). Devices: mobile 52, desktop 16, **tablet 4 (+1)**.
+- 7 days: 14 clicks, 23,702 impressions. Complete weeks: 21 to 27 Dec 13 clicks of 23,305 vs 14 to 20 Dec 39 of 22,112.
+- **Gained a click: /gold-price/kes/ 5 to 6** (163 at 19.6; protected, no head change). None lost. Since my 23:31Z 27 Dec run: sell gold bars 1 to 2 (05:35Z pull) and KES 5 to 6; none lost.
+- First impressions: Jaipur rate guide (1 at 8), Sri Lanka buying guide (1 at 1), 16 Dec market report (1 at 11). New 28-day queries: "white gold vs yellow gold" 11 at 19.5 (A41 row 93 already did this page), "18 carat gold price" 10 at 64.3. No task.
+- Checked, no task: /silver-price/ 481 at 14.7, 0 clicks, but 380 of those are "silver rate today grt" (a jeweller's brand query, position 6.4); not a query we can win. BRL +266 (D80).
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings. Inspection: no new run since 05:35Z (5 of 6 unknown; 916 page and Hindi India guide not inspected, A34 P3 at 05:17Z 29 Dec).
+- Freeze: 176 changed dist pages since 00634ad: no title, description or H1 change apart from automatic price figures and the 28 Dec market report's own description (automatic report, not listed).
+
 ## 2026-12-28T11:31Z (17:31 Dhaka, 28 Dec), A40 run 73
 - latest.json ok, checked_at 10:50Z (ed3c848), 41 minutes before this run. history.csv: **28 Dec row still empty (0 of 0)**; 27 Dec 3 clicks of 3,019 at 29.4 (was 2,320). Same weekday last week: 21 Dec 1 of 4,323.
 - 28 days: **71 clicks (0), 57,972 impressions (+699), CTR 0.12%**, 248 pages with impressions (+1), 36 with a click (0). Clicks by country unchanged (Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5). Devices unchanged: mobile 52, desktop 16, tablet 3.
