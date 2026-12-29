@@ -1,1 +1,345 @@
-{}
+{
+ "id": "163",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "slot": 4,
+ "date": "2026-12-29",
+ "music": "upbeat",
+ "title": "A tiny anchor on your gold points to Birmingham's assay office",
+ "on_screen_hook": "Tiny anchor = Birmingham's assay office",
+ "lesson": "A British hallmark has three compulsory marks: the sponsor's mark (initials inside a shield, showing who is responsible for the piece), the millesimal fineness mark (parts of precious metal per thousand, for example 375 for 9 carat gold) and the assay office mark, which tells you which of the four UK assay offices tested and hallmarked it. The Hallmarking Act 1973 sets those office marks: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield and a castle for Edinburgh. The date letter has been optional since 1999. Rule: look closely at the piece and find the shield, the number and the symbol; the symbol tells you which assay office tested it.",
+ "surprise": "The tiny leopard, anchor, rose and castle on British gold are written into the law itself, and the date letter collectors hunt for has been optional since 1999.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "anchorring",
+    "pos": "left",
+    "size": 560,
+    "turn_cue": "ring",
+    "anchor_cue": "anchor.",
+    "office_cue": "Birmingham's",
+    "top": 600
+   },
+   "title": "Tiny anchor = Birmingham's assay office",
+   "highlight": [
+    "anchor",
+    "Birmingham's"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ring",
+     "s": "whoosh"
+    },
+    {
+     "at": "anchor.",
+     "s": "pop"
+    },
+    {
+     "at": "Birmingham's",
+     "s": "impact"
+    },
+    {
+     "at": "tested",
+     "s": "ding"
+    }
+   ],
+   "say": "Your gold ring might hide a tiny anchor. It means Birmingham's assay office tested it!"
+  },
+  {
+   "type": "ukoffice",
+   "mode": "ask",
+   "title": "Why an anchor?",
+   "why_cue": "anchor?",
+   "other_cue": "other",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "why",
+     "s": "whoosh"
+    },
+    {
+     "at": "anchor?",
+     "s": "ding"
+    },
+    {
+     "at": "other",
+     "s": "pop"
+    }
+   ],
+   "say": "So why an anchor? And what are the other tiny marks?"
+  },
+  {
+   "type": "ukoffice",
+   "mode": "three",
+   "title": "Three marks that must be there",
+   "three_cue": "three",
+   "who_cue": "who's",
+   "pure_cue": "pure",
+   "test_cue": "tested.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "who's",
+     "s": "pop"
+    },
+    {
+     "at": "pure",
+     "s": "pop"
+    },
+    {
+     "at": "tested.",
+     "s": "ding"
+    }
+   ],
+   "say": "A British hallmark needs three marks. Who's behind it, how pure it is, and where it was tested."
+  },
+  {
+   "type": "ukoffice",
+   "mode": "shield",
+   "title": "Mark 1: initials in a shield",
+   "shield_cue": "shield",
+   "sp_cue": "sponsor,",
+   "resp_cue": "responsible",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "First,",
+     "s": "whoosh"
+    },
+    {
+     "at": "shield",
+     "s": "impact"
+    },
+    {
+     "at": "sponsor,",
+     "s": "pop"
+    },
+    {
+     "at": "responsible",
+     "s": "ding"
+    }
+   ],
+   "say": "First, a shield with initials. That's the sponsor, whoever is responsible for the piece."
+  },
+  {
+   "type": "ukoffice",
+   "mode": "fine",
+   "title": "Mark 2: parts of gold per 1,000",
+   "num_cue": "375.",
+   "thou_cue": "thousand.",
+   "carat_cue": "carat",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "375.",
+     "s": "impact"
+    },
+    {
+     "at": "thousand.",
+     "s": "whoosh"
+    },
+    {
+     "at": "carat",
+     "s": "ding"
+    }
+   ],
+   "say": "Next, a number like 375. That means 375 parts of gold in every thousand. That's 9 carat gold."
+  },
+  {
+   "type": "ukoffice",
+   "mode": "offices",
+   "title": "Mark 3: the assay office",
+   "l_cue": "leopard's",
+   "b_cue": "anchor",
+   "s_cue": "rose",
+   "e_cue": "castle",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "leopard's",
+     "s": "pop"
+    },
+    {
+     "at": "anchor",
+     "s": "coin"
+    },
+    {
+     "at": "rose",
+     "s": "pop"
+    },
+    {
+     "at": "castle",
+     "s": "ding"
+    }
+   ],
+   "say": "Then the office: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield, and a castle for Edinburgh."
+  },
+  {
+   "type": "ukoffice",
+   "mode": "twist",
+   "title": "Written into the law",
+   "law_cue": "law",
+   "letter_cue": "letter,",
+   "opt_cue": "Optional",
+   "year_cue": "1999.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "law",
+     "s": "impact"
+    },
+    {
+     "at": "letter,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Optional",
+     "s": "impact"
+    },
+    {
+     "at": "1999.",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist: those four symbols are written into the law itself. But the date letter, the one that shows the year? Optional since 1999."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "wall": false,
+   "prop": {
+    "type": "anchorring",
+    "pos": "left",
+    "size": 560,
+    "turn_cue": "closely",
+    "s_cue": "shield,",
+    "n_cue": "number",
+    "a_cue": "symbol.",
+    "office_cue": "office.",
+    "top": 600
+   },
+   "title": "Shield, number, symbol",
+   "highlight": [
+    "symbol"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "closely",
+     "s": "whoosh"
+    },
+    {
+     "at": "shield,",
+     "s": "pop"
+    },
+    {
+     "at": "number",
+     "s": "pop"
+    },
+    {
+     "at": "symbol.",
+     "s": "pop"
+    },
+    {
+     "at": "office.",
+     "s": "ding"
+    }
+   ],
+   "say": "So look closely at your gold. Find the shield, the number and the symbol. The symbol tells you the office.",
+   "hold": 0.5
+  },
+  {
+   "type": "end",
+   "line": "Shield, number, symbol: read your hallmark",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "That tiny anchor on your gold names Birmingham's assay office.\n\nA British hallmark has three compulsory marks: a shield with initials (the sponsor responsible for the piece), a number showing parts of gold per thousand (375 is 9 carat), and the assay office mark that shows where it was tested. The Hallmarking Act 1973 sets the four symbols: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield, a castle for Edinburgh. The date letter has been optional since 1999.\n\nSave this: shield, number, symbol. The symbol tells you the office.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#hallmark",
+  "#goldjewellery",
+  "#9ctgold",
+  "#jewellerytips",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/?utm_source=instagram&utm_medium=social&utm_campaign=tally-uk-hallmark-anchor-birmingham",
+ "sources": [
+  "Hallmarking Act 1973, Schedule 2 Part I (re-opened 2026-12-29 by the slot 4 builder via search then fetch): 'London... A leopard's head'; 'Edinburgh... A castle'; 'Birmingham... An anchor'; 'Sheffield... A rose'; gold standard of fineness 375, mark 'The figures 375'; para 4 'Optional date letter', Part I substituted with effect from 1.1.1999. https://legislation.gov.uk/ukpga/1973/43/schedule/2/2009-07-22/data.xht",
+  "Assay Office London, 'UK hallmarks' (re-opened 2026-12-29): Sponsor's Mark, Millesimal Fineness Mark and Assay Office Mark each a 'Compulsory mark'; the sponsor's mark 'Comprises of the initials chosen by that person or company inside a surrounding shield shape'; 'its purpose has always been to establish responsibility rather than identify the manufacturer'; the office mark 'tells you which Assay Office tested and hallmarked the article'; the date letter a 'non-compulsory mark'. https://www.assayofficelondon.co.uk/hallmarking/uk-hallmarks",
+  "GOV.UK, 'Hallmarking: practical guidance - summary' (re-opened 2026-12-29): 'A complete hallmark consists of 3 compulsory marks'; 'the fineness mark of 9 carat gold is 375'; the office mark 'shows which of the 4 Assay Office in the UK tested and hallmarked the item'. https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary",
+  "Birmingham Assay Office, 'UK Hallmarks' (opened 2026-12-29): 'The sponsor's mark, fineness mark and the assay office mark are compulsory marks'; 'with the date letter becoming a voluntary mark from 1999'. https://www.assayoffice.co.uk/our-services/uk-hallmarks"
+ ],
+ "notes": "Built by slot 4 on 2026-12-29 from READY draft 2026-12-27-uk-hallmark-anchor-birmingham.json (A36, checked by A39). Builder searched, then fetched the Act Sch. 2, Assay Office London, GOV.UK summary and Birmingham Assay Office; every voice line confirmed. Scene 3 'Who sent it in' became 'Who's behind it' (the sponsor is whoever is responsible, not always the sender); scene 5 adds 'That's 9 carat gold.' (GOV.UK). Statement cards replaced by new scene type ukoffice (ask, three, shield, fine, offices, twist) and hook and loop prop anchorring (plain ring with AB shield, 375 and anchor stamps; magnifier hops on the spoken word). Link points to the UK buying guide (UK hallmarks and the four assay offices), not the facts or general hallmark page (decision 68; 147.json used gold-hallmarks-explained)."
+}

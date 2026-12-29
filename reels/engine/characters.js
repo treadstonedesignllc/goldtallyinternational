@@ -1556,6 +1556,33 @@ function sdLens(r, inner, clipId) { // a magnifier: dark glass, clipped content,
 }
 function sdFlag(s) { s = s || 60; return `<rect x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" rx="${s * .08}" fill="#D52B1E"/><path d="M${-s * .1} ${-s * .31} h${s * .2} v${s * .21} h${s * .21} v${s * .2} h${-s * .21} v${s * .21} h${-s * .2} v${-s * .21} h${-s * .21} v${-s * .2} h${s * .21} Z" fill="#FFFFFF"/>`; }
 function sdGlobe(s) { s = s || 60; const r = s / 2; return `<circle r="${r}" fill="#3E8FE0" stroke="#FFFFFF" stroke-width="${s * .06}"/><ellipse rx="${r * .45}" ry="${r}" fill="none" stroke="#FFFFFF" stroke-width="${s * .05}"/><path d="M${-r} 0 L${r} 0 M${-r * .86} ${-r * .5} L${r * .86} ${-r * .5} M${-r * .86} ${r * .5} L${r * .86} ${r * .5}" stroke="#FFFFFF" stroke-width="${s * .05}"/>`; }
+// ---------- ukoffice helpers (163.json): a British hallmark's three compulsory marks and the four assay office symbols set by the Hallmarking Act 1973, Sch. 2 Pt I (leopard's head London, anchor Birmingham, rose Sheffield, castle Edinburgh). Generic cartoon marks, not copies of the real punches; sponsor initials are a generic AB.
+function uoAnchor(ink) { ink = ink || "#5A3A0A";
+  return `<circle cx="0" cy="-74" r="18" fill="none" stroke="${ink}" stroke-width="12"/><path d="M0 -56 L0 76" stroke="${ink}" stroke-width="16" stroke-linecap="round"/><path d="M-44 -30 L44 -30" stroke="${ink}" stroke-width="14" stroke-linecap="round"/>` +
+    `<path d="M-74 22 Q-66 82 0 84 Q66 82 74 22" fill="none" stroke="${ink}" stroke-width="14" stroke-linecap="round"/><path d="M-90 34 L-74 8 L-56 34 Z M90 34 L74 8 L56 34 Z" fill="${ink}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/>`; }
+function uoLeopard(ink, light) { ink = ink || "#5A3A0A"; light = light || "#F0C75A";
+  return `<path d="M-60 -52 L-74 -92 L-34 -70 Z M60 -52 L74 -92 L34 -70 Z" fill="${ink}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M0 -76 Q66 -76 74 -10 Q76 54 30 76 L0 86 L-30 76 Q-76 54 -74 -10 Q-66 -76 0 -76 Z" fill="${ink}"/>` +
+    `<ellipse cx="-28" cy="-14" rx="13" ry="9" fill="${light}"/><ellipse cx="28" cy="-14" rx="13" ry="9" fill="${light}"/><path d="M-12 22 L12 22 L0 36 Z" fill="${light}"/><path d="M0 36 Q-14 52 -28 46 M0 36 Q14 52 28 46" stroke="${light}" stroke-width="5" fill="none" stroke-linecap="round"/>` +
+    `<path d="M-40 30 L-80 22 M-40 38 L-78 44 M40 30 L80 22 M40 38 L78 44" stroke="${light}" stroke-width="4" stroke-linecap="round" opacity=".8"/>`; }
+function uoRose(ink, light) { ink = ink || "#5A3A0A"; light = light || "#F0C75A"; let p = "";
+  for (let k = 0; k < 5; k++) { const a = k * 72 - 90; p += `<g transform="rotate(${a + 90})"><circle cx="0" cy="-48" r="38" fill="${ink}"/></g>`; }
+  for (let k = 0; k < 5; k++) { const a = k * 72 - 54; p += `<g transform="rotate(${a + 90})"><path d="M0 -64 L-10 -86 L10 -86 Z" fill="${ink}"/></g>`; }
+  return p + `<circle r="30" fill="${light}"/><circle r="18" fill="${ink}"/><circle r="8" fill="${light}"/>`; }
+function uoCastle(ink, light) { ink = ink || "#5A3A0A"; light = light || "#F0C75A";
+  const tower = (x, w, top) => `<rect x="${x - w / 2}" y="${top}" width="${w}" height="${84 - top}" fill="${ink}"/>` + [0, 1, 2].map(k => `<rect x="${x - w / 2 + k * (w / 2.5)}" y="${top - 16}" width="${w / 5}" height="18" fill="${ink}"/>`).join("");
+  return tower(-56, 44, -40) + tower(56, 44, -40) + tower(0, 52, -78) + `<rect x="-78" y="-10" width="156" height="94" fill="${ink}"/>` +
+    `<path d="M-18 84 L-18 44 Q0 22 18 44 L18 84 Z" fill="${light}"/><rect x="-6" y="-56" width="12" height="22" rx="6" fill="${light}"/><rect x="-62" y="-20" width="10" height="18" rx="5" fill="${light}"/><rect x="52" y="-20" width="10" height="18" rx="5" fill="${light}"/>`; }
+function uoShieldMark(w, ink, plate, letters) { // sponsor's mark: initials inside a shield (generic AB)
+  return sdStampSvg(`<text x="0" y="34" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="120" fill="${ink || "#5A3A0A"}">${letters || "AB"}</text>`, w, ink, plate); }
+function uoFineMark(w, ink, plate, num) { // millesimal fineness mark: the figures in a cut-corner cartouche
+  ink = ink || "#5A3A0A"; const h = w * .5, c = h * .3;
+  return `<path d="M${-w / 2 + c} ${-h / 2} L${w / 2 - c} ${-h / 2} L${w / 2} ${-h / 2 + c} L${w / 2} ${h / 2 - c} L${w / 2 - c} ${h / 2} L${-w / 2 + c} ${h / 2} L${-w / 2} ${h / 2 - c} L${-w / 2} ${-h / 2 + c} Z" fill="${plate || "none"}" stroke="${ink}" stroke-width="${Math.max(5, w * .035)}"/>` +
+    `<text x="0" y="${h * .25}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${h * .68}" fill="${ink}">${num || "375"}</text>`; }
+function uoOfficeMark(kind, w, ink, plate, light) { // an assay office mark: the symbol inside a shield
+  const f = { anchor: uoAnchor, leopard: uoLeopard, rose: uoRose, castle: uoCastle }[kind] || uoAnchor;
+  return sdStampSvg(`<g transform="translate(0 6) scale(1.08)">${f(ink, light || "#F0C75A")}</g>`, w, ink, plate); }
+function uoDateMark(w, ink, plate, letter) { // the optional date letter: a letter inside a shield
+  return sdStampSvg(`<text x="0" y="44" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-style="italic" font-size="150" fill="${ink || "#5A3A0A"}">${letter || "a"}</text>`, w, ink, plate); }
 // ---------- mexheist helpers (148.json): Mexico's National Museum of Anthropology theft, Christmas 1985. Generic drawings only: no real likeness of any piece, thieves, guards and police are faceless silhouettes, no names.
 function mxGrad(id) { return '<linearGradient id="mxg' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#A8741C"/></linearGradient><linearGradient id="mxj' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7AD8A0"/><stop offset="1" stop-color="#1E7A4A"/></linearGradient>'; }
 function mxDisc(id, r) { // generic gold disc pendant with a spiral, centre 0,0
@@ -2210,6 +2237,19 @@ function prop(type, label) {
         pan("tbpl") + pan("tbpr") +
         `<g class="tbcoin" opacity="0">${tlCoin(46, "url(#ptbs)", "RUPEE", "180 grains")}</g></g>` +
         `<g class="tbsame" opacity="0"><rect x="70" y="4" width="260" height="62" rx="31" fill="#2FA36B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="46" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">SAME WEIGHT</text></g>`;
+    })(),
+    anchorring: (() => {
+      // hook and loop prop (163.json): a plain gold ring, no brand, from frame 1, with three tiny hallmark stamps on its band (AB shield, 375, anchor); the ring spins on turn_cue; a magnifier lands on the anchor on anchor_cue (or hops shield, number, anchor on s_cue, n_cue, a_cue); BIRMINGHAM ASSAY OFFICE pill on office_cue
+      const ok = typeof uoAnchor === "function", I = "#5A3A0A";
+      const mini = (k) => !ok ? "" : k === 0 ? uoShieldMark(40, I, "#F7D77A") : k === 1 ? uoFineMark(46, I, "#F7D77A") : uoOfficeMark("anchor", 40, I, "#F7D77A", "#F7D77A");
+      const big = (k) => !ok ? "" : k === 0 ? uoShieldMark(120, I) : k === 1 ? uoFineMark(140, I) : uoOfficeMark("anchor", 120, I);
+      return `<defs><linearGradient id="parg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="parh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="parclip"><circle r="80"/></clipPath></defs>` +
+        `<ellipse class="arglow" cx="200" cy="220" rx="200" ry="180" fill="url(#parh)" opacity=".6"/>` +
+        `<g class="arall"><g class="arring" transform="translate(200 196)"><ellipse rx="150" ry="104" fill="none" stroke="#5E3F0A" stroke-width="62"/><ellipse rx="150" ry="104" fill="none" stroke="url(#parg)" stroke-width="50"/>` +
+        `<path d="M-128 -44 Q-60 -100 40 -100" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round" opacity=".6"/>` +
+        `<g class="armk"><g transform="translate(-62 96)">${mini(0)}</g><g transform="translate(0 104)">${mini(1)}</g><g transform="translate(62 96)">${mini(2)}</g></g></g>` +
+        `<g class="arlens" opacity="0">${ok ? sdLens(80, `<rect x="-90" y="-90" width="180" height="180" fill="url(#parg)"/><path d="M-90 -40 L90 -40" stroke="#FFFFFF" stroke-width="6" opacity=".35"/>` + [0, 1, 2].map(k => `<g class="arbig${k}" opacity="0">${big(k)}</g>`).join(""), "parclip") : ""}</g></g>` +
+        `<g class="aroff" opacity="0"><rect x="50" y="0" width="300" height="104" rx="26" fill="#1F3A68" stroke="#F0C75A" stroke-width="6"/><text x="200" y="44" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#FFFFFF">BIRMINGHAM</text><text x="200" y="86" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#F0C75A">ASSAY OFFICE</text></g>`;
     })(),
     dogwatch: (() => {
       // hook and loop prop (147.json): a plain gold wristwatch, no brand, face up from frame 1; on flip_cue it flips to its case back, which carries a tiny St Bernard dog's head hallmark; on dog_cue a magnifier pops over the case back and shows the dog's head with a generic office letter; on tick_cue a green tick and an OFFICIAL MARK pill
