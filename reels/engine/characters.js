@@ -355,6 +355,12 @@ function setting(name) {
         [[110, 1250], [930, 1230]].map(([x, y]) => `<path d="M${x} ${y} L${x - 4} ${y - 170} M${x - 2} ${y - 110} Q${x - 40} ${y - 150} ${x - 70} ${y - 160} M${x} ${y - 140} Q${x + 40} ${y - 180} ${x + 64} ${y - 190}" stroke="#3A2A1A" stroke-width="14" fill="none" stroke-linecap="round"/><ellipse cx="${x - 56}" cy="${y - 190}" rx="60" ry="36" fill="#4A5A2A"/><ellipse cx="${x + 30}" cy="${y - 214}" rx="68" ry="40" fill="#56682E"/>`).join("") +
         Array.from({ length: 9 }, (_, i) => { const x = 40 + i * 120, y = 1260 + (i * 47) % 160; return `<path d="M${x - 34} ${y} Q${x - 26} ${y - 40} ${x - 10} ${y - 6} Q${x} ${y - 52} ${x + 10} ${y - 6} Q${x + 26} ${y - 40} ${x + 34} ${y}Z" fill="#B8A04A" opacity=".85"/>`; }).join("")) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#B44E26"/><path d="M-40 1544 Q540 1500 1120 1544" stroke="#D0703A" stroke-width="18" fill="none"/>` + Array.from({ length: 10 }, (_, i) => `<circle cx="${(i * 113) % 1080}" cy="${1610 + (i * 59) % 240}" r="${6 + i % 3 * 4}" fill="#8A3A18"/>`).join(""));
+    case "outbackday": return L("far", `<defs><linearGradient id="obdk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A78C0"/><stop offset=".55" stop-color="#7AB0E0"/><stop offset=".85" stop-color="#E8D0A8"/><stop offset="1" stop-color="#F2D8A8"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#obdk)"/><circle cx="860" cy="560" r="90" fill="#FFF4C8" opacity=".95"/><circle cx="860" cy="560" r="160" fill="#FFF4C8" opacity=".25"/>` +
+        `<path d="M-40 1130 L60 1130 L100 1070 L330 1064 L370 1130 L620 1130 L650 1090 L820 1084 L860 1130 L1120 1130 L1120 1240 L-40 1240Z" fill="#9A5A4A" opacity=".85"/>` +
+        `<path d="M-40 1210 Q260 1150 560 1200 Q820 1160 1120 1196 L1120 1400 L-40 1400Z" fill="#C0582E"/><path d="M-40 1320 Q300 1260 640 1310 Q880 1270 1120 1300 L1120 1500 L-40 1500Z" fill="#A8461E"/>` +
+        [[110, 1250], [930, 1230]].map(([x, y]) => `<path d="M${x} ${y} L${x - 4} ${y - 170} M${x - 2} ${y - 110} Q${x - 40} ${y - 150} ${x - 70} ${y - 160} M${x} ${y - 140} Q${x + 40} ${y - 180} ${x + 64} ${y - 190}" stroke="#3A2A1A" stroke-width="14" fill="none" stroke-linecap="round"/><ellipse cx="${x - 56}" cy="${y - 190}" rx="60" ry="36" fill="#4A5A2A"/><ellipse cx="${x + 30}" cy="${y - 214}" rx="68" ry="40" fill="#56682E"/>`).join("") +
+        Array.from({ length: 9 }, (_, i) => { const x = 40 + i * 120, y = 1260 + (i * 47) % 160; return `<path d="M${x - 34} ${y} Q${x - 26} ${y - 40} ${x - 10} ${y - 6} Q${x} ${y - 52} ${x + 10} ${y - 6} Q${x + 26} ${y - 40} ${x + 34} ${y}Z" fill="#B8A04A" opacity=".85"/>`; }).join("")) +
+      L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#B44E26"/><path d="M-40 1544 Q540 1500 1120 1544" stroke="#D0703A" stroke-width="18" fill="none"/>` + Array.from({ length: 10 }, (_, i) => `<circle cx="${(i * 113) % 1080}" cy="${1610 + (i * 59) % 240}" r="${6 + i % 3 * 4}" fill="#8A3A18"/>`).join(""));
     case "desert": return L("far", `<defs><linearGradient id="dsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2A5A"/><stop offset=".45" stop-color="#7A3E5A"/><stop offset=".8" stop-color="#E0784A"/><stop offset="1" stop-color="#F2A65A"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#dsk)"/><circle cx="260" cy="980" r="130" fill="#FFD08A" opacity=".9"/>` +
         `<path d="M-40 1120 L80 1120 L80 1060 L110 1040 L140 1060 L140 1120 L230 1120 L230 960 L240 940 L250 960 L250 1120 L330 1120 Q380 1030 430 1120 L560 1120 L560 1040 L610 1010 L660 1040 L660 1120 L760 1120 L760 930 L770 910 L780 930 L780 1120 L850 1120 Q900 1040 950 1120 L1120 1120 L1120 1240 L-40 1240Z" fill="#3A2238" opacity=".85"/>` +
         `<path d="M-40 1220 Q260 1120 560 1210 Q820 1140 1120 1200 L1120 1400 L-40 1400Z" fill="#C9844A"/><path d="M-40 1320 Q300 1240 640 1310 Q880 1260 1120 1300 L1120 1500 L-40 1500Z" fill="#B0703C"/>` +
@@ -1850,6 +1856,48 @@ function gkTiles(w, h, fill, line) { // bathroom tiles
   for (let y = 0; y <= h; y += 78) t += '<path d="M0 ' + y + ' L' + w + ' ' + y + '" stroke="' + (line || "#B3D2D8") + '" stroke-width="4"/>';
   return t;
 }
+// ---------- goldsquad helpers (166.json): a generic gold squad badge (no crown, no state emblem, no real insignia), a gold nugget, a bicycle and a mine headframe
+// gold nugget, centre 0,0, about 80 wide; g = id of a gold gradient
+function gsNugget(g) {
+  return '<path d="M-38 6 Q-44 -14 -26 -26 Q-14 -40 4 -34 Q22 -42 34 -26 Q46 -10 38 10 Q32 30 10 32 Q-8 40 -24 30 Q-40 24 -38 6Z" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="4" stroke-linejoin="round"/>' +
+    '<path d="M-20 -14 Q-10 -22 2 -18 M10 -4 Q20 -10 26 0 M-14 14 Q-4 20 8 16" stroke="#B07D22" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="-12" cy="-16" rx="10" ry="6" fill="#FFFBE6" opacity=".8"/>';
+}
+// round navy badge with a gold rim, GOLD SQUAD across the top, an empty centre socket (nugget in class gsnug) and a 1907 ribbon (year text in class gsyr); centre 0,0, radius 150; g = gold gradient id
+function gsBadge(g, nugget) {
+  let dots = ""; for (let k = 0; k < 28; k++) { const a = k / 28 * Math.PI * 2; dots += '<circle cx="' + (122 * Math.cos(a)).toFixed(1) + '" cy="' + (122 * Math.sin(a)).toFixed(1) + '" r="4" fill="#F0C75A" opacity=".8"/>'; }
+  return '<circle r="150" fill="url(#' + g + ')" stroke="#6A4A0E" stroke-width="6"/><circle r="134" fill="#1F3A68" stroke="#0E1A30" stroke-width="5"/>' + dots +
+    '<text y="-72" text-anchor="middle" font-family="Inter" font-weight="900" font-size="25" letter-spacing="1" fill="#FFE7A0">GOLD SQUAD</text>' +
+    '<circle class="gssock" cy="4" r="54" fill="#0E1A30" stroke="#F0C75A" stroke-width="6"/>' +
+    '<g class="gsnug"' + (nugget === false ? ' opacity="0"' : '') + '><g transform="translate(0 4) scale(1.05)">' + gsNugget(g) + '</g></g>' +
+    '<path d="M-128 70 L128 70 L112 92 L128 114 L-128 114 L-112 92Z" fill="#F0C75A" stroke="#6A4A0E" stroke-width="5" stroke-linejoin="round"/>' +
+    '<text class="gsyr" y="106" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#1F3A68">1907</text>';
+}
+// a bicycle seen from the side, wheels on y 0, about 190 wide; spin = wheel angle (degrees)
+function gsBike(spin, col) {
+  const c = col || "#2A2A34", w = (x) => '<g transform="translate(' + x + ' -34) rotate(' + (spin || 0).toFixed(1) + ')"><circle r="34" fill="none" stroke="' + c + '" stroke-width="7"/><path d="M-34 0 L34 0 M0 -34 L0 34 M-24 -24 L24 24 M24 -24 L-24 24" stroke="' + c + '" stroke-width="2.5" opacity=".7"/></g>';
+  return w(-62) + w(62) + '<path d="M-62 -34 L-20 -34 L22 -86 L-30 -86 Z M-20 -34 L-40 -100 M62 -34 L40 -104 L22 -86 M40 -104 L54 -112" stroke="' + c + '" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M-54 -102 L-26 -102" stroke="' + c + '" stroke-width="9" stroke-linecap="round"/>';
+}
+// a faceless rider on a bicycle, seen from the side, facing right; wheels on y 0; t = pedal phase
+function gsRider(t, col) {
+  const c = col || "#1E1A24", a = Math.sin(t || 0) * 14;
+  return gsBike((t || 0) * 60, "#2A2630") +
+    '<path d="M-36 -104 L-6 -170" stroke="' + c + '" stroke-width="22" stroke-linecap="round"/><path d="M-12 -158 L36 -108" stroke="' + c + '" stroke-width="10" stroke-linecap="round"/>' +
+    '<path d="M-36 -104 L' + (-2 + a).toFixed(1) + ' -70 L' + (-10 + a).toFixed(1) + ' -40" stroke="' + c + '" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<path d="M-36 -104 L' + (-2 - a).toFixed(1) + ' -66 L' + (-6 - a).toFixed(1) + ' -36" stroke="' + c + '" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>' +
+    '<circle cx="0" cy="-190" r="18" fill="' + c + '"/><path d="M-30 -200 Q0 -194 30 -200 Q22 -206 16 -206 Q14 -224 0 -224 Q-14 -224 -16 -206 Q-22 -206 -30 -200Z" fill="#3A3028"/>';
+}
+// a mine headframe (poppet head) with its wheel, base centre 0,0, about 150 tall
+function gsHeadframe() {
+  return '<path d="M-44 0 L-14 -140 M44 0 L14 -140 M-34 -46 L34 -46 M-24 -92 L24 -92 M-40 -20 L28 -80 M40 -20 L-28 -80" stroke="#4A3A2A" stroke-width="8" stroke-linecap="round"/>' +
+    '<circle cy="-146" r="20" fill="none" stroke="#2A2018" stroke-width="7"/><circle cy="-146" r="5" fill="#2A2018"/><path d="M-60 0 L60 0" stroke="#3A2A1A" stroke-width="8" stroke-linecap="round"/>';
+}
+// a clump of thick bush, base centre 0,0, about 200 wide
+function gsBush(k) {
+  const c = ["#4A6A2A", "#56782E", "#3E5A24"];
+  return '<ellipse cx="-60" cy="-40" rx="64" ry="46" fill="' + c[k % 3] + '"/><ellipse cx="10" cy="-70" rx="74" ry="56" fill="' + c[(k + 1) % 3] + '"/><ellipse cx="70" cy="-36" rx="60" ry="42" fill="' + c[(k + 2) % 3] + '"/>' +
+    '<path d="M-90 -40 l10 -12 M-20 -90 l8 -14 M40 -80 l10 -12 M80 -40 l12 -10" stroke="#2E4418" stroke-width="5" stroke-linecap="round"/>';
+}
+
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -2088,6 +2136,13 @@ function prop(type, label) {
         `<g class="e2tag"><rect x="30" y="6" width="340" height="80" rx="40" fill="#F0C75A" stroke="#1B120C" stroke-width="6"/><text class="e2num" x="200" y="64" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#1B120C">$20</text></g>` +
         `<g class="e2lock" opacity="0"><rect x="40" y="326" width="320" height="68" rx="34" fill="#1F3A68" stroke="#FFE7A0" stroke-width="5"/><text x="200" y="372" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFE7A0">10 LOCKED AWAY</text></g>` +
         `<g class="e2q" opacity="0"><text x="330" y="190" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="#E5534B" stroke="#FFFFFF" stroke-width="5">?</text></g>`;
+    })(),
+    squadbadge: (() => { // hook prop (166.json): see the goldsquad block in template.html. A big generic GOLD SQUAD badge (navy, gold rim, 1907 ribbon, a gold nugget in its centre) from frame 1; it settles up into place on police_cue; on stolen_cue the nugget streaks off to the left with a dark blur and the socket is left empty; on year_cue the 1907 ribbon flashes and the empty socket shines
+      return `<defs><linearGradient id="gspg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="gsph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse cx="200" cy="380" rx="150" ry="16" fill="#3A1A08" opacity=".35"/>` +
+        `<g class="sbmove"><ellipse class="sbglow" cx="200" cy="200" rx="190" ry="190" fill="url(#gsph)" opacity=".35"/><g transform="translate(200 200) scale(.95)">${typeof gsBadge === "function" ? gsBadge("gspg") : ""}</g>` +
+        `<ellipse class="sbshine" cx="200" cy="204" rx="60" ry="60" fill="url(#gsph)" opacity="0"/></g>` +
+        `<path class="sbstreak" d="M200 204 L-60 204" stroke="#1B120C" stroke-width="40" stroke-linecap="round" opacity="0"/>`;
     })(),
     escortrock: (() => { // hook prop (150.json): see the eugowra block in template.html. A red coach with its horses and a glowing treasure box on a dusk road, beside a huge boulder, all from frame 1; eight slouch hats rise behind the rock and an 8 BUSHRANGERS tag pops on eight_cue; muzzle flashes burst from the rock on rob_cue; a THE GOLD ESCORT tag replaces the first on gold_cue
       const ok = typeof bbCoach === "function" && typeof egRock === "function";

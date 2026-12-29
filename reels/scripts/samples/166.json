@@ -1,1 +1,299 @@
-{}
+{
+ "id": "166",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "rise",
+ "title": "This police squad has chased stolen gold since 1907",
+ "lesson": "After a Kalgoorlie detective reported on the seriousness of gold theft on Western Australia's Eastern Goldfields and a Royal Commission agreed, a special police service against gold stealing was formed in late 1907, based in Kalgoorlie. Thieves treated stolen ore in illegal furnaces hidden in the bush. In April 1926 two of its detectives, investigating gold theft, were murdered; two men were found guilty. Now the Gold Stealing Detection Unit, it is the oldest specialist police service in Western Australia and the only regular police at many isolated mines.",
+ "surprise": "Gold has had its own police squad in Western Australia for more than a century, and it still works today.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "outbackday",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "One police squad has chased stolen gold since 1907.",
+   "highlight": [
+    "stolen",
+    "1907."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "prop": {
+    "type": "squadbadge",
+    "pos": "left",
+    "size": 660,
+    "left": 0,
+    "top": 500,
+    "police_cue": "police",
+    "stolen_cue": "stolen",
+    "year_cue": "1907!"
+   },
+   "sfx": [
+    {
+     "at": "police",
+     "s": "whoosh"
+    },
+    {
+     "at": "stolen",
+     "s": "impact"
+    },
+    {
+     "at": "1907!",
+     "s": "pop"
+    }
+   ],
+   "say": "In Australia's outback, one police squad has chased stolen gold since 1907!"
+  },
+  {
+   "type": "goldsquad",
+   "mode": "ask",
+   "title": "Why does gold need police?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "q_cue": "police?",
+   "place_cue": "Kalgoorlie.",
+   "sfx": [
+    {
+     "at": "police?",
+     "s": "pop"
+    },
+    {
+     "at": "Kalgoorlie.",
+     "s": "whoosh"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Why would gold need its very own police? Let's go to Kalgoorlie."
+  },
+  {
+   "type": "goldsquad",
+   "mode": "report",
+   "title": "Clue 1: a warning",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "warn_cue": "warned",
+   "serious_cue": "serious.",
+   "agree_cue": "agreed.",
+   "sfx": [
+    {
+     "at": "warned",
+     "s": "pop"
+    },
+    {
+     "at": "serious.",
+     "s": "impact"
+    },
+    {
+     "at": "agreed.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "A local detective warned that gold theft from the mines was serious. A Royal Commission agreed."
+  },
+  {
+   "type": "goldsquad",
+   "mode": "badge",
+   "title": "Clue 2: a squad just for gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "year_cue": "1907,",
+   "squad_cue": "special",
+   "gold_cue": "gold,",
+   "place_cue": "Kalgoorlie.",
+   "sfx": [
+    {
+     "at": "1907,",
+     "s": "whoosh"
+    },
+    {
+     "at": "special",
+     "s": "pop"
+    },
+    {
+     "at": "gold,",
+     "s": "ding"
+    },
+    {
+     "at": "Kalgoorlie.",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.3,
+   "say": "So in 1907, Western Australia set up a special police squad, just for gold, based in Kalgoorlie."
+  },
+  {
+   "type": "goldsquad",
+   "mode": "furnace",
+   "title": "Clue 3: hidden fires",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "ore_cue": "ore",
+   "furnace_cue": "furnaces,",
+   "bush_cue": "bush.",
+   "sfx": [
+    {
+     "at": "ore",
+     "s": "whoosh"
+    },
+    {
+     "at": "furnaces,",
+     "s": "impact"
+    },
+    {
+     "at": "bush.",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.3,
+   "say": "And the thieves were clever. Stolen ore was treated in illegal furnaces, hidden in thick bush."
+  },
+  {
+   "type": "goldsquad",
+   "mode": "bikes",
+   "title": "Here's the twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "year_cue": "1926,",
+   "ride_cue": "detectives",
+   "back_cue": "back.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "1926,",
+     "s": "whoosh"
+    },
+    {
+     "at": "back.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.4,
+   "say": "Here's the twist. In April 1926, two of the squad's own detectives were out investigating gold theft. They never came back."
+  },
+  {
+   "type": "goldsquad",
+   "mode": "found",
+   "title": "What happened?",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "bikes_cue": "bicycles",
+   "km_cue": "kilometres",
+   "guilty_cue": "guilty",
+   "sfx": [
+    {
+     "at": "bicycles",
+     "s": "whoosh"
+    },
+    {
+     "at": "kilometres",
+     "s": "pop"
+    },
+    {
+     "at": "guilty",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "A week later, their bicycles were found in the bush, 27 kilometres away. Two men were found guilty of murdering them."
+  },
+  {
+   "type": "goldsquad",
+   "mode": "today",
+   "title": "Still on the case",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "still_cue": "still",
+   "oldest_cue": "oldest",
+   "mines_cue": "mines.",
+   "sfx": [
+    {
+     "at": "still",
+     "s": "impact"
+    },
+    {
+     "at": "oldest",
+     "s": "ding"
+    },
+    {
+     "at": "mines.",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.4,
+   "say": "But the squad is still on the case. Today it's Western Australia's oldest specialist police service, and the only regular police at many remote mines."
+  },
+  {
+   "type": "end",
+   "line": "Gold has had its own police since 1907",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "Would you have guessed gold has its own police? I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "One police squad has chased stolen gold since 1907.\n\nIn Western Australia, a Kalgoorlie detective warned that gold theft from the mines was serious, and a Royal Commission agreed. In late 1907 a special police service against gold stealing was set up, based in Kalgoorlie. Thieves treated stolen ore in illegal furnaces hidden in the bush.\n\nIn April 1926, two of the squad's detectives, Inspector John Walsh and Sergeant Alexander Pitman, were investigating gold theft when they disappeared. Their bicycles were found in the bush 27 km away. Two men were later found guilty of their murder.\n\nToday the Gold Stealing Detection Unit is still at work. It is the oldest specialist police service in Western Australia, and the only regular police at many remote mines.\n\nWould you have guessed gold has its own police? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#history",
+  "#australia",
+  "#kalgoorlie",
+  "#goldrush"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-australia/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-squad-1907",
+ "sources": [
+  "Wikipedia, Gold Stealing Detection Unit (builder searched, then fetched 2026-12-29): Detective Sergeant Kavanagh, 'in charge of the Kalgoorlie police', 'submitted a report in 1906 on the seriousness of gold theft in the Eastern Goldfields'; a Royal Commission 'determined in February 1907 that his allegations were justified'; 'a special police service was formed in late 1907'; 'a special unit of the Western Australian Police, based in Kalgoorlie'; 'the oldest specialist police service in Western Australia'; 'The GSDU provides the only regular police service to many of the isolated mines in Western Australia'. https://en.wikipedia.org/wiki/Gold_Stealing_Detection_Unit",
+  "Government of Western Australia, Pitman and Walsh memorial site rededicated (14 Apr 2026, fetched 2026-12-29): murdered 'on 28 April 1926, as they were investigating gold theft in Kalgoorlie'; 'A week later their bicycles were found in bush 27km away'; 'Treffene and Coulter were found guilty of murder and hanged'. https://wa.gov.au/government/announcements/pitman-and-walsh-memorial-site-rededicated",
+  "Australian Dictionary of Biography, Walsh, John Joseph (fetched 2026-12-29): 'stolen ore was treated in illicit furnaces hidden in thick bush'; 'A week later their bicycles were found in the bush 17 miles (27 km) to the south-east'. https://adb.anu.edu.au/biography/walsh-john-joseph-8970",
+  "Government of Western Australia, Report gold stealing (8 May 2026, fetched 2026-12-29): 'The Gold Stealing Detection Unit (GSDU) provides a dedicated specialist investigative service to the gold industry in Western Australia.' https://wa.gov.au/service/security/law-enforcement/report-gold-stealing"
+ ]
+}
