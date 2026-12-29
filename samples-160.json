@@ -1,0 +1,29 @@
+{
+  "id": "160",
+  "series": "tally",
+  "title": "What 333 on gold means: only one third gold",
+  "caption": "Your gold says 333. That means only one third of it is gold.\n333 is a fineness mark in thousandths: 333 parts in every 1,000 are pure gold, 33.3%, which is 8 karat. The other two thirds are copper, silver and other metals such as zinc or tin.\nIn Germany it is legal gold jewellery: the fineness law of 1884, still in force, lets gold and silver jewellery be stamped at any fineness, as long as the fineness is given in thousandths.\nThe twist: in Austria a 333 piece does not count as gold jewellery. Austria's floor for gold jewellery is 585, which is 14 karat.\nSave this for the next time you check a stamp. What number is inside your ring?",
+  "hashtags": [
+    "#gold",
+    "#333gold",
+    "#goldstamp",
+    "#8karat",
+    "#jewelry"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-333-gold",
+  "slot_utc": null,
+  "sources": [
+    "Gesetz über den Feingehalt der Gold- und Silberwaren (FeinGehG), full text on jurawelt.com (opened for A46, 29 Dec 2026): \"Ausfertigungsdatum: 16.07.1884\"; in force 1 January 1888 (§10); last amended 31.8.2015. §1: \"Gold- und Silberwaren dürfen zu jedem Feingehalt angefertigt und feilgehalten werden.\" §5(1): \"Schmucksachen von Gold und Silber dürfen in jedem Feingehalt gestempelt werden und ist in diesem Fall der letztere in Tausendteilen anzugeben.\" The 585 figure in §2(1) applies to Geräte (utensils), not jewellery. https://jurawelt.com/gesetze/liste-f/feingehg-gesetz-ueber-den-feingehalt-der-gold-und-silberwaren/ (official text: https://www.gesetze-im-internet.de/feingehg/BJNR001200884.html, refused to the fetch tool today; A45 quoted it on 29 Dec)",
+    "Gold & Co (Austria), lexicon '333er Gold: Schmuck mit 8 Karat' (opened 29 Dec 2026): \"besteht jedoch nur zu 33,3% aus purem Gold, die übrigen 66,6% aus anderen Metallen, wie z. B. Kupfer, Silber, Zink oder Zinn\"; \"In Karat entspricht 333er Gold 8 Karat.\"; \"Ein Schmuckstück aus 333er Gold zählt daher in Österreich nicht als Goldschmuck\"; Austrian minimum for gold jewellery 585. https://www.goldundco.at/lexikon/333er-gold-8-karat/",
+    "WKO (Austrian Economic Chamber), Punzierung, 1 Aug 2025 (opened 29 Dec 2026): gold items \"mit einem Mindestfeingehalt von 585 Tausendstel\" are tested and stamped under the Punzierungsgesetz; lower finenesses must be stated exactly on the label. https://www.wko.at/branchen/handel/juwelen-uhren-kunst-antiquitaeten-briefmarken/punzierung.html",
+    "GOV.UK, Hallmarking is the law: guidance summary (opened 29 Dec 2026, context only, not in the voice): \"the fineness mark of 9 carat gold is 375. This tells us that the alloy must have at least 375 parts gold per 1,000.\" https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary",
+    "Arithmetic: 8 / 24 = 33.3%; 333 / 1,000 = 33.3%."
+  ],
+  "sfx_events": 35,
+  "video": "samples-160.mp4",
+  "cover": "samples-160-cover.jpg",
+  "duration": 41.12,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
