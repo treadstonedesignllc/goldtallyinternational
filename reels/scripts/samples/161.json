@@ -1,1 +1,136 @@
-{}
+{
+ "id": "sample-161",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "cinematic",
+ "title": "A thief came down a rope to steal Romania's gold treasure",
+ "lesson": "In 1837 two stone-cutters in Romania found a hoard of Gothic gold from the 4th century at Pietroasele, later nicknamed the Hen with the Golden Chicks. It had 22 pieces, was sold to a merchant and later reached the Museum of Antiquities in Bucharest. In November 1875 a former seminary student and skilled acrobat cut a hole and came down on a rope to steal it. Police caught him, but some pieces were cut up, some gold was melted and the neck ring with a runic inscription was damaged. Only 12 of the 22 pieces survive today.",
+ "surprise": "Romania's most famous gold treasure was stolen by an acrobat who came down on a rope, and only 12 of its 22 pieces survive today.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.4,
+   "title": "A thief came down a rope for Romania's gold.",
+   "highlight": ["rope", "gold."],
+   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+   "prop": {"type": "ropegold", "pos": "left", "size": 560, "left": 30, "top": 560, "rope_cue": "thief", "steal_cue": "steal"},
+   "sfx": [{"at": "thief", "s": "whoosh"}, {"at": "rope", "s": "whoosh2"}, {"at": "steal", "s": "impact"}],
+   "say": "In 1875, a thief came down a rope to steal Romania's gold treasure!"
+  },
+  {
+   "type": "pietroasa",
+   "mode": "ask",
+   "title": "Whose gold?",
+   "with": {"who": "tally", "expr": "thinking", "pose": "think"},
+   "q_cue": "whose",
+   "hen_cue": "Hen",
+   "chicks_cue": "Chicks.",
+   "sfx": [{"at": "whose", "s": "pop"}, {"at": "Hen", "s": "ding"}, {"at": "Chicks.", "s": "pop"}],
+   "hold": 0.3,
+   "say": "So whose gold was it? People call it the Hen with the Golden Chicks."
+  },
+  {
+   "type": "pietroasa",
+   "mode": "find",
+   "title": "Found in a quarry",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "year_cue": "1837,",
+   "place_cue": "Romania",
+   "found_cue": "found",
+   "goth_cue": "Gothic",
+   "age_cue": "4th",
+   "sfx": [{"at": "1837,", "s": "pop"}, {"at": "Romania", "s": "whoosh"}, {"at": "found", "s": "ding"}, {"at": "Gothic", "s": "coin"}, {"at": "4th", "s": "pop"}],
+   "hold": 0.3,
+   "say": "In 1837, two stone-cutters in Romania found it while digging out stone. Gothic gold, from the 4th century."
+  },
+  {
+   "type": "pietroasa",
+   "mode": "sold",
+   "title": "Clue 1: 22 pieces",
+   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "count_cue": "22",
+   "sold_cue": "sold",
+   "merchant_cue": "merchant,",
+   "museum_cue": "museum",
+   "sfx": [{"at": "22", "s": "coin"}, {"at": "sold", "s": "whoosh"}, {"at": "merchant,", "s": "pop"}, {"at": "museum", "s": "ding"}],
+   "hold": 0.3,
+   "say": "There were 22 pieces. The men sold them to a merchant, and later the gold went to a museum in Bucharest."
+  },
+  {
+   "type": "pietroasa",
+   "mode": "theft",
+   "title": "Clue 2: a hole and a rope",
+   "riser": true,
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "date_cue": "November",
+   "student_cue": "seminary",
+   "acro_cue": "acrobat,",
+   "hole_cue": "hole",
+   "rope_cue": "rope.",
+   "sfx": [{"at": "November", "s": "pop"}, {"at": "seminary", "s": "pop"}, {"at": "acrobat,", "s": "whoosh"}, {"at": "hole", "s": "impact"}, {"at": "rope.", "s": "whoosh2"}],
+   "hold": 0.4,
+   "say": "Then, in November 1875, a former seminary student, and a skilled acrobat, cut a hole and came down on a rope."
+  },
+  {
+   "type": "pietroasa",
+   "mode": "caught",
+   "title": "Clue 3: caught",
+   "with": {"who": "tally", "expr": "confident", "pose": "point"},
+   "grab_cue": "grabbed",
+   "away_cue": "escaped.",
+   "caught_cue": "caught",
+   "sfx": [{"at": "grabbed", "s": "coin"}, {"at": "escaped.", "s": "whoosh"}, {"at": "caught", "s": "impact"}],
+   "hold": 0.3,
+   "say": "He grabbed the gold and escaped. But the police caught him."
+  },
+  {
+   "type": "pietroasa",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "cut_cue": "cut",
+   "melt_cue": "melted.",
+   "rune_cue": "runic",
+   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "cut", "s": "impact"}, {"at": "melted.", "s": "whoosh"}, {"at": "runic", "s": "impact"}],
+   "hold": 0.4,
+   "say": "Here's the twist. Some gold was cut up, and some was melted. Even the neck ring with runic writing was damaged."
+  },
+  {
+   "type": "pietroasa",
+   "mode": "payoff",
+   "title": "What's left",
+   "with": {"who": "tally", "expr": "thinking", "pose": "point"},
+   "count_cue": "22",
+   "twelve_cue": "12",
+   "q_cue": "Would",
+   "sfx": [{"at": "22", "s": "whoosh"}, {"at": "12", "s": "ding"}, {"at": "Would", "s": "pop"}],
+   "hold": 0.5,
+   "say": "Of the 22 pieces, only 12 survive today. Would you have caught him?"
+  },
+  {
+   "type": "end",
+   "line": "Romania's gold, stolen on a rope",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In 1875, a thief came down a rope to steal Romania's gold treasure.\n\nIn 1837 two stone-cutters at Pietroasele in Romania found a hoard of Gothic gold from the 4th century, later nicknamed the Hen with the Golden Chicks. There were 22 pieces. They were sold to a merchant, and the treasure later reached the Museum of Antiquities in Bucharest.\n\nIn November 1875 a former seminary student, a skilled acrobat, cut a hole and came down on a rope to take it. He got away with the gold, but the police caught him. Some pieces were cut up, some gold was melted, and the neck ring with its runic inscription was damaged. Only 12 of the 22 pieces survive today.\n\nWould you have caught him? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#truecrime", "#history", "#romania", "#treasure", "#heist"],
+ "link": "https://www.goldtallyinternational.com/gold-price/eur/?utm_source=instagram&utm_medium=social&utm_campaign=tally-pietroasele-treasure",
+ "sources": [
+  "Le Petit Journal Bucarest, L'histoire fabuleuse du tresor de Pietroasele (opened 2026-12-29 by the slot 3 builder via search then fetch): 'découvert en 1837'; Ion Lemnaru and his father-in-law Stan Avram, quarrying limestone at Pietroasele, Buzau county; sold to Anastase Verusi for 'deux boeufs'; 'Initialement composé de 22 pièces', 'il n'en reste plus que 12'; theft of 20 November 1875 from the Museum of Antiquities in the University Palace, entry by rope; 'l'auteur du crime fut arrêté et jugé'; half of the runic collar lost. https://lepetitjournal.com/bucarest/communaute/lhistoire-fabuleuse-du-tresor-de-pietroasele-255399",
+  "Gandul, 25 Jan 2025, Povestea tezaurului de la Pietroasa sau Closca cu puii de aur (opened 2026-12-29): 'Closca cu puii de aur'; 'taranii pietrari Ion Lemnaru si Stan Avram'; late 4th century; thief 'fiu de preot, student seminarist, acrobat pasionat de circ'; hole 'prin tavan'; 'A fost arestat de politisti'; one piece sold to a jeweller-watchmaker 'care ar fi topit-o'; 'O parte din obiecte au fost deteriorate'; 'Numai 12 au fost recuperate'. https://www.gandul.ro/cultura/povestea-tezaurului-de-la-pietroasa-sau-closca-cu-puii-de-aur-despre-cum-a-fost-descoperit-furat-salvat-dintr-un-incendiu-si-retinut-de-sovietici-20412612",
+  "Newsweek Romania, 2 Dec 2024, Cum s-a furat tezaurul de la Pietroasa (opened 2026-12-29): found March to April 1837 in Buzau county; 'compus initial din 22 de piese', 'doar 12'; 20 November 1875, University building in Bucharest; 'fost student seminarist', 'excelent acrobat'; cut the ceiling and came down a rope; the neck ring 'grav mutilat prin taiere'; a fragment of the large dish 'topit in creuzet'. https://newsweek.ro/timp-liber/cum-s-a-furat-tezaurul-de-la-pietroasa-metoda-hotului-demna-de-tom-cruise-in-misiune-imposibila",
+  "The Vintage News, 24 Nov 2016 (opened 2026-12-29): found 1837 by Ion Lemnaru and Stan Avram; sold to a merchant named Verussi; 'There were 22 pieces in total, but only 12 have survived'; 'a neck ring with a Runic inscription'; late 4th to early 5th century. https://www.thevintagenews.com/2016/11/24/the-pietroasele-treasure-late-4th-century-hoard-of-gothic-gold-artifacts-discovered-in-an-ancient-grave-in-romania/",
+  "Wikiwand, Ring of Pietroassa (opened 2026-12-29): a gold torc-like necklace found in 1837 at Pietroassa (now Pietroasele), Buzau County, with a runic inscription. https://wikiwand.com/en/Ring_of_Pietroassa",
+  "Builder notes: sources disagree on floor or ceiling, so the voice says 'cut a hole and came down on a rope'; the oxen price (one source) and the thief's name (spellings differ) are left out; the trip to Russia is left out (1916 vs 1917); 'some gold was melted' rests on Newsweek (crucible) and Gandul (reportedly melted by a jeweller)."
+ ]
+}

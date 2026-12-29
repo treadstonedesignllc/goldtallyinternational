@@ -2234,6 +2234,19 @@ function prop(type, label) {
         `<g class="gpnot" opacity="0"><rect x="96" y="6" width="290" height="66" rx="33" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="241" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#FFFFFF">NOT 18K GOLD</text></g>` +
         `<g class="gpread" opacity="0"><rect x="120" y="6" width="250" height="66" rx="33" fill="#F0C75A" stroke="#FFFFFF" stroke-width="5"/><text x="245" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">KEEP READING</text></g>`;
     })(),
+    ropegold: (() => { // hook prop (161.json): see the pietroasa block in template.html. A museum glass case with generic Gothic gold (dish, jug, neck ring, cup) glowing from frame 1, a dark ceiling strip above with a 1875 plaque below; on rope_cue a jagged hole opens in the ceiling and a rope with a gloved hand on it drops into the case; on steal_cue the gold flicks to dashed outlines, the case shakes and a red STOLEN tag swings on
+      const ok = typeof psTreasure === "function";
+      return `<defs>${ok ? psGrad("psPg") : ""}<radialGradient id="psph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<rect x="0" y="0" width="400" height="34" fill="#2A2238"/><path d="M0 34 L400 34" stroke="#C9B48A" stroke-width="4"/>` +
+        `<g class="pshole" opacity="0"><path d="M150 0 L250 0 L262 18 L244 36 L218 30 L196 40 L172 30 L150 38 L138 18 Z" fill="#05040A" stroke="#C9B48A" stroke-width="3"/></g>` +
+        `<ellipse class="psglow" cx="200" cy="250" rx="190" ry="140" fill="url(#psph)" opacity=".5"/>` +
+        `<g class="pscase"><rect x="40" y="110" width="320" height="230" rx="10" fill="#9CC4E8" fill-opacity=".10" stroke="#CFE3F4" stroke-width="5"/><path d="M62 130 L100 320" stroke="#FFFFFF" stroke-width="6" opacity=".22"/>` +
+        `<g class="psgold"><g transform="translate(205 322)">${ok ? psTreasure("psPg", .7) : ""}</g></g>` +
+        `<g class="psdots" opacity="0"><g transform="translate(205 322)">${ok ? psTreasureDots(.7) : ""}</g></g>` +
+        `<rect x="24" y="336" width="352" height="20" rx="5" fill="#6A5A48" stroke="#2A2016" stroke-width="4"/><rect x="140" y="358" width="120" height="38" rx="6" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/><text x="200" y="387" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#1B120C">1875</text></g>` +
+        `<g class="psrope" opacity="0"><path d="M200 -400 L200 110" stroke="#6A4A26" stroke-width="16" stroke-linecap="round"/><path d="M200 -400 L200 110" stroke="#C9A060" stroke-width="8" stroke-dasharray="10 8"/><g transform="translate(200 120) scale(1.6)"><ellipse cx="0" cy="0" rx="22" ry="18" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><path d="M-20 -4 Q0 6 20 -4" stroke="#1B120C" stroke-width="3" fill="none"/><path d="M-6 -16 L-6 -60 M6 -16 L6 -60" stroke="#2A3040" stroke-width="10"/></g></g>` +
+        `<g class="pstag" opacity="0"><path d="M200 34 L200 70" stroke="#FFFFFF" stroke-width="4"/><rect x="80" y="66" width="240" height="76" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="119" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">STOLEN</text></g>`;
+    })(),
     ring333: (() => {
       // hook and loop prop (160.json): a plain gold ring lying flat; a magnifier over the inside of the band shows a big stamped 333 from frame 1; the 333 glows on stamp_cue; on pie_cue a flash, a shake, two thirds of the lens go grey and an ONLY 1/3 GOLD pill with a one third pie pops; on read_cue a READ YOURS pill (loop)
       return `<defs><linearGradient id="p33g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="p33b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B07D22"/><stop offset=".22" stop-color="#FFE9A8"/><stop offset=".55" stop-color="#F0C75A"/><stop offset="1" stop-color="#8A5E12"/></linearGradient><linearGradient id="p33x" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E646E"/><stop offset=".3" stop-color="#B8BEC8"/><stop offset="1" stop-color="#4A4F58"/></linearGradient><radialGradient id="p33h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="p33clip"><circle cx="200" cy="190" r="134"/></clipPath></defs>` +
@@ -2777,4 +2790,50 @@ function dkChain(x0, y0, x1, y1, sag) { // a sagging chain of links from x0,y0 t
   for (let k = 0; k <= n; k++) { const t = k / n, x = x0 + (x1 - x0) * t, y = y0 + (y1 - y0) * t + (sag || 40) * Math.sin(Math.PI * t), a = Math.atan2(y1 - y0 + (sag || 40) * Math.PI * Math.cos(Math.PI * t), x1 - x0) * 180 / Math.PI;
     h += '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="16" ry="' + (k % 2 ? 6 : 10) + '" fill="none" stroke="#5E6670" stroke-width="6" transform="rotate(' + a.toFixed(1) + ' ' + x.toFixed(1) + ' ' + y.toFixed(1) + ')"/>'; }
   return h;
+}
+// ---------- pietroasa (161.json): generic drawings for the Pietroasele treasure, Gothic gold of the 4th century found by two stone-cutters in Romania in 1837 and stolen from the Museum of Antiquities in Bucharest in November 1875 (Le Petit Journal Bucarest, Gandul, Newsweek Romania, The Vintage News, Wikiwand Ring of Pietroassa). No real likeness of any piece: a round gold dish with rings of dots, an open gold neck ring with rune-like strokes (no real inscription), a plain gold jug and a small cup; faceless silhouettes only; the hen and chicks icon only illustrates the treasure's nickname.
+function psGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>'; }
+function psTray(id, w) { // round gold dish seen at an angle, centre 0,0, w wide
+  w = w || 220; const G = "url(#" + id + ")", rx = w / 2, ry = w * .3;
+  let s = '<ellipse cx="0" cy="' + (ry * .18).toFixed(1) + '" rx="' + rx + '" ry="' + ry + '" fill="#8A5E12"/><ellipse cx="0" cy="0" rx="' + rx + '" ry="' + ry + '" fill="' + G + '" stroke="#7A5210" stroke-width="5"/>';
+  [.78, .56, .3].forEach((k, j) => { s += '<ellipse cx="0" cy="0" rx="' + (rx * k).toFixed(1) + '" ry="' + (ry * k).toFixed(1) + '" fill="none" stroke="' + (j % 2 ? "#FFF3C4" : "#B07D22") + '" stroke-width="4"/>'; });
+  for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8; s += '<circle cx="' + (Math.cos(a) * rx * .67).toFixed(1) + '" cy="' + (Math.sin(a) * ry * .67).toFixed(1) + '" r="' + (w * .018).toFixed(1) + '" fill="#B07D22"/>'; }
+  return s + '<ellipse cx="0" cy="0" rx="' + (rx * .14).toFixed(1) + '" ry="' + (ry * .14).toFixed(1) + '" fill="#FFF3C4" stroke="#B07D22" stroke-width="3"/><path d="M' + (-rx * .7).toFixed(1) + ' ' + (-ry * .55).toFixed(1) + ' Q0 ' + (-ry * 1.02).toFixed(1) + ' ' + (rx * .7).toFixed(1) + ' ' + (-ry * .55).toFixed(1) + '" stroke="#FFFFFF" stroke-width="5" fill="none" opacity=".55" stroke-linecap="round"/>';
+}
+function psRunes(r, n) { // rune-like strokes on an arc of radius r (decoration only, not a real inscription), class psRune each
+  let s = ''; const N = n || 9;
+  for (let k = 0; k < N; k++) { const a = Math.PI * (.2 + .6 * k / (N - 1)), x = Math.cos(a) * r, y = Math.sin(a) * r, rot = a * 180 / Math.PI - 90, v = k % 3;
+    const d = v === 0 ? 'M0 -9 L0 9 M0 -9 L6 -3' : v === 1 ? 'M-5 -9 L-5 9 M-5 0 L5 -8 M-5 0 L5 8' : 'M0 -9 L0 9 M-5 -4 L5 4';
+    s += '<path class="psRune" d="' + d + '" transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' + rot.toFixed(1) + ')" stroke="#5E3F0A" stroke-width="3" fill="none" stroke-linecap="round"/>'; }
+  return s;
+}
+function psTorc(id, w, cut) { // open gold neck ring, centre 0,0, w wide; cut: draws it in two halves with a gap at the top (class psL and psR)
+  w = w || 200; const G = "url(#" + id + ")", r = w / 2 - 10;
+  const arc = (a0, a1) => { const p = a => [Math.cos(a) * r, Math.sin(a) * r]; const [x0, y0] = p(a0), [x1, y1] = p(a1); return 'M' + x0.toFixed(1) + ' ' + y0.toFixed(1) + ' A' + r + ' ' + r + ' 0 ' + (a1 - a0 > Math.PI ? 1 : 0) + ' 1 ' + x1.toFixed(1) + ' ' + y1.toFixed(1); };
+  const band = (d) => '<path d="' + d + '" stroke="#7A5210" stroke-width="' + (w * .11 + 6).toFixed(1) + '" fill="none" stroke-linecap="round"/><path d="' + d + '" stroke="' + G + '" stroke-width="' + (w * .11).toFixed(1) + '" fill="none" stroke-linecap="round"/><path d="' + d + '" stroke="#FFF3C4" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round" transform="scale(.97)"/>';
+  const T = -Math.PI / 2;
+  if (!cut) return band(arc(T + .32, T + 2 * Math.PI - .32)) + '<circle cx="' + (Math.cos(T + .32) * r).toFixed(1) + '" cy="' + (Math.sin(T + .32) * r).toFixed(1) + '" r="' + (w * .07).toFixed(1) + '" fill="' + G + '" stroke="#7A5210" stroke-width="4"/><circle cx="' + (Math.cos(T - .32) * r).toFixed(1) + '" cy="' + (Math.sin(T - .32) * r).toFixed(1) + '" r="' + (w * .07).toFixed(1) + '" fill="' + G + '" stroke="#7A5210" stroke-width="4"/>' + '<g class="psRunes">' + psRunes(r, 9) + '</g>';
+  return '<g class="psL">' + band(arc(Math.PI / 2 + .05, T + 2 * Math.PI - .32)) + '<g class="psRunes">' + psRunes(r, 9).split('<path').filter((x, k) => k === 0 || k > 5).join('<path') + '</g></g><g class="psR">' + band(arc(T + .32, Math.PI / 2 - .05)) + '<g class="psRunes">' + psRunes(r, 9).split('<path').filter((x, k) => k <= 5).join('<path') + '</g></g>';
+}
+function psJug(id, h) { // plain gold jug, base centre 0,0, h tall
+  h = h || 160; const G = "url(#" + id + ")", k = h / 160;
+  return '<g transform="scale(' + k.toFixed(3) + ')"><path d="M42 -120 Q90 -120 84 -80 Q78 -50 44 -48" stroke="#7A5210" stroke-width="14" fill="none"/><path d="M42 -120 Q90 -120 84 -80 Q78 -50 44 -48" stroke="#F0C75A" stroke-width="7" fill="none"/><path d="M-30 -150 L30 -150 L24 -118 Q60 -90 56 -40 Q52 0 24 0 L-24 0 Q-52 0 -56 -40 Q-60 -90 -24 -118 Z" fill="' + G + '" stroke="#7A5210" stroke-width="5" stroke-linejoin="round"/><path d="M-30 -150 L-52 -164 L30 -150 Z" fill="' + G + '" stroke="#7A5210" stroke-width="4" stroke-linejoin="round"/><path d="M-50 -60 L50 -60 M-52 -40 L52 -40" stroke="#B07D22" stroke-width="4"/><path d="M-36 -100 Q-46 -60 -34 -20" stroke="#FFFFFF" stroke-width="6" fill="none" opacity=".5" stroke-linecap="round"/></g>';
+}
+function psCup(id, w) { // small gold cup, base centre 0,0
+  w = w || 90; const G = "url(#" + id + ")", k = w / 90;
+  return '<g transform="scale(' + k.toFixed(3) + ')"><path d="M-45 -70 L45 -70 Q40 -20 8 -16 L8 -6 L24 0 L-24 0 L-8 -6 L-8 -16 Q-40 -20 -45 -70 Z" fill="' + G + '" stroke="#7A5210" stroke-width="5" stroke-linejoin="round"/><ellipse cx="0" cy="-70" rx="45" ry="9" fill="#B07D22" stroke="#7A5210" stroke-width="4"/><path d="M-30 -58 Q-28 -36 -12 -28" stroke="#FFFFFF" stroke-width="5" fill="none" opacity=".5" stroke-linecap="round"/></g>';
+}
+function psTreasure(id, z) { // the group: dish behind, jug left, neck ring right, cup front; base centre 0,0, about 360*z wide
+  z = z || 1;
+  return '<g transform="scale(' + z + ')"><g transform="translate(10 -150)">' + psTray(id, 240) + '</g><g transform="translate(-120 0)">' + psJug(id, 170) + '</g><g transform="translate(120 -70)">' + psTorc(id, 150) + '</g><g transform="translate(20 0)">' + psCup(id, 84) + '</g></g>';
+}
+function psTreasureDots(z) { // the same group as dashed outlines (missing)
+  z = z || 1; const st = 'fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="12 9" stroke-linecap="round"';
+  return '<g transform="scale(' + z + ')"><ellipse cx="10" cy="-150" rx="120" ry="72" ' + st + '/><path d="M-150 -150 L-90 -150 L-96 -118 Q-60 -90 -64 -40 Q-68 0 -96 0 L-144 0 Q-172 0 -176 -40 Q-180 -90 -144 -118 Z" ' + st + '/><circle cx="120" cy="-70" r="65" ' + st + '/><path d="M-25 -70 L65 -70 Q60 -20 28 -16 L28 0 L12 0 L12 -16 Q-20 -20 -25 -70 Z" ' + st + '/></g>';
+}
+function psHen(id) { // cute gold hen with three chicks, base centre 0,0, about 300 wide (illustrates the nickname only)
+  const G = "url(#" + id + ")";
+  const chick = (x, s) => '<g transform="translate(' + x + ' 0) scale(' + s + ')"><ellipse cx="0" cy="-26" rx="26" ry="24" fill="' + G + '" stroke="#7A5210" stroke-width="4"/><circle cx="14" cy="-48" r="16" fill="' + G + '" stroke="#7A5210" stroke-width="4"/><circle cx="19" cy="-51" r="3.5" fill="#1B120C"/><path d="M29 -48 L40 -45 L29 -41 Z" fill="#E58A2B"/><path d="M-6 -2 L-6 6 M6 -2 L6 6" stroke="#E58A2B" stroke-width="4" stroke-linecap="round"/></g>';
+  return '<g class="psHenBody"><path d="M-40 -120 Q-60 -150 -30 -160 Q-10 -190 10 -158 Q40 -170 32 -128 Z" fill="#E5534B" stroke="#8A2A22" stroke-width="4"/><ellipse cx="-20" cy="-60" rx="95" ry="72" fill="' + G + '" stroke="#7A5210" stroke-width="5"/><path d="M-115 -80 Q-150 -120 -120 -140 Q-110 -110 -95 -100 Z" fill="' + G + '" stroke="#7A5210" stroke-width="5"/><circle cx="40" cy="-118" r="44" fill="' + G + '" stroke="#7A5210" stroke-width="5"/><circle cx="54" cy="-124" r="7" fill="#1B120C"/><circle cx="56" cy="-127" r="2.5" fill="#FFFFFF"/><path d="M80 -122 L104 -114 L80 -104 Z" fill="#E58A2B" stroke="#9A5A14" stroke-width="3"/><path d="M74 -100 Q84 -84 72 -80 Q66 -90 70 -100 Z" fill="#E5534B"/><path d="M-60 -70 Q-20 -30 30 -60" stroke="#B07D22" stroke-width="5" fill="none"/><path d="M-20 10 L-20 -6 M10 10 L10 -6" stroke="#E58A2B" stroke-width="6" stroke-linecap="round"/></g>' +
+    '<g class="psChicks">' + chick(-150, .85) + chick(120, .9) + chick(180, .75) + '</g>';
 }
