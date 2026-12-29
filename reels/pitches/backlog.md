@@ -47,7 +47,7 @@ Added 2026-12-29 by A13: pitches 209 to 218, every source opened today (web fetc
 - Visuals: a gold tea bowl glowing in a clear box with a padlock icon crossed out on "no lock"; the bowl dropping into a backpack on "backpack"; the bowl sitting on a shop counter beside a "WE BUY GOLD" sign on "cash-for-gold".
 - Note: do not name the man or say what the shop paid (no opened page gives it). Use "about 380 grams", no price beyond "a price tag of millions of yen" if needed. Japan's courts: say "suspended sentence", not "jailed".
 
-### 210. [crime] Francis Drake's richest prize was a ship nicknamed "spits fire" (added 2026-12-29) victim: gold
+### 210. [crime] Francis Drake's richest prize was a ship nicknamed "spits fire" (added 2026-12-29) victim: gold USED 2026-12-29 slot 2 (159.json)
 - Format: crime and history (Pacific coast of South America, England), channel YT.
 - Hook: Francis Drake's biggest prize was a ship nicknamed "spits fire".
 - Story: a person (Francis Drake on the Golden Hind), a want (Spanish treasure sailing up the Pacific coast), an obstacle (a big armed galleon far ahead), an ending (the richest haul of his voyage, and a knighthood from the Queen who took most of it).

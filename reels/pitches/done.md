@@ -156,3 +156,4 @@
 - Your gold ring can be scratched by toothpaste (156.json, delivered 2026-12-28 slot 6)
 - A king's gold crown was stolen in 1921. It's still missing (157.json, delivered 2026-12-28 slot 7)
 - He walked off with a pure gold tea bowl in his backpack (158.json, delivered 2026-12-29 slot 1)
+- IN PROGRESS 2026-12-29 slot 2: Francis Drake's richest prize was a ship nicknamed spits fire
