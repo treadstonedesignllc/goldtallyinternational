@@ -155,3 +155,4 @@
 - Robbers broke into King Tut's tomb and left gold rings behind (155.json, delivered 2026-12-28 slot 5)
 - Your gold ring can be scratched by toothpaste (156.json, delivered 2026-12-28 slot 6)
 - A king's gold crown was stolen in 1921. It's still missing (157.json, delivered 2026-12-28 slot 7)
+- IN PROGRESS 2026-12-29 slot 1: A man walked out of a Tokyo store with a pure gold tea bowl (pitch 209)
