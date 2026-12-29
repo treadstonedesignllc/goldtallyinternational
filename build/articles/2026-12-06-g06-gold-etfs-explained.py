@@ -16,6 +16,16 @@ guide("gold-etfs-explained", "What Is a Gold ETF? How It Works, Fees and How to 
 </ol>
 <p>The World Gold Council tracks the holdings and flows of physically backed gold ETFs and similar products worldwide, such as exchange traded commodities (ETCs), and counts their purchases as a source of gold demand. In November 2026 these funds had net outflows of US$1.6 billion and their holdings fell by 21 tonnes, after four months of inflows; from January to November 2026 they took in US$40 billion, a rise of 225 tonnes.</p>
 
+<h2>How much gold is in one gold ETF share?</h2>
+<p>Each share of a physically backed fund stands for a fixed weight of gold, set by dividing the gold in the vault by the shares in issue. On 28 December 2026, BlackRock reported that the iShares Gold Trust (IAU) held 14,744,570.21 troy ounces (458.61 tonnes) against 784,800,000 shares. That works out to about 0.01879 troy ounces, or 0.584 grams, of gold per share. Its net asset value that day was US$68.4452 a share, which matches a gold price of about US$3,643 an ounce (our calculation from BlackRock's figures). The weight per share shrinks a little each year because the fee is paid by selling some of the gold, so the share price slowly falls behind the gold price by roughly the expense ratio.</p>
+<p>The table sets out published facts for three large physically backed funds and one smaller fund in Africa. It is a set of examples to show how funds differ, not a list of recommended products.</p>
+{tbl(["Fund", "Where it trades", "Yearly fee", "Gold held by", "Size (date)"], [
+    ["SPDR Gold Shares (GLD)", "United States", "0.40% gross expense ratio", "HSBC Bank plc and JPMorgan Chase Bank", "About US$123 billion (11 Dec 2026)"],
+    ["iShares Gold Trust (IAU)", "NYSE Arca, United States", "0.25% sponsor fee", "Bar list published by JPMorgan", "US$53.7 billion, 458.61 tonnes (28 Dec 2026)"],
+    ["iShares Physical Gold ETC (SGLN)", "London Stock Exchange, quoted in GBP, priced in USD", "0.12% total expense ratio", "JPMorgan Chase Bank N.A., London Branch", "US$34.1 billion (24 Dec 2026)"],
+    ["NewGold ETF", "Nairobi Securities Exchange", "0.30% a year", "See the fund's documents", "Not stated here"]], "Published facts for four physically backed gold funds")}
+<p>SGLN is an exchange traded commodity (ETC) backed by physical gold and issued by iShares Physical Metals plc, domiciled in Ireland, so its legal form differs from a US trust such as IAU even though it trades on an exchange in the same way. Fees, size and listings change, so read each fund's current factsheet before you compare them.</p>
+
 <h2>Not every gold fund holds gold</h2>
 <ul>
 <li><strong>Physically backed ETFs and ETCs</strong> hold bars.</li>
@@ -57,13 +67,15 @@ guide("gold-etfs-explained", "What Is a Gold ETF? How It Works, Fees and How to 
       faqs=[("Does a gold ETF own real gold?", "A physically backed gold ETF holds gold bars in a vault. Some gold products use futures instead, so check the fund's documents."),
             ("Can I exchange gold ETF shares for physical gold?", "Usually not for ordinary investors. Most funds only deliver gold to large authorised participants. Check the fund's rules."),
             ("What fees do gold ETFs charge?", "A yearly expense ratio taken from the fund's gold, plus any broker commission and the spread when you trade."),
-            ("How much gold do gold ETFs hold?", "At the end of November 2026, gold ETFs worldwide held 4,254 tonnes of gold, with assets of US$502 billion, according to the World Gold Council."),
+            ("How much gold is in one gold ETF share?", "It depends on the fund. On 28 December 2026 one share of the iShares Gold Trust (IAU) stood for about 0.584 grams of gold (14,744,570.21 ounces against 784,800,000 shares, from BlackRock's figures). The amount falls slowly as the yearly fee is paid out of the gold."),
             ("Is a gold ETF safer than holding gold?", "It removes the risk of theft or fakes at home but adds reliance on the fund, the custodian and your broker. The risks are different, not absent.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/", "Live gold price today")],
       keyfigs=[("Main fee", "Expense ratio"), ("Trading", "Market hours"), ("Check first", "Physically backed?")],
-      date="2026-12-06", updated="2026-12-12", cat="howto",
+      date="2026-12-06", updated="2026-12-30", cat="howto",
       sources=[("World Gold Council: Gold ETFs, holdings and flows", "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"),
                ("World Gold Council: Gold ETF Flows, November 2026 (8 December 2026)", "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"),
                ("State Street Global Advisors: SPDR Gold Shares (GLD) fund page", "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-gold-shares-gld"),
+               ("BlackRock: iShares Gold Trust (IAU) fund page, figures at 28 December 2026", "https://www.blackrock.com/us/individual/products/239561/ishares-gold-trust-iau"),
+               ("iShares: iShares Physical Gold ETC (SGLN) product page, figures at 24 and 28 December 2026", "https://www.ishares.com/uk/individual/en/products/258441/ishares-physical-gold"),
                ("All India Radio News: SEBI warns investors against unregulated digital gold schemes (8 November 2025)", "https://www.newsonair.gov.in/sebi-warns-investors-against-unregulated-digital-gold-schemes"),
                ("Business Standard (PTI): Sebi warns against investing in digital gold (8 November 2025)", "https://www.business-standard.com/markets/news/sebi-warns-against-investing-in-digital-gold-says-it-may-contain-risks-125110801211_1.html")])
