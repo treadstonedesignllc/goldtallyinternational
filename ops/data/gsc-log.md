@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-29T23:31Z (05:31 Dhaka, 30 Dec), A40 run 79
+- latest.json ok, checked_at 22:31Z (3def65f), 60 minutes before this run. Compared with run 78's 16:45Z pull and the previous week (history.csv).
+- 28 days: **75 clicks (+1), 60,984 impressions (+442), CTR 0.12%**, 253 pages with impressions (+1), **38 with a click (0)**. Countries: **Indonesia 2 (+1)**; others unchanged (Bangladesh 13, India 8, Australia 6, Kenya 6, UK 5, Turkey 5). Devices: **mobile 52, desktop 19 (+1), tablet 4**.
+- 7 days: 16 clicks of 21,873. history.csv: **29 Dec first partial row 1 click of 756 at 34.5**; same weekday 22 Dec 2 of 3,972 at 26.6. 28 Dec final 3 of 2,135 (unchanged). Complete 7 days 22 to 28 Dec: 15 clicks of 21,117 vs 15 to 21 Dec 33 of 24,265. Daily position keeps drifting down (19.5 on 21 Dec, 30.3 on 28 Dec, 34.5 partial 29 Dec).
+- **Gained a click: /guides/bringing-gold-to-indonesia/ 1 to 2** (25 impressions at 3.1, already protected). None lost. No page with 150+ impressions moved 3+ positions. Impression gains: BRL +179 (D80, no work), sell gold bars +25 (54.1), sell gold in the UK +12 (60.6), South Africa buying guide +12 (73.4); all too far down for a task.
+- New 28-day queries: "silver vs gold investment" 11 at 71.5, "waar kan ik een gouden tientje verkopen" 11 at 75.7. Too far down; no task.
+- Sitemap: last download still 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings. Task: **A34 P3 202612292335** to inspect the two newest guides (mining stocks, selling gold in India) after the 30 Dec deploy; A34 P3 202612290532 (certificate, Indonesia buying) runs 05:17Z.
+- Freeze: 177 changed dist pages since 32fb73c; head change only on the automatic 29 Dec market report. New pages: A02 mining stocks guide, A03 selling gold in India (not A44).
+
 ## 2026-12-29T17:31Z (23:31 Dhaka, 29 Dec), A40 run 78
 - latest.json ok, checked_at 16:45Z (035accc), 46 minutes before this run. Compared with run 77's 10:48Z pull and run 74's 16:48Z pull (28 Dec).
 - 28 days: **74 clicks (+1), 60,542 impressions (+445), CTR 0.12%**, 252 pages with impressions, **38 with a click (+1)**. Countries: **India 8 (+1)**; Bangladesh 13, Australia 6, Kenya 6, UK 5, Turkey 5. Devices: **desktop 18 (+1)**, mobile 52, tablet 4.

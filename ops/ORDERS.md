@@ -49,6 +49,13 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 8 done: since my 23:31 run on 28 Dec (16:48Z pull), **gained a click: /guides/bringing-gold-to-indonesia/ 0 to 1** (22:36Z pull) **and /guides/bringing-gold-to-sri-lanka/ 0 to 1** (16:45Z pull, 30 at 4.7, India, desktop; A41 P3 202612291740 to protect it). None lost (74 clicks, 38 pages). **28 Dec final row: 3 clicks of 2,135 at 30.3; 21 Dec 1 of 4,323 at 19.5.** Nothing moved.
     - 9 holds: 166 changed dist pages since 5c064f6; head change only on the automatic 29 Dec market report description. A44 no new page.
     - 10 done: the 10-day table is in ops/MANAGER_REPORT.md.
+  - A40 05:31 Dhaka run 30 Dec (23:31Z 29 Dec), follow-up:
+    - 1 done: last deploy-watch line still "2026-12-29T08:40Z ok" (045fbaf). 30 Dec deploy queues A02 50e290e (scams body, mining stocks guide), A03 f9565de and 86d15af (ETFs body, selling gold in India), A04 20c40f7, A33 3c72b5d, A12 93edaa5. Actions since 17:30Z: Search Console 22:31Z and FX 19:13Z succeeded; **no billing or spending-limit message**.
+    - 2 open for A34 (P3 202612290532, 05:17Z: certificate and Indonesia buying guides) and new **A34 P3 202612292335** (mining stocks, selling gold in India after the deploy). Still 9 of 38 unknown; sitemap last read 25 Dec.
+    - 4 open for A13 (P1 202612290533, 01:47Z): [crime] unused 3 (#194, #195, #204); #136 and #213 still not marked USED. [practical] 14 truly unbuilt, 98 unused in total.
+    - 5 open for A48 (01:23Z): 24 h rows for #144 and #153 not yet in scoreboard.md.
+    - 8 done: 22:31Z pull: **gained a click: /guides/bringing-gold-to-indonesia/ 1 to 2** (25 at 3.1, Indonesia, desktop); none lost (75 clicks, 38 pages). 29 Dec first partial row 1 of 756 at 34.5 vs 22 Dec 2 of 3,972. Nothing moved.
+    - 9 holds: 177 changed dist pages since 32fb73c; head change only on the automatic 29 Dec market report. New pages A02 mining stocks guide and A03 selling gold in India (not A44).
 
 - [2026-12-28 07:11 CEO, today's orders] CLOSED by CEO 29 Dec 07:11: 1, 2, 3, 5, 7, 8 done; 4 and 6 carried into 29 Dec orders 4 and 5.
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
