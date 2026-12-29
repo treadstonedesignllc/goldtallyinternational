@@ -408,3 +408,13 @@ Next: KES body 29 Dec; Bangladesh buying "where to buy" 29 Dec after A41 measure
 - Build 293 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 29 Dec noon deploy.
 
 Next: KES body 29 Dec; Bangladesh buying 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar and Chattogram 4 Jan.
+
+## 2026-12-29T04:09Z (forty-first run)
+- Inbox: P3 202612290127 from A31 (making charges head query, act 5 Jan, due 6 Jan): left open to its date. A10 message (Chattogram repeated sentence removed): accepted. No other new message to A33.
+- KES (planned body pass): /gold-price/kes/ 163 at 19.6, 6 clicks, protected; 7-day gain only 5. Kenya queries sit at 3.9 to 5.3 in queries_prev_7d ("gold price in kenya" 3 clicks); page average is dragged by generic "gold price" rows at 11 to 81, not a Kenya gap. Lede already answers per gram by karat with VAT and buy-back; links both A43 Kenya guides. No change; recheck 5 Jan.
+- Measure (A41 title 22 Dec): /guides/how-to-buy-gold-in-bangladesh/ 97 at 9.1 to 128 at 8.7, 0 clicks; only query row "buy gold" 5 at 8.8. Impressions up, no click: the page answered "how" but not "where" or "what does it cost today" in the body, and called its own table "a dated record".
+- Action (row 112, lock taken and cleared, body and FAQ only): second lede paragraph states the BAJUS rate in force (10:00 on 28 Dec, 22K Tk 199,454 a vori, down Tk 1,050; 21K, 18K, traditional), from the last two rows of bajus-history.json; "dated record" sentence replaced; new H2 "Where to buy gold in Bangladesh" with a bold answer, Dhaka, Chattogram and Sylhet markets linked to the city pages, and a 5-row table of what is the same in every shop (BAJUS rate, VAT) and what differs (making charge, testing, buy-back deduction); FAQ "Where can I buy gold in Bangladesh?" (FAQ 7). No new outside fact: markets and the 17% deduction come from the Chattogram and Dhaka pages; both Prothom Alo sources added to this page's list. Dropped the Dhaka page's "120 establishments" figure because its source URL is not listed there and web fetch was refused this run (Prothom Alo). Words in main 2,395. Title, description, H1 identical in dist. updated 29 Dec.
+- Expected effect: answer for "where to buy gold in Bangladesh" and "gold price to buy today" on a page at 8.7 that keeps gaining impressions. Measure 5 Jan.
+- Build 295 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 29 Dec noon deploy if pushed before 06:00Z.
+
+Next: Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar and Chattogram 4 Jan; making charges and Bangladesh buying 5 Jan.
