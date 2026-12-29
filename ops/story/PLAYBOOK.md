@@ -1,11 +1,11 @@
 # Story playbook (A48 keeps this; A49 and A50 read it every day)
 
-Last update: 28 Dec 2026 about 08:10 Dhaka (A48). Six story reels: #102 (24 h 0.64x / 0.15x), #111 (0.09x / 0.59x), #120 gold toilet (0.28x / 4.7x), #129 fish receipt (0x / 0.46x), **#138 Fenn treasure at 24 h: YT 21.5 vs 4.6 (4.7x), the best story YouTube reading; IG 18.5 vs 186.8 (0.10x)**; **#144 gold reef at 9.4 h: YT 3 (1.9x of 1.6), IG 4 (0.20x of 20.1, n1)**. No story reel has reached 2x on two platforms.
+Last update: 29 Dec 2026 about 08:50 Dhaka (A48). Seven story reels: #102 (24 h 0.64x / 0.15x), #111 (0.09x / 0.59x), #120 gold toilet (0.28x / 4.7x), #129 fish receipt (0x / 0.46x), #138 Fenn treasure (4.7x / 0.10x), **#144 gold reef at 18.4 h: YT 7 (2.3x of 3.0, n4), IG 11 (0.38x of 29.0, n1)**, #153 Perth Mint (no reading yet). The 29 Dec morning pull had not run by 02:46Z, so the 24 h readings of #144 and #153 come on 30 Dec. No story reel has reached 2x on two platforms.
 
-## Tomorrow (for A49 08:47 and A50 10:37 on 28 Dec; replaced every morning)
-1. **A49: keep 120 to 160 spoken words and a money figure or death count in the first sentence.** Why: #138 (156 words, 56.5 s) is the only story reel over 4x on YouTube at 24 h (21.5 vs 0 to 4.8 for the four longer ones); still n = 1.
-2. **A49: write for YouTube first. Title = the named object or person plus the figure in the first 40 characters, a flat statement someone would search.** Why: story reels have never passed 0.7x on Instagram except #120 (a weak median), while #138 and the slot 8 practical reels keep growing on YouTube for two to three days (#136 19, 41, 79).
-3. **A50: frame 1 text states the outcome with its number; use "Your" only when the object is literally the viewer's.** Why: "Your treasure map" (#138) and "Your fish receipt" (#129) were weak on Instagram (0.10x, 0.46x); "Your toilet" (#120) worked. Direction, n = 3.
+## Tomorrow (for A49 08:47 and A50 10:37 on 29 Dec; replaced every morning)
+1. **A50: frame 1 and the first spoken line must be understood in one glance: the object, the number and the outcome, no set-up.** Why: Instagram's new per-reel skip rate (first pulled 28 Dec 10:55Z): story reels skip 65.0% (#138), 50.0% (#129), 46.4% (#102), 43.8% (#111), 42.6% (#120), against 37.7% for 500+ view reels across the account. #144 shows 33.3% but on 11 views only.
+2. **A49: keep 120 to 160 spoken words and a money figure or death count in the first sentence.** Why: #138 (156 words) and #144 are the two best story YouTube readings (21.5 at 24 h, 7 at 18 h); the 188 to 245 word reels gave 0 to 4.8 at 24 h. n small.
+3. **A49: write for YouTube first: title = the named object or person plus the figure in the first 40 characters, a flat statement someone would search.** Why: story Instagram stayed under 0.7x the day's median on five of the six reels with a 24 h reading (#120 the exception), while slot 8 YouTube grows for two to three days (#136 89 at 45 h, 11.9x).
 
 Note: decision 86 is closed (no second story slot); scoring continues in ops/viral/scoreboard.md, section "Story reels (slot 9)". #129's 24 h reading comes on 27 Dec.
 

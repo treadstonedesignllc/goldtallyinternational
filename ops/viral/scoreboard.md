@@ -1,6 +1,8 @@
 # Viral scoreboard (A48)
 
-Last update: 28 Dec 2026 about 08:10 Dhaka (A48), pulls to 28 Dec 01:52Z (landed about 01:58Z; the 01:45Z cron started at 01:52Z). The 27 Dec afternoon pull ran at 10:38Z, so readings of a 19:30 reel now land at about 12.3 h, 21 h, 36.4 h and 69 h.
+Last update: 29 Dec 2026 about 08:50 Dhaka (A48), pulls to 28 Dec 10:55Z. **The 29 Dec morning pull (cron 00:47Z) had not started by 02:46Z**, two hours later than ever before (no social-stats run since 10:55Z 28 Dec; other workflows ran, e.g. FX 02:05Z). So this run has no 12 h reading for #151, no 36 h for #142, no 60 h for #136 and no 24 h for story #144; they come from the 29 Dec pulls and are read on 30 Dec.
+
+**New data from the 28 Dec 10:55Z pull: Instagram now reports per reel "Average Seconds Watched", "Minutes Watched" and "Skip Rate"** (absent from every earlier pull). Skip rate is the share of plays swiped away at the start: the first-second test we never had. See "Instagram skip rate" below the viral table.
 
 Source: ops/data/social/YYYY-MM-DD.json and the git history of ops/data/social/latest.json (Postiz, pulled by social-stats.yml; the 00:47Z cron actually lands at about 01:32Z to 01:40Z, the 10:11Z cron at about 10:35Z to 10:45Z). A slot 8 reel posts at 19:30 Dhaka (13:30Z), so the readings land at about **12 h** (01:35Z next day), **21 h** (10:40Z next day) and **69 h** (10:40Z three days later). Columns say the real age of each reading.
 
@@ -52,15 +54,53 @@ YT, IG and TikTok are views; Pinterest is impressions. "Normal median" is the me
 | 2026-12-25 | 127 | | | | | 36.0 h (27 Dec 01:42Z) | **32** (1 like) | **241** (reach 221, 2 likes, 0 saves; +50% since 12 h) | 0 | 0 | 11.6 / 280.3 (YT n6, IG n3) | **2.8x / 0.86x** | channel only |
 | 2026-12-25 | 127 | | | | | 45.0 h (27 Dec 10:38Z) | 41 | 241 (flat since 36 h) | 0 | 0 | 13.6 / 284.0 (YT n6, IG n3) | 3.0x / 0.85x | channel only |
 | 2026-12-25 | 127 | | | | | **60.2 h** (28 Dec 01:52Z) | **49** (1 like) | **241** (reach 222, 2 likes, 0 saves) | 0 | 0 | 15.9 / 284.0 (YT n6, IG n3) | **3.1x / 0.85x** | channel only |
-| 2026-12-25 | 127 | | | | | 69 h (pull of 28 Dec about 10:40Z, read 29 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-25 | 127 | | | | | **69.3 h** (28 Dec 10:55Z; final) | **49** (flat since 60 h; 1 like) | **241** (flat since 36 h; reach 222, 2 likes, 0 saves; IG avg 29 s watched, skip rate 37.6%) | 0 | 0 | 17.0 / 284.0 (YT n6, IG n3: #121 1,334, #123 284, #124 111) | **2.9x / 0.85x** | channel only |
 | 2026-12-26 | 136 | This ring is stamped 18K. It isn't 18K gold | "Stamped 18K. Not 18K gold." (loupe on a ring band stamped 18K, GP hidden in shadow; NOT 18K GOLD pill on "isn't") | **Practical "your gold" truth** (fourth in slot 8): a stamp on the viewer's piece that means less than they think (18K GP = plated); **statement opening** (playbook 26 Dec, instruction 2), no person, no harm, no money figure, one number (0.175 microns), twist line ("the stamp never lied... It's just the skin"), check line ("next time you see 18K, keep reading"), caption ends with a save line plus a question | **97 / 37.2 s**, twist at word 82 (85%), loop to frame 1 | **12.2 h** (27 Dec 01:42Z; posted 19:30 Dhaka = 13:30Z, Boxing Day) | **19** (0 likes) | **206** (reach 186, 0 likes, 0 saves, 0 shares) | 0 | 0 | 3.5 / 172.1 (YT n6; IG n3: #130 335.6, #132 172.1, #133 36.6) | **5.4x / 1.2x** | channel only |
 | 2026-12-26 | 136 | | | | | **21.1 h** (27 Dec 10:38Z) | **41** | **232** (+13% since 12 h) | 0 | 0 | 5.0 / 183.6 (YT n6, IG n3) | **8.2x / 1.26x** | channel only |
 | 2026-12-26 | 136 | | | | | **36.4 h** (28 Dec 01:52Z) | **79** (0 likes; +316% since 12 h) | **242** (reach 222, 0 likes, 0 saves; +17% since 12 h) | 0 | 0 | 6.9 / 193.0 (YT n6, IG n3: #130 344, #132 193, #133 141.4) | **11.4x / 1.25x** | channel 32.9% on the newest day (date uncertain) |
+| 2026-12-26 | 136 | | | | | **45.4 h** (28 Dec 10:55Z) | **89** (0 likes; +10 in 9 h) | **242** (flat since 36 h; reach 223, 0 likes, 0 saves; IG avg 12 s, skip rate 36.8%) | 0 | 0 | 7.5 / 194.2 (YT n6: #126 3.0, #128 4.0, #130 12.1, #131 6.0, #132 37.3, #133 9.0; IG n3: #130 344, #132 194.2, #133 142) | **11.9x / 1.25x** | channel only |
+| 2026-12-26 | 136 | | | | | 60 h (29 Dec morning pull, late; read 30 Dec) | pending | pending | pending | pending | pending | pending | |
 | 2026-12-26 | 136 | | | | | 69 h (pull of 29 Dec about 10:40Z, read 30 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
 | 2026-12-27 | 142 | This gold was hallmarked 22K. It was about 20K | "Hallmarked 22K. Really about 20K." (magnifier on a 916 / 22K bangle hallmark, red crack and ABOUT 20K on "20!") | **Practical "proof on your gold can lie"** (fifth in slot 8): an Indian investigation's ornament, not the viewer's piece; **two clashing numbers in frame 1 and sentence one** (playbook 27 Dec, instructions 1 and 2); statement opening; a metal most viewers never heard of (rhenium); XRF tester fooled; caption ends with a save line plus a question | **103 / 38.3 s** (plan 102 words), reveal at word 67 (66%), loop to frame 1 | **12.3 h** (28 Dec 01:52Z; posted 19:36 Dhaka = 13:36Z, Sunday) | **27** (0 likes) | **138** (reach 125, 0 likes, 0 saves, 0 shares) | 0 | 0 | 0.7 / 22.4 (YT n3: #135 0.5, #137 5.1, #139 0.7; IG n1: #139 only) | **39x / 6.2x** (thin median, see note) | channel only |
-| 2026-12-27 | 142 | | | | | 21 h (pull of 28 Dec about 10:40Z, read 29 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
-| 2026-12-27 | 142 | | | | | 36 h (pull of 29 Dec about 01:50Z, read 29 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-27 | 142 | | | | | **21.3 h** (28 Dec 10:55Z) | **47** (0 likes; +74% since 12 h) | **167** (reach 149, 0 likes, 0 saves; +21% since 12 h; IG avg 11 s, **skip rate 44.4%, the worst of the practical slot 8 reels**) | 0 | 0 | 1.9 / 34.8 (YT n3: #135 1.9, #137 8.0, #139 1.0; IG n1: #139) | 25x / 4.8x (thin median, see note) | channel only |
+| 2026-12-27 | 142 | | | | | 36 h (29 Dec morning pull, late; read 30 Dec) | pending | pending | pending | pending | pending | pending | |
 | 2026-12-27 | 142 | | | | | 69 h (pull of 30 Dec about 10:40Z, read 31 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-28 | 151 | A $20 gold coin sold for $18.9 million | "$20 gold coin. Sold for $18.9 million." (generic 1933 $20 coin with a price counter racing to $18,872,250) | **First treasure or money story in slot 8 since #92** (playbook 28 Dec, instructions 1 to 3): a named, searchable object (1933 Double Eagle), two clashing money figures in frame 1 and sentence one, statement opening, a theft and a jury twist, loop line "Ten locked away. This one?"; caption ends with a save line plus a question | 105 planned / **39.8 s** render (first render 49.8 s had 10 s of dead air, re-voiced), reveal at word 60 (57%) | 12 h (29 Dec morning pull, late; posted 19:53 Dhaka = 13:53Z; read 30 Dec) | pending | pending | pending | pending | pending | pending | |
+
+### Instagram skip rate and seconds watched (first seen in the 28 Dec 10:55Z pull; lifetime figures per reel)
+
+| Reel | Slot / kind | IG views | Skip rate | Avg seconds watched | Render length |
+|---|---|---|---|---|---|
+| #109 hallmarked bangle hides steel | 8 practical | 294 | **33.3%** | 26 | 33.3 s |
+| #92 late wife's ring | 8 feel first | 140 | 35.9% | 11 | 36.4 s |
+| #136 stamped 18K, isn't 18K | 8 practical | 242 | 36.8% | 12 | 37.2 s |
+| #127 magnet test | 8 practical | 241 | 37.6% | 29 | 42.7 s |
+| #118 925 stamp | 8 practical | 589 | 37.7% | 12 | 37.5 s |
+| #142 hallmarked 22K, about 20K | 8 practical | 167 | **44.4%** | 11 | 38.3 s |
+| #84 you or your phone | 8 guess first | 106 | 47.5% | 10 | 40.7 s |
+| #76 Tut's mask or coffin | 8 guess first | 168 | 48.7% | 11 | 37.6 s |
+| #100 ring cost her a finger | 8 body harm | 21 | **65.0%** | 3 | 38.8 s |
+| #145 Chuk Kam means 999 | 4 practical | **1,359** | 40.0% | 19 | |
+| #121 18K pendant 10K inside | 4 practical | 1,334 | 36.6% | 17 | |
+| #112 black mark | 4 practical | 555 | 31.7% | 9 | |
+| #138 Fenn treasure | 9 story | 21 | 65.0% | 6 | 56.5 s |
+| #129 fish receipt | 9 story | 116 | 50.0% | 8 | about 94 s |
+
+Across all 65 reels with 10 or more Instagram views, the median skip rate falls as views rise: **500+ views 37.7% (n5), 200 to 499 38.2% (n8), 100 to 199 42.4% (n20), 30 to 99 48.4% (n11), 10 to 29 50.0% (n21)**. Correlation, not proof of cause, but it fits how Instagram ranks reels. Average seconds watched does not track views (#127 29 s at 241, #118 12 s at 589), so we read skip rate, not seconds.
+
+**29 Dec 07:23 run (pull 28 Dec 10:55Z only; the 29 Dec morning pull had not run by 02:46Z).**
+
+**Biggest news is not in slot 8: #145 "Your Hong Kong gold says Chuk Kam. That means 999" (slot 4, 28 Dec 06:00 Dhaka) reached IG 1,359 at 10.9 h (reach 1,227, 18 likes, 2 saves, 2 shares), our best Instagram reel ever**, past #121's 1,334 in under half the time. Same family as #118 and #121: "Your", a mark printed on the viewer's own gold, a number the viewer knows (999), stated flat. So the "your proof" family is not tired; #142 failed for its own reasons. #147 "This tiny dog on your gold watch means it was checked" (slot 4, 12:00 Dhaka) had IG 148 at 4.9 h.
+
+**Reel 142 at 21.3 h: Instagram grew a little, YouTube kept climbing.** IG 138 to 167 (+21%; #118 +81% and #136 +13% in the same window); skip rate 44.4%, the highest of the five practical slot 8 reels (the other four 33.3% to 37.7%), so more viewers left in the first second. YT 27 to 47 (+74%), the best practical slot 8 YouTube at 21 h (#136 41, #118 21, #127 26). Medians stay too thin for ratios. Total 214.
+
+**Reel 136 at 45.4 h:** YT 89 (11.9x the median of 7.5), IG 242 flat since 36 h. Total 331, now second best slot 8 reel by total after #118. YouTube growth slowed (+10 in 9 h after +38 in 15 h).
+
+**Reel 127 final (69.3 h): IG miss, YT between.** YT 49 (2.9x the median of 17.0), IG 241 (0.85x of 284.0). Total 290. Flat on both since 60 h. The question opening and 115 words: still the weakest practical slot 8 reel on Instagram.
+
+**Story #144 at 18.4 h:** YT 7 (2.3x the median of 3.0, n4), IG 11 (reach 9; 0.38x of #139's 29.0, n1). 24 h reading on 30 Dec (needs the 29 Dec morning pull).
+
+Same-day normal reels for #142 (27 Dec) at 21.3 h, YT: #135 1.9, #137 8.0, #139 1.0 (#140 4.7 at 19.9 h). IG: #139 34.8 only. 28 Dec normal reels so far (10:55Z): #141 YT 11 at 16.9 h, #143 YT 1 at 13.9 h, #145 IG 1,359 / YT 7 at 10.9 h, #146 YT 0 at 7.9 h, #147 IG 148 / YT 1 at 4.9 h, #148 IG 15 / YT 0 at 1.9 h. #149 (21:00 Dhaka) not yet in any pull.
 
 **28 Dec 07:23 run (pulls 27 Dec 10:38Z and 28 Dec 01:52Z).**
 
@@ -211,7 +251,11 @@ First story reel posts 22 Dec at 22:30 Dhaka (16:30Z). Its first reading is the 
 | 2026-12-26 | 138 | | | | **24 h (interpolated between 18.1 h and 33.4 h)** | **21.5** | **18.5** | 0 | 0 | **4.6 / 186.8 (YT n7; IG n3: #130 342.9, #132 186.8, #133 122.6)** | **4.7x / 0.10x** |
 | 2026-12-26 | 138 | | | | 33.4 h (28 Dec 01:52Z) | 24 | 21 (reach 21) | 0 | 0 | | |
 | 2026-12-27 | 144 | £50,000 to find his gold reef. It killed him | see reels/scripts/samples/144.json | see 144.json | **9.4 h** (28 Dec 01:52Z; posted 22:30 Dhaka = 16:30Z) | **3** | **4** (reach 4) | 0 | not on Pinterest | 1.6 / 20.1 (YT n4: #135 0.2, #137 3.2, #139 0.5, #140 2.6; IG n1: #139) | 1.9x / 0.20x |
-| 2026-12-27 | 144 | | | | 24 h (from the 28 Dec 10:40Z and 29 Dec 01:50Z pulls; read 29 Dec 07:23) | pending | pending | pending | pending | pending | pending |
+| 2026-12-27 | 144 | | | | 18.4 h (28 Dec 10:55Z) | 7 | 11 (reach 9; skip rate 33.3%, avg 21 s) | 0 | not on Pinterest | 3.0 / 29.0 (YT n4: #135 1.3, #137 7.3, #139 1.0, #140 4.7; IG n1: #139) | 2.3x / 0.38x |
+| 2026-12-27 | 144 | | | | 24 h (needs the 29 Dec morning pull, which had not run by 02:46Z; read 30 Dec) | pending | pending | pending | pending | pending | pending |
+| 2026-12-28 | 153 | 49 gold bars stolen from the Perth Mint. Confessions faked | first line: "Forty nine gold bars walk out of the Perth Mint. Three brothers go to prison." | 161 words | 9 h and 24 h (29 Dec pulls; read 30 Dec) | pending | pending | pending | pending | pending | pending |
+
+**Story #144 at 18.4 h: YT 7 (2.3x of 3.0, n4), IG 11 (0.38x of 29.0, n1).** The D105 24 h reading needs the 29 Dec morning pull, which had not run by 02:46Z 29 Dec; A48 gives it on 30 Dec. #153 Perth Mint (28 Dec): 9 h and 24 h readings on 30 Dec.
 
 **Story #138 Fenn treasure at 24 h (D105 reading): the best story YouTube reading so far, the weakest Instagram.** YT 21.5 vs 4.6 (4.7x), IG 18.5 vs 186.8 (0.10x), TikTok 0. 2x on one platform only. **Story #144 at 9.4 h: YT 3 (1.9x of 1.6, n4), IG 4 (0.20x of 20.1, n1).** Its 24 h reading needs the 29 Dec 01:50Z pull, so A48 gives it on 29 Dec; at 23:31 on 28 Dec only the 10:40Z reading (about 18 h) exists.
 
@@ -241,12 +285,14 @@ Story #102 at 9.3 h: YT 2, IG 9, 0 likes, 0 comments, 0 saves on both. Day media
 | 22 Dec | 1.6 (n7; read 3.2 with n6 on 23 Dec) | 7.4 | **16.0** (69 h) | 126 (n2: #94, #96) | 167 (n2) | **181.5** (n2, 69 h) | 7 normal (IG 2 with data) + viral #100 + story #102 |
 | 23 Dec | 7.3 (n7) | **12.3** (n7) | **18.0** (69.5 h, n7) | 29.0 (n3: #103, #105, #106) | **50.7** (n3) | **54.0** (69.5 h, n3) | 7 normal (IG 3) + viral #109 + story #111 |
 | 24 Dec | 1.0 (n7 incl. #116 777) | **11.5** (n7) | **17.0** (68.8 h, n7) | 14.2 (n3: #112, #114, #115) | **22.9** (n3) | **24.0** (68.8 h, n3) | 7 normal (IG 3) + viral #118 + story #120 |
-| 25 Dec | **4.7** (n7) | **9.3** (n7) | 29 Dec | **197.9** (n3: #121, #123, #124) | **253.3** (n3) | 29 Dec | 7 normal (IG 3) + viral #127 + story #129 |
+| 25 Dec | **4.7** (n7) | **9.3** (n7) | **17.0** (69.3 h, n6) | **197.9** (n3: #121, #123, #124) | **253.3** (n3) | **284.0** (69.3 h, n3) | 7 normal (IG 3) + viral #127 + story #129 |
 | 26 Dec | **3.5** (n6) | **4.6** (n7) | 30 Dec | **172.1** (n3: #130, #132, #133) | **186.8** (n3) | 30 Dec | 7 normal, 3 of them 25 Dec deliveries (slots 4 to 6 lost to billing; IG 3) + viral #136 + story #138 |
-| 27 Dec | **0.7** (n3 at 12.3 h; #140 posted 21:00) | 29 Dec | 31 Dec | **22.4** (n1: #139 only) | 29 Dec | 31 Dec | 4 normal (135, 137, 139, 140; none between 03:00 and 15:00 Dhaka after the 26 Dec billing block; IG 1) + viral #142 + story #144. Too thin to judge a ratio |
+| 27 Dec | **0.7** (n3 at 12.3 h; #140 posted 21:00) | 30 Dec (21.3 h: 1.9, n3) | 31 Dec | **22.4** (n1: #139 only) | 29 Dec | 31 Dec | 4 normal (135, 137, 139, 140; none between 03:00 and 15:00 Dhaka after the 26 Dec billing block; IG 1) + viral #142 + story #144. Too thin to judge a ratio |
+| 28 Dec | 30 Dec | 30 Dec | 1 Jan | 30 Dec | 30 Dec | 1 Jan | 7 normal (141, 143, 145 to 149; IG 3: #145, #147, #148) + viral #151 + story #153. #145 IG 1,359 at 10.9 h will set the IG median |
 
 (Method changed on 20 Dec from raw nearest readings to interpolation, so 13 to 17 Dec differ slightly from the 19 Dec table.)
 
+- **IG record (28 Dec 10:55Z): #145 Chuk Kam 1,359 at 10.9 h (slot 4)**, then #121 1,334, #35 987, #118 589, #112 555.
 - All normal reels so far, YT: breakouts over 1,000 are 2 (#30 king's room of gold 1,152; #38 gold-making bacteria 1,100). **#116 Saliera theft 945 at 82.9 h** (777, dipped to 603 at 34.7 h, then 884, 940, 945), third, now growing slowly. Next best: #86 108, **#118 925 stamp 98 (viral, 84 h)**, #122 touchstone 87 (71 h), **#136 18K GP 79 (viral, 36 h)**.
 - IG over 100 views (latest, 27 Dec 01:42Z): **#121 1,334 (flat since 35 h)**, #35 987, **#118 589 (flat since 36 h)**, #112 555, #130 tooth crown 344 (26 h), #109 294 (final), #123 Krugerrand 280 (36 h), **#127 241 (36 h)**, **#136 206 (12 h, viral)**, #132 Italian star mark 182 (20 h). Previous list (26 Dec 01:43Z): **#121 18K pendant 10K inside 1,279 (25.7 h, slot 4, new record)**, #35 white gold 987, **#118 925 stamp 587 (36 h, viral)**, #112 black mark 555 (50 h), #123 Krugerrand 234 (20 h), **#127 magnet test 161 (12 h, viral)**, #129 fish receipt 115 (9 h, story), #124 Nazi gold train 110 (17 h), #120 gold toilet 109 (33 h, story). Older list: **#112 black mark 545 (26 h)**, **#109 hallmarked bangle 293 (36 h, viral)**, **#118 925 stamp 225 (12 h, viral)**, **#121 18K pendant 10K inside 155 at 1.8 h (slot 4)**, #70 rose gold 318, **#94 14K ring 327 (50 h, slowing)**, #103 nickel allergy 122 (26 h), #78 purest gold ring 220, #86 UK 1 gram hallmark 180, #36 fool's gold 180, #56 gold filled 178, #34 Gold Rush founder 174, #76 Tut 166 (viral), #73 gold injections 142, #92 wedding ring 139 (viral), #72 one-atom gold 139, #32 hallmark 131, #39 gold stool 122. Six of the top eight are practical truths about jewellery the viewer owns, all six posted at 06:00 Dhaka (slot 4); posting time and format cannot be separated in our data.
 - YT over 60 views: #30 1,152, #38 1,100, **#116 Saliera theft 603 at 34.7 h (was 777)**, **#86 UK 1 gram hallmark 100 (74 h)**, #35 white gold 61. (#105 Troy part 1 touched 95 at 4.8 h, then YouTube took it back to 49.)
