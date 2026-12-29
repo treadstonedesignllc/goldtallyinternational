@@ -648,3 +648,34 @@ Notes:
 - Images (A14): 120 phone copies in /img/guides/800/, largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. Magnet photo 15 KB phone, 33 KB full.
 - tools/speed.py now polls the local server until it answers (up to 10 s) instead of a fixed 1 s sleep, the cause of the 28 Dec failed start.
 - Last entry's stamp "2026-12-28T04:20Z" was Dhaka time; that run was at 2026-12-27T22:13Z (A09 message 20261228T0100).
+
+## 2026-12-29T22:13Z (build of 299 pages, main at d00591b1; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 688 | 704 | 0.023 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 608 | 608 | 0 | 9 | 100 | p.lede |
+| /gold-market-signal/ | 676 | 676 | 0.016 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 500 | 500 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 512 | 528 | 0 | 7 | 77 | p.lede |
+| /gold-price/inr/ | 508 | 508 | 0 | 7 | 73 | h1 |
+| /gold-price/bdt/ | 516 | 520 | 0 | 7 | 72 | h1 |
+| /gold-price/pkr/ | 536 | 536 | 0 | 7 | 73 | p.lede |
+| /bn/gold-price/bdt/ | 616 | 616 | 0 | 7 | 73 | p |
+| /ar/gold-price/aed/ | 584 | 584 | 0 | 7 | 70 | p.lede |
+| /guides/ | 572 | 576 | 0 | 7 | 78 | p.lede |
+| /guides/gold-facts-and-figures/ | 480 | 1084 | 0.001 | 8 | 106 | img |
+| /guides/what-is-916-gold/ | 508 | 1236 | 0.001 | 8 | 120 | img |
+| /guides/selling-gold-in-india/ (new, A03) | 496 | 576 | 0 | 7 | 70 | p |
+| /guides/how-to-understand-gold-mining-stocks/ (new, A02) | 508 | 508 | 0 | 7 | 70 | p.lede |
+| /guides/how-to-avoid-gold-scams/ (A02 body) | 524 | 936 | 0 | 8 | 90 | img |
+| /guides/gold-etfs-explained/ (A03 body) | 484 | 1076 | 0.001 | 8 | 104 | img |
+| /guides/how-much-is-a-14k-gold-chain-worth/ (A33 body) | 504 | 936 | 0 | 8 | 89 | img |
+| /tools/ | 484 | 484 | 0 | 7 | 66 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 500 | 500 | 0 | 7 | 70 | p.lede |
+
+Notes:
+- All 20 pages within budget, no render-blocking files, no site change. 30 Dec noon queue (India selling article, mining stocks guide, scams, ETF and 14K chain bodies) adds no weight beyond its templates.
+- Home CLS 0.023, same as last run; inside the 0.01 to 0.025 noise band, far under 0.1.
+- Images (A14): 120 phone copies in /img/guides/800/, largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. The two new pages have no hero image yet.
+- Live-site check not run: the 30 Dec queue deploys at noon Dhaka, after this run.
