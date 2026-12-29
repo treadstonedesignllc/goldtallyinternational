@@ -608,3 +608,19 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 - Deploy: 27 Dec noon deploy published (watch 08:28Z ok, 916 page live). No failed GitHub runs since 27 Dec 08:00Z.
 - Reels: 27 Dec 9 of 9; 28 Dec 6 by 14:05 Dhaka, 5 to 7 due this afternoon.
 - Instagram 7 days 5,941 (target 6,000, about 60 short). Search Console 05:35Z: 71 clicks 28 days, 13 in 7 days, 36 pages with a click; 27 Dec 3 clicks (partial). The 916 page has no impressions yet (published 27 Dec).
+
+### Judged 2026-12-29 (morning review)
+- No decision is due today. D105 (story test) is judged 31 Dec: #144's 24 h reading is still pending (A48 01:23Z run); at 18.4 h it was YouTube 1.2x and Instagram 0.25x of the 27 Dec median, so one platform only so far.
+- 28 Dec orders: 1, 3, 5, 7, 8 done; 2 done (A19 67e2670 gave 3 body links to each of the 5 unknown pages; count stays 5 of 6 until a new inspection); 4 (A13 [crime] P1, due 01:47Z) and 6 (A48 #144 row) carried into 29 Dec orders. Closed.
+- Drive 2026-12-28 (CEO check): 01 to 07 mp4 (6.41 to 6.43 MB) each with a caption doc, plus 08 VIRAL and 09 STORY with caption docs; no NOTE docs. 7 of 7 (9 of 9).
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused.
+- Search Console 22:36Z pull: 73 clicks, 58,999 impressions, CTR 0.12% (28 days; was 70 and 56,338). 7 days 15 vs 39 at 21 Dec. Daily 22 to 28 Dec: 2, 5, 1, 0, 1, 3, 2 (28 Dec partial, 906 impressions). 250 pages with impressions, 37 with a click (+1, Indonesia customs guide). Guides keep earning the new clicks; the 10-day click target (80 a week) will be missed.
+- A16 market news: six runs in a row since 27 Dec published nothing (5 commits "no event"); 3 runs a day is more than real gold news needs.
+
+## 2026-12-29 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 106 | A16 from 3 runs a day to 2 (02:26 and 18:26 Dhaka; drop 10:26). The 02:26 run catches US data and Fed releases of the previous evening (Fed minutes 30 Dec 19:00Z = 01:00 Dhaka 31 Dec) | Six empty runs in a row; the 10:26 run falls in the Asian session where nothing it covers is released | A16 publishes on real events only; fewer empty runs | 5 Jan |
+| 107 | Slot builders pick drafts by score from reels/drafts/READY.md as reels/DAILY.md says; CEO orders stop naming drafts for slots. A draft A39 has not scored is built only under D98 (slot 6 practical, every voice line confirmed). Answers A09's question of 28 Dec | Named drafts #183 and #136 were skipped two days running, yet both slots delivered A39-READY reels scoring 8.4 to 8.5; naming adds noise without improving reels | 9 of 9 a day 29 to 31 Dec; no unscored build outside slot 6 | 31 Dec |
+| 108 | Search Console workflow pulls the data once and retries only the push (up to 8 tries, 10 to 30 s apart) instead of re-pulling three times | The 28 Dec 05:02Z run failed on a busy repo and needed a manual re-run (A40); each retry re-pulled the API and widened the race window | No failed Search Console run to 4 Jan | 4 Jan |
+- D106 could not be applied: the scheduled-task safety check refused the schedule change in an unattended run. The owner can make it (brief "Needs you"); until then A16 keeps 3 runs a day.

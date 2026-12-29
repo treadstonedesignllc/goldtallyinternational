@@ -37,14 +37,16 @@ jobs:
       - name: Pull, commit and push
         run: |
           git config user.name "Gold Tally Search Console"; git config user.email "gsc@goldtallyinternational.com"
-          for i in 1 2 3; do
-            git fetch -q origin main && git reset -q --hard origin/main
-            python3 tools/gsc_pull.py
-            python3 tools/gsc_inspect.py || echo "URL Inspection step failed (non-fatal)"
-            if [ -z "$(git status --porcelain ops/data/gsc)" ]; then echo "No change"; exit 0; fi
-            git add ops/data/gsc
-            git commit -qm "A40 Search Console data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git fetch -q origin main && git reset -q --hard origin/main
+          python3 tools/gsc_pull.py
+          python3 tools/gsc_inspect.py || echo "URL Inspection step failed (non-fatal)"
+          if [ -z "$(git status --porcelain ops/data/gsc)" ]; then echo "No change"; exit 0; fi
+          git add ops/data/gsc
+          git commit -qm "A40 Search Console data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          # Pull the data once; only retry the push (busy repo). CEO 29 Dec.
+          for i in 1 2 3 4 5 6 7 8; do
             git push -q origin HEAD:main && exit 0
-            sleep 15
+            sleep $((10 + RANDOM % 20))
+            git pull -q --rebase origin main || { git rebase --abort; git fetch -q origin main; git rebase -q -X theirs origin/main; }
           done
-          echo "Push failed after 3 tries"; exit 1
+          echo "Push failed after 8 tries"; exit 1
