@@ -64,6 +64,7 @@ def board(cur):
     name = next((n for c, n, _ in CURRENCIES if c == cur), cur)
     pre = has(cur)
     oz = g = tola = kg = "…"
+    ratio = "Gold to silver ratio " + f"{REF['oz'] / SREF['oz']:,.1f}".rstrip("0").rstrip(".") if REF and SREF and REF.get("oz") and SREF.get("oz") else ""  # A34: same text as app.js, so crawlers without JS read it
     if pre:
         p = per_g(cur)
         oz, g, tola, kg = fmt(p * OZT_G, cur), fmt(p, cur), fmt(p * TOLA_G, cur), fmt(p * 1000, cur, 0)
@@ -77,7 +78,7 @@ def board(cur):
         rows += f"<tr><th scope=row>{mark} <small>{label}</small></th>{cells}</tr>"
     return f'''<section class="board board-silver" data-silver-board data-fixed-cur="{cur}" aria-label="Silver price board">
 <div class="board-top"><div class="board-lbl">Silver spot price, {name} per troy ounce</div>
-<div class="board-oz" data-s="oz">{oz}</div><div class="small" style="color:#B9B09E" data-s="ratio"></div></div>
+<div class="board-oz" data-s="oz">{oz}</div><div class="small" style="color:#B9B09E" data-s="ratio">{ratio}</div></div>
 <div class="board-units"><div><span>Per gram</span><b data-s="g">{g}</b></div><div><span>Per tola</span><b data-s="tola">{tola}</b></div><div><span>Per kilo</span><b data-s="kg">{kg}</b></div></div>
 <div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">Silver price by fineness</caption><thead><tr><th scope=col>Fineness</th><th scope=col>Per gram</th><th scope=col>Per 10 g</th><th scope=col>Per tola</th><th scope=col>Per troy oz</th><th scope=col>Per kilo</th></tr></thead>
 <tbody data-s="rows">{rows}</tbody></table></div>

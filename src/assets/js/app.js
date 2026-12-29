@@ -265,6 +265,8 @@
           '<circle cx="' + X(pts.length - 1) + '" cy="' + Y(last.p) + '" r="4.5" class="cdot"/>' +
           '<line class="cx" x1="0" x2="0" y1="' + padT + '" y2="' + (H - padB) + '" visibility="hidden"/><circle class="ch" r="5" visibility="hidden"/>';
         var first = pts[0].p, chg = (last.p / first - 1) * 100;
+        /* A34: no percentage from the example series; a made-up change must never read as market history */
+        if (state.status !== "live") { out(fig.parentNode, "rangechg", ""); } else
         out(fig.parentNode, "rangechg", '<span class="chg chg-' + (chg < 0 ? "down" : "up") + '">' + (chg < 0 ? "▼ " : "▲ ") + num(Math.abs(chg), 2) + "%</span> over the period shown");
         svg.onpointermove = function (e) {
           var r = svg.getBoundingClientRect(), x = e.clientX - r.left;
