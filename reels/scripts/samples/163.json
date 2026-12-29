@@ -179,7 +179,8 @@
      "s": "ding"
     }
    ],
-   "say": "Next, a number like 375. That means 375 parts of gold in every thousand. That's 9 carat gold."
+   "say": "Next, a number like 375. That means 375 parts of gold in every thousand. That's 9 carat gold.",
+   "hold": 0.7
   },
   {
    "type": "ukoffice",
@@ -249,7 +250,8 @@
      "s": "ding"
     }
    ],
-   "say": "Here's the twist: those four symbols are written into the law itself. But the date letter, the one that shows the year? Optional since 1999."
+   "say": "Here's the twist: those four symbols are written into the law itself. But the date letter, the one that shows the year? Optional since 1999.",
+   "hold": 0.4
   },
   {
    "type": "story",
@@ -301,7 +303,7 @@
     }
    ],
    "say": "So look closely at your gold. Find the shield, the number and the symbol. The symbol tells you the office.",
-   "hold": 0.5
+   "hold": 0.9
   },
   {
    "type": "end",
