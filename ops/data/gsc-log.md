@@ -2,6 +2,13 @@
 
 One short entry per run, newest first.
 
+## 2026-12-29T05:31Z (11:31 Dhaka, 29 Dec), A40 run 76
+- **No new pull: latest.json still checked_at 22:36Z 28 Dec.** The Search Console run due about 04:05Z (CEO's new workflow, ed7ca61) had not started by 05:50Z; last success 22:36Z. Not an error status. Recheck at 11:31Z; a second miss goes to A05.
+- Numbers therefore unchanged from run 75: 28 days 73 clicks, 58,999 impressions, CTR 0.12%, 37 pages with a click; 28 Dec partial 2 of 906 at 28.1 vs 21 Dec 1 of 4,323; complete weeks 21 to 27 Dec 13 vs 14 to 20 Dec 39. No page gained or lost a click since run 75.
+- A24 (02:53Z message): the 22:36Z pull hit the 250-page cap, so "pages with impressions" read low; tools/gsc_pull.py now keeps 1,000 pages. The next pull is the first complete figure. Clicks and totals unaffected.
+- Freeze: 296 changed dist pages since bc98e54: no title, description or H1 change apart from the automatic dated descriptions (prices, Dubai allowance, tola, sell bars). New pages: daily report 29 Dec and A43 /guides/how-to-buy-gold-in-indonesia/ (a90c94c; not A44, D102 holds). A34 P3 202612290532 adds it and the certificate guide to inspection from 30 Dec.
+- Sitemap: no new read (272 submitted, 0 errors, 0 warnings, 25 Dec download).
+
 ## 2026-12-28T23:31Z (05:31 Dhaka, 29 Dec), A40 run 75
 - latest.json ok, checked_at 22:36Z (a428c35), 55 minutes before this run. history.csv: **28 Dec 2 clicks of 906** at 28.1 (partial, was 1 of 397). Same weekday last week: 21 Dec 1 of 4,323. 27 Dec 3 of 3,140 (unchanged).
 - 28 days: **73 clicks (+1), 58,999 impressions (+509), CTR 0.12%**, 250 pages with impressions (0), **37 with a click (+1)**. **Australia 6 (+1)**; Bangladesh 13, India 7, Kenya 6, UK 5, Turkey 5, UAE 4, Saudi 4. Devices unchanged: mobile 52, desktop 17, tablet 4.
