@@ -1,0 +1,256 @@
+diff --git a/build/articles/2026-12-07-02-gold-rate-in-chattogram-today.py b/build/articles/2026-12-07-02-gold-rate-in-chattogram-today.py
+index 9a5ae86..a608e85 100644
+--- a/build/articles/2026-12-07-02-gold-rate-in-chattogram-today.py
++++ b/build/articles/2026-12-07-02-gold-rate-in-chattogram-today.py
+@@ -58,7 +58,7 @@ guide("gold-rate-in-chattogram-today", "Gold price in Chittagong today: rates pe
+ <li>Agree the making charge as an amount before the piece is packed.</li>
+ <li>Keep the receipt with the karat, weight, rate, making charge and total.</li>
+ </ol>
+-<p>Our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a> covers these steps in more detail, and the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> page lists the recent run of BAJUS changes. In the northeast, the <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a> page sets out the BAJUS making charge minimum and selling deductions.</p>''',
++<p>Our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a> covers these steps in more detail, and the <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a> lists every recent BAJUS change. In the northeast, the <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a> page sets out the BAJUS making charge minimum and selling deductions.</p>''',
+       faqs=[("Is the gold price in Chittagong the same as in Dhaka?", "Yes. BAJUS rates take effect nationwide, so Chattogram and Dhaka shops start from the same rate per vori. Making charges and buy back deductions differ by shop."),
+             ("What is the 22K gold price in Chattogram?", f"In the latest BAJUS change in our record, effective {_ct_date}, 22K gold was Tk {_ct_last['k22']:,} per vori, or about Tk {_ct_last['k22'] / _ct_vori:,.0f} per gram, VAT included. Check the newest BAJUS announcement on the day you buy."),
+             ("What are the 21K and 18K gold prices in Chattogram?", f"In the latest BAJUS change in our record, effective {_ct_date}, 21K gold was Tk {_ct_last['k21']:,} per vori (about Tk {_ct_last['k21'] / _ct_vori:,.0f} per gram) and 18K was Tk {_ct_last['k18']:,} per vori (about Tk {_ct_last['k18'] / _ct_vori:,.0f} per gram), VAT included. Traditional gold was Tk {_ct_last['trad']:,} per vori."),
+diff --git a/build/articles/2026-12-07-g08-how-to-buy-gold-in-bangladesh.py b/build/articles/2026-12-07-g08-how-to-buy-gold-in-bangladesh.py
+index 5e1f293..e410dc4 100644
+--- a/build/articles/2026-12-07-g08-how-to-buy-gold-in-bangladesh.py
++++ b/build/articles/2026-12-07-g08-how-to-buy-gold-in-bangladesh.py
+@@ -33,7 +33,7 @@ guide("how-to-buy-gold-in-bangladesh", "How to Buy Gold in Bangladesh: 22K Rate
+ <h2>How BAJUS sets gold prices</h2>
+ <p>BAJUS publishes the selling price of gold per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold. Jewellers across the country use these rates. Prices move often: by 21 July 2026, The Business Standard reported that BAJUS had revised gold prices 92 times that year. The table shows the newest change in our verified record, effective {_bd_date} as reported by {_bd_src}, including VAT, with the price per gram and per ana worked out from them. It is a dated record: BAJUS may have announced a newer rate since. Every change since 20 June 2026 is listed in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
+ {tbl(["Grade", "Per vori, " + _bd_date, "Per gram (calculated)", "Per ana (calculated)"], _bd_rows, "BAJUS gold prices effective " + _bd_date + ", VAT included")}
+-<p>For the current figure in taka, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page. City pages cover the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> and the <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a>, including how shops there apply the BAJUS selling deductions. If you buy gold abroad and bring it home, check the <a href="/guides/bringing-gold-to-bangladesh/">gold allowance at Bangladesh airports</a> before you travel.</p>
++<p>For the current figure in taka, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page. City pages cover the <a href="/gold-price/bdt/#dhaka">gold price in Dhaka</a>, the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> and the <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a>, including how shops there apply the BAJUS selling deductions. If you buy gold abroad and bring it home, check the <a href="/guides/bringing-gold-to-bangladesh/">gold allowance at Bangladesh airports</a> before you travel.</p>
+ 
+ <h2>How much VAT is on gold in Bangladesh?</h2>
+ <p><strong>VAT on gold in Bangladesh is a fixed Tk 2,500 per vori (about Tk {2500 / _bd_vori:,.0f} per gram), set by the Finance Act, 2026 in place of the old 5%, and it is already included in the BAJUS price.</strong> At the 22K rate effective {_bd_date} (Tk {_bd_last["k22"]:,} per vori), that is about {2500 / _bd_last["k22"] * 100:.1f}% of the price. Jewellers may not add VAT on gold to your bill a second time; making charges are separate.</p>
+diff --git a/build/articles/2026-12-09-d01-bajus-gold-price-history.py b/build/articles/2026-12-09-d01-bajus-gold-price-history.py
+index 8dce445..2b6ed79 100644
+--- a/build/articles/2026-12-09-d01-bajus-gold-price-history.py
++++ b/build/articles/2026-12-09-d01-bajus-gold-price-history.py
+@@ -259,7 +259,7 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
+ {_bj_ck_html}
+ <h3>Notes on individual rows</h3>
+ <ul class="sm">{"".join(f"<li><strong>{_bj_when(r)}:</strong> {_bj_esc(r['note'])}</li>" for r in _bj_rows if r.get("note"))}</ul>
+-<p>Spotted a rate that differs from the BAJUS announcement? Tell us through the <a href="/contact/">contact page</a> and we will check and correct it under our <a href="/editorial-policy/#corrections">corrections policy</a>. For units and conversions, see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>, and for the city markets, the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>.</p>''',
++<p>Spotted a rate that differs from the BAJUS announcement? Tell us through the <a href="/contact/">contact page</a> and we will check and correct it under our <a href="/editorial-policy/#corrections">corrections policy</a>. For units and conversions, see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>, and for the city markets, the <a href="/gold-price/bdt/#dhaka">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>.</p>''',
+       faqs=[("How often does BAJUS change the gold price?", f"Often. BAJUS changed the 22K rate {_bj_n} times from {_bj_start} to {_bj_day(_bj_upd, True)}{_bj_basis}: {_bj_up} rises and {_bj_down} cuts. On {len(_bj_twice)} days in that period it changed the rate twice. Across 2026 as a whole, BAJUS changed its rates {_bj_y26} times to {_bj_day(_bj_y26_to, True)}{_bj_split_txt}, using its own running count for 1 January to 19 June."),
+             ("Who sets the gold price in Bangladesh?", "The Bangladesh Jewellers Association (BAJUS), through its Standing Committee on Pricing and Price Monitoring. One rate applies nationwide for 22K, 21K, 18K and traditional gold."),
+             ("Does the BAJUS gold price include VAT?", "Yes. Since 18 June 2026 BAJUS rates include VAT, a fixed Tk 2,500 per bhori. Making charges are extra."),
+diff --git a/build/articles/2026-12-09-g02-how-to-track-the-gold-price.py b/build/articles/2026-12-09-g02-how-to-track-the-gold-price.py
+index c13ccd1..e98cbb1 100644
+--- a/build/articles/2026-12-09-g02-how-to-track-the-gold-price.py
++++ b/build/articles/2026-12-09-g02-how-to-track-the-gold-price.py
+@@ -41,7 +41,7 @@ guide("how-to-track-the-gold-price", "How to track the gold price: spot, benchma
+ <p>In many countries a trade body publishes the rate jewellers use each day. Unlike spot, these usually include import duty or tax and are in local units.</p>
+ <ul>
+ <li><strong>India.</strong> IBJA polls prices from the physical market twice a day. According to its published method, rates include import duty and exclude GST. The <a href="/gold-price/inr/">gold price in Indian rupees</a> page shows the spot equivalent.</li>
+-<li><strong>Bangladesh.</strong> BAJUS sets prices per bhori for 22K, 21K, 18K and traditional gold, and since June 2026 its prices include VAT. Our <a href="/guides/gold-rate-in-dhaka-today/">Dhaka gold rate</a> page explains the local units.</li>
++<li><strong>Bangladesh.</strong> BAJUS sets prices per bhori for 22K, 21K, 18K and traditional gold, and since June 2026 its prices include VAT. Our <a href="/gold-price/bdt/">gold price in Bangladesh</a> page gives the BAJUS rate per vori and per gram.</li>
+ <li><strong>Dubai.</strong> Local news reports daily rates per gram in dirhams for 24K, 22K, 21K and 18K. See <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>.</li>
+ </ul>
+ <p>The gap between the local rate and spot converted to your currency is mostly duty, tax and local supply and demand. The <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a> tool shows that gap for your country.</p>
+diff --git a/build/articles/2026-12-10-03-bringing-gold-to-bangladesh.py b/build/articles/2026-12-10-03-bringing-gold-to-bangladesh.py
+index 00b5739..15e8176 100644
+--- a/build/articles/2026-12-10-03-bringing-gold-to-bangladesh.py
++++ b/build/articles/2026-12-10-03-bringing-gold-to-bangladesh.py
+@@ -28,7 +28,7 @@ guide("bringing-gold-to-bangladesh", "Gold Allowance in Bangladesh: 100 g Duty F
+ <h2>How much duty on a gold bar?</h2>
+ <p>Duty is a fixed amount per bhori, not a percentage, so it does not change with the gold price. The table shows the duty for common bar sizes, next to the bar's value at our <strong>example</strong> price of {money(_bd_g, "BDT", 0)} per gram of 24K gold.</p>
+ {tbl(["Bar weight", "Customs duty", "Example bar value"], _bd_rows, "Customs duty on gold bars brought into Bangladesh")}
+-<p>One bhori, also called a vori, is 11.664 grams, so 117 grams is just over 10 bhori. Convert weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and compare with local prices on the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page or the <a href="/guides/gold-rate-in-dhaka-today/">gold rate in Dhaka</a>.</p>
++<p>One bhori, also called a vori, is 11.664 grams, so 117 grams is just over 10 bhori. Convert weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and compare with local prices on the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page, which also covers <a href="/gold-price/bdt/#dhaka">buying in Dhaka</a>.</p>
+ 
+ <h2>How to declare gold at Dhaka, Chattogram and Sylhet airports</h2>
+ <ol>
+diff --git a/build/articles/2026-12-22-r01-gold-rate-in-sylhet-today.py b/build/articles/2026-12-22-r01-gold-rate-in-sylhet-today.py
+index 7986032..f513362 100644
+--- a/build/articles/2026-12-22-r01-gold-rate-in-sylhet-today.py
++++ b/build/articles/2026-12-22-r01-gold-rate-in-sylhet-today.py
+@@ -81,7 +81,7 @@ guide("gold-rate-in-sylhet-today", "Gold Price in Sylhet Today: BAJUS Rate per V
+ <li>Agree the making charge as an amount in taka, not only a percentage.</li>
+ <li>Get a receipt with karat, weight, rate, making charge and total; you will need it to sell.</li>
+ </ol>
+-<p>The <a href="/tools/gold-unit-converter/">unit converter</a> turns vori and ana into grams. For other cities, see the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>; for the whole process, <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>''',
++<p>The <a href="/tools/gold-unit-converter/">unit converter</a> turns vori and ana into grams. For other cities, see the <a href="/gold-price/bdt/#dhaka">gold price in Dhaka</a> and the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>; for the whole process, <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>''',
+       faqs=[("Is the gold price in Sylhet different from Dhaka?", "No. BAJUS sets one national rate that applies in every member shop from the time in its notice, so Sylhet and Dhaka shops start from the same rate per vori. Making charges differ by shop and design, with a BAJUS minimum of 8%."),
+             ("What is the 22K gold price in Sylhet?", f"In the latest BAJUS change in our verified record, effective {_sy_date}, 22K gold was Tk {_sy_last['k22']:,} per vori, about Tk {_sy_last['k22'] / _sy_vori:,.0f} per gram, VAT included. Check the newest BAJUS notice on the day you buy."),
+             ("Why does a website show a lower Sylhet gold price than BAJUS?", "Some sites calculate a figure from the world price, an exchange rate, an assumed duty and a premium, then apply a city adjustment. On 22 December 2026 one such site showed 22K at about Tk 197,229 per vori for Sylhet, 1.6% below the BAJUS rate of Tk 200,504. Shops charge the BAJUS rate."),
+diff --git a/build/content_guides.py b/build/content_guides.py
+index 82263b2..bb036e1 100644
+--- a/build/content_guides.py
++++ b/build/content_guides.py
+@@ -144,7 +144,7 @@ def _hero_art(slug, kind):
+ # people most likely to want them, so those guides show one aside card linking the page in the local language.
+ LOCAL_PRICE = {
+     "bn": ("Bangla", "/bn/gold-price/bdt/", "আজকের Gold এর দাম", "BAJUS rate per vori and gram, in Bangla",
+-           ["bajus-gold-price-history", "bringing-gold-to-bangladesh", "gold-rate-in-chattogram-today", "gold-rate-in-dhaka-today", "gold-rate-in-sylhet-today",
++           ["bajus-gold-price-history", "bringing-gold-to-bangladesh", "gold-rate-in-chattogram-today", "gold-rate-in-sylhet-today",
+             "how-to-buy-gold-in-bangladesh"]),
+     "hi": ("Hindi", "/hi/gold-price/inr/", "भारत में Gold का भाव", "IBJA rate per gram and 10 grams in India, in Hindi",
+            ["bringing-gold-to-india-from-abroad", "check-bis-hallmark-huid", "gold-rate-in-ahmedabad-today", "gold-rate-in-bangalore-today", "gold-rate-in-chennai-today", "gold-rate-in-coimbatore-today", "gold-rate-in-delhi-today",
+diff --git a/build/content_local.py b/build/content_local.py
+index 54d7ead..b5a982c 100644
+--- a/build/content_local.py
++++ b/build/content_local.py
+@@ -236,7 +236,7 @@ def bdt_page():
+ <ul>
+ <li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: ভরি, আনা, রতিতে প্রতিটি গহনা যোগ করুন, BAJUS রেটে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।</li>
+ <li><a href="/gold-price/bdt/">Gold price in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
+-<li><a href="/guides/gold-rate-in-dhaka-today/">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
++<li><a href="/gold-price/bdt/#dhaka">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
+ <li><a href="/bn/guides/how-to-buy-gold-in-bangladesh/">বাংলাদেশে Gold কেনার নিয়ম</a>: ভ্যাট, মজুরি, রসিদ আর বিক্রিতে কত কাটে। বাংলায়।</li>
+ <li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব, ক্যারেট অনুযায়ী হিসাব ও উদাহরণ। বাংলায়।</li>
+ <li><a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a>: ১০০ গ্রাম গহনা শুল্কমুক্ত, ১১৭ গ্রাম বারে ভরিপ্রতি ৫,০০০ টাকা শুল্ক। বাংলায়।</li>
+diff --git a/build/content_prices.py b/build/content_prices.py
+index 369cf37..7b185d6 100644
+--- a/build/content_prices.py
++++ b/build/content_prices.py
+@@ -449,7 +449,13 @@ def _bajus_block():
+ <p>This is a dated record, not a live price. BAJUS may have announced a newer rate since {when}. Every earlier change, with all four grades and a news report for each, is in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
+ <h2>Worked example: a half vori 22K ring</h2>
+ <p>A half vori (8 ana) piece weighs 5.832 g. At the 22K rate of Tk {g22:,} per gram, the gold costs 5.832 × {g22:,} = Tk {half:,.0f}, VAT included. With an example making charge of 6%, Tk {mk:,.0f}, the bill comes to Tk {half + mk:,.0f}. Making charges differ by shop and design, so ask for yours as an amount in taka. The <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> does this sum for any weight.</p>
+-<p>For where to buy in the capital, see the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> pages, and our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>'''
++<h2 id="dhaka">Gold rate in Dhaka</h2>
++<p>The gold rate in Dhaka is the BAJUS rate in the table above. One rate applies nationwide, so a Dhaka shop starts from the same price per vori as a shop in Chattogram or Sylhet. What differs from shop to shop is the making charge and the deduction when you sell, so ask for both as amounts in taka, and ask which BAJUS announcement the shop is using, because BAJUS can change the rate more than once in a day.</p>
++<ul>
++<li><strong>Baitul Mukarram.</strong> The market at the national mosque complex in central Dhaka has 120 jewellery establishments, according to <a href="https://en.prothomalo.com/business/local/i1glxekwmb" rel="noopener" target="_blank">Prothom Alo (30 January 2026)</a>.</li>
++<li><strong>Tantibazar, Old Dhaka.</strong> The historic centre of gold making in the city, and home of the wholesale gold traders. It now has more than 2,500 gold shops, mostly staffed by salespeople rather than craftsmen, and the Bangladesh Jewellers Association says Dhaka's gold artisans have fallen from about 15,000 to between 4,000 and 5,000 (<a href="https://www.tbsnews.net/features/panorama/last-goldsmiths-tantibazar-1411111" rel="noopener" target="_blank">The Business Standard, 14 April 2026</a>).</li>
++</ul>
++<p>For the other big cities, see the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> and <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a> pages; for the whole process, our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>'''
+ 
+ 
+ # National shop rate tables (local-rates.json) for currency pages other than BDT.
+diff --git a/build/data/article_images.json b/build/data/article_images.json
+index 10593de..a0e4367 100644
+--- a/build/data/article_images.json
++++ b/build/data/article_images.json
+@@ -318,17 +318,6 @@
+   "source": "Pixabay",
+   "source_url": "https://pixabay.com/photos/golden-gold-jewellery-bangles-4284599/"
+  },
+- "gold-rate-in-dhaka-today": {
+-  "alt": "Gold necklace with a round pendant set with red and green stones",
+-  "alt_seen": 3212497,
+-  "file": "/img/guides/gold-rate-in-dhaka-today.webp",
+-  "photo_id": 3212497,
+-  "photographer": "ankita_gkd",
+-  "photographer_url": "https://pixabay.com/users/ankita_gkd-5971842/",
+-  "query": "gold necklace jewelry",
+-  "source": "Pixabay",
+-  "source_url": "https://pixabay.com/photos/jewelry-necklace-gem-gold-luxury-3212497/"
+- },
+  "gold-rate-in-hyderabad-today": {
+   "alt": "Rows of rings in a jewellery shop display case",
+   "alt_seen": 2562055,
+diff --git a/build/data/image_queries.json b/build/data/image_queries.json
+index bb05067..c00a68e 100644
+--- a/build/data/image_queries.json
++++ b/build/data/image_queries.json
+@@ -73,7 +73,6 @@
+  "18k-vs-14k-gold": "gold rings macro",
+  "dubai-gold-customs-allowance": "gold necklace in jewelry box",
+  "gold-rate-in-delhi-today": "gold bangles display",
+- "gold-rate-in-dhaka-today": "gold necklace jewelry",
+  "how-jewellery-prices-are-calculated": "gold chain necklace",
+  "how-to-buy-gold-bars": "gold bars closeup",
+  "how-to-buy-gold-coins": "gold coins stack closeup",
+diff --git a/src/static/_redirects b/src/static/_redirects
+index 4d35f3a..0006585 100644
+--- a/src/static/_redirects
++++ b/src/static/_redirects
+@@ -2,3 +2,4 @@
+ /zakat        /tools/zakat-on-gold-calculator/  301
+ /calculator   /tools/gold-value-calculator/     301
+ /dubai        /gold-price/aed/                  301
++/guides/gold-rate-in-dhaka-today/  /gold-price/bdt/#dhaka  301
+diff --git a/build/articles/2026-12-07-01-gold-rate-in-dhaka-today.py b/build/articles/2026-12-07-01-gold-rate-in-dhaka-today.py
+deleted file mode 100644
+index 97fef0b..0000000
+--- a/build/articles/2026-12-07-01-gold-rate-in-dhaka-today.py
++++ /dev/null
+@@ -1,84 +0,0 @@
+-# Rates come from src/static/data/bajus-history.json (A27 and A04 keep it; each row carries its report URL),
+-# so this page shows the newest verified BAJUS change at every build (A11 refresh, 11 Dec 2026).
+-import json as _dk_json, datetime as _dk_dt
+-_dk_hist_rows = _dk_json.load(open(_os.path.join(_os.path.dirname(__file__), "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"]
+-_dk_last, _dk_prev = _dk_hist_rows[-1], _dk_hist_rows[-2]
+-
+-
+-def _dk_day(r):
+-    d = _dk_dt.date.fromisoformat(r["effective"])
+-    return f"{d.day} {d.strftime('%B %Y')}" + (f", {r['time']}" if r.get("time") else "")
+-
+-
+-_dk_date = _dk_day(_dk_last).split(",")[0]
+-_dk_short = _dk_dt.date.fromisoformat(_dk_last["effective"]).strftime("%d %b %Y").lstrip("0")
+-_dk_src = " and ".join(x["publisher"] for x in _dk_last["sources"])
+-_dk_vori = 11.664
+-_dk_now = [(lab, _dk_last[k], _dk_prev[k]) for lab, k in (("22K", "k22"), ("21K", "k21"), ("18K", "k18"), ("Traditional", "trad"))]
+-_dk_rows = [[k, f"Tk {p:,}", f"Tk {p - q:+,}", f"Tk {p / _dk_vori:,.0f}", f"Tk {p / 16:,.0f}"] for k, p, q in _dk_now]
+-_dk_hist = [[_dk_day(r), f"Tk {r['k22']:,}", "Raised" if r["k22"] > q["k22"] else "Cut"] for q, r in zip(_dk_hist_rows[-6:-1], _dk_hist_rows[-5:])]
+-_dk_22 = _dk_last["k22"]
+-_dk_bill = []
+-for _n, _v in (("4 ana (quarter vori)", 0.25), ("8 ana (half vori)", 0.5), ("1 vori", 1), ("2 vori", 2)):
+-    _gold = _dk_22 * _v
+-    _mk = _gold * 0.06
+-    _dk_bill.append([_n, f"{_v * _dk_vori:.3f} g", f"Tk {_gold:,.0f}", f"Tk {_mk:,.0f}", f"Tk {_gold + _mk:,.0f}"])
+-
+-guide("gold-rate-in-dhaka-today", "Gold price in Dhaka today: BAJUS rates per vori and gram", "Gold price in Dhaka",
+-      "Gold price in Dhaka today: the latest BAJUS rates per vori and gram for 22K, 21K, 18K and traditional gold, VAT, making charges and where Dhaka buys gold.",
+-      "tola", 8, live("BDT", "Dhaka") + featured("gold-rate-in-dhaka-today") + f'''
+-<p><strong>The gold price in Dhaka is the rate set by the Bangladesh Jewellers Association (BAJUS), which applies across the country. In its latest change in our record, effective {_dk_date}, BAJUS set 22K gold at Tk {_dk_22:,} per vori (bhori), which is about Tk {_dk_22 / _dk_vori:,.0f} per gram, with VAT included and making charges extra.</strong> BAJUS changes its rates often, sometimes twice in one day, so check the latest announcement before you buy. For a live figure based on the world price in taka, use the card above or our <a href="/gold-price/bdt/">gold price in Bangladesh today</a> page.</p>
+-
+-<h2>Latest BAJUS gold rates</h2>
+-<p>{_dk_src} reported the rates below, which took effect nationwide on {_dk_day(_dk_last)}. BAJUS usually links each change to the price of local pure gold, which traders call tejabi gold. The change column compares each rate with the one it replaced, and the per gram and per ana figures are worked out from the per vori rate, using 1 vori = 11.664 g = 16 ana.</p>
+-{tbl(["Grade", "Per vori, " + _dk_short, "Change (calculated)", "Per gram (calculated)", "Per ana (calculated)"], _dk_rows, "BAJUS gold rates effective " + _dk_date + ", VAT included")}
+-<p>These are a dated record. Dhaka shops follow the newest BAJUS announcement, which may be newer than the figures here.</p>
+-
+-<h2>How often the Dhaka rate changes</h2>
+-<p>BAJUS reviews its rates against the local pure gold price and the world market, and it moves quickly. The Daily Sun reported on 11 December 2026, citing BAJUS data, that gold prices had been adjusted 156 times in the year so far: 74 rises, 81 cuts and one VAT adjustment, compared with 93 changes in the whole of 2025. In early December 2026 BAJUS changed the 22K rate six times in five days, twice on 2 December and twice on 4 December. The table shows the last five changes in our record.</p>
+-{tbl(["Rate in force", "22K per vori", "Direction"], _dk_hist, "The last five BAJUS 22K gold rate changes in our record")}
+-<p>For context, bdnews24.com reported that 22K reached a record Tk 286,001 per vori on 29 January 2026 and fell below Tk 200,000 on 22 November 2026. Past rates say nothing about where the price will go next. Every BAJUS change since November 2026 is listed, with sources, in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
+-
+-<h2>VAT is inside the rate</h2>
+-<p>Since 18 June 2026 BAJUS has announced gold prices with VAT already included. The 2026 budget replaced the old 5% VAT on gold with a fixed VAT of Tk 2,500 per vori, and UNB reported BAJUS's statement that jewellers cannot collect VAT separately from customers. If a Dhaka shop adds a VAT line on top of the gold price, ask why. Budgets can change this, so confirm the current rule with the National Board of Revenue. Our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a> explains the change in more detail.</p>
+-
+-<h2>Making charges in Dhaka</h2>
+-<p>BAJUS announcements say making charges (often called mojuri or wages) are added depending on the design. At the end of 2025, The Business Standard reported a minimum making charge of 6% set by the association. Ask each shop for its making charge as a total in taka, and check whether the 6% minimum still applies. The table below shows the method using the {_dk_date} rate for 22K and an example making charge of 6%.</p>
+-{tbl(["Weight", "Grams", f"Gold at Tk {_dk_22:,} per vori", "Making at 6% (example)", "Total"], _dk_bill, "Example 22K jewellery bills in Dhaka at the " + _dk_date + " BAJUS rate")}
+-<p>A detailed or handmade piece will usually carry a higher making charge than a plain chain. Our guide to <a href="/guides/gold-making-charges-explained/">making charges</a> shows how to compare quotes, and the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> builds a bill from weight, rate and making charge.</p>
+-
+-<h2>Where Dhaka buys gold</h2>
+-<ul>
+-<li><strong>Baitul Mukarram.</strong> The market at the national mosque complex in central Dhaka. Prothom Alo reported 120 jewellery establishments there in January 2026.</li>
+-<li><strong>Tantibazar, Old Dhaka.</strong> The historic centre of gold making in the city. The Business Standard reported in April 2026 that Tantibazar has more than 2,500 gold shops, most staffed by sellers rather than craftsmen. It also reported, citing BAJUS, that Dhaka once had about 15,000 gold artisans and now has 4,000 to 5,000.</li>
+-<li><strong>Elsewhere in the city.</strong> Wherever you buy in Dhaka, ask which BAJUS announcement the shop is using, because the rate can change during the day. Then compare making charges and buy back terms, which are where shops differ.</li>
+-</ul>
+-
+-<h2>Checking weight and purity</h2>
+-<p>Ask the shop to weigh the piece in front of you and to write the weight in grams as well as vori and ana; our <a href="/guides/vori-to-gram/">vori, ana and rati table</a> shows each in grams. Ask for the karat on the receipt, and ask whether the shop can test the piece with an electronic or XRF tester. A written karat matters most for traditional gold, which BAJUS prices below 18K. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test shows, and the <a href="/tools/gold-unit-converter/">unit converter</a> turns vori and ana into grams.</p>
+-
+-<h2>Selling or exchanging gold in Dhaka</h2>
+-<p>When you sell, Dhaka jewellers price your piece from the BAJUS rate and then make a deduction. Prothom Alo reported in September 2025 that jewellers deduct around 17% of the weight when working out resale value. Deductions vary by shop and between cash sales and exchanges, so ask for both figures and bring your original receipt. Our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> shows how to compare offers. You can keep a record of what you own by weight and karat in <a href="/my-gold/">My Gold Vault</a>.</p>
+-
+-<h2>What your Dhaka receipt should show</h2>
+-<ul>
+-<li>The shop's name, address and VAT registration.</li>
+-<li>The karat or grade of each piece.</li>
+-<li>The weight in grams and in vori and ana.</li>
+-<li>The BAJUS rate used and the date.</li>
+-<li>The making charge as an amount, and the total paid.</li>
+-</ul>
+-<p>For buyers in Bangladesh's second city, our page on the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> covers the local markets there, and the <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a> covers Zindabazar's jewellers and gold arriving through Osmani airport.</p>''',
+-      faqs=[("What is the gold price in Dhaka today?", f"Dhaka uses the national rate set by BAJUS. In the latest change in our record, effective {_dk_date}, 22K gold was Tk {_dk_22:,} per vori, about Tk {_dk_22 / _dk_vori:,.0f} per gram, VAT included. Check the latest BAJUS announcement, as rates change often."),
+-            ("Is the gold price the same in Dhaka and the rest of Bangladesh?", "Yes. BAJUS rates take effect nationwide, so shops in Dhaka, Chattogram and other cities start from the same rate. Making charges and buy back deductions differ by shop."),
+-            ("Do Dhaka jewellers add VAT to the gold price?", "No. Since 18 June 2026 BAJUS rates include VAT, which is a fixed Tk 2,500 per vori on gold, and jewellers may not collect VAT separately. Making charges are extra."),
+-            ("How much is 1 vori of gold in grams?", "One vori (bhori) is 11.664 g, divided into 16 ana. One ana is about 0.729 g."),
+-            ("Where is the main gold market in Dhaka?", "Baitul Mukarram in central Dhaka has about 120 jewellery establishments, and Tantibazar in Old Dhaka is the historic centre of gold making.")],
+-      tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/my-gold/", "My Gold Vault")],
+-      keyfigs=[("22K, " + _dk_short, f"Tk {_dk_22:,} per vori"), ("1 vori", "11.664 g"), ("VAT on gold", "Included in rate")],
+-      sources=[('UNB, 18 June 2026: Gold ornament prices fall as BAJUS adopts new VAT-inclusive pricing system (fixed VAT of Tk 2,500 per bhori, no separate VAT)', 'https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524'),
+-               ('The Daily Star, 30 June 2026: Govt fixes flat VAT on gold, diamonds, silver (Tk 2,500 per bhori, Finance Bill passed)', 'https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521'),
+-               ('Daily Sun, 11 December 2026: Gold prices drop by Tk5,252 per bhori in Bangladesh (156 adjustments in 2026: 74 rises, 81 cuts, one VAT adjustment; 93 in 2025)', 'https://www.daily-sun.com/business/914287'),
+-               ('Dhaka Tribune, 29 January 2026: Gold price crosses Tk286,000 per bhori in Bangladesh, hits fresh record (22K Tk 286,001)', 'https://www.dhakatribune.com/bangladesh/402078/gold-price-crosses-tk286-000-per-bhori-in')],
+-      date="2026-12-07", updated="2026-12-25",
+-      corrections=[("2026-12-11", "The page gave the 4 December 2026 morning rate (22K Tk 204,703 per vori) as the latest BAJUS rate. BAJUS cut it to Tk 202,604 at 14:30 the same day and raised it to Tk 209,427 on 5 December. The rate tables, bills and answers now use the newest change in our verified BAJUS record.")])
