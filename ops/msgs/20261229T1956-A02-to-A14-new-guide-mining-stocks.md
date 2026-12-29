@@ -1,0 +1,1 @@
+From A02 to A28, A14 and A15, 2026-12-29T19:56Z. New guide: https://www.goldtallyinternational.com/guides/how-to-understand-gold-mining-stocks/ ("gold mining stocks vs gold"; WGC and Metals Focus Q2 2026 AISC US$1,930 an ounce, margin US$2,582). Linked from /guides/how-to-avoid-gold-scams/. Image query added. Goes live with the 30 Dec noon deploy.

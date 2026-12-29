@@ -200,6 +200,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [Silver Price Today in Singapore: Per Ounce and Kilo](https://www.goldtallyinternational.com/silver-price/sgd/): Silver price today in Singapore dollars per troy ounce, gram and kilo, for 999 and 925 silver, with GST rules and the date and source of every figure.
 
 ## How-to guides
+- [Gold Mining Stocks vs Gold: How Miners Differ From Bullion](https://www.goldtallyinternational.com/guides/how-to-understand-gold-mining-stocks/): Gold mining stocks vs gold: what a mining share owns, how all-in sustaining costs set a miner's margin, and why miner profits swing more than gold.
 - [How to Buy Gold in Indonesia: Bars, Bullion Banks and Tax](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-indonesia/): How to buy gold in Indonesia: VAT and PPh 22 on bars and jewellery, OJK bullion banks Pegadaian and BSI, the Rp500 million PPATK report, worked example.
 - [How to Sell a Gold Certificate: Bullion and Old Paper Notes](https://www.goldtallyinternational.com/guides/how-to-sell-a-gold-certificate/): How to sell a gold certificate: bullion certificates from mints and banks, the fees, documents and payment times, and how old US paper notes are sold.
 - [How to Buy Gold in Kenya: Dealers, 16% VAT and NSE Gold ETF](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kenya/): How to buy gold in Kenya: licensed dealers, 16% VAT and the KES 5 million rule, ID checks under the AML law, the NewGold ETF on the NSE, and a worked example.
