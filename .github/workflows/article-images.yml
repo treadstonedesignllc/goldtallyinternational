@@ -32,14 +32,30 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           git config user.name "Gold Tally Images"; git config user.email "images@goldtallyinternational.com"
-          for i in 1 2 3; do
+          git fetch -q origin main && git reset -q --hard origin/main
+          cp build/data/article_images.json /tmp/before.json
+          python3 tools/pexels_images.py
+          if [ -z "$(git status --porcelain build/data src/static/img)" ]; then echo "No new images"; exit 0; fi
+          # A14 29 Dec: the search takes about 6 minutes, so re-running it after a rejected push lost every try on 29 Dec.
+          # Keep this run's new photos and merge only them onto the newest main, then rebuild and push (up to 6 tries).
+          cp build/data/article_images.json /tmp/after.json
+          mkdir -p /tmp/newimg && git ls-files -o --exclude-standard src/static/img | xargs -r -I{} cp {} /tmp/newimg/
+          for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main
-            python3 tools/pexels_images.py
-            if [ -z "$(git status --porcelain build/data src/static/img)" ]; then echo "No new images"; exit 0; fi
+            python3 - <<'PY'
+          import json
+          b = json.load(open("/tmp/before.json")); a = json.load(open("/tmp/after.json"))
+          cur = json.load(open("build/data/article_images.json"))
+          for k, v in a.items():
+              if k not in b and k not in cur: cur[k] = v
+          open("build/data/article_images.json", "w").write(json.dumps(cur, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+          PY
+            cp /tmp/newimg/* src/static/img/guides/ 2>/dev/null || true
+            if [ -z "$(git status --porcelain build/data src/static/img)" ]; then echo "Nothing left to add"; exit 0; fi
             python3 build/build.py >/dev/null && python3 tools/check.py
             git add build/data src/static/img dist/site
             git commit -qm "A14 Article images: $(date -u +%Y-%m-%dT%H:%MZ)"
             git push -q origin HEAD:main && exit 0
-            sleep 15
+            sleep 10
           done
           exit 1

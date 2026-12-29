@@ -103,10 +103,20 @@ BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 
 OBJECTS = {"jewelry", "jewellery", "ring", "rings", "necklace", "bracelet", "bracelets", "coin", "coins", "bar", "bars",
            "bullion", "bangle", "bangles", "chain", "earring", "earrings", "nugget", "ingot", "pendant", "wedding rings",
            "gold bar", "gold coins", "gold ring", "gold jewelry", "jewel", "jewels", "treasure", "goldsmith", "scale"}
+# A14 29 Dec: the 29 Dec tally showed these tags on most usable photos of bangles, pendants and bars (fashion 4,635,
+# decoration 2,929, celebration 943, interior 791 rejections across 36 phrases), so they no longer block on their own.
+# People, faces, hands and models stay blocked by their own words, and every photo is still reviewed by eye.
+BAD -= {"fashion", "decoration", "celebration", "interior"}
 def ok_photo(text, q):
     tags = {x.strip().lower() for x in re.split(r"[,;]", text) if x.strip()}
     words = set(re.findall(r"[a-z]+", text.lower()))
-    if tags & BAD or words & BAD: return False
+    qw = set(re.findall(r"[a-z]+", q.lower()))
+    # A14 29 Dec: a word the phrase asks for is never a reject ("sterling silver spoons" could never pass), and bars
+    # and bullion are often tagged "currency" (still blocked for coins, where it means circulation coins).
+    bad = BAD - qw - ({"currency"} if qw & {"bar", "bars", "bullion"} else set())
+    if qw & {"spoon", "spoons", "cutlery", "tableware"}:  # silverware guides ask for table silver on purpose
+        bad -= {"spoon", "spoons", "cutlery", "fork", "forks", "knife", "knives"}
+    if tags & bad or words & bad: return False
     if "gold" not in q.lower():  # city photo: the city named first in the phrase must be in the tags (A14, 24 Dec)
         first = (re.findall(r"[a-z]+", q.lower()) or [""])[0]
         return first in words

@@ -254,3 +254,9 @@ Rejected 3 (files, 800 copies and entries deleted, ids in image_rejects.json; fi
 | what-is-585-gold | Pixabay 2100956 | 3D render of skull-studded rings, novelty prop look | plain gold ring -> gold rings jewelry |
 | bringing-gold-to-the-uk | Pixabay 4703986 | white metal diamond ring in a gilded picture-frame casket | gold ring -> gold chain necklace |
 | sovereign-gold-weight | Pixabay 5294918 | goldfish in an aquarium, an animal, no coin | gold coin scale -> gold coins |
+
+## Review 22, 2026-12-29T06:58Z
+New since review 21: 0 photos. The 29 Dec "Article images" run (52465917760) started at 06:37Z, 80 minutes after its 05:17Z slot, and failed: it found 1 photo (what-is-585-gold, Pixabay 295615) but all 3 pushes were rejected because each retry re-ran the 6 minute search while other agents pushed. Nothing was committed; the 585 slot stays open and is reviewed when it lands.
+Filter-word tally (first run that logged it), across the 36 "no photo" guides: fashion 4,635, decoration 2,929, currency 2,130, woman 1,800, christmas 1,642, portrait 1,633, hand 1,196, cryptocurrency 1,020, cash 971, bitcoin 965, celebration 943, interior 791. Changes in tools/pexels_images.py: fashion, decoration, celebration and interior no longer block on their own (people, faces, hands, models, christmas still do); "currency" no longer blocks bar and bullion phrases (still blocks coins); a word the phrase itself asks for is never a reject, so sterling-silver-value ("sterling silver spoons") can now get a photo.
+Workflow fix (.github/workflows/article-images.yml): the search runs once; on a rejected push it resets to the newest main, merges only this run's new entries and files, rebuilds and pushes again, up to 6 tries.
+Expect more photos on 30 Dec than usual, from the loosened words: review each by eye.
