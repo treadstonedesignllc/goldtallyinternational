@@ -25593,12 +25593,12 @@ function drawPietroasa(o, sc, lt) {
   }
   if (o.mode === "sold") {
     const c0 = at("count_cue", .3), s0 = at("sold_cue", c0 + 1.4), m0 = at("merchant_cue", s0 + .6), u0 = at("museum_cue", m0 + 1.5);
-    const fillEnd = Math.min(c0 + 1.0, Math.max(c0 + .3, s0 - .3));
-    o.slots.forEach((e) => { const t0 = c0 - .5 + e._k * ((fillEnd - (c0 - .5)) / 22), q = eb(prog(lt, t0, .3)); const mv = eo(prog(lt, s0 - .1 + e._k * .02, .7)), mu = eo(prog(lt, u0 - .4, .7));
+    const fillEnd = c0 + .45;
+    o.slots.forEach((e) => { const t0 = c0 - .7 + e._k * ((fillEnd - (c0 - .7)) / 22), q = eb(prog(lt, t0, .3)); const mv = eo(prog(lt, s0 - .1 + e._k * .02, .7)), mu = eo(prog(lt, u0 - .4, .7));
       const x = e._x + (700 - e._x) * mv + (468 - 700) * mu, y = e._y + (440 - e._y) * mv + (520 - 440) * mu;
       e.setAttribute("opacity", (clamp(q * 2, 0, 1) * (1 - .0 * mu)).toFixed(2)); mcPut(e, x + 30 * Math.sin(e._k) * mv * (1 - mu), y + 20 * Math.cos(e._k * 1.3) * mv * (1 - mu), (.6 + .4 * clamp(q, 0, 1)) * (1 - .4 * mv), 0); e.style.filter = "drop-shadow(0 0 5px #FFD24A)"; });
     const cq = eb(prog(lt, c0 - .2, .4)); mcPop(o.count, cq, 300, 520, 1);
-    if (o.countT) { const k = clamp(Math.floor(((lt - (c0 - .5)) / Math.max(.3, fillEnd - (c0 - .5))) * 22) + 1, 1, 22); o.countT.textContent = k + (k === 1 ? " PIECE" : " PIECES"); }
+    if (o.countT) { const k = clamp(Math.floor(((lt - (c0 - .7)) / (fillEnd - (c0 - .7))) * 22) + 1, 1, 22); o.countT.textContent = k + (k === 1 ? " PIECE" : " PIECES"); }
     hide(o.count, s0 - .1);
     o.merch.setAttribute("opacity", (eo(prog(lt, s0 - .4, .4)) * (1 - eo(prog(lt, u0 - .4, .4)))).toFixed(2));
     pop(o.tSold, eb(prog(lt, s0 - .1, .4))); hide(o.tSold, u0 - .4);

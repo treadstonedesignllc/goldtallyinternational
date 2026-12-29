@@ -72,7 +72,7 @@
    "student_cue": "seminary",
    "acro_cue": "acrobat,",
    "hole_cue": "hole",
-   "rope_cue": "rope.",
+   "rope_cue": "came",
    "sfx": [{"at": "November", "s": "pop"}, {"at": "seminary", "s": "pop"}, {"at": "acrobat,", "s": "whoosh"}, {"at": "hole", "s": "impact"}, {"at": "rope.", "s": "whoosh2"}],
    "hold": 0.4,
    "say": "Then, in November 1875, a former seminary student, and a skilled acrobat, cut a hole and came down on a rope."
