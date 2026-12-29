@@ -163,3 +163,4 @@
 - A tiny anchor on your gold points to Birmingham's assay office (163.json, delivered 2026-12-29 slot 4)
 - Looters robbed a tomb in Peru. That's how a lord was found (164.json, delivered 2026-12-29 slot 5)
 - Your gold says 足金. In Hong Kong that's 999. In mainland China, 990 (165.json, delivered 2026-12-29 slot 6)
+- IN PROGRESS 2026-12-29 slot 7: This police squad has chased stolen gold since 1907 (166.json)
