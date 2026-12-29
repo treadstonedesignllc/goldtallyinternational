@@ -31,49 +31,48 @@
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://prabhatkhabar.com/business/gold-silver-rate-today-25-december-2026-silver-price-surges-bihar-jharkhand-city-wise-rates",
-    "announced": "2026-12-24",
-    "updated": "2026-12-25T03:30:00Z",
+    "source_url": "https://www.goodreturns.in/gold/gold-rate-today-rises-on-29-december-22k-24k-18k-prices-at-malabar-ibja-joyalukkas-kalyan-jew-1556937.html",
+    "announced": "2026-12-29",
+    "updated": "2026-12-29T13:33:00Z",
     "gold": {
-      "24": 12545,
-      "22": 11491,
-      "18": 9409,
-      "14": 7339
+      "24": 12475,
+      "22": 11427,
+      "18": 9356,
+      "14": 7298
     },
     "sources": [
-      "https://prabhatkhabar.com/business/gold-silver-rate-today-25-december-2026-silver-price-surges-bihar-jharkhand-city-wise-rates"
+      "https://www.goodreturns.in/gold/gold-rate-today-rises-on-29-december-22k-24k-18k-prices-at-malabar-ibja-joyalukkas-kalyan-jew-1556937.html",
+      "https://sundayguardianlive.com/business/gold-rate-today-december-29-mcx-gold-rises-127-lakh-check-24k-18k-22k-gold-prices-in-delhi-mumbai-hyderabad-kerala-chennai-bengaluru-and-other-indian-cities-342490/"
     ]
   },
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.24newshd.tv/28-Dec-2026/gold-price-plunges-rs3-600-per-tola-pakistan",
-    "announced": "2026-12-28",
-    "updated": "2026-12-28T13:33:00Z",
+    "source_url": "https://www.24newshd.tv/29-Dec-2026/gold-prices-rise-rs1-900-per-tola-pakistan",
+    "announced": "2026-12-29",
+    "updated": "2026-12-29T13:33:00Z",
     "gold": {
-      "24": 32797,
-      "22": 30064
+      "24": 32960
     },
     "sources": [
-      "https://www.24newshd.tv/28-Dec-2026/gold-price-plunges-rs3-600-per-tola-pakistan"
+      "https://www.24newshd.tv/29-Dec-2026/gold-prices-rise-rs1-900-per-tola-pakistan"
     ]
   },
   "AE": {
     "currency": "AED",
-    "body": "Dubai Gold and Jewellery Group (reported by Khaleej Times)",
-    "source_url": "https://www.khaleejtimes.com/gold-forex",
-    "announced": "2026-12-28",
-    "updated": "2026-12-28T13:33:00Z",
+    "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
+    "source_url": "https://gulfnews.com/business/retail/dubai-gold-rates-drop-as-22k-hovers-near-dh400-1.500799078",
+    "announced": "2026-12-29",
+    "updated": "2026-12-29T13:33:00Z",
     "gold": {
-      "24": 434.75,
-      "22": 402.5,
-      "21": 386.0,
-      "18": 330.75,
-      "14": 258.0
+      "24": 433.0,
+      "22": 400.75,
+      "18": 329.5,
+      "14": 257.0
     },
     "sources": [
-      "https://www.khaleejtimes.com/gold-forex",
-      "https://www.khaleejtimes.com/business/markets/dubai-gold-prices-december-28-2026"
+      "https://gulfnews.com/business/retail/dubai-gold-rates-drop-as-22k-hovers-near-dh400-1.500799078",
+      "https://bazaartimes.com/uae-gold-prices-hold-steady-as-24k-stays-at-dh433-and-22k-at-dh400-75/"
     ]
   },
   "EG": {
