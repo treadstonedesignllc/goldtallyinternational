@@ -2640,6 +2640,25 @@ function prop(type, label) {
         `<g class="gbtick" opacity="0"><circle cx="340" cy="70" r="40" fill="#2FA36B" stroke="#FFFFFF" stroke-width="6"/><path d="M322 70 L336 86 L360 56" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` +
         `<g class="gbq" opacity="0"><text x="70" y="300" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
+    spitfire: (() => { // hook prop (159.json): see the drake block in template.html. A big generic galleon on a dusk sea from frame 1, CACAFUEGO painted on its side; on prize_cue a gold glow swells behind it; on fire_cue a cannon puff and flash burst from its bow and a red SPITS FIRE! tag pops
+      const ok = typeof dkShip === "function";
+      return `<defs>${ok ? dkGrad("dkpg") : ""}<radialGradient id="dkph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="dkglow" cx="200" cy="200" rx="200" ry="150" fill="url(#dkph)" opacity=".3"/>` +
+        `<g class="dkship"><g transform="translate(180 312) scale(.8)">${ok ? dkShip({}) + '<g transform="translate(-10 -2)">' + dkPlate("CACAFUEGO", 230) + '</g>' : ""}</g></g>` +
+        `<rect x="0" y="316" width="400" height="84" fill="#1A2A4A" opacity=".55"/><g class="dkwav">${ok ? dkWaves(400, 330) + dkWaves(400, 362, "#8FB8D8") : ""}</g>` +
+        `<g class="dkpuff" opacity="0"><circle cx="322" cy="292" r="20" fill="#FFB040"/><circle cx="338" cy="288" r="24" fill="#E8EEF4"/><circle cx="362" cy="278" r="28" fill="#D8E0E8"/><circle cx="386" cy="290" r="22" fill="#C8D0DA"/><circle cx="354" cy="304" r="18" fill="#E8EEF4"/></g>` +
+        `<g class="dktag" opacity="0"><rect x="60" y="340" width="280" height="56" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">SPITS FIRE!</text></g>`;
+    })(),
+    spitsilver: (() => { // payoff prop (159.json): the same galleon; on flip_cue its painted name flips from CACAFUEGO to CACAPLATA and a stack of silver bars glows beside it; on gold_cue a small gold heap lands on top of the stack and a MOSTLY SILVER tag pops
+      const ok = typeof dkShip === "function";
+      return `<defs>${ok ? dkGrad("dkqg") + dkSGrad("dkqs") : ""}<radialGradient id="dkqh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".8"/><stop offset="1" stop-color="#C9D2DC" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="dkglow" cx="110" cy="300" rx="120" ry="110" fill="url(#dkqh)" opacity="0"/>` +
+        `<g class="dkship"><g transform="translate(240 300) scale(.62)">${ok ? dkShip({}) : ""}<g class="dkpl1"><g transform="translate(-10 -2)">${ok ? dkPlate("CACAFUEGO", 230) : ""}</g></g><g class="dkpl2" opacity="0"><g transform="translate(-10 -2)">${ok ? dkPlate("CACAPLATA", 230) : ""}</g></g></g></g>` +
+        `<rect x="0" y="304" width="400" height="96" fill="#1A2A4A" opacity=".55"/><g class="dkwav">${ok ? dkWaves(400, 320) + dkWaves(400, 356, "#8FB8D8") : ""}</g>` +
+        `<g class="dksil" opacity="0"><g transform="translate(100 372)">${ok ? dkSilver("dkqs", 4, 48) : ""}</g></g>` +
+        `<g class="dkgld" opacity="0"><g transform="translate(100 316)">${ok ? dkGold("dkqg", 46) : ""}</g></g>` +
+        `<g class="dktag" opacity="0"><rect x="40" y="20" width="320" height="58" rx="14" fill="#FFFFFF" stroke="#1F3A68" stroke-width="6"/><text x="200" y="60" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1F3A68">MOSTLY SILVER</text></g>`;
+    })(),
     goldchawan: (() => { // hook prop (158.json): see the teabowl block in template.html. A pure gold tea bowl glows from frame 1 inside a clear hexagonal box on a white plinth; on gold_cue a shine sweeps it; on bag_cue a backpack pops up beside the plinth, the bowl lifts out of the open box and arcs into it, a dashed outline stays in the box and a red GONE tag pops
       const ok = typeof cwBowl === "function";
       return `<defs>${ok ? cwGrad("cwpg") : ""}<radialGradient id="cwph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
@@ -2680,4 +2699,68 @@ function emote(type, q, t) {
     shock: `<g transform="scale(${s})">${[-50, 0, 50].map((x, i) => `<path d="M${x} -40 l${i - 1 ? (i ? 14 : -14) : 0} -50" stroke="#F0D48A" stroke-width="12" stroke-linecap="round"/>`).join("")}</g>`
   }[type] || "";
   return `<svg viewBox="-120 -140 240 220" xmlns="http://www.w3.org/2000/svg">${e}</svg>`;
+}
+
+// ---------- drake (159.json): generic drawings for Francis Drake's capture of the Spanish ship Nuestra Señora de la Concepción, nicknamed Cacafuego and Cacaplata, on 1 March 1579 (Library of Congress, The Famous Voyage; World History Encyclopedia, Francis Drake's Circumnavigation of the Globe; History.com, 10 things you may not know about Francis Drake). No likeness of anyone: faceless silhouettes, a generic galleon and a generic smaller English ship, plain pennants (no national arms), plain chests, a plain gold heap and plain silver bars.
+function dkGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>'; }
+function dkSGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#C9D2DC"/><stop offset="1" stop-color="#7C8896"/></linearGradient>'; }
+function dkShip(o) { // a sailing ship facing right, waterline centre 0,0, about 400 wide (galleon) ; o: { small: true for the English ship, hull, sail, pen }
+  o = o || {};
+  const hull = o.hull || (o.small ? "#5A3A22" : "#7A4A26"), sail = o.sail || "#F4EAD2", pen = o.pen || (o.small ? "#FFFFFF" : "#C0392B"), trim = o.small ? "#C9A24B" : "#F0C75A";
+  let h = '';
+  h += '<path d="M178 -66 L238 -112" stroke="#3A2414" stroke-width="7" stroke-linecap="round"/>';
+  const mast = (x, top, w, n) => { let m = '<path d="M' + x + ' -60 L' + x + ' ' + top + '" stroke="#3A2414" stroke-width="8"/>'; for (let k = 0; k < n; k++) { const y0 = top + 18 + k * ((-60 - top - 30) / n), y1 = y0 + ((-60 - top - 30) / n) - 10, ww = w * (1 - .16 * (n - 1 - k)); m += '<path d="M' + (x - ww / 2) + ' ' + y0 + ' Q' + (x + 8) + ' ' + (y0 + 8) + ' ' + (x + ww / 2) + ' ' + y0 + ' L' + (x + ww / 2 + 6) + ' ' + y1 + ' Q' + (x + 14) + ' ' + (y1 + 16) + ' ' + (x - ww / 2 + 6) + ' ' + y1 + ' Z" fill="' + sail + '" stroke="#8A7A5A" stroke-width="3"/>'; } m += '<path d="M' + x + ' ' + top + ' L' + (x + 40) + ' ' + (top + 8) + ' L' + x + ' ' + (top + 16) + 'Z" fill="' + pen + '"/>'; return m; };
+  h += mast(-120, -230, 70, 2) + mast(10, -300, 120, 3) + mast(120, -250, 96, 2);
+  h += '<path d="M-130 -160 L-130 -84 L-196 -84Z" fill="' + sail + '" stroke="#8A7A5A" stroke-width="3"/>';
+  h += '<path d="M-188 -132 L-104 -132 L-104 -66 L170 -66 L198 -84 L190 -40 Q120 30 0 30 L-150 26 Q-186 -20 -188 -132 Z" fill="' + hull + '" stroke="#2E1A0E" stroke-width="5" stroke-linejoin="round"/>';
+  h += '<path d="M-184 -110 L-108 -110 M-176 -40 L178 -40" stroke="' + trim + '" stroke-width="6"/><path d="M-150 -14 Q20 0 168 -16" stroke="#2E1A0E" stroke-width="3" opacity=".5" fill="none"/>';
+  h += [-40, 10, 60, 110].map(x => '<rect x="' + (x - 10) + '" y="-30" width="20" height="16" rx="3" fill="#1A0E06"/>').join("");
+  h += [-170, -146, -122].map(x => '<rect x="' + x + '" y="-102" width="14" height="22" rx="3" fill="#FFD27A" opacity=".85"/>').join("");
+  return h;
+}
+function dkPlate(txt, w) { // name board, centre 0,0
+  const W = w || 230;
+  return '<rect x="' + (-W / 2) + '" y="-24" width="' + W + '" height="48" rx="8" fill="#F6E7C4" stroke="#5A3F0E" stroke-width="5"/><text y="12" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="' + Math.round(W / 7.4) + '" fill="#5A2A10" letter-spacing="2">' + txt + '</text>';
+}
+function dkWaves(w, y, col) { // a band of wave crests across w, at y
+  let p = '';
+  for (let x = -40; x < w + 40; x += 80) p += '<path d="M' + x + ' ' + y + ' q20 -16 40 0 t40 0" stroke="' + (col || "#BFE0F6") + '" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>';
+  return p;
+}
+function dkChest(id, open) { // treasure chest, base centre 0,0, about 150 wide
+  return '<rect x="-75" y="-70" width="150" height="70" rx="8" fill="#7A4A26" stroke="#2E1A0E" stroke-width="5"/><rect x="-75" y="-46" width="150" height="10" fill="#C9A24B"/>' +
+    (open ? '<path d="M-75 -70 L-62 -122 L62 -122 L75 -70" fill="#5A3A22" stroke="#2E1A0E" stroke-width="5"/>' + [-40, -12, 16, 44].map((x, k) => '<circle cx="' + x + '" cy="' + (-76 - (k % 2) * 8) + '" r="16" fill="url(#' + id + ')" stroke="#8A5E12" stroke-width="3"/>').join("")
+      : '<path d="M-75 -70 Q0 -118 75 -70 Z" fill="#8A5A30" stroke="#2E1A0E" stroke-width="5"/>') +
+    '<rect x="-14" y="-62" width="28" height="30" rx="5" fill="#C9A24B" stroke="#5A3F0E" stroke-width="3"/>';
+}
+function dkGold(id, w) { // a small heap of gold pieces, base centre 0,0
+  const W = w || 140, pts = [[-.36, -.06], [-.12, -.1], [.14, -.08], [.36, -.05], [-.24, -.24], [.02, -.27], [.26, -.22], [-.08, -.42], [.12, -.4]];
+  return pts.map(([a, b]) => '<ellipse cx="' + (a * W) + '" cy="' + (b * W) + '" rx="' + (W * .14) + '" ry="' + (W * .09) + '" fill="url(#' + id + ')" stroke="#8A5E12" stroke-width="3"/>').join("");
+}
+function dkBar(id, w) { // one silver bar, base centre 0,0
+  const W = w || 90, H = W * .32;
+  return '<path d="M' + (-W / 2) + ' 0 L' + (-W / 2 + W * .14) + ' ' + (-H) + ' L' + (W / 2 - W * .14) + ' ' + (-H) + ' L' + (W / 2) + ' 0 Z" fill="url(#' + id + ')" stroke="#4E5864" stroke-width="3" stroke-linejoin="round"/>';
+}
+function dkSilver(id, rows, w) { // a stepped stack of silver bars, base centre 0,0
+  const W = w || 90, H = W * .32; let h = '';
+  for (let r = 0; r < rows; r++) { const n = rows - r; for (let k = 0; k < n; k++) h += '<g transform="translate(' + ((k - (n - 1) / 2) * W * .92) + ' ' + (-r * H * .98) + ')">' + dkBar(id, W) + '</g>'; }
+  return h;
+}
+function dkQueen(id) { // faceless crowned figure in a wide gown with a ruff, feet at 0,0, about 300 tall
+  return '<path d="M-120 0 Q-100 -120 -40 -170 L40 -170 Q100 -120 120 0 Z" fill="#6A2A5A" stroke="#2A0E24" stroke-width="5"/><path d="M-40 -170 L-30 -220 L30 -220 L40 -170 Z" fill="#7A3A6A" stroke="#2A0E24" stroke-width="5"/>' +
+    '<ellipse cx="0" cy="-226" rx="56" ry="16" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="3"/><circle cx="0" cy="-262" r="34" fill="#2A1E2A"/>' +
+    '<path d="M-28 -288 L-34 -322 L-14 -304 L0 -330 L14 -304 L34 -322 L28 -288 Z" fill="url(#' + id + ')" stroke="#8A5E12" stroke-width="3"/>' + '<path d="M-60 -90 L60 -90" stroke="#F0C75A" stroke-width="6" opacity=".7"/>';
+}
+function dkKneel() { // faceless kneeling figure facing left, knee at 0,0, about 200 tall
+  return '<path d="M-40 0 L-40 -50 L20 -50 L30 0 Z" fill="#1F3A68" stroke="#0E1A30" stroke-width="4"/><path d="M20 -50 L60 -50 L70 0 L50 0 L46 -26 L24 -26 Z" fill="#1F3A68" stroke="#0E1A30" stroke-width="4"/>' +
+    '<path d="M-44 -50 Q-50 -120 -10 -150 Q30 -130 26 -50 Z" fill="#2A3A5A" stroke="#0E1A30" stroke-width="4"/><ellipse cx="-10" cy="-152" rx="34" ry="11" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="3"/><circle cx="-16" cy="-182" r="26" fill="#1A1E2C"/>';
+}
+function dkSword(id) { // sword pointing down-left, hilt at 0,0
+  return '<rect x="-8" y="-10" width="16" height="44" rx="6" fill="#5A3A22"/><rect x="-36" y="30" width="72" height="12" rx="5" fill="url(#' + id + ')" stroke="#8A5E12" stroke-width="2"/><path d="M-9 42 L9 42 L4 260 L0 276 L-4 260 Z" fill="#DDE4EC" stroke="#7C8896" stroke-width="3"/><circle cy="-14" r="10" fill="url(#' + id + ')"/>';
+}
+function dkChain(x0, y0, x1, y1, sag) { // a sagging chain of links from x0,y0 to x1,y1
+  let h = ''; const n = Math.max(4, Math.round(Math.hypot(x1 - x0, y1 - y0) / 26));
+  for (let k = 0; k <= n; k++) { const t = k / n, x = x0 + (x1 - x0) * t, y = y0 + (y1 - y0) * t + (sag || 40) * Math.sin(Math.PI * t), a = Math.atan2(y1 - y0 + (sag || 40) * Math.PI * Math.cos(Math.PI * t), x1 - x0) * 180 / Math.PI;
+    h += '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="16" ry="' + (k % 2 ? 6 : 10) + '" fill="none" stroke="#5E6670" stroke-width="6" transform="rotate(' + a.toFixed(1) + ' ' + x.toFixed(1) + ' ' + y.toFixed(1) + ')"/>'; }
+  return h;
 }
