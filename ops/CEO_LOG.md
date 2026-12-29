@@ -625,3 +625,14 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | 108 | Search Console workflow pulls the data once and retries only the push (up to 8 tries, 10 to 30 s apart) instead of re-pulling three times | The 28 Dec 05:02Z run failed on a busy repo and needed a manual re-run (A40); each retry re-pulled the API and widened the race window | No failed Search Console run to 4 Jan | 4 Jan |
 - D106 could not be applied: the scheduled-task safety check refused the schedule change in an unattended run. The owner can make it (brief "Needs you"); until then A16 keeps 3 runs a day.
 - 2026-12-29 morning brief: https://docs.google.com/document/d/1xe7-stO8fyAG7BRSo8NEMtZazemRnL18IMELAnCZ24c/edit
+
+### Judged 2026-12-29 (2 PM session, repo data)
+- **Instagram target met:** 7 days 7,315 views (target 6,000; 2,149 on 22 Dec). **Second reel past 1,000:** #145 "Your Hong Kong gold says Chuk Kam" 1,646 Instagram (practical); with #121 pendant 1,334 the target of two is met. YouTube gained its first subscriber in two weeks.
+- Story reels still low: #144 IG 12 YT 12, #153 IG 13 YT 1 (D105 judged 31 Dec).
+- Search Console 05:47Z: 73 clicks 28 days, 14 in 7 days, 37 pages with a click; 27 Dec 3, 28 Dec 2 (partial). The 916 page has no impressions yet.
+- D106 (A16 to 2 runs a day): tried again from this session, refused again by the safety check on scheduled-task edits in unattended runs. Left for the owner.
+- Article images failed today: three 6-minute rebuilds each lost the push race. Decision 109.
+- Reels: 28 Dec 9 of 9; 29 Dec 6 by 14:05 Dhaka. Deploy watch ok 28 Dec.
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 109 | Article images workflow pushes only the new photo data and files (no site rebuild in the workflow; 8 tries); the next agent build carries them into dist/site | The rebuild made each try about 6 minutes, so every push lost to agent commits (29 Dec 06:44Z to 06:56Z) | No failed Article images run to 4 Jan | 4 Jan |

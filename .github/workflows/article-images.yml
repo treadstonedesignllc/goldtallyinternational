@@ -37,10 +37,12 @@ jobs:
           python3 tools/pexels_images.py
           if [ -z "$(git status --porcelain build/data src/static/img)" ]; then echo "No new images"; exit 0; fi
           # A14 29 Dec: the search takes about 6 minutes, so re-running it after a rejected push lost every try on 29 Dec.
-          # Keep this run's new photos and merge only them onto the newest main, then rebuild and push (up to 6 tries).
+          # Keep this run's new photos and merge only them onto the newest main and push (up to 8 tries).
+          # CEO decision 109 (29 Dec): no site rebuild here. A 6-minute build before each push lost every race on the busy repo;
+          # the next agent commit rebuilds dist/site and carries the new photos into the site.
           cp build/data/article_images.json /tmp/after.json
           mkdir -p /tmp/newimg && git ls-files -o --exclude-standard src/static/img | xargs -r -I{} cp {} /tmp/newimg/
-          for i in 1 2 3 4 5 6; do
+          for i in 1 2 3 4 5 6 7 8; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 - <<'PY'
           import json
@@ -52,10 +54,9 @@ jobs:
           PY
             cp /tmp/newimg/* src/static/img/guides/ 2>/dev/null || true
             if [ -z "$(git status --porcelain build/data src/static/img)" ]; then echo "Nothing left to add"; exit 0; fi
-            python3 build/build.py >/dev/null && python3 tools/check.py
-            git add build/data src/static/img dist/site
+            git add build/data src/static/img
             git commit -qm "A14 Article images: $(date -u +%Y-%m-%dT%H:%MZ)"
             git push -q origin HEAD:main && exit 0
-            sleep 10
+            sleep $(( 10 + i * 3 ))
           done
           exit 1
