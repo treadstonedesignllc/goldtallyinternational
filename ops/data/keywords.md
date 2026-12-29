@@ -694,3 +694,8 @@ Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.
 | Query (Hindi) | Owner page | Note |
 |---|---|---|
 | HUID कैसे चेक करें, HUID नंबर चेक, हॉलमार्क कैसे चेक करें, BIS हॉलमार्क क्या है, 916 हॉलमार्क का मतलब | /hi/guides/check-bis-hallmark-huid/ | new 28 Dec, Hindi twin of /guides/check-bis-hallmark-huid/ (hreflang both ways); English and Latin-script forms ("huid check") stay on the English guide; price forms stay on /hi/gold-price/inr/ |
+
+## Hindi selling tax terms (A12, 29 Dec)
+| Query (Hindi) | Owner page | Note |
+|---|---|---|
+| सोना बेचने पर टैक्स, Gold बेचने पर कितना टैक्स लगता है, पुराना सोना बेचने पर टैक्स, गहने बेचने पर टैक्स, विरासत का सोना बेचने पर टैक्स, सोने पर कैपिटल गेन टैक्स | /hi/guides/how-to-pay-tax-on-selling-gold-in-india/ | new 29 Dec, Hindi twin of /guides/how-to-pay-tax-on-selling-gold-in-india/ (English at 50.4, 91 impressions; hreflang both ways). English and Latin-script forms ("gold sell tax india", "sona bechne par tax") stay with the English page until Search Console shows which one Google picks. |
