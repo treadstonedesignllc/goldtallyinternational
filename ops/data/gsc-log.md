@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-29T17:31Z (23:31 Dhaka, 29 Dec), A40 run 78
+- latest.json ok, checked_at 16:45Z (035accc), 46 minutes before this run. Compared with run 77's 10:48Z pull and run 74's 16:48Z pull (28 Dec).
+- 28 days: **74 clicks (+1), 60,542 impressions (+445), CTR 0.12%**, 252 pages with impressions, **38 with a click (+1)**. Countries: **India 8 (+1)**; Bangladesh 13, Australia 6, Kenya 6, UK 5, Turkey 5. Devices: **desktop 18 (+1)**, mobile 52, tablet 4.
+- 7 days: 15 clicks of 21,431. history.csv: **28 Dec 3 clicks of 2,135 at 30.3** (was 2 of 2,004); same weekday 21 Dec 1 of 4,323 at 19.5. First 29 Dec row: 0 of 314 (partial). Complete 7 days 22 to 28 Dec: 15 clicks vs 15 to 21 Dec 33.
+- **Gained a click: /guides/bringing-gold-to-sri-lanka/ 0 to 1** (30 impressions at 4.7; indexed, crawled 26 Dec): A41 P3 202612291740 to protect it. Since run 74 also /guides/bringing-gold-to-indonesia/ 0 to 1 (already protected). None lost. No page with 150+ impressions moved 3+ positions. Impression gains: BRL +218 (D80, no work), South Africa buying guide +21, TRY +12, 916 guide +11.
+- New 28-day query: "sell gold price" 12 at 59.8 (too far down, no task).
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings. Inspection 05:47Z: 9 of 38 unknown (all pages first live 26 Dec or later: Krugerrands, Kuwait, Manila, futures, India home gold, 916, Hindi India guide, Kenya buying, Hindi HUID). A19 P3 202612291741 (HUID links); A34 re-inspects 30 Dec.
+- Freeze: 166 changed dist pages since 5c064f6; head change only on the automatic 29 Dec market report description.
+
 ## 2026-12-29T11:31Z (17:31 Dhaka, 29 Dec), A40 run 77
 - latest.json ok, checked_at 10:48Z (92064f4); the 04:05Z run did land at 05:47Z (9482483, after my 05:50Z check), so no P1 to A05. Compared with run 75's 22:36Z pull and the 05:47Z pull.
 - 28 days: **73 clicks (0), 60,097 impressions (+1,098), CTR 0.12%**, 252 pages with impressions (first figure after A24's 1,000-page fix; the real count, not a cap), **37 with a click (0)**. Countries unchanged: Bangladesh 13, India 7, Australia 6, Kenya 6, UK 5, Turkey 5, UAE 4, Saudi 4. Devices unchanged: mobile 52, desktop 17, tablet 4.
