@@ -2009,6 +2009,24 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    kdhook: (() => { // hook prop (162.json): see the klondike block in template.html. A Yukon creek at dusk from frame 1: a bearded prospector (Henderson) stands with his back turned and arms crossed while two men walk off to the right carrying a glowing pan whose gold sparks stream away up the valley; YUKON 1896 tag from frame 1; on insult_cue a red speech bubble "Not them." pops over him; on miss_cue a red MISSED IT stamp lands
+      const ok = typeof kdMan === "function" && typeof kdDefs === "function";
+      const man = (o, x, y, k, f) => ok ? `<g transform="translate(${x} ${y}) scale(${k})${f ? " scale(-1 1)" : ""}">${kdMan(o)}</g>` : "";
+      return `<defs>${ok ? kdDefs("pkd") : ""}<linearGradient id="kdgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset="1" stop-color="#B07D22"/></linearGradient><clipPath id="pkdc"><rect x="10" y="80" width="380" height="310" rx="36"/></clipPath></defs>` +
+        `<g clip-path="url(#pkdc)"><rect x="10" y="80" width="380" height="310" fill="url(#kdduskpkd)"/>` +
+        `<path d="M10 260 L80 170 L140 220 L210 150 L280 215 L340 165 L390 200 L390 300 L10 300Z" fill="#6A7090" opacity=".9"/><path d="M80 170 L66 192 L80 186 L94 194Z M210 150 L194 176 L210 170 L226 178Z" fill="#F4F8FC"/>` +
+        `<path d="M10 290 Q120 262 220 286 Q320 270 390 284 L390 320 L10 320Z" fill="#26402E"/>` +
+        [0, 1, 2, 3, 4, 5, 6, 7].map(k => `<g transform="translate(${24 + k * 50} ${296 - (k % 2) * 8}) scale(.32)">${ok ? kdTree(120, "#16301F") : ""}</g>`).join("") +
+        `<rect x="10" y="312" width="380" height="90" fill="#5A4A30"/><path d="M10 340 Q140 326 220 346 Q320 364 390 340 L390 362 Q320 386 220 368 Q140 350 10 362Z" fill="#4A88B0"/>` +
+        `<ellipse class="kdhglow" cx="300" cy="300" rx="120" ry="80" fill="url(#kdhpkd)" opacity=".8"/>` +
+        `<g class="kdhspark">${Array.from({ length: 9 }, (_, k) => `<path class="kds" d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2Z" fill="#FFE27A"/>`).join("")}</g>` +
+        `<g class="kdhmen">${man({ who: "jim", arms: "pan", pack: true }, 270, 360, .5)}${man({ who: "charlie", pack: true }, 336, 362, .48)}</g>` +
+        `<g class="kdhhend">${man({ who: "henderson", arms: "cross" }, 110, 366, .62, true)}</g></g>` +
+        `<rect x="10" y="80" width="380" height="310" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="kdhtag" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">YUKON, 1896</text></g>` +
+        `<g class="kdhbub" opacity="0"><path d="M96 196 L112 172 L130 176Z" fill="#FFFFFF" stroke="#E5534B" stroke-width="4"/><rect x="40" y="120" width="170" height="58" rx="29" fill="#FFFFFF" stroke="#E5534B" stroke-width="5"/><path d="M106 176 L128 177" stroke="#FFFFFF" stroke-width="6"/><text x="125" y="160" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#E5534B">Not them.</text></g>` +
+        `<g class="kdhmiss" opacity="0"><rect x="70" y="300" width="260" height="70" rx="12" fill="#FFFFFF" fill-opacity=".92" stroke="#E5534B" stroke-width="9"/><text x="200" y="350" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#E5534B">MISSED IT</text></g>`;
+    })(),
     pmbars: (() => { // hook prop (153.json): see the perthmint block in template.html. A mint counter with 49 gold bars stacked in a pyramid and a 49 GOLD BARS tag, all from frame 1; on walk_cue the stack slides toward the door; on prison_cue cell bars slam down over the panel and a red 3 JAILED stamp lands
       const ok = typeof pmBar === "function" && typeof pmPyrPos === "function";
       const bars = ok ? pmPyrPos(30, 14).map(p => `<g transform="translate(${p[0].toFixed(1)} ${p[1].toFixed(1)})">${pmBar("ppm", 30, 14)}</g>`).join("") : "";
