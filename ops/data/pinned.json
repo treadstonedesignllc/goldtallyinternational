@@ -903,5 +903,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/|a": {
+  "when_dhaka": "2026-12-30 07:30",
+  "board": "gold-buying-guide",
+  "title": "How to Buy Gold in Nigeria: Where to Buy, Tests, Scams",
+  "postiz": [
+   {
+    "postId": "cmy8y305i0a7hpi07s44ykn31",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-1-kg-gold-bar/|b": {
+  "when_dhaka": "2026-12-30 11:30",
+  "board": "gold-coins-and-bars",
+  "title": "1 kg Gold Bar: Size in cm, Price Today and How to Buy",
+  "postiz": [
+   {
+    "postId": "cmy8y32i702igps07i0ptd5m6",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/14k-gold-stamp-meaning/|b": {
+  "when_dhaka": "2026-12-30 15:30",
+  "board": "gold-jewellery-guide",
+  "title": "14K Stamp Meaning: What 14K, 14KT and 585 Mean on Gold",
+  "postiz": [
+   {
+    "postId": "cmy8y34u402ihps07jt5o12yw",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/aud/|b": {
+  "when_dhaka": "2026-12-30 19:30",
+  "board": "gold-price-today",
+  "title": "Gold spot price in Australia today: per ounce and gram (24K, 18ct, 9ct) in AUD",
+  "postiz": [
+   {
+    "postId": "cmy8y375s02ijps07spezvhzg",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/|b": {
+  "when_dhaka": "2026-12-30 23:30",
+  "board": "selling-gold",
+  "title": "Do You Pay Tax on Gold in the UK? Capital Gains Tax Rules",
+  "postiz": [
+   {
+    "postId": "cmy8y39ht02ilps07dga3z15h",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
