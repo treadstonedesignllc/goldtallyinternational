@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-28T05:35Z",
+ "checked_at": "2026-12-29T05:47Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -14,7 +14,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/hi/gold-price/inr/",
@@ -42,7 +44,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/ar/gold-price/egp/",
@@ -55,7 +59,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/ar/gold-price/sar/",
@@ -88,19 +94,6 @@
    ]
   },
   {
-   "url": "/privacy/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/privacy/",
-   "userCanonical": "https://www.goldtallyinternational.com/privacy/",
-   "lastCrawlTime": "2026-12-15T05:27:04Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
-  },
-  {
    "url": "/guides/bringing-gold-to-nepal/",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -111,9 +104,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/gold-rate-in-dhaka-today/",
@@ -126,7 +117,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/bringing-gold-to-sri-lanka/",
@@ -139,7 +132,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/bringing-gold-to-the-philippines/",
@@ -152,9 +147,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/gold-rate-in-bangalore-today/",
@@ -164,51 +157,6 @@
    "googleCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-bangalore-today/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-bangalore-today/",
    "lastCrawlTime": "2026-12-26T00:29:04Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
-  },
-  {
-   "url": "/guides/vori-to-gram/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/guides/vori-to-gram/",
-   "userCanonical": "https://www.goldtallyinternational.com/guides/vori-to-gram/",
-   "lastCrawlTime": "2026-12-26T00:32:01Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
-  },
-  {
-   "url": "/guides/leaving-saudi-arabia-with-gold/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/guides/leaving-saudi-arabia-with-gold/",
-   "userCanonical": "https://www.goldtallyinternational.com/guides/leaving-saudi-arabia-with-gold/",
-   "lastCrawlTime": "2026-12-26T00:39:57Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
-  },
-  {
-   "url": "/guides/how-to-store-gold-in-a-bank-locker/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-store-gold-in-a-bank-locker/",
-   "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-store-gold-in-a-bank-locker/",
-   "lastCrawlTime": "2026-12-26T00:27:52Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -225,7 +173,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/bringing-gold-to-bangladesh/",
@@ -296,7 +246,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/gold-price/sgd/",
@@ -309,9 +261,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/jpy/",
@@ -337,9 +287,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/gold-rate-in-nairobi-today/",
@@ -427,9 +375,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/how-to-buy-gold-in-nepal/",
@@ -528,6 +474,58 @@
   },
   {
    "url": "/guides/how-much-gold-can-you-keep-at-home-in-india/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/916-gold-rate-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/hi/guides/how-to-buy-gold-in-india/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-buy-gold-in-kenya/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/hi/guides/check-bis-hallmark-huid/",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
