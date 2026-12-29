@@ -127,6 +127,8 @@ def describe(p, guides):
     if parts and parts[0] == "hi" and len(parts) > 1 and parts[1] == "guides":  # Hindi guides (A14, 24 Dec)
         if "bringing-gold" in path:
             return "हिन्दी · यात्रा और कस्टम", "सीमा और शुल्क · स्रोत और तारीख के साथ", travel_art(), "ink big"
+        if "hallmark" in path:  # Hindi BIS hallmark and HUID guide: our own 916 stamp drawing (A14, 29 Dec)
+            return "हिन्दी · हॉलमार्क", "BIS हॉलमार्क · स्रोत और तारीख के साथ", mark_art("916", "22 karat · BIS · HUID"), "ink big"
         return "हिन्दी · गाइड", "स्रोत और तारीख के साथ", art.board_art(), "ink"
     if parts and parts[0] == "hi":  # Hindi pages: Hindi kicker and note (A14, 16 Dec)
         cur = parts[2].upper() if len(parts) > 2 else ""
