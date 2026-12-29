@@ -5,7 +5,7 @@
  "pattern": "viral",
  "slot": 8,
  "music": "curious",
- "title": "What 333 on gold means: only one third gold",
+ "title": "Your gold says 333. Only one third of it is gold",
  "lesson": "The stamp 333 is a fineness in thousandths: 333 parts in 1,000 are gold (33.3%, 8 karat) and the rest is other metals such as copper and silver. Germany's fineness law of 16 July 1884, still in force, lets gold and silver jewellery be made, sold and stamped at any fineness, if the fineness is stated in thousandths. In Austria a 333 piece does not count as gold jewellery; the Austrian minimum for gold jewellery is 585.",
  "surprise": "A ring sold and stamped as gold in Germany is only one third gold, and across the border in Austria the same ring no longer counts as gold jewellery.",
  "on_screen_hook": "333 gold. Only one third gold.",
@@ -270,7 +270,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Your gold says 333. That means only one third of it is gold.\n333 is a fineness mark in thousandths: 333 parts in every 1,000 are pure gold, 33.3%, which is 8 karat. The other two thirds are copper, silver and other metals such as zinc or tin.\nIn Germany it is legal gold jewellery: the fineness law of 1884, still in force, lets gold and silver jewellery be stamped at any fineness, as long as the fineness is given in thousandths.\nThe twist: in Austria a 333 piece does not count as gold jewellery. Austria's floor for gold jewellery is 585, which is 14 karat.\nSave this for the next time you check a stamp. What number is inside your ring?",
+ "caption": "Your gold says 333. That means only one third of it is gold.\n333 is a fineness mark in thousandths: 333 parts in every 1,000 are pure gold, 33.3%, which is 8 karat. The other two thirds are copper, silver and other metals such as zinc or tin.\nIn Germany it is legal gold jewellery: the fineness law of 1884, still in force, lets gold and silver jewellery be stamped at any fineness, as long as the fineness is given in thousandths.\nThe twist: in Austria a 333 piece does not count as gold jewellery. Austria's floor for gold jewellery is 585, which is 14 karat.\nSave this for the next time you check a stamp. What number is inside your ring?\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#333gold",
