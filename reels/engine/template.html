@@ -25274,8 +25274,8 @@ function drawTeabowl(o, sc, lt) {
     const sp = prog(lt, g0, .9); o.spark.setAttribute("opacity", (sp > 0 && sp < 1 ? Math.sin(Math.PI * sp) : 0).toFixed(2)); mcPut(o.spark, 400, 520, 1, 0);
     mcPop(o.lock, eb(prog(lt, l0 - .15, .4)), 150, 250, 1); mcPop(o.bell, eb(prog(lt, a0 - .15, .4)), 150, 450, 1);
     const tq = eo(prog(lt, t0 - .2, .6));
-    o.lady.setAttribute("transform", "translate(" + (700 + 90 * tq).toFixed(1) + " 640) scale(" + (1 - 2 * tq).toFixed(3) + " 1)");
-    o.vis2.forEach((v, k) => { const q = eo(prog(lt, t0 - .3 + k * .15, .5)); v.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); v.setAttribute("transform", "translate(" + (870 + k * 60 + 40 * (1 - q)).toFixed(1) + " 640)"); });
+    o.lady.setAttribute("transform", "translate(" + (660 + 100 * tq).toFixed(1) + " " + (640 - 16 * Math.sin(Math.PI * tq)).toFixed(1) + ") rotate(" + (8 * Math.sin(Math.PI * tq)).toFixed(1) + ")");
+    o.vis2.forEach((v, k) => { const q = eo(prog(lt, t0 - .3 + k * .15, .5)); v.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); v.setAttribute("transform", "translate(" + (840 + k * 52 + 60 * (1 - q)).toFixed(1) + " 640)"); });
     return;
   }
   if (o.mode === "caught") {
