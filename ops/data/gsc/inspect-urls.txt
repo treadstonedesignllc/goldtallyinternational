@@ -6,16 +6,12 @@
 /ar/gold-price/egp/
 /ar/gold-price/sar/
 /ar/gold-price/aed/
-/privacy/
 /guides/bringing-gold-to-nepal/
 /guides/gold-rate-in-dhaka-today/
 # Added 24 Dec 2026 (P1 202612240140 from A31): oldest unseen new pages (live 18 to 20 Dec) plus one indexed control.
 /guides/bringing-gold-to-sri-lanka/
 /guides/bringing-gold-to-the-philippines/
 /guides/gold-rate-in-bangalore-today/
-/guides/vori-to-gram/
-/guides/leaving-saudi-arabia-with-gold/
-/guides/how-to-store-gold-in-a-bank-locker/
 /guides/bringing-gold-to-kenya/
 /guides/bringing-gold-to-bangladesh/
 # Added 25 Dec 2026 (P2 202612250129 from A31): hub crawl dates.
@@ -43,3 +39,8 @@
 /guides/gold-rate-in-manila-today/
 /guides/how-to-understand-gold-futures/
 /guides/how-much-gold-can-you-keep-at-home-in-india/
+# Added 29 Dec 2026 (P3 202612280544 from A40, CEO order 2; A09 note): 916 page, Hindi India and HUID guides, Kenya buying guide. Dropped 4 indexed rows (privacy, vori, bank locker, leaving Saudi).
+/guides/916-gold-rate-today/
+/hi/guides/how-to-buy-gold-in-india/
+/guides/how-to-buy-gold-in-kenya/
+/hi/guides/check-bis-hallmark-huid/
