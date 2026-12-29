@@ -1,0 +1,286 @@
+{
+ "id": "draft-2026-12-29-australia-gold-squad-1907",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "rise",
+ "title": "This police squad has chased stolen gold since 1907",
+ "lesson": "After a Kalgoorlie detective reported on the seriousness of gold theft on Western Australia's Eastern Goldfields and a Royal Commission agreed, a special police service against gold stealing was formed in late 1907, based in Kalgoorlie. Thieves treated stolen ore in illegal furnaces hidden in the bush. In April 1926 two of its detectives, investigating gold theft, were murdered; two men were found guilty. Now the Gold Stealing Detection Unit, it is the oldest specialist police service in Western Australia and the only regular police at many isolated mines.",
+ "surprise": "Gold has had its own police squad in Western Australia for more than a century, and it still works today.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "outback",
+   "camera": "punch",
+   "title": "One police squad has chased stolen gold since 1907.",
+   "highlight": [
+    "stolen",
+    "1907."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "police",
+     "s": "whoosh"
+    },
+    {
+     "at": "stolen",
+     "s": "impact"
+    },
+    {
+     "at": "1907!",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Hook prop (new): a police badge with a gold nugget at its centre, stamped 1907, on red outback ground from frame 1. On 'stolen' a nugget is snatched off the badge by a gloved hand and the badge shines; on '1907!' the year flashes gold.",
+   "say": "In Australia's outback, one police squad has chased stolen gold since 1907!"
+  },
+  {
+   "type": "story",
+   "setting": "outback",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question",
+     "pos": "center"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "police?",
+     "s": "pop"
+    },
+    {
+     "at": "Kalgoorlie.",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "A big ? over Tally on 'police?'; a map of Australia zooms to the west and drops a pin labelled 'Kalgoorlie, Western Australia' on 'Kalgoorlie.'",
+   "say": "Why would gold need its very own police? Let's go to Kalgoorlie."
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 1",
+   "text": "Gold theft was serious",
+   "highlight": [
+    "serious"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "warned",
+     "s": "pop"
+    },
+    {
+     "at": "serious.",
+     "s": "impact"
+    },
+    {
+     "at": "agreed.",
+     "s": "ding"
+    }
+   ],
+   "source": "Wikipedia, Gold Stealing Detection Unit: Detective Sergeant Kavanagh 'submitted a report in 1906 on the seriousness of gold theft in the Eastern Goldfields'; a Royal Commission 'determined in February 1907' that the allegations were justified. ADB, Walsh: the commission was in 1906 (year differs, so no year is spoken).",
+   "visual_note": "A detective's report lands on a desk with a thud on 'warned'; a red stamp SERIOUS hits it on 'serious.'; a gavel and the words ROYAL COMMISSION nod on 'agreed.'",
+   "say": "A local detective warned that gold theft from the mines was serious. A Royal Commission agreed."
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 2",
+   "text": "1907: a squad just for gold",
+   "highlight": [
+    "gold"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1907,",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold,",
+     "s": "ding"
+    },
+    {
+     "at": "Kalgoorlie.",
+     "s": "pop"
+    }
+   ],
+   "source": "Wikipedia: 'a special police service was formed in late 1907'; 'a special unit of the Western Australian Police, based in Kalgoorlie.'",
+   "visual_note": "A calendar flips to 1907 on '1907,'; the badge from the hook returns with a nugget at its centre on 'gold,'; a small police station sign 'Kalgoorlie' pops up on 'Kalgoorlie.'",
+   "say": "So in 1907, Western Australia set up a special police squad, just for gold, based in Kalgoorlie."
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 3",
+   "text": "Furnaces hidden in the bush",
+   "highlight": [
+    "hidden"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "ore",
+     "s": "whoosh"
+    },
+    {
+     "at": "furnaces,",
+     "s": "impact"
+    },
+    {
+     "at": "bush.",
+     "s": "pop"
+    }
+   ],
+   "source": "ADB, Walsh: 'stolen ore was treated in illicit furnaces hidden in thick bush.'",
+   "visual_note": "A sack of rock rolls into view on 'ore'; a small glowing furnace flares on 'furnaces,'; thick bush closes around it until only the glow shows on 'bush.'",
+   "say": "And the thieves were clever. Stolen ore was treated in illegal furnaces, hidden in thick bush."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "April 1926: two detectives vanish",
+   "highlight": [
+    "vanish"
+   ],
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "1926,",
+     "s": "whoosh"
+    },
+    {
+     "at": "back.",
+     "s": "impact"
+    }
+   ],
+   "source": "WA Government: murdered 'on 28 April 1926', 'as they were investigating gold theft in Kalgoorlie'. Kalgoorlie Tourism: they left Kalgoorlie 'to investigate unlawful processing of gold south of Kalgoorlie'. 'They never came back' is the voice form of that.",
+   "visual_note": "A calendar flips to April 1926 on '1926,'; two bicycle tracks run off into the red scrub and fade on 'back.'. Gentle: no bodies, no weapons.",
+   "say": "Here's the twist. In April 1926, two of the squad's own detectives went out to investigate gold theft. They never came back."
+  },
+  {
+   "type": "statement",
+   "kicker": "After",
+   "text": "Bicycles found 27 km away",
+   "highlight": [
+    "27"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "bicycles",
+     "s": "pop"
+    },
+    {
+     "at": "kilometres",
+     "s": "whoosh"
+    },
+    {
+     "at": "guilty",
+     "s": "impact"
+    }
+   ],
+   "source": "WA Government: 'A week later their bicycles were found in bush 27km away'; 'On 6 June three local men ... were arrested'; two 'were found guilty of murder and hanged'; funeral procession in Perth 'watched by thousands'. Wikipedia: funeral 'on 17 May 1926', 'a procession watched by thousands'.",
+   "visual_note": "Two bicycles lie in red outback scrub on 'bicycles'; a map pin with '27 km' drops on 'kilometres'; a courtroom gavel falls on 'guilty' (no faces, no names).",
+   "say": "A week later, their bicycles were found in the bush, 27 kilometres away. Two men were found guilty of murdering them."
+  },
+  {
+   "type": "story",
+   "setting": "outback",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea",
+     "pos": "center"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "stopped.",
+     "s": "impact"
+    },
+    {
+     "at": "oldest",
+     "s": "ding"
+    },
+    {
+     "at": "mines.",
+     "s": "pop"
+    }
+   ],
+   "source": "Wikipedia: 'the oldest specialist police service in Western Australia'; 'The GSDU provides the only regular police service to many of the isolated mines in Western Australia.'",
+   "visual_note": "The 1907 badge shines and a timeline runs 1907 to today on 'stopped.'; a gold ribbon OLDEST unfurls on 'oldest'; tiny mine headframes dot a wide outback map on 'mines.'",
+   "say": "But the squad never stopped. Today it's Western Australia's oldest specialist police service, and the only regular police at many remote mines."
+  },
+  {
+   "type": "end",
+   "line": "Gold has had its own police since 1907",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "Would you have guessed gold has its own police? I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "One police squad has chased stolen gold since 1907.\n\nIn Western Australia, a Kalgoorlie detective warned that gold theft from the mines was serious, and a Royal Commission agreed. In late 1907 a special police service against gold stealing was set up, based in Kalgoorlie. Thieves treated stolen ore in illegal furnaces hidden in the bush.\n\nIn April 1926, two of the squad's detectives, Inspector John Walsh and Sergeant Alexander Pitman, went out to investigate gold theft and never came back. Their bicycles were found in the bush 27 km away. Thousands watched their funeral in Perth.\n\nToday the Gold Stealing Detection Unit is the oldest specialist police service in Western Australia, and the only regular police at many remote mines.\n\nWould you have guessed gold has its own police? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#history",
+  "#australia",
+  "#kalgoorlie",
+  "#goldrush"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-australia/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-squad-1907",
+ "sources": [
+  "Wikipedia, Gold Stealing Detection Unit (opened by A36 2026-12-29 via search then fetch): Kavanagh 'submitted a report in 1906 on the seriousness of gold theft in the Eastern Goldfields'; Royal Commission 'determined in February 1907'; 'a special police service was formed in late 1907'; 'based in Kalgoorlie'; 'the oldest specialist police service in Western Australia'; 'the only regular police service to many of the isolated mines'; funeral 'on 17 May 1926', 'a procession watched by thousands'. https://en.wikipedia.org/wiki/Gold_Stealing_Detection_Unit",
+  "Government of Western Australia (WA Police), Pitman and Walsh memorial site rededicated (opened 2026-12-29): murdered 'on 28 April 1926', 'as they were investigating gold theft in Kalgoorlie'; 'A week later their bicycles were found in bush 27km away'; arrests 'On 6 June'; two 'found guilty of murder and hanged'; procession 'watched by thousands'. https://www.wa.gov.au/government/announcements/pitman-and-walsh-memorial-site-rededicated",
+  "Australian Dictionary of Biography, Walsh, John Joseph (opened 2026-12-29): 'stolen ore was treated in illicit furnaces hidden in thick bush'; bicycles '17 miles (27 km) to the south-east'; same arrest date and verdict. https://adb.anu.edu.au/biography/walsh-john-joseph-8970",
+  "Kalgoorlie Tourism, Pitman and Walsh Memorial (opened 2026-12-29): they left Kalgoorlie 'to investigate unlawful processing of gold south of Kalgoorlie'. https://www.kalgoorlietourism.com/pitman-walsh-memorial"
+ ],
+ "notes": "Draft by A36, 2026-12-29 (16:07 Dhaka run), from backlog pitch 212 (top unused pitch with no draft; [crime], victim: people). Fact care: no year spoken for the report or the Royal Commission (Wikipedia: report 1906, commission February 1907; ADB: commission 1906); 'in 1907' rests on 'formed in late 1907' (Wikipedia) and ADB's 'next year'. No opened page says thieves carried ore out in their clothes, so the pitch's jacket visual is replaced by ADB's furnaces hidden in bush. Kept gentle per the pitch: no detail of the bodies, the killers unnamed and unsentenced in the voice ('found guilty'); the detectives' names are in the caption only. The Perth funeral watched by thousands is in the caption only (kept the twist and aftermath under about 7 seconds each). Not said: 'only unit of its kind in the world' or current funding (Perth Mint summary unverified; Chamber of Mines vs Chamber of Minerals and Energy). Link: how-to-buy-gold-in-australia (closest Australia page). New visuals are visual_notes (hook prop: 1907 badge with a nugget; a scene type such as 'goldsquad' with modes report, badge, furnace, bikes, funeral, today would cover scenes 3 to 8). Kept apart from 153.json (Perth Mint swindle) and 150.json (Eugowra)."
+}
