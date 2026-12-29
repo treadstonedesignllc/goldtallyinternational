@@ -1677,6 +1677,58 @@ function ttTorch() { // hand-held oil lamp with a flame (class ttflame), centre 
   return '<path d="M-46 0 Q-40 30 0 32 Q40 30 52 4 L66 -4 L50 -6 Q20 -14 -46 0 Z" fill="#9A6A3A" stroke="#4A2E14" stroke-width="5" stroke-linejoin="round"/>' +
     '<g class="ttflame"><path d="M58 -6 Q46 -40 64 -70 Q82 -40 70 -6 Z" fill="#FFC93C"/><path d="M62 -10 Q56 -32 64 -48 Q74 -30 68 -10 Z" fill="#FFF3B0"/></g>';
 }
+// ---------- teabowl (158.json): generic drawings for the pure gold tea bowl taken from a Tokyo department store's gold exhibition on 11 April 2024 (The Japan Times 12, 13 and 16 Apr and 15 Nov 2024; Tokyo Weekender; The Star). No real likeness: a plain gold chawan, a clear hexagonal box with no lock, faceless silhouettes, no store names or logos, no names of anyone.
+function cwGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>'; }
+function cwBowl(id, w) { // gold tea bowl (chawan), foot at 0,0, w wide (default 200), about .6w tall
+  const W = w || 200, h = W * .56, r = W / 2, f = W * .19, ry = W * .1;
+  return '<path d="M' + (-r) + ' ' + (-h) + ' Q' + (-r) + ' ' + (-h * .2) + ' ' + (-W * .27) + ' ' + (-h * .13) + ' L' + (-f) + ' ' + (-h * .13) + ' L' + (-f) + ' 0 L' + f + ' 0 L' + f + ' ' + (-h * .13) + ' L' + (W * .27) + ' ' + (-h * .13) + ' Q' + r + ' ' + (-h * .2) + ' ' + r + ' ' + (-h) + ' Z" fill="url(#' + id + ')" stroke="#7A5210" stroke-width="' + (W * .025).toFixed(1) + '" stroke-linejoin="round"/>' +
+    '<rect x="' + (-f) + '" y="' + (-h * .13) + '" width="' + (2 * f) + '" height="' + (h * .13) + '" fill="#B07D22" stroke="#7A5210" stroke-width="' + (W * .02).toFixed(1) + '"/>' +
+    '<ellipse cx="0" cy="' + (-h) + '" rx="' + r + '" ry="' + ry + '" fill="#E0B24A" stroke="#7A5210" stroke-width="' + (W * .025).toFixed(1) + '"/><ellipse cx="0" cy="' + (-h + ry * .15) + '" rx="' + (r * .86) + '" ry="' + (ry * .7) + '" fill="#A8741C"/>' +
+    '<path class="cwShine" d="M' + (-r * .7) + ' ' + (-h * .78) + ' Q' + (-r * .66) + ' ' + (-h * .38) + ' ' + (-r * .42) + ' ' + (-h * .24) + '" stroke="#FFFBE6" stroke-width="' + (W * .05).toFixed(1) + '" stroke-linecap="round" fill="none" opacity=".75"/>';
+}
+function cwBowlDots(w) { // dashed outline where the bowl was, foot at 0,0
+  const W = w || 200, h = W * .56, r = W / 2, f = W * .19;
+  return '<path d="M' + (-r) + ' ' + (-h) + ' Q' + (-r) + ' ' + (-h * .2) + ' ' + (-W * .27) + ' ' + (-h * .13) + ' L' + (-f) + ' 0 L' + f + ' 0 L' + (W * .27) + ' ' + (-h * .13) + ' Q' + r + ' ' + (-h * .2) + ' ' + r + ' ' + (-h) + '" fill="none" stroke="#F0C75A" stroke-width="' + (W * .03).toFixed(1) + '" stroke-dasharray="' + (W * .065).toFixed(1) + ' ' + (W * .05).toFixed(1) + '"/><ellipse cx="0" cy="' + (-h) + '" rx="' + r + '" ry="' + (W * .1) + '" fill="none" stroke="#F0C75A" stroke-width="' + (W * .03).toFixed(1) + '" stroke-dasharray="' + (W * .065).toFixed(1) + ' ' + (W * .05).toFixed(1) + '"/>';
+}
+function cwHexBox(w, h) { // clear hexagonal acrylic box with no lock, bottom centre 0,0 (sits on a plinth top)
+  const r = w / 2, q = w / 4, d = w * .11, top = -h;
+  const hex = (y) => (-r) + ',' + y + ' ' + (-q) + ',' + (y - d) + ' ' + q + ',' + (y - d) + ' ' + r + ',' + y + ' ' + q + ',' + (y + d) + ' ' + (-q) + ',' + (y + d);
+  return '<polygon points="' + (-r) + ',' + top + ' ' + (-q) + ',' + (top + d) + ' ' + q + ',' + (top + d) + ' ' + r + ',' + top + ' ' + r + ',0 ' + q + ',' + d + ' ' + (-q) + ',' + d + ' ' + (-r) + ',0" fill="#BFE0F6" fill-opacity=".16"/>' +
+    '<polygon points="' + hex(top) + '" fill="#DDF0FC" fill-opacity=".22" stroke="#E4F2FC" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M' + (-r) + ' ' + top + ' L' + (-r) + ' 0 L' + (-q) + ' ' + d + ' L' + q + ' ' + d + ' L' + r + ' 0 L' + r + ' ' + top + ' M' + (-q) + ' ' + (top + d) + ' L' + (-q) + ' ' + d + ' M' + q + ' ' + (top + d) + ' L' + q + ' ' + d + '" stroke="#E4F2FC" stroke-width="5" fill="none" stroke-linejoin="round" opacity=".9"/>' +
+    '<path d="M' + (-r + w * .08) + ' ' + (top + h * .15) + ' L' + (-r + w * .08) + ' ' + (-h * .2) + '" stroke="#FFFFFF" stroke-width="' + (w * .03).toFixed(1) + '" stroke-linecap="round" opacity=".35"/>';
+}
+function cwPlinth(w, h) { // white display plinth, top centre 0,0
+  return '<rect x="' + (-w / 2 - 10) + '" y="0" width="' + (w + 20) + '" height="18" rx="4" fill="#F4EEE2" stroke="#8E8472" stroke-width="4"/><rect x="' + (-w / 2) + '" y="18" width="' + w + '" height="' + (h || 160) + '" fill="#E8E0D0" stroke="#8E8472" stroke-width="4"/><rect x="' + (w / 2 - 40) + '" y="18" width="40" height="' + (h || 160) + '" fill="#D4CAB6"/>';
+}
+function cwPack(open) { // dark backpack, bottom centre 0,0, about 170 wide and 210 tall; open: dark mouth on top
+  return '<path d="M-60 -190 Q-60 -224 0 -224 Q60 -224 60 -190" stroke="#14202E" stroke-width="12" fill="none"/>' +
+    '<path d="M-84 -10 Q-88 -170 -60 -190 L60 -190 Q88 -170 84 -10 Q84 0 70 0 L-70 0 Q-84 0 -84 -10 Z" fill="#2E4A6A" stroke="#14202E" stroke-width="6" stroke-linejoin="round"/>' +
+    '<rect x="-56" y="-96" width="112" height="76" rx="18" fill="#243C58" stroke="#14202E" stroke-width="5"/><path d="M-40 -82 L40 -82" stroke="#9AB0C8" stroke-width="4" stroke-linecap="round"/><circle cx="44" cy="-82" r="6" fill="#C9D4E0"/>' +
+    (open ? '<ellipse cx="0" cy="-188" rx="58" ry="14" fill="#0A1018"/>' : '<path d="M-60 -186 Q0 -196 60 -186" stroke="#9AB0C8" stroke-width="4" fill="none"/>');
+}
+function cwCam() { // security camera on a wall bracket, mount at 0,0, lens pointing down-left; class cwRec is the red light
+  return '<rect x="-14" y="-10" width="28" height="44" rx="5" fill="#6E7682" stroke="#2A3038" stroke-width="4"/><g transform="translate(0 30) rotate(24)"><rect x="-96" y="-26" width="110" height="52" rx="12" fill="#E8ECF0" stroke="#2A3038" stroke-width="5"/><rect x="-118" y="-20" width="26" height="40" rx="8" fill="#2A3038"/><circle cx="-112" cy="0" r="9" fill="#5AA8E8"/><circle class="cwRec" cx="-4" cy="-10" r="7" fill="#E5534B"/></g>';
+}
+function cwLockX(k) { // padlock with a red no sign, centre 0,0
+  return '<g transform="scale(' + (k || 1) + ')"><circle r="70" fill="#FFFFFF" stroke="#E5534B" stroke-width="10"/><path d="M-22 -8 L-22 -26 Q-22 -48 0 -48 Q22 -48 22 -26 L22 -8" stroke="#6E7682" stroke-width="10" fill="none"/><rect x="-32" y="-10" width="64" height="52" rx="8" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><circle cx="0" cy="12" r="7" fill="#7A5210"/><path d="M-50 -50 L50 50" stroke="#E5534B" stroke-width="12" stroke-linecap="round"/></g>';
+}
+function cwBellX(k) { // alarm bell with a red no sign, centre 0,0
+  return '<g transform="scale(' + (k || 1) + ')"><circle r="70" fill="#FFFFFF" stroke="#E5534B" stroke-width="10"/><path d="M-34 24 Q-36 -30 0 -36 Q36 -30 34 24 Z" fill="#E5534B" stroke="#8A2A24" stroke-width="5"/><rect x="-42" y="22" width="84" height="12" rx="6" fill="#8A2A24"/><circle cx="0" cy="40" r="8" fill="#8A2A24"/><path d="M-50 -50 L50 50" stroke="#E5534B" stroke-width="12" stroke-linecap="round"/></g>';
+}
+function cwBadge() { // generic police badge (no real insignia), centre 0,0, about 150 wide
+  let p = ''; for (let k = 0; k < 10; k++) { const a = -Math.PI / 2 + k * Math.PI / 5, R = k % 2 ? 34 : 72; p += (k ? 'L' : 'M') + (Math.cos(a) * R).toFixed(1) + ' ' + (Math.sin(a) * R).toFixed(1) + ' '; }
+  return '<path d="' + p + 'Z" fill="#F0C75A" stroke="#7A5210" stroke-width="6" stroke-linejoin="round"/><circle r="26" fill="#1F3A68" stroke="#7A5210" stroke-width="4"/><path d="M-12 0 L-3 9 L13 -9" stroke="#FFE7A0" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+}
+function cwShopFront(w) { // small generic shop front with a striped awning and a window, bottom centre 0,0, w wide (no name, no logo)
+  const W = w || 520, h = W * .8, r = W / 2;
+  let st = ''; for (let k = 0; k < 8; k++) st += '<path d="M' + (-r + k * W / 8) + ' ' + (-h) + ' L' + (-r + (k + 1) * W / 8) + ' ' + (-h) + ' L' + (-r + (k + 1) * W / 8 + 6) + ' ' + (-h + 70) + ' L' + (-r + k * W / 8 + 6) + ' ' + (-h + 70) + ' Z" fill="' + (k % 2 ? '#FFFFFF' : '#2F8A6A') + '"/>';
+  return '<rect x="' + (-r) + '" y="' + (-h) + '" width="' + W + '" height="' + h + '" fill="#D8C6A4" stroke="#5E4A2E" stroke-width="6"/>' + st + '<path d="M' + (-r) + ' ' + (-h + 70) + ' Q' + (-r + W / 16) + ' ' + (-h + 92) + ' ' + (-r + W / 8) + ' ' + (-h + 70) + '" fill="none"/>' +
+    '<rect x="' + (-r + 30) + '" y="' + (-h + 100) + '" width="' + (W - 60) + '" height="' + (h - 180) + '" rx="8" fill="#22303E" stroke="#5E4A2E" stroke-width="6"/><rect x="' + (-r + 30) + '" y="-80" width="' + (W - 60) + '" height="80" fill="#8A6A44" stroke="#5E4A2E" stroke-width="6"/><path d="M' + (-r + 60) + ' ' + (-h + 120) + ' L' + (-r + 120) + ' -100" stroke="#FFFFFF" stroke-width="8" opacity=".16"/>';
+}
+function cwGavel() { // judge's gavel, head centre 0,0; class cwBlock is the sound block (draw it separately)
+  return '<rect x="-70" y="-30" width="140" height="60" rx="14" fill="#7A4A26" stroke="#2A1608" stroke-width="6"/><rect x="-80" y="-34" width="20" height="68" rx="6" fill="#C9A060" stroke="#2A1608" stroke-width="4"/><rect x="60" y="-34" width="20" height="68" rx="6" fill="#C9A060" stroke="#2A1608" stroke-width="4"/><rect x="-10" y="28" width="20" height="170" rx="8" fill="#8A5A30" stroke="#2A1608" stroke-width="5"/>';
+}
 // ---------- guarrazar (157.json): generic drawings for the Treasure of Guarrazar, the 7th-century Visigoth votive crowns found near Toledo in 1858, and King Suintila's crown stolen in 1921 (Wikipedia, History Blog, Google Arts and Culture / Museo Arqueologico Nacional, LBMA Alchemist 111, The Vintage News). No real likeness: an open gold band with a row of blue and pearl stones, three chains to a ring above and short pendants below (a votive crown); a plain gold cross; no religious figures. Distinct from egCrownSvg, hcCrownSvg and edCrownSvg (closed crowns with arches).
 function gzGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>'; }
 function gzCrown(id, w, o) { // votive crown, band centre 0,0, band w wide (default 300), 64 tall; chains rise to a ring at y -(w*.62); o.noPend drops the pendants, o.noChains drops the chains. Stones are class gzStone (blue ones also gzSap)
@@ -2587,6 +2639,17 @@ function prop(type, label) {
         `<g class="gbdub" style="display:none"><rect x="70" y="326" width="260" height="46" rx="10" fill="#F0C75A" stroke="#7A5210" stroke-width="4"/><text x="200" y="358" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#1B120C">DUBLIN</text></g>` +
         `<g class="gbtick" opacity="0"><circle cx="340" cy="70" r="40" fill="#2FA36B" stroke="#FFFFFF" stroke-width="6"/><path d="M322 70 L336 86 L360 56" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` +
         `<g class="gbq" opacity="0"><text x="70" y="300" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
+    })(),
+    goldchawan: (() => { // hook prop (158.json): see the teabowl block in template.html. A pure gold tea bowl glows from frame 1 inside a clear hexagonal box on a white plinth; on gold_cue a shine sweeps it; on bag_cue a backpack pops up beside the plinth, the bowl lifts out of the open box and arcs into it, a dashed outline stays in the box and a red GONE tag pops
+      const ok = typeof cwBowl === "function";
+      return `<defs>${ok ? cwGrad("cwpg") : ""}<radialGradient id="cwph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="cwglow" cx="160" cy="210" rx="170" ry="130" fill="url(#cwph)" opacity=".5"/>` +
+        `<g transform="translate(160 262)">${ok ? cwPlinth(230, 140) : ""}</g>` +
+        `<g class="cwdots" opacity="0"><g transform="translate(160 250)">${ok ? cwBowlDots(170) : ""}</g></g>` +
+        `<g class="cwbowl"><g transform="translate(160 250)">${ok ? cwBowl("cwpg", 170) : ""}</g></g>` +
+        `<g transform="translate(160 262)">${ok ? cwHexBox(220, 190) : ""}</g>` +
+        `<g class="cwpack" opacity="0"><g transform="translate(330 400) scale(.62)">${ok ? cwPack(true) : ""}</g></g>` +
+        `<g class="cwtag" opacity="0"><rect x="40" y="30" width="200" height="72" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="140" y="82" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">GONE!</text></g>`;
     })(),
     emptycrown: (() => { // hook prop (157.json): see the guarrazar block in template.html. An EMPTY glass case on a palace plinth from frame 1, a dashed gold outline of a hanging votive crown inside where the crown should be, a 1921 plaque; on crown_cue the outline glows; on stolen_cue it flickers off and on twice and the case shakes; on miss_cue a red MISSING tag swings onto the case on a string
       const ok = typeof gzDots === "function";

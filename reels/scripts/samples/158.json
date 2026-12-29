@@ -1,1 +1,341 @@
-{}
+{
+ "id": "sample-158",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "hype",
+ "title": "He walked off with a pure gold tea bowl in his backpack",
+ "lesson": "On 11 April 2024 at about 11:40 a.m., a man took a 24 karat gold matcha tea bowl of about 380 grams from a gold exhibition on the eighth floor of a Tokyo department store. It sat in a clear acrylic box with no lock and no alarm, and a salesperson had turned to help other visitors. He was arrested two days later; he had already sold the bowl, and police found it at a shop it had been resold to. In November 2024 he was given two and a half years, suspended for four years.",
+ "surprise": "The pure gold bowl was not behind smashed glass: it sat in a clear box with no lock and no alarm.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.4,
+   "title": "He walked off with a pure gold tea bowl.",
+   "highlight": [
+    "pure",
+    "gold",
+    "tea",
+    "bowl."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "goldchawan",
+    "pos": "left",
+    "size": 560,
+    "left": 30,
+    "top": 560,
+    "gold_cue": "gold",
+    "bag_cue": "backpack!"
+   },
+   "sfx": [
+    {
+     "at": "man",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "ding"
+    },
+    {
+     "at": "backpack!",
+     "s": "impact"
+    }
+   ],
+   "say": "A man walked off with a pure gold tea bowl in his backpack!"
+  },
+  {
+   "type": "teabowl",
+   "mode": "ask",
+   "title": "How?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "q_cue": "steal",
+   "city_cue": "Tokyo,",
+   "year_cue": "2024.",
+   "sfx": [
+    {
+     "at": "steal",
+     "s": "pop"
+    },
+    {
+     "at": "Tokyo,",
+     "s": "whoosh"
+    },
+    {
+     "at": "2024.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "So how do you steal solid gold in the daytime? Tokyo, April 2024."
+  },
+  {
+   "type": "teabowl",
+   "mode": "expo",
+   "title": "The star of the show",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "floor_cue": "eighth",
+   "bowl_cue": "tea",
+   "karat_cue": "24",
+   "gram_cue": "380",
+   "sfx": [
+    {
+     "at": "department",
+     "s": "whoosh"
+    },
+    {
+     "at": "eighth",
+     "s": "pop"
+    },
+    {
+     "at": "tea",
+     "s": "ding"
+    },
+    {
+     "at": "24",
+     "s": "coin"
+    },
+    {
+     "at": "380",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.3,
+   "say": "A department store holds a gold exhibition on its eighth floor. The star: a 24 karat tea bowl for matcha, about 380 grams."
+  },
+  {
+   "type": "teabowl",
+   "mode": "grab",
+   "title": "11:40 a.m.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "time_cue": "11:40",
+   "cam_cue": "cameras",
+   "bag_cue": "backpack.",
+   "run_cue": "subway.",
+   "sfx": [
+    {
+     "at": "11:40",
+     "s": "ding"
+    },
+    {
+     "at": "cameras",
+     "s": "pop"
+    },
+    {
+     "at": "backpack.",
+     "s": "whoosh"
+    },
+    {
+     "at": "subway.",
+     "s": "whoosh"
+    }
+   ],
+   "hold": 0.3,
+   "say": "At 11:40 in the morning, cameras catch a man slipping the bowl into his backpack. Then he rushes toward the subway."
+  },
+  {
+   "type": "teabowl",
+   "mode": "twist",
+   "title": "The twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "glass_cue": "glass",
+   "lock_cue": "lock",
+   "alarm_cue": "alarm.",
+   "turn_cue": "turned",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "glass",
+     "s": "impact"
+    },
+    {
+     "at": "lock",
+     "s": "pop"
+    },
+    {
+     "at": "alarm.",
+     "s": "pop"
+    },
+    {
+     "at": "turned",
+     "s": "whoosh"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. No glass was smashed. The bowl sat in a clear box with no lock and no alarm. A salesperson had just turned to help other visitors."
+  },
+  {
+   "type": "teabowl",
+   "mode": "caught",
+   "title": "Two days later",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "days_cue": "Two",
+   "police_cue": "police",
+   "gone_cue": "gone.",
+   "sold_cue": "sold",
+   "sfx": [
+    {
+     "at": "Two",
+     "s": "whoosh"
+    },
+    {
+     "at": "police",
+     "s": "impact"
+    },
+    {
+     "at": "gone.",
+     "s": "pop"
+    },
+    {
+     "at": "sold",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Two days later, police find him in Tokyo. But the bowl is gone. He had already sold it."
+  },
+  {
+   "type": "teabowl",
+   "mode": "found",
+   "title": "Found",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "track_cue": "track",
+   "shop_cue": "shop,",
+   "resold_cue": "resold.",
+   "sfx": [
+    {
+     "at": "track",
+     "s": "whoosh"
+    },
+    {
+     "at": "shop,",
+     "s": "pop"
+    },
+    {
+     "at": "resold.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Police track it down in another shop, where it had been resold."
+  },
+  {
+   "type": "teabowl",
+   "mode": "court",
+   "title": "The lesson",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "court_cue": "court,",
+   "years_cue": "two",
+   "susp_cue": "suspended.",
+   "lock_cue": "lock.",
+   "sfx": [
+    {
+     "at": "court,",
+     "s": "impact"
+    },
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "suspended.",
+     "s": "pop"
+    },
+    {
+     "at": "lesson:",
+     "s": "whoosh"
+    },
+    {
+     "at": "lock.",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.4,
+   "say": "In court, he gets two and a half years, suspended. The lesson: real gold needs a real lock."
+  },
+  {
+   "type": "end",
+   "line": "A pure gold tea bowl, gone in a backpack",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A man walked off with a pure gold tea bowl in his backpack.\n\nTokyo, 11 April 2024, 11:40 in the morning. A department store's gold exhibition on the eighth floor, and its star: a 24 karat gold tea bowl for matcha, about 380 grams. Security cameras caught a man slipping it into his backpack and rushing toward the subway.\n\nThe twist: no glass was smashed. The bowl sat in a clear box with no lock and no alarm, and a salesperson had just turned to help other visitors.\n\nPolice found him two days later, but he had already sold the bowl. They tracked it down at another shop, where it had been resold. In court he got two and a half years, suspended for four years.\n\nWould you have kept your eyes on the bowl? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#japan",
+  "#tokyo",
+  "#matcha",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-japan/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-tea-bowl",
+ "sources": [
+  "The Japan Times, 12 Apr 2024 (opened 2026-12-29 by the slot 1 builder via search then fetch): '24-carat gold matcha tea bowl'; 'over ¥10 million'; Nihonbashi district. https://japantimes.co.jp/news/2024/04/12/japan/crime-legal/takashimaya-golden-tea-bowl-stolen",
+  "The Japan Times, 13 Apr 2024 (opened 2026-12-29): stolen around 11:40 a.m. Thursday 'from the exhibition event venue on the eighth floor of Takashimaya's Nihonbashi store in Tokyo's Chuo Ward'; 'showcased in a hexagonal acrylic box without any alarm or lock'; 'Security camera footage showed a man putting the bowl in his backpack and fleeing toward Tokyo Metro's Nihonbashi Station'; 'a salesperson near the bowl was turning around slightly at the time of the theft in order to attend other visitors'; arrested Saturday (13 April). https://japantimes.co.jp/news/2024/04/13/japan/crime-legal/man-arrested-tea-bowl",
+  "The Japan Times, 16 Apr 2024 (opened 2026-12-29): bowl 'found at an antique shop in the Japanese capital'; confiscated 'from the shop in Tokyo's Taito Ward, to which it had been resold'; 'for use for matcha (green tea)'. https://japantimes.co.jp/news/2024/04/16/japan/japan-stolen-gold-tea-bowl-found",
+  "The Japan Times, 15 Nov 2024 (opened 2026-12-29): 'At 11:40 a.m. on April 11'; 'weighing approximately 380 grams'; 'two and a half years in prison, suspended for four years'. https://www.japantimes.co.jp/news/2024/11/15/japan/crime-legal/tea-bowl-theft-guilty-verdict",
+  "Tokyo Weekender (opened 2026-12-29): 'plastic case with no lock or alarm'; the suspect said 'I have sold the tea bowl'; sold to an antiques shop, then resold to the store in Taito. https://www.tokyoweekender.com/japan-life/news-and-opinion/stolen-gold-bowl-worth-%C2%A510-million-found-in-secondhand-store/",
+  "The Star / Japan News, 22 Apr 2024 (opened 2026-12-29): 'pure gold chawan or teacup'; found at 'a cash-for-gold shop in Tokyo on April 15'. https://www.thestar.com.my/aseanplus/aseanplus-news/2024/04/22/us65000mil-pure-gold-teacup-stolen-from-japan-store-found"
+ ],
+ "notes": "Built by the slot 1 builder, 29 Dec 2026, from backlog #209. Builder searched, then fetched all six pages; every voice line confirmed. The man and the store are not named on screen or in the voice; no shop sale price. 'Rushes toward the subway' (JT: fleeing toward Tokyo Metro's Nihonbashi Station). 'Another shop, where it had been resold' (JT 16 Apr; TW: sold first to an antiques shop, then resold). New scene type teabowl (ask, expo, grab, twist, caught, found, court) and hook prop goldchawan."
+}
