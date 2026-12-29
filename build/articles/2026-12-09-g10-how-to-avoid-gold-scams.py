@@ -51,7 +51,7 @@ guide("how-to-avoid-gold-scams", "How to Avoid Gold Scams: Warning Signs and Whe
     ["United Kingdom, firms", "FCA consumer helpline and Warning List", "0800 111 6768"],
     ["India", "National Cyber Crime Reporting Portal", "cybercrime.gov.in; helpline 1930"],
 ], "Where to report gold fraud")}
-<p>Elsewhere, contact your national police and your bank. Report quickly: India's government says the 1930 helpline had helped save more than Rs 1,000 crore across over 4 lakh incidents by December 2023.</p>''',
+<p>In Saudi Arabia, the Ministry of Commerce takes reports on 1900 or through its Balagh Tejari app. In July 2022 it announced the closure of an unlicensed gold workshop in a Jeddah villa where 49 workers were making and selling jewellery with no commercial registration; our <a href="/guides/gold-rate-in-jeddah-today/">gold rate in Jeddah</a> page covers the case and the checks to make at a shop. Elsewhere, contact your national police and your bank. Report quickly: India's government says the 1930 helpline had helped save more than Rs 1,000 crore across over 4 lakh incidents by December 2023.</p>''',
       faqs=[("Would the government ever ask me to buy gold?", "No. The FBI says the US government and legitimate businesses will never ask you to buy gold, and the FTC says no real government official will ask you to buy and deliver gold bars."),
             ("How can I tell if a gold deal is a scam?", "Warning signs include pressure to act fast or keep it secret, a price far below or far above spot, promised returns, and a seller you cannot find on a regulator's register."),
             ("Why is gold sold below the spot price a red flag?", "The Perth Mint lists prices below market value as a warning sign of counterfeits. Dealers trade around spot, so check the weight, marks and seller before paying."),
@@ -61,7 +61,8 @@ guide("how-to-avoid-gold-scams", "How to Avoid Gold Scams: Warning Signs and Whe
       tools=[("/gold-price/", "Live gold price"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("US courier scam losses", "Over $55m (2023)"), ("Fraudulent spreads", "Above 300%"), ("India cyber fraud helpline", "1930")],
       howto=_sc_steps, date="2026-12-09", updated="2026-12-13", cat="howto",
-      sources=[('FBI Internet Crime Complaint Center: public service announcement PSA240129 (January 2024)', 'https://www.ic3.gov/PSA/2024/PSA240129'),
+      sources=[('Ministry of Commerce, Saudi Arabia: closure of a gold workshop in a Jeddah villa with 49 workers (27 July 2022)', 'https://mc.gov.sa/ar/mediacenter/News/Pages/27-07-22-01.aspx'),
+               ('FBI Internet Crime Complaint Center: public service announcement PSA240129 (January 2024)', 'https://www.ic3.gov/PSA/2024/PSA240129'),
                ('CFTC and FINRA: precious metals, 10 things to ask', 'https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/Metals10Things.html'),
                ('CFTC: precious metals customer advisory', 'https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CustomerAdvisory_COVID19PreciousMetals.htm'),
                ('LBMA Alchemist, issue 117: the silent risk, counterfeiting in precious metals', 'https://www.lbma.org.uk/alchemist/issue-117/the-silent-risk-counterfeiting-in-precious-metals')])
