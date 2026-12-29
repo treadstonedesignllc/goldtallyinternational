@@ -19,6 +19,14 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-29T09:46Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-29-china-zu-jin-990 | 9 | 9 | 8 | 8 | 8.5 | 8.5 | READY (practical) | Direct fetches refused (permission prompt unanswered); search then fetch opened Chinanews 4 May 2016 ('千足金是指金含量不低于999‰'; from 4 May only 足金; '其最高纯度也只能称为足'; label '厂家标称金含量999‰'), ifeng/Guangzhou Daily 31 Mar 2016 ('足金是指其金含量不低于990‰'; 强制性国家标准; '万足金的名称在国家标准中从未出现过', GTC expert), HK press release 23 Feb 2009 (990 to 999, in effect March 2) and LegCo L.N. 82 of 2008 s.8(2). Fixed: 'For years' (no source), 'sold as even purer' (no source), check line to 'A maker can state a higher content' and 'at least 990'. Chinanews quotes one jeweller saying only Au990 may be marked: the voice claims only what a maker can state. 158 words, check.py ok. |
+
+- Note: when a news page quotes a trade voice against the rule it reports (one jeweller vs the label shown), the voice follows the rule and the label, and never claims what every shop must do (zu jin, 29 Dec).
+
 ## Drafts, checked 2026-12-28T14:46Z
 
 | draft | H | S | St | C | A | total | status | notes |
