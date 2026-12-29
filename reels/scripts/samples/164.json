@@ -92,6 +92,7 @@
    "mode": "twist",
    "title": "The twist",
    "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "peanuts_cue": "peanuts.",
    "gold_cue": "gold,",
    "silver_cue": "silver,",
    "size_cue": "three",
