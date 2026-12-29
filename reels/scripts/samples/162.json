@@ -253,7 +253,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "Two tired strangers with packs walk into Henderson's camp and point back over the hills. Henderson's pan drops. A map of the creeks fills with rows of tiny claim flags, two hundred of them. Tally holds his head."
+   "visual_note": "Two tired strangers with packs walk into Henderson's camp and point back over the hills. Henderson's pan drops. A map of the creeks fills with rows of tiny claim flags, two hundred of them. Tally holds his head.",
+   "hold": 0.6
   },
   {
    "type": "klondike",

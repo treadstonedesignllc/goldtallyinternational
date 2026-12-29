@@ -23621,7 +23621,7 @@ function buildKlondike(el, sc) {
   if (o.mode === "insult") {
     kdLand(cl, n, "night", 500);
     o.fire = g(kdFire(n, 0)); o.fire.setAttribute("transform", "translate(468 590) scale(1.15)");
-    o.dark = svgEl("rect", { x: 520, y: 0, width: 416, height: 700, fill: "#0A0E1E", opacity: 0 }, cl);
+    o.dark = svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#0A0E1E", opacity: 0 }, cl);
     o.hend = g(""); o.carmack = g(kdMan({ who: "carmack", arms: "down" })); o.jim = g(kdMan({ who: "jim", arms: "down" })); o.charlie = g(kdMan({ who: "charlie", arms: "down" }));
     o.carmack.setAttribute("transform", "translate(330 640) scale(.92)");
     o.jim.setAttribute("transform", "translate(690 640) scale(.92) scale(-1 1)"); o.charlie.setAttribute("transform", "translate(820 640) scale(.92) scale(-1 1)");
@@ -23748,7 +23748,7 @@ function drawKlondike(o, sc, lt) {
     return;
   }
   if (o.mode === "insult") {
-    const i0 = cueT(sc, sc.invite_cue || "invites", .2), x0 = cueT(sc, sc.insult_cue || "insult", i0 + 1.8), c0 = cueT(sc, sc.creek_cue || "creek", x0 + 1.4);
+    const i0 = cueT(sc, sc.invite_cue || "invites", .2), x0 = cueT(sc, sc.insult_cue || "insult", i0 + 1.8), c0 = cueT(sc, sc.stamp_cue || "Indigenous", x0 + .8);
     const turned = lt > x0 - .15;
     o.fire.innerHTML = kdFire(o.n, lt);
     o.fire.setAttribute("opacity", (1 - .45 * eo(prog(lt, x0, .5))).toFixed(2));
@@ -23761,9 +23761,9 @@ function drawKlondike(o, sc, lt) {
     o.bub1.setAttribute("opacity", clamp(b1 * 1.6, 0, 1).toFixed(2)); o.bub1.setAttribute("transform", "translate(330 260) scale(" + (.4 + .6 * b1).toFixed(3) + ")");
     const b2 = eb(prog(lt, x0 - .05, .35)), sh = Math.max(0, 1 - Math.abs(lt - x0 - .05) / .3);
     o.bub2.setAttribute("opacity", clamp(b2 * 1.6, 0, 1).toFixed(2)); o.bub2.setAttribute("transform", "translate(" + (380 + 6 * sh * Math.sin(lt * 70)).toFixed(1) + " 260) scale(" + (.4 + .6 * b2).toFixed(3) + ")");
-    o.dark.setAttribute("opacity", (.35 * eo(prog(lt, x0, .6))).toFixed(2));
+    o.dark.setAttribute("opacity", (.25 * eo(prog(lt, x0, .6))).toFixed(2));
     o.jim.setAttribute("transform", "translate(690 640) scale(.92) scale(-1 1) translate(0 " + (lt > x0 ? 0 : 0) + ")");
-    stamp(o.stamp, c0, 468, 160, -6);
+    stamp(o.stamp, c0, 690, 300, -6);
     return;
   }
   if (o.mode === "tobacco") {
@@ -23811,7 +23811,7 @@ function drawKlondike(o, sc, lt) {
     return;
   }
   if (o.mode === "news") {
-    const w0 = cueT(sc, sc.weeks_cue || "Weeks", .1), n0 = cueT(sc, sc.news_cue || "news", w0 + 1.2), t0 = cueT(sc, sc.two_cue || "two", n0 + .8), s0 = cueT(sc, sc.staked_cue || "staked", t0 + 1.6);
+    const w0 = cueT(sc, sc.weeks_cue || "Weeks", .1), n0 = cueT(sc, sc.news_cue || "news", w0 + 1.2), t0 = cueT(sc, sc.two_cue || "two", n0 + .8), cl0 = cueT(sc, sc.claims_cue || "claims", t0 + .6), s0 = cueT(sc, sc.staked_cue || "already", cl0 + .4);
     const wq = eo(prog(lt, w0, 1.4)), walking = wq > 0 && wq < 1, mq = eo(prog(lt, t0 - .5, .5));
     const shock = lt > n0;
     place(o.hend, kdMan({ who: "henderson", arms: shock ? "up" : "pan" }), 300 - 40 * mq, 640, .9);
@@ -23822,7 +23822,7 @@ function drawKlondike(o, sc, lt) {
     place(o.s2, kdMan({ who: "stranger2", walk: walking ? lt * 8 + 1 : 0, pack: true }), 1110 - 520 * wq, 640, .85, true);
     o.s1.setAttribute("transform", o.s1.getAttribute("transform").replace(" scale(-1 1)", wq >= 1 ? "" : " scale(-1 1)"));
     o.map.setAttribute("opacity", clamp(mq * 1.6, 0, 1).toFixed(2)); o.map.setAttribute("transform", "translate(730 " + (400 + 300 * (1 - mq)).toFixed(1) + ") scale(.78)");
-    const fq = clamp(prog(lt, t0 - .1, Math.max(.8, s0 - t0 + .2)), 0, 1), nf = Math.round(200 * eo(fq));
+    const fq = clamp(prog(lt, t0 - .1, Math.max(.6, cl0 - t0 + .2)), 0, 1), nf = Math.round(200 * eo(fq));
     let h = ""; for (let k = 0; k < nf; k++) { const p = o.fpos[k]; h += '<g transform="translate(' + p[0].toFixed(1) + ' ' + p[1].toFixed(1) + ')"><path d="M0 0 L0 -18" stroke="#3A2410" stroke-width="2.5"/><path d="M0 -18 L12 -14 L0 -10Z" fill="' + (k % 2 ? "#E5534B" : "#F0C75A") + '"/></g>'; }
     o.flags.innerHTML = h;
     o.cnt.setAttribute("opacity", clamp(mq * 1.6, 0, 1).toFixed(2)); o.cnt.setAttribute("transform", "translate(720 150)"); o.cntT.textContent = nf >= 200 ? "200+ claims" : nf + " claims";
