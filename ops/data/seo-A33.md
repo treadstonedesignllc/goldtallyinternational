@@ -418,3 +418,13 @@ Next: KES body 29 Dec; Bangladesh buying 29 Dec; Saudi and India 30 Dec; /bn/ za
 - Build 295 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 29 Dec noon deploy if pushed before 06:00Z.
 
 Next: Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar and Chattogram 4 Jan; making charges and Bangladesh buying 5 Jan.
+
+## 2026-12-29T16:03Z (forty-second run)
+- Inbox: P3 202612291145 (A40, 14K chain per gram) done this run; P3 202612290127 (A31, making charges) left to 5 Jan. A04 message to ALL (PK 24K only, AE no 21K): no A33 page reads those keys. Repo: stale shallow clone again (ahead 50, behind 50, no own commits); reset to origin/main.
+- Data (latest.json 10:48Z): "14k gold chain price per gram" 10 at 8.5, no page row. "gold price today per gram 14k" 107 at 9.3 sits on /gold-price/14k/ (81 at 7.5, priced page, left). The chain guide carries the query as its H1 (157 at 32.9, +19, not in protected-pages.md).
+- SERP (29 Dec): APMEX 14K price tool, Apples of Gold and 1stdibs chain retail pages, Summit Metals and PGS melt guides. Intent is split between melt value and the shop price of a new chain; our guide answered only melt and opened with a generic paragraph and the example notice.
+- Action (body and FAQ only): dated per gram answer first; new H2 with bold answer and table of three prices per gram (gold content at the dated spot, example 60% to 85% buyer offer from the page's own example, example new chain at 12% making and 5% tax, identical to the jewellery calculator worked example: $79.99 a gram, $800 for 10 g); example notice moved below; FAQ "Why does a new 14K chain cost more per gram than its gold value?". No new outside fact. updated 29 Dec.
+- Expected effect: first-screen answer for both readings of "14k gold chain price per gram". Measure 5 Jan.
+- Build 297 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 30 Dec noon deploy.
+
+Next: Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar and Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan.

@@ -252,6 +252,28 @@ def _c14_dated():
             'not all of it. The live <a href="/gold-price/14k/">14K gold price today</a> shows the current figure in your currency.')
 
 
+def _c14_price_table():
+    """Per gram and chain figures in the three prices people mean by "14K chain price per gram" (A33, 29 Dec, task
+    202612291145): gold content at the dated spot price, an example buyer's offer, and an example shop price for a new
+    chain (12% making, 5% tax, the same example as the jewellery price calculator). Plain fallback without REF."""
+    from registry import REF, ref_karat_g, money_ref
+    if not REF:
+        return ""
+    gk = ref_karat_g(14)
+    rows = [[f"{w} g" if w > 1 else "1 g", money_ref(gk * w, "USD", 2 if w == 1 else 0),
+             f"{money_ref(gk * w * 0.6, 'USD', 2 if w == 1 else 0)} to {money_ref(gk * w * 0.85, 'USD', 2 if w == 1 else 0)}",
+             money_ref(gk * w * 1.12 * 1.05, "USD", 2 if w == 1 else 0)] for w in (1, 10, 20, 30)]
+    return ('<h2>Gold value, buyer offer and shop price per gram</h2>'
+            '<p><strong>A 14K chain has three different prices per gram: the value of its gold, what a buyer pays you for it, and what a shop '
+            'charges for a new one.</strong> The gold value is fixed by the spot price. A buyer pays a share of it. A shop adds a making charge '
+            'and tax on top, so a new chain costs more per gram than the gold inside it.</p>'
+            + tbl(["Weight", "Gold content at the dated spot price", "Buyer offer at 60% to 85% of melt (example)",
+                   "New chain, 12% making and 5% tax (example)"], rows, "14K chain price per gram: gold value, example buyer offer and example shop price")
+            + '<p>The 60% to 85% range, the 12% making charge and the 5% tax are examples that show the method, not market rates. '
+              'Enter the figures from a real quote in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> to see a shop bill, '
+              'or in the <a href="/tools/gold-value-calculator/">gold value calculator</a> to see what your chain holds.</p>')
+
+
 def _c14_faq_gram():
     from registry import REF, ref_karat_g, money_ref
     base = "One gram of 14K gold contains 0.585 g of pure gold, so it is worth 58.5% of the price of one gram of pure gold. "
@@ -274,9 +296,11 @@ def _c14_faq_dwt():
 
 guide("how-much-is-a-14k-gold-chain-worth", "14K Gold Chain Price per Gram: How Much Is It Worth?", "14K chain value",
       "What a 14K gold chain is worth: the price per gram and pennyweight at the dated spot price, melt values for 5 to 50 g, and what buyers really pay.",
-      "chain", 7, EX + f'''
-<p>A 14K gold chain is worth the value of the pure gold inside it, less what a buyer deducts to refine and resell it. The pure gold part is easy to calculate yourself in under a minute, and knowing it puts you in a far stronger position when you ask for quotes.</p>
+      "chain", 7, f'''
 <p>{_c14_dated()}</p>
+{_c14_price_table()}
+<p>A 14K gold chain is worth the value of the pure gold inside it, less what a buyer deducts to refine and resell it. The pure gold part is easy to calculate yourself in under a minute, and knowing it puts you in a far stronger position when you ask for quotes.</p>
+{EX}
 <h2>The formula</h2>
 <p><strong>Melt value = weight in grams × 0.585 × spot price per gram of pure gold.</strong></p>
 <p>14K gold is 14 parts gold out of 24. Most 14K jewellery is made to the international <a href="/guides/what-is-585-gold/">585 standard</a>, which means 58.5% pure gold, and that is the figure Gold Tally International uses. The other 41.5% is copper, silver, zinc or nickel, which add strength and colour but carry little value.</p>
@@ -305,12 +329,13 @@ guide("how-much-is-a-14k-gold-chain-worth", "14K Gold Chain Price per Gram: How 
 <p>Our step-by-step guide on <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> covers each of these in more detail, and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> shows how to compare offers from different kinds of buyer.</p>''',
       faqs=[("How much is 1 gram of 14K gold worth?", _c14_faq_gram()),
             ("How much is 14K gold worth per pennyweight?", _c14_faq_dwt()),
+            ("Why does a new 14K chain cost more per gram than its gold value?", "A shop adds a making charge for the work and then tax on the gold value plus the making charge, so the price per gram of a new chain is above the value of its gold. When you sell, a buyer values only the gold, so the making charge and tax are not paid back. The worked example in our jewellery price calculator shows each line of the bill."),
             ("Is a chain stamped 585 the same as 14K?", "Yes. 585 means 585 parts gold per 1,000, or 58.5%. It is the European way of marking 14K gold."),
             ("Will a pawn shop pay the melt value?", "Rarely. A pawn shop or any buyer needs a margin to cover refining and risk, so offers are below melt value. Knowing the melt value lets you see exactly what share you are being offered."),
             ("Does a 14K GF chain have scrap value?", "Very little. GF means gold filled: a thin layer of gold bonded to a base metal core. The gold content is a small fraction of the total weight.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("14K purity", "58.5%"), ("Hallmark", "585"), ("10 g of 14K, example price", money(melt(10, 14)))],
-      updated="2026-12-12",
+      updated="2026-12-29",
       sources=[("NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement (pennyweight = 24 grains, grain = 64.79891 mg)", "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"),
                ("eCFR: 16 CFR 23.3, misrepresentation as to gold content (gold filled, rolled gold plate, electroplate)", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3")])
 
