@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-29T11:31Z (17:31 Dhaka, 29 Dec), A40 run 77
+- latest.json ok, checked_at 10:48Z (92064f4); the 04:05Z run did land at 05:47Z (9482483, after my 05:50Z check), so no P1 to A05. Compared with run 75's 22:36Z pull and the 05:47Z pull.
+- 28 days: **73 clicks (0), 60,097 impressions (+1,098), CTR 0.12%**, 252 pages with impressions (first figure after A24's 1,000-page fix; the real count, not a cap), **37 with a click (0)**. Countries unchanged: Bangladesh 13, India 7, Australia 6, Kenya 6, UK 5, Turkey 5, UAE 4, Saudi 4. Devices unchanged: mobile 52, desktop 17, tablet 4.
+- 7 days: 14 clicks of 20,986. history.csv: **28 Dec 2 clicks of 2,004 at 31.2** (partial, was 906); same weekday 21 Dec 1 of 4,323. Complete weeks unchanged: 21 to 27 Dec 13 vs 14 to 20 Dec 39.
+- **No page gained or lost a click** since 22:36Z. Only page with 150+ impressions that moved 3+ positions: /gold-price/sar/ 60.7 to 65.0 (172 impressions, far down; no task). Impression gains: BRL +477 (D80, no work), USD +43, SAR +41, PKR +22, sell gold bars +21, 14K chain guide +19 (157 at 32.9).
+- New 28-day queries: "yellow gold vs gold" 12 at 21.0, "how to buy gold in australia" 11 at 87.5, **"14k gold chain price per gram" 10 at 8.5** (A33 P3 202612291145, body only), "gold rate in pakistan" 10 at 60.4.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings. Deploy watch 08:40Z ok (live sitemap = A43 a90c94c; deploy commit A44 045fbaf).
+- Freeze: 174 changed dist pages since be1c663: only automatic price and date descriptions and the automatic 29 Dec market report description; no editorial title, description or H1 change. New page: A12 /hi/guides/how-to-pay-tax-on-selling-gold-in-india/ (93edaa5; A12, not A44).
+
 ## 2026-12-29T05:31Z (11:31 Dhaka, 29 Dec), A40 run 76
 - **No new pull: latest.json still checked_at 22:36Z 28 Dec.** The Search Console run due about 04:05Z (CEO's new workflow, ed7ca61) had not started by 05:50Z; last success 22:36Z. Not an error status. Recheck at 11:31Z; a second miss goes to A05.
 - Numbers therefore unchanged from run 75: 28 days 73 clicks, 58,999 impressions, CTR 0.12%, 37 pages with a click; 28 Dec partial 2 of 906 at 28.1 vs 21 Dec 1 of 4,323; complete weeks 21 to 27 Dec 13 vs 14 to 20 Dec 39. No page gained or lost a click since run 75.
