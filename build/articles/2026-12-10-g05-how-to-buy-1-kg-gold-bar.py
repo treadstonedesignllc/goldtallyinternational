@@ -22,7 +22,7 @@ _units = [
 ]
 
 _specs = [
-    ["Royal Mint 1 kg cast bar", "999.9", "32.150 oz pure gold", "53.00 x 118.00 mm, 8 mm thick", "Unique serial number"],
+    ["Royal Mint 1 kg cast bar", "999.9", "999.9 g (32.148 oz) pure gold", "53.00 x 118.00 mm, 8 mm thick", "Unique serial number"],
     ["Perth Mint 1 kg cast bar", "99.99%", "32.148 oz gold, minimum gross weight 1,000.010 g", "Maximum 112.00 x 52.00 x 9.00 mm", "Serial numbered"],
     ["Shanghai Gold Exchange 1 kg ingot (SGEB1-2019)", "Au99.99 only", "Treated as 1,000.00 g, no negative tolerance", "115 mm by 52.5 mm, each plus or minus 2 mm", "Weight label and serial number"],
 ]
@@ -148,7 +148,8 @@ guide("how-to-buy-1-kg-gold-bar", "1 kg Gold Bar: Size in cm, Price Today and Ho
             ("Can I sell part of a 1 kg gold bar?", "No. A bar is sold whole. If you may want to sell in stages, smaller bars give more flexibility at a higher cost per gram.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("1 kg in troy ounces", f"{_kg_oz:.4f} oz"), ("1 kg in tola", f"{_kg_tola:.3f}"), ("Retail fineness", "999.9")],
-      howto=_kg_steps, date="2026-12-10", updated="2026-12-20", cat="howto",
+      howto=_kg_steps, date="2026-12-10", updated="2026-12-29", cat="howto",
+      corrections=[("2026-12-29", "The specifications table gave the gold content of the Royal Mint 1 kg cast bar as 32.150 oz pure gold. A 1,000 g bar at 999.9 fineness holds 999.9 g of pure gold, which is 32.148 troy ounces of 31.1034768 g (NIST Handbook 44), the same figure the Perth Mint gives for its kilobar; 32.150 oz is the gross weight of 1,000 g. The table now reads 999.9 g (32.148 oz) pure gold.")],
       sources=[("Karnataka Commercial Taxes Department: Updated schedule of CGST rates on goods as on 31 March 2021, under Notification 1/2017-Central Tax (Rate) (Schedule V, 1.5% central GST: headings 7108 and 7113)", "https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf"),
                ("Royal Mint: 1kg gold bar cast", "https://www.royalmint.com/invest/bullion/bullion-bars/gold-bars/1-kg-gold-bar-cast/"),
                ("The Perth Mint: 1kg gold cast bar", "https://perthmint.com/shop/bullion/cast-bars/1-kilo-gold-cast-bar"),
