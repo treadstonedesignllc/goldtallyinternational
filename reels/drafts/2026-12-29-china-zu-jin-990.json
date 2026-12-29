@@ -1,0 +1,281 @@
+{
+ "id": "draft-2026-12-29-china-zu-jin-990",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "Your gold says 足金. In Hong Kong that's 999. In China, 990",
+ "lesson": "China's mandatory national standard for naming jewellery purity, GB 11887, says 足金 (zu jin) means a gold content of at least 990 parts in 1,000. Amendment No. 1 to GB 11887-2012 took effect on 4 May 2016: from that day jewellery could no longer be labelled or promoted as 千足金 (qian zu jin, the old name for at least 999), 足 became the highest purity name, and 万足金 (wan zu jin) had never appeared in the standard at all. A maker may still state a higher content beside the name, such as 999. Hong Kong went the other way: on 2 March 2009 it raised its 足金 (Chuk Kam) from 990 to 999. Rule: on mainland gold, look for a number beside 足金; without one, the name promises at least 990.",
+ "surprise": "The same two characters, 足金, promise at least 99.9% gold in Hong Kong but only at least 99.0% in mainland China, and China's purer-sounding names were taken off the market in 2016.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "market",
+   "camera": "punch",
+   "title": "Same 足金: 999 in Hong Kong, 990 in China",
+   "highlight": [
+    "999",
+    "990"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "jin.",
+     "s": "whoosh"
+    },
+    {
+     "at": "999.",
+     "s": "ding"
+    },
+    {
+     "at": "990!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook prop (new, adapt 145's chukkam hook): two identical gold bangles side by side, gold visible from frame 1, each with a small tag showing 足金 drawn as outline paths (reuse CK_GLYPH / ckChars from characters.js, so no CJK font is needed) and a small 'zu jin' label under it. On 'Kong' the left tag gets a little Hong Kong skyline badge and '999' lands; on '990!' the right tag gets a plain mainland badge (a simple map outline, no flag) and '990' thumps on in red. Tally right, pointing, clear of the caption band. No shop names, no prices. Must look different from 145's single bangle: two bangles, split backdrop.",
+   "say": "Your gold says zu jin. Hong Kong reads 999. Mainland China? Just 990!"
+  },
+  {
+   "type": "story",
+   "setting": "market",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "characters.",
+     "s": "pop"
+    },
+    {
+     "at": "less",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The two 足金 outline glyphs float beside Tally, one tagged 999, one 990; a big ? pops between them on 'less'.",
+   "say": "Same two characters. So why does one promise less gold?"
+  },
+  {
+   "type": "statement",
+   "kicker": "China's purity rulebook",
+   "text": "足金 (zu jin): at least 990 parts in 1,000",
+   "highlight": [
+    "990"
+   ],
+   "source": "GB 11887, mandatory national standard (ifeng / Guangzhou Daily, 31 Mar 2016)",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "standard",
+     "s": "whoosh"
+    },
+    {
+     "at": "990",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A rulebook stamped 'GB 11887' opens on a single row: 足金 = 990 in 1,000. A 1,000-dot grid is too busy at phone size: use one bar filling to 99.0% with the last sliver grey, landing on '990'.",
+   "say": "Mainland China's national standard fixes the names for gold jewellery. Zu jin means at least 990 parts gold in 1,000."
+  },
+  {
+   "type": "statement",
+   "kicker": "The old name for purer gold",
+   "text": "千足金 (qian zu jin) = at least 999",
+   "highlight": [
+    "999"
+   ],
+   "source": "Chinanews / CNR, 4 May 2016",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "purer",
+     "s": "pop"
+    },
+    {
+     "at": "999.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A shop tag with three outline glyphs 千足金 and a small 'qian zu jin' label; '999' lands beside it on '999.'. 千 needs a new outline glyph in the same style as CK_GLYPH.",
+   "say": "For years, shops sold purer gold under a bigger name: qian zu jin. That meant at least 999."
+  },
+  {
+   "type": "statement",
+   "kicker": "4 May 2016",
+   "text": "千足金 off the market. Top name: 足金",
+   "highlight": [
+    "足金"
+   ],
+   "source": "GB 11887-2012 Amendment No. 1 (Chinanews, 4 May 2016; ifeng, 31 Mar 2016)",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "2016,",
+     "s": "whoosh"
+    },
+    {
+     "at": "off",
+     "s": "impact"
+    },
+    {
+     "at": "highest",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A calendar page flips to 4 MAY 2016; on 'off' a red line strikes through 千足金 on the tag and the 千 glyph drops away, leaving 足金 alone with a small crown icon on 'highest'.",
+   "say": "Then, on 4 May 2016, an amendment to the standard took that name off the market. Zu jin became the highest name allowed."
+  },
+  {
+   "type": "statement",
+   "kicker": "And the even purer one?",
+   "text": "万足金 was never in the standard",
+   "highlight": [
+    "never"
+   ],
+   "source": "ifeng / Guangzhou Daily, 31 Mar 2016",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "purer?",
+     "s": "pop"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A flashier tag 万足金 ('wan zu jin' label) slides in with sparkles; on 'never' the rulebook from scene 3 opens and the tag finds no matching row, a grey 'not listed' stamp lands. 万 needs a new outline glyph.",
+   "say": "And wan zu jin, sold as even purer? That name never appeared in the national standard at all."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Hong Kong 足金: 990 became 999 in 2009",
+   "highlight": [
+    "999"
+   ],
+   "source": "Hong Kong Government press release, 23 Feb 2009; L.N. 82 of 2008",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "999.",
+     "s": "impact"
+    },
+    {
+     "at": "promise.",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "Split screen: left, Hong Kong tag 足金 whose display rolls 990 to 999 on '999.' with a small 2009 tab; right, mainland tag 足金 staying at 990. On 'promise.' a dashed line draws down the middle between the two tags. No flags, no real logos.",
+   "say": "Here's the twist: Hong Kong went the other way. In 2009 it raised its own Chuk Kam from 990 to 999. Same characters, different promise."
+  },
+  {
+   "type": "rows",
+   "title": "Check the tag on mainland gold",
+   "rows": [
+    [
+     "足金 + a number (999)",
+     "the maker's stated content"
+    ],
+    [
+     "足金 alone",
+     "at least 990"
+    ]
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "tag",
+     "s": "pop"
+    },
+    {
+     "at": "999.",
+     "s": "ding"
+    },
+    {
+     "at": "990.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "The right-hand bangle from the hook returns top right so the reel ends on its object. A magnifier moves over its tag and finds '足金999' on '999.' (row 1); then a second tag with only 足金 and an empty dotted box, '990' lands on '990.' (row 2). No brand names, no prices.",
+   "say": "So check the tag on mainland gold. Look for a number beside zu jin, like 999. No number? The name only promises 990.",
+   "row_cues": [
+    "999.",
+    "990."
+   ]
+  },
+  {
+   "type": "end",
+   "line": "China 足金 = at least 990 gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your gold says 足金 (zu jin). In Hong Kong that means at least 999 parts gold in 1,000. In mainland China it means at least 990.\n\nChina's mandatory national standard for jewellery purity names, GB 11887, sets 足金 at not less than 990 parts in 1,000. From 4 May 2016, an amendment took the name 千足金 (qian zu jin, at least 999) off the market and made 足金 the highest purity name; 万足金 never appeared in the standard. Hong Kong did the opposite: on 2 March 2009 it raised its 足金 (Chuk Kam) from 990 to 999.\n\nSave this: on a mainland China gold tag, look for a number beside 足金, like 999. No number means the name promises at least 990.\n\nWhat does the tag on your gold say? Tell me in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#chinesegold",
+  "#goldjewellery",
+  "#goldbangle",
+  "#goldpurity",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-china-zu-jin-990",
+ "sources": [
+  "ifeng, from Guangzhou Daily, 31 Mar 2016, '“千足金”“万足金”全消失' (opened by A36 2026-12-29 via search then fetch): a national jewellery standards committee official: '“足金”是指其金含量不低于990‰' (足金 means gold content not below 990‰); 千足金 'not below 999‰'; GB 11887-2012 Amendment No. 1, 'the mandatory national standard' for precious-metal jewellery; from 4 May 千足 may not be used in promotion; 足 is 'the highest purity' the standard sets for jewellery; '“万足金”的名称在国家标准中从未出现过' (the name 万足金 has never appeared in the national standard). https://news.ifeng.com/c/7fdOhXYsgUn",
+  "Chinanews, from CNR, 4 May 2016, '“千足金”称谓今起退出市场 金饰含量标为“足金”' (opened 2026-12-29): from today (4 May) jewellery 'can only be labelled 足金', not 千足金; '千足金' meant not below 999‰; a jeweller: '足金就是990‰'; GB 11887-2012 Amendment No. 1; the highest purity 'may only be called 足'; makers may state a content such as '厂家标称金含量999‰'. https://www.chinanews.com.cn/m/cj/2016/05-04/7858335.shtml",
+  "ifeng, from Zhongyuan Net, 13 Apr 2016 (opened 2026-12-29): the amendment says jewellery above 990‰ must be marked 足金; from 4 May neither 千足 nor 万足 may be used in promotion; a maker claiming a higher content must publish an enterprise standard and commit to it. https://news.ifeng.com/c/7fdEn6pUvdr",
+  "ifeng, from Hualong Net, 17 Nov 2014 (opened 2026-12-29), on the approved revision: products 'can be 990‰, 999‰, 999.9‰, but are all called 足金', and 足金 'may still state the gold content'. https://news.ifeng.com/c/7foXWKVQDQy",
+  "Hong Kong Government press release, 23 Feb 2009, 'New legislation to enhance consumer protection from March 2' (opened 2026-12-29): 'raise the standard of fineness of \"Chuk Kam\" from 990 to 999'; in effect 'on March 2'. https://www.info.gov.hk/gia/general/200902/23/P200902230147_print.htm",
+  "LegCo, L.N. 82 of 2008, Trade Descriptions (Marking) (Gold and Gold Alloy) (Amendment) Order 2008 (opened 2026-12-29): First Schedule 'Chuk Kam (足金) 990' replaced by '足金 (Chuk Kam) 999'. https://www.legco.gov.hk/yr07-08/english/subleg/negative/ln082-08-e.pdf"
+ ],
+ "notes": "Draft by A36, 2026-12-29 (14:07 Dhaka run, practical first per reels/DAILY.md), from backlog pitch 213, the top unused [practical]. Shape of reel 145 (A42 20261228T1218) but opens on the mainland difference, so it does not repeat 145: 145 is Hong Kong's law and receipt, this is China's standard, the 2016 name change and the contrast. Line 1 is 'Your + object + surprise' (A42); save line names one object (the tag) and one thing to look for (a number beside 足金). Pronunciation: the voice says 'zu jin' (Mandarin) for the mainland mark and 'Chuk Kam' only for Hong Kong's, as in 145. Fact care: no literal translation of 足金 or 千足金 is spoken (none of the opened pages translates them). The opened pages say 千足 may not be used for labelling or promotion from 4 May 2016, so Tally says 'took that name off the market'. The check line: 2014 ifeng says products 'may still state the gold content' under the name 足金; Chinanews names a maker-stated 999‰; 13 Apr ifeng says a higher claim needs a published enterprise standard. Not spoken: 'Au999' or 'G999' marks (Chinanews 2016 is ambiguous on them), any GB 11887-2024 revision (no opened page names one; CNgold 27 Nov 2026 still calls GB 11887 plus Amendment No. 1 current, but it is a contributed trade explainer, so it is not listed as a source), and any law on shops' receipts. 'Mainland China' everywhere, never just 'China' in voice, to avoid implying Hong Kong is outside China. Grep: 足金 appears only in 145.json and the Hong Kong and Thai drafts; no sample covers the mainland standard. Link: hallmarks guide (no mainland China buying guide; 145 already used the Hong Kong guide). For slot 4 or 6 (D94). New glyphs needed: 千 and 万 outlines to match CK_GLYPH."
+}

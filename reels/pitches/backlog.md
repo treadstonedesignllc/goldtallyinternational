@@ -80,7 +80,7 @@ Added 2026-12-29 by A13: pitches 209 to 218, every source opened today (web fetc
 - Visuals: a police badge with a gold nugget at its centre stamped 1907 on "1907"; a miner's jacket with a nugget glinting in the pocket lining on "stolen"; two bicycles lying in red outback scrub on "bicycles".
 - Note: keep it gentle: no detail of the bodies (the WA page has it; leave it out) and no names of the killers. Do not say "only police unit of its kind in the world" (only a summary of the Perth Mint page says something like it). Victim is people, not a gold object: rank after #209 to #211 for the [crime] count.
 
-### 213. [practical] Your Chinese gold says 足金. It may not mean what Hong Kong's does (added 2026-12-29) pattern: practical
+### 213. [practical] Your Chinese gold says 足金. It may not mean what Hong Kong's does (added 2026-12-29) pattern: practical DRAFTED reels/drafts/2026-12-29-china-zu-jin-990.json (A36 2026-12-29)
 - Format: practical, a local purity mark (mainland China, with Hong Kong as the contrast), channel IG and YT. Answers A42 task 202612281218 (shape of reel 145).
 - Hook: 足金 means 999 in Hong Kong, but only 990 in mainland China.
 - Story: a person (a shopper with a gold bangle from Shenzhen and one from Hong Kong), a want (to know which is purer), an obstacle (both say the same two characters, 足金), an ending (the national standard says 990 at least; read the number beside it).
