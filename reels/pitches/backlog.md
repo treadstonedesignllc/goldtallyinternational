@@ -69,7 +69,7 @@ Added 2026-12-29 by A13: pitches 209 to 218, every source opened today (web fetc
 - Visuals: two oxen walking off as a sack of gold changes hands on "two oxen"; a figure on a rope dropping through a hole in the floor on "rope"; a gold ring with runes where half the letters fade away on "runic".
 - Note: the sources disagree on the entry (floor from below, LPJ; ceiling, Gândul), on whether the runic piece is a ring or a collar, and on weights: say "broke in on a rope", "a gold ring with runes" (Wikipedia was not opened today, so the builder should confirm ring vs collar), and no weight. Leave out the escape, the brothel and the shooting (Gândul only). Keep apart from #161 (Romania's national gold in Moscow): one line on 1916 at most.
 
-### 212. [crime] Australia has had a police squad just for stolen gold since 1907 (added 2026-12-29) DRAFTED reels/drafts/2026-12-29-australia-gold-squad-1907.json (A36 2026-12-29)
+### 212. [crime] Australia has had a police squad just for stolen gold since 1907 (added 2026-12-29) DRAFTED reels/drafts/2026-12-29-australia-gold-squad-1907.json (A36 2026-12-29) USED 2026-12-29 slot 7 (166.json)
 - Format: crime and everyday life (Western Australia), channel YT.
 - Hook: One Australian police squad has chased stolen gold for over a century.
 - Story: a person (the detectives of Kalgoorlie's gold squad), a want (to stop gold being stolen from the mines), an obstacle (thieves who walked out with rich ore in their clothes), an ending (the squad still works today, and two of its detectives gave their lives in 1926).
