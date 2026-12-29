@@ -1,0 +1,385 @@
+{
+  "updated": "2026-12-29T12:20:00Z",
+  "price_note": "Spot gold rose 0.7% to $3,616.28 an ounce by 06:22 GMT on Tuesday 29 December, after falling more than 1% on Monday, and US gold futures for February were up 0.7% at $3,629.80, Reuters reported.",
+  "fundamental": {
+    "score": -0.64,
+    "confidence": "Medium"
+  },
+  "headline": "Gold up 0.7% at $3,616 as metals rebound; Fed minutes on 30 December and Hormuz attacks in focus",
+  "summary": "Spot gold rose 0.7% to $3,616.28 an ounce by 06:22 GMT on 29 December after a fall of more than 1% on Monday, Reuters reported, with silver up 1.5%, platinum up 3.1% and palladium up 3%. Gold is still on track for its largest annual fall since 2013, down more than 16% this year, and traders priced an 82% chance of a Fed rate rise in January on the CME FedWatch tool. Two tankers were hit by projectiles near Oman on 28 December and a Qatari gas carrier was struck in the Strait of Hormuz, while Iran said it will not negotiate with the US until the naval blockade ends. Bearish weight is 6 and bullish weight 2 out of 9, with one neutral factor, a raw reading of -0.89, adjusted by 0.25 towards zero to -0.64 because a January rate rise is already largely priced in; confidence is medium. The reading is lower than the last brief mainly because central bank buying was not re-checked against its source this run and is left out.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its policy rate this month to a range of 4.00% to 4.25% and signalled more increases next year, and traders priced an 82% chance of another rise in January on the CME FedWatch tool, Reuters reported on 29 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "FXStreet reported on 29 December that the euro revisited a 21-month low against the US dollar ahead of the Fed minutes. Tim Waterer of KCM Trade told Reuters that \"in the absence of a larger dollar or oil pullback, gold's immediate upside looks capped.\" A stronger dollar makes dollar-priced gold more expensive for buyers outside the US.",
+      "source": {
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
+      }
+    },
+    {
+      "name": "Year-end weakness after a large annual fall",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Gold is on track for its biggest annual decline since 2013, having lost over 16% this year, Reuters reported. Selling pressure has been steady through the final weeks of the year.",
+      "source": {
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
+      }
+    },
+    {
+      "name": "Iran, the Strait of Hormuz and shipping attacks",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "The UK Maritime Trade Operations centre said one tanker was hit by an unknown projectile 9 nautical miles east of Kumzar, Oman, injuring one crew member, and a second 7 nautical miles north of Khasab on 28 December, Reuters reported. Nakilat said its LNG carrier Bu Samra was struck by unidentified objects in the strait, the fourth such incident involving a Qatari gas carrier this month, and Iran said it would not negotiate with the US unless the naval blockade ends. Risk to energy shipping usually supports demand for safe assets.",
+      "source": {
+        "title": "Al Jazeera: Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+      }
+    },
+    {
+      "name": "US strikes on Cuba",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "US warplanes bombed military facilities in Havana in the early hours of Monday 28 December to destroy drones and other weapons, President Donald Trump said, Reuters reported. Gold fell on the day as the dollar firmed, so the strikes have so far not lifted demand for safe assets.",
+      "source": {
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-29",
+      "title": "Spot gold rises 0.7% to $3,616.28 by 06:22 GMT; silver up 1.5%, platinum up 3.1% and palladium up 3%",
+      "source": "Asharq Al-Awsat (Reuters)",
+      "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus",
+      "impact": "neutral",
+      "why": "Buyers returned after Monday's fall, while an 82% chance of a January Fed rate rise keeps the gain small."
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Silver trades at $42.77 an ounce, up 2.20% on the day, and the gold to silver ratio eases to 84.59",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612290933",
+      "impact": "neutral",
+      "why": "A rebound across precious metals shows buying after steep year-end losses; silver is down 39.84% this year."
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Qatari LNG carrier Bu Samra is struck by unidentified objects in the Strait of Hormuz, with no crew injured",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+      "impact": "bullish",
+      "why": "It is the fourth incident involving a Qatari gas carrier in Gulf waters this month, keeping risk to energy supplies in place."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Two tankers are hit by projectiles near Oman, and Iran says it will not negotiate while the US naval blockade continues",
+      "source": "Jerusalem Post (Reuters)",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-919633",
+      "impact": "bullish",
+      "why": "Repeated attacks on shipping and stalled talks keep geopolitical risk high."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "US warplanes bomb military facilities in Havana to destroy drones and other weapons, Trump says",
+      "source": "Asharq Al-Awsat (Reuters)",
+      "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus",
+      "impact": "neutral",
+      "why": "Gold fell on the day of the strikes as the dollar firmed, outweighing safe-haven demand."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Markets price about an 85% chance of a January Fed rise; the median Fed projection for end-2027 is 4.625%",
+      "source": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
+      "impact": "bearish",
+      "why": "Expectations of further rate rises support yields and the dollar, which usually weigh on gold."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Fed minutes lead a holiday-shortened week, with every measure of inflation above 3%",
+      "source": "ABC News (AP)",
+      "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244",
+      "impact": "bearish",
+      "why": "Inflation above the Fed's 2% target supports the case for more rate rises."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Federal Reserve's 8 and 9 December meeting",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2027-01-01T00:00:00Z",
+      "event": "US markets closed for New Year's Day",
+      "country": "US",
+      "why": "Holiday closures thin trading, and prices can move more sharply in thin markets.",
+      "source": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
+    }
+  ],
+  "watch": [
+    "Whether the 82% chance of a January Fed rate rise on the CME FedWatch tool changes after the minutes of the December meeting on 30 December at 19:00 GMT.",
+    "The dollar after the euro revisited a 21-month low against it on 29 December.",
+    "Further attacks on tankers and gas carriers in the Strait of Hormuz and any change in Iran's position on talks with the US.",
+    "Any further US action on Cuba after the 28 December strikes on Havana.",
+    "Price moves in thin trade before the New Year's Day market closure on 1 January."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T00:26:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T06:25:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-28T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T18:15:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T00:25:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T06:22:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T12:20:00Z",
+      "fundamental": -0.64
+    }
+  ]
+}

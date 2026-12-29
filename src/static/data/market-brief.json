@@ -1,114 +1,120 @@
 {
-  "updated": "2026-12-29T06:22:00Z",
-  "price_note": "Spot gold rose 0.5% to $3,612.37 an ounce by 01:36 GMT on Tuesday 29 December, after a 1.3% fall on Monday, and US gold futures were up 0.6% at $3,625.15, Investing.com reported.",
+  "updated": "2026-12-29T12:20:00Z",
+  "price_note": "Spot gold rose 0.7% to $3,616.28 an ounce by 06:22 GMT on Tuesday 29 December, after falling more than 1% on Monday, and US gold futures for February were up 0.7% at $3,629.80, Reuters reported.",
   "fundamental": {
-    "score": -0.35,
+    "score": -0.64,
     "confidence": "Medium"
   },
-  "headline": "Gold edges up to $3,612 in Asia after Monday's fall; Hormuz attacks and Fed minutes in focus",
-  "summary": "Spot gold rose 0.5% to $3,612.37 an ounce by 01:36 GMT on 29 December after falling 1.3% on Monday, Investing.com reported, and is on track for an annual fall of more than 16%, its steepest since 2013. Traders priced an 83% chance of a quarter point Fed rate rise in January on the CME FedWatch tool, the dollar index is near 22-month highs and Kitco put the US 10-year yield at about 5.024%. A tanker was struck near Khasab, Oman, and the US said it destroyed an Iranian sea drone suspected of laying mines in the Strait of Hormuz, while Cuba cut ties with Washington after the 28 December strikes on Havana. Bearish weight is 6 and bullish weight 3 out of 10, with one neutral factor, a raw reading of -0.60, adjusted by 0.25 towards zero to -0.35 because a January rate rise is already largely priced in; confidence is medium.",
+  "headline": "Gold up 0.7% at $3,616 as metals rebound; Fed minutes on 30 December and Hormuz attacks in focus",
+  "summary": "Spot gold rose 0.7% to $3,616.28 an ounce by 06:22 GMT on 29 December after a fall of more than 1% on Monday, Reuters reported, with silver up 1.5%, platinum up 3.1% and palladium up 3%. Gold is still on track for its largest annual fall since 2013, down more than 16% this year, and traders priced an 82% chance of a Fed rate rise in January on the CME FedWatch tool. Two tankers were hit by projectiles near Oman on 28 December and a Qatari gas carrier was struck in the Strait of Hormuz, while Iran said it will not negotiate with the US until the naval blockade ends. Bearish weight is 6 and bullish weight 2 out of 9, with one neutral factor, a raw reading of -0.89, adjusted by 0.25 towards zero to -0.64 because a January rate rise is already largely priced in; confidence is medium. The reading is lower than the last brief mainly because central bank buying was not re-checked against its source this run and is left out.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its target range by a quarter point to 4 to 4.25% on 9 December by a 12 to 0 vote. Traders priced an 83% chance of another quarter point rise in January on the CME FedWatch tool, Investing.com reported on 29 December, and Kitco put the US 10-year Treasury yield at about 5.024% on 28 December. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its policy rate this month to a range of 4.00% to 4.25% and signalled more increases next year, and traders priced an 82% chance of another rise in January on the CME FedWatch tool, Reuters reported on 29 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Federal Reserve: Federal Reserve issues FOMC statement, 9 December 2026",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index rose 0.3% on Monday 28 December and stayed near 22-month highs, Investing.com reported; Kitco had it at about 106.37 in early US trade, near its highest level in nearly two years. A stronger dollar makes dollar-priced gold more expensive for buyers outside the US.",
+      "detail": "FXStreet reported on 29 December that the euro revisited a 21-month low against the US dollar ahead of the Fed minutes. Tim Waterer of KCM Trade told Reuters that \"in the absence of a larger dollar or oil pullback, gold's immediate upside looks capped.\" A stronger dollar makes dollar-priced gold more expensive for buyers outside the US.",
       "source": {
-        "title": "Kitco: Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba",
-        "url": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following"
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
       }
     },
     {
       "name": "Year-end weakness after a large annual fall",
       "direction": "bearish",
       "weight": 1,
-      "detail": "Gold is on track for an annual fall of more than 16%, its steepest yearly drop since 2013, and is more than 35% below its January record of $5,594.82 an ounce, Investing.com reported. Selling pressure has been steady through the final weeks of the year.",
+      "detail": "Gold is on track for its biggest annual decline since 2013, having lost over 16% this year, Reuters reported. Selling pressure has been steady through the final weeks of the year.",
       "source": {
-        "title": "Yahoo Finance (Investing.com): Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-amid-geopolitical-021935503.html"
-      }
-    },
-    {
-      "name": "US strikes on Cuba",
-      "direction": "neutral",
-      "weight": 1,
-      "detail": "US forces struck a military facility and naval shipyard in Havana from 2 a.m. Eastern on 28 December, and two US officials told CBS News the operation was limited with no further strikes planned. Al Jazeera reported on 29 December that President Trump left further military action on the table, Cuba cut ties with Washington and President Miguel Diaz-Canel said Cuba \"will not make concessions\". Gold fell on the day of the strikes as the dollar rose.",
-      "source": {
-        "title": "Al Jazeera: US strikes Cuba live, Havana slams imperial aggression, vows no concessions",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
       }
     },
     {
       "name": "Iran, the Strait of Hormuz and shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "The UK Maritime Trade Operations centre said a tanker was struck by an unidentified projectile 7 nautical miles north of Khasab, Oman, at 18:18 GMT on 28 December, and US Central Command said it destroyed an Iranian sea drone suspected of trying to lay mines in the strait, Iran International reported. President Trump said Iran is in its \"final period\". Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "The UK Maritime Trade Operations centre said one tanker was hit by an unknown projectile 9 nautical miles east of Kumzar, Oman, injuring one crew member, and a second 7 nautical miles north of Khasab on 28 December, Reuters reported. Nakilat said its LNG carrier Bu Samra was struck by unidentified objects in the strait, the fourth such incident involving a Qatari gas carrier this month, and Iran said it would not negotiate with the US unless the naval blockade ends. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
-        "title": "Iran International: live updates on Iran and the Strait of Hormuz",
-        "url": "https://www.iranintl.com/en/liveblog/202612267802"
+        "title": "Al Jazeera: Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
       }
     },
     {
-      "name": "Central bank gold buying",
-      "direction": "bullish",
+      "name": "US strikes on Cuba",
+      "direction": "neutral",
       "weight": 1,
-      "detail": "Central banks bought a net 321 tonnes of gold in the third quarter, 42% more than a year earlier, lifting buying in the first nine months to 675 tonnes, 6% above the same period of 2025, the World Gold Council reported. Steady official buying supports demand over the longer term but is not driving daily moves.",
+      "detail": "US warplanes bombed military facilities in Havana in the early hours of Monday 28 December to destroy drones and other weapons, President Donald Trump said, Reuters reported. Gold fell on the day as the dollar firmed, so the strikes have so far not lifted demand for safe assets.",
       "source": {
-        "title": "World Gold Council: Gold Demand Trends Q3 2026, central banks",
-        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
+        "title": "Asharq Al-Awsat (Reuters): Gold rises on bargain-hunting; Fed minutes in focus",
+        "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-29",
-      "title": "Spot gold rises 0.5% to $3,612.37 by 01:36 GMT after Monday's 1.3% fall; silver up 0.9% at $42.30",
-      "source": "Yahoo Finance (Investing.com)",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-amid-geopolitical-021935503.html",
+      "title": "Spot gold rises 0.7% to $3,616.28 by 06:22 GMT; silver up 1.5%, platinum up 3.1% and palladium up 3%",
+      "source": "Asharq Al-Awsat (Reuters)",
+      "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus",
       "impact": "neutral",
-      "why": "Geopolitical risk lifted gold early on Tuesday, while an 83% chance of a January Fed rate rise kept gains small."
+      "why": "Buyers returned after Monday's fall, while an 82% chance of a January Fed rate rise keeps the gain small."
     },
     {
       "date": "2026-12-29",
-      "title": "Cuba cuts ties with Washington and says it will not make concessions; Trump leaves further action open",
+      "title": "Silver trades at $42.77 an ounce, up 2.20% on the day, and the gold to silver ratio eases to 84.59",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612290933",
+      "impact": "neutral",
+      "why": "A rebound across precious metals shows buying after steep year-end losses; silver is down 39.84% this year."
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Qatari LNG carrier Bu Samra is struck by unidentified objects in the Strait of Hormuz, with no crew injured",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-      "impact": "neutral",
-      "why": "No new strike has been reported since 28 December, and markets have so far reacted mainly through a firmer dollar."
-    },
-    {
-      "date": "2026-12-28",
-      "title": "A tanker is hit by a projectile off Khasab, Oman, and the US says it destroyed an Iranian sea drone suspected of laying mines",
-      "source": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
       "impact": "bullish",
-      "why": "Attacks on shipping in the Strait of Hormuz keep the risk to energy supplies in place."
+      "why": "It is the fourth incident involving a Qatari gas carrier in Gulf waters this month, keeping risk to energy supplies in place."
     },
     {
       "date": "2026-12-28",
-      "title": "Gold falls to $3,586.40, down 1.36%, and silver loses 2.27% at 8:31 a.m. ET as the dollar strengthens",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following",
-      "impact": "bearish",
-      "why": "The dollar index near a two-year high and a US 10-year yield of about 5.024% weigh on precious metals."
+      "title": "Two tankers are hit by projectiles near Oman, and Iran says it will not negotiate while the US naval blockade continues",
+      "source": "Jerusalem Post (Reuters)",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-919633",
+      "impact": "bullish",
+      "why": "Repeated attacks on shipping and stalled talks keep geopolitical risk high."
     },
     {
       "date": "2026-12-28",
-      "title": "US strikes a military facility and naval shipyard in Havana; officials say no further strikes are planned",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+      "title": "US warplanes bomb military facilities in Havana to destroy drones and other weapons, Trump says",
+      "source": "Asharq Al-Awsat (Reuters)",
+      "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus",
       "impact": "neutral",
-      "why": "Gold fell rather than rose on the day, as interest rates and the dollar outweighed safe-haven demand."
+      "why": "Gold fell on the day of the strikes as the dollar firmed, outweighing safe-haven demand."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Markets price about an 85% chance of a January Fed rise; the median Fed projection for end-2027 is 4.625%",
+      "source": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
+      "impact": "bearish",
+      "why": "Expectations of further rate rises support yields and the dollar, which usually weigh on gold."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Fed minutes lead a holiday-shortened week, with every measure of inflation above 3%",
+      "source": "ABC News (AP)",
+      "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244",
+      "impact": "bearish",
+      "why": "Inflation above the Fed's 2% target supports the case for more rate rises."
     }
   ],
   "calendar": [
@@ -117,35 +123,24 @@
       "event": "Minutes of the Federal Reserve's 8 and 9 December meeting",
       "country": "US",
       "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
-      "when": "2027-01-05T15:00:00Z",
-      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "when": "2027-01-01T00:00:00Z",
+      "event": "US markets closed for New Year's Day",
       "country": "US",
-      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
-      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
-    },
-    {
-      "when": "2027-01-08T13:30:00Z",
-      "event": "US Employment Situation report for December",
-      "country": "US",
-      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
-      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      "why": "Holiday closures thin trading, and prices can move more sharply in thin markets.",
+      "source": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
     }
   ],
   "watch": [
-    "Whether the 83% chance of a January Fed rate rise on the CME FedWatch tool changes after the minutes of the December meeting on 30 December.",
-    "The November JOLTS report on 5 January and the December US jobs report on 8 January.",
-    "The dollar index near 22-month highs and US 10-year yields around 5%.",
-    "Further attacks on tankers in the Strait of Hormuz and any US action on Iran or Cuba.",
-    "Price moves in thin trade during the holiday-shortened year-end week."
+    "Whether the 82% chance of a January Fed rate rise on the CME FedWatch tool changes after the minutes of the December meeting on 30 December at 19:00 GMT.",
+    "The dollar after the euro revisited a 21-month low against it on 29 December.",
+    "Further attacks on tankers and gas carriers in the Strait of Hormuz and any change in Iran's position on talks with the US.",
+    "Any further US action on Cuba after the 28 December strikes on Havana.",
+    "Price moves in thin trade before the New Year's Day market closure on 1 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-14T12:15:00Z",
-      "fundamental": -0.55
-    },
     {
       "updated": "2026-12-14T18:16:00Z",
       "fundamental": -0.55
@@ -381,6 +376,10 @@
     {
       "updated": "2026-12-29T06:22:00Z",
       "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T12:20:00Z",
+      "fundamental": -0.64
     }
   ]
 }
