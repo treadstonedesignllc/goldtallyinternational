@@ -64,9 +64,11 @@ def formula(title="Formula, with your numbers", body=""):
     return f'<div class="formula"><div class="formula-h">{title}</div><div data-o="formula">{body}</div></div>'
 
 
-def value_tool(pfx="v", heading=True, k=14):
+def value_tool(pfx="v", heading=True, k=14, nxt=False):
     h = '<h2>Gold value calculator</h2><p class="muted small">What your gold is worth as metal, today.</p>' if heading else ""
     d = _value_defaults(k) or {}
+    nx = ('<p class="tool-next">To follow this value: add the piece to <a href="/my-gold/">My Gold Vault</a> to see what it is worth each day, '
+          'or set a free <a href="/alerts/">price alert</a> to get an email when 24K gold reaches a price per gram you choose.</p>') if nxt else ""
     return f'''<form class="tool" data-tool="value" novalidate aria-label="Gold value calculator">
 <div class="tool-in">{h}
 <div class="fgrid">
@@ -80,6 +82,7 @@ def value_tool(pfx="v", heading=True, k=14):
 <dl class="kv"><dt>Total weight</dt><dd data-o="grams">{d.get("grams", "")}</dd><dt>Pure gold content</dt><dd data-o="pure">{d.get("pure", "")}</dd><dt>Price per gram at this karat</dt><dd data-o="perg">{d.get("perg", "")}</dd>
 <dt class="tot">At <span data-o="offerpct">80%</span> of melt, you would receive</dt><dd class="tot" data-o="offer">{d.get("offer", "")}</dd></dl>
 <div class="note">Buyers pay less than melt value. Refiners, dealers and pawnbrokers deduct their refining cost and margin, so always ask what percentage of melt a buyer pays before you sell.</div>
+{nx}
 {formula(body=d.get("formula", ""))}
 {STAMP}
 </div></form>'''

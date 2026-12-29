@@ -173,7 +173,7 @@ def value_faq_weight():
 tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value Calculator: What Is My Gold Worth Per Gram Today?",
           value_desc(),
           "Gold value calculator: how much is your gold worth?", value_lede(),
-          art.art_value(), ui.value_tool("v", heading=False),
+          art.art_value(), ui.value_tool("v", heading=False, nxt=True),
           f'''<h2>How the value is calculated</h2>
 <p><strong>Melt value = weight in grams × purity × spot price per gram of pure gold.</strong></p>
 <p>Purity comes from the karat: 24K is calculated as pure gold, 22K as 91.67%, 21K as 87.5%, 18K as 75%, 14K as 58.5%, 10K as 41.7% and 9K as 37.5%. Weights in tola, troy ounces, pennyweight or kilos are converted to grams first.</p>
