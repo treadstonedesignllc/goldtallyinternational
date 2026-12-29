@@ -19,6 +19,14 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-29T14:55Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-29-australia-gold-squad-1907 | 8 | 9 | 9 | 8 | 9 | 8.6 | USED (166.json, slot 7, scored after the build) | Searched, then fetched Wikipedia GSDU, WA Government memorial (14 Apr 2026), ADB Walsh and Monument Australia; every voice line of 166.json confirmed (builder's fixes 'were out investigating gold theft' and 'is still on the case' match WA Gov and Wikipedia). 'Only regular police at many remote mines' rests on Wikipedia (present tense, citing an older police page): kept, as 'many' matches. Hook 8: 'since 1907' is a date, not yet a picture. Delivered reel needs no fix. check.py ok on draft and 166.json. |
+
+- Note: scored after the build for the second day running (157, 166); builders should take READY #183 Thai baht before unscored drafts (D107).
+
 ## Drafts, checked 2026-12-29T09:46Z
 
 | draft | H | S | St | C | A | total | status | notes |
