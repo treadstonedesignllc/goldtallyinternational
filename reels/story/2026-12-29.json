@@ -1,0 +1,435 @@
+{
+ "id": "story-2026-12-29",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-29",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: wind over a cold creek and a lone fiddle; a bright chime on 'Gold Bottom', a heavy hit on 'insult'",
+  "2": "rise: low drums and a fire crackle under the insult and the tobacco, a rising string swell to the nugget, near silence before 'Nobody tells Henderson.'",
+  "3": "release then quiet: a slow cello under the 200 claims and the 100,000, a lone piano under 'co-discoverer'; the last note hangs on 'them?'"
+ },
+ "title": "Henderson found Klondike gold first. One insult cost him",
+ "title_options": [
+  {
+   "text": "Henderson found Klondike gold first. One insult cost him",
+   "pick": true
+  },
+  {
+   "text": "One insult cost him the Klondike gold rush",
+   "pick": false
+  },
+  {
+   "text": "He told one man about his gold. The others found the Klondike",
+   "pick": false
+  }
+ ],
+ "on_screen_hook": "One insult cost him the Klondike.",
+ "lesson": "In summer 1896 Robert Henderson, a prospector from Nova Scotia, found promising gold on a creek he named Gold Bottom in the Yukon. Heading downstream for supplies he met George Carmack and Carmack's brothers-in-law, Skookum Jim and Tagish Charlie, and told Carmack to stake there, but said he did not want 'any damn Siwashes' (a slur for Indigenous people) staking on that creek; later he refused to sell them tobacco. On Rabbit Creek, soon renamed Bonanza, the three found gold on 16 or 17 August 1896; Jim and Charlie said Jim made the find while washing a dishpan. They registered their claims without telling Henderson, who learned weeks later that more than 200 claims had been staked. About 100,000 people set out for the Klondike. Henderson never became wealthy; in 1929 the Historic Sites and Monuments Board named him co-discoverer with Carmack. He died in 1933.",
+ "surprise": "The prospector who pointed George Carmack toward the Klondike missed the strike because he had insulted the two Tagish men with him, and they, by their account Skookum Jim, found the gold and never told him.",
+ "acts": {
+  "1": "scenes 1 to 3: the hook, Henderson's find at Gold Bottom, the meeting with Carmack, Jim and Charlie",
+  "2": "scenes 4 to 7: the insult, the tobacco, Jim's thumb-sized nugget on Rabbit Creek, nobody tells Henderson (twist, about 60%)",
+  "3": "scenes 8 to 11: 200 claims already staked, 100,000 stampeders and Henderson never rich, named co-discoverer in 1929, the question to the viewer"
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "goldfield",
+   "camera": "punch",
+   "title": "One insult cost him the Klondike.",
+   "highlight": [
+    "insult",
+    "Klondike."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "insult",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "Klondike.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "One insult costs a prospector the Klondike gold strike.",
+   "visual_note": "A cold Yukon creek in 1896, gold glinting in the gravel. A bearded prospector turns his back on two men; behind him the gold flies away up the valley like sparks. Tally at the right, wide eyed, pointing."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "mountain",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "1896.",
+     "s": "ding"
+    },
+    {
+     "at": "Scotia,",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "Bottom.",
+     "s": "ding"
+    }
+   ],
+   "say": "Yukon, 1896. Robert Henderson, from Nova Scotia, finds gold on a creek he names Gold Bottom.",
+   "visual_note": "Robert Henderson, a lean, bearded man in a battered hat (shown, never voiced), kneels by a narrow mountain creek with a gold pan; flecks of gold shine as he grins and pushes a hand-painted 'GOLD BOTTOM' sign into the bank. Tally peeks over his shoulder."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Carmack",
+     "s": "whoosh"
+    },
+    {
+     "at": "Jim",
+     "s": "pop"
+    },
+    {
+     "at": "Charlie.",
+     "s": "pop"
+    }
+   ],
+   "say": "He meets George Carmack and Carmack's brothers-in-law, Skookum Jim and Tagish Charlie.",
+   "visual_note": "Where two rivers meet, a raft bumps a riverbank camp. George Carmack waves from the fire; beside him stand Skookum Jim and Tagish Charlie, Tagish men in heavy coats, with fishing gear. Henderson steps off the raft. Tally sits on a log between them."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "invites",
+     "s": "ding"
+    },
+    {
+     "at": "insult:",
+     "s": "impact"
+    },
+    {
+     "at": "creek.",
+     "s": "impact"
+    }
+   ],
+   "say": "He invites Carmack to stake near him. Then he adds an insult: no Indigenous men on his creek.",
+   "visual_note": "Henderson claps Carmack on the shoulder and points upstream, then turns and jabs a finger at Jim and Charlie, shaking his head. The firelight dims on their faces. Tally winces."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tobacco.",
+     "s": "pop"
+    },
+    {
+     "at": "creek.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Later he even refuses them tobacco. So they try another creek.",
+   "visual_note": "At Henderson's camp, Jim holds out a coin; Henderson pulls his tobacco pouch away and turns his back. The three men shoulder their packs and walk off down a different valley. Tally watches them go."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "August",
+     "s": "ding"
+    },
+    {
+     "at": "washing",
+     "s": "whoosh"
+    },
+    {
+     "at": "nugget.",
+     "s": "coin"
+    }
+   ],
+   "say": "Rabbit Creek, August 1896. Jim is washing a pan. Out shines a thumb-sized nugget.",
+   "visual_note": "A small birch-lined creek in late summer. Skookum Jim crouches in the shallows rinsing a dishpan; he freezes as a thumb-sized gold nugget gleams in it. Carmack and Charlie run over. Tally leaps in the air."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "The turn",
+   "text": "Nobody tells Henderson.",
+   "highlight": [
+    "Nobody"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "stake",
+     "s": "pop"
+    },
+    {
+     "at": "register.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Henderson.",
+     "s": "impact"
+    }
+   ],
+   "say": "They stake claims and rush to register. Nobody tells Henderson.",
+   "hold": 0.9,
+   "visual_note": "Hands hammer wooden stakes into the creek bank; the men hurry downriver in a boat. Far over the ridge, Henderson keeps digging at Gold Bottom, alone, unaware. Tally spins round to the camera."
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "mountain",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "sad",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Weeks",
+     "s": "whoosh2"
+    },
+    {
+     "at": "two",
+     "s": "impact"
+    },
+    {
+     "at": "staked.",
+     "s": "impact"
+    }
+   ],
+   "say": "Weeks later, latecomers bring him the news. More than two hundred claims are already staked.",
+   "visual_note": "Two tired strangers with packs walk into Henderson's camp and point back over the hills. Henderson's pan drops. A map of the creeks fills with rows of tiny claim flags, two hundred of them. Tally holds his head."
+  },
+  {
+   "type": "number",
+   "act": 3,
+   "label": "people set out for the Klondike",
+   "value": 100000,
+   "prefix": "",
+   "suffix": "",
+   "sub": "Henderson never got rich",
+   "cue": "hundred",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "hundred",
+     "s": "coin"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "say": "About a hundred thousand people set out for the Klondike. Henderson never gets rich.",
+   "visual_note": "A long line of stampeders climbs a snowy pass, the counter spinning up to 100,000. In front of them, Henderson walks the other way with an empty pan. Tally points at him."
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "The ending",
+   "text": "Co-discoverer. 1929.",
+   "highlight": [
+    "1929."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1929,",
+     "s": "ding"
+    },
+    {
+     "at": "co-discoverer.",
+     "s": "coin"
+    },
+    {
+     "at": "snubbed.",
+     "s": "impact"
+    },
+    {
+     "at": "them?",
+     "s": "ding"
+    }
+   ],
+   "say": "In 1929, Canada names him co-discoverer. But the gold went to the men he snubbed. Would you have shared with them?",
+   "hold": 1.0,
+   "visual_note": "A bronze plaque is unveiled with Henderson's name first; beside it, the old campfire from scene 3 glows again with Jim and Charlie at it. Tally looks straight at the camera."
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "He shared the tip. Not the respect.",
+   "cta": "A new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves."
+  }
+ ],
+ "caption": "He found the Klondike's gold first. One insult made sure he never got rich.\n\nIn the summer of 1896 Robert Henderson, a prospector from Nova Scotia, was panning a Yukon creek he named Gold Bottom. Heading for supplies, he met George Carmack and Carmack's brothers-in-law, Skookum Jim and Tagish Charlie, Tagish men. Henderson told Carmack to come and stake near him, but said he did not want Indigenous men on his creek, and later refused to sell them tobacco. So the three tried Rabbit Creek instead. In August 1896 they struck gold there; by Jim and Charlie's account, Jim found it while washing a dishpan. They renamed it Bonanza Creek, staked their claims and went to register, and nobody told Henderson. By the time he heard, more than 200 claims were staked. About 100,000 people set out for the Klondike. Henderson never became wealthy. In 1929 Canada's Historic Sites and Monuments Board named him co-discoverer of the Klondike with Carmack.\n\nIf you had been Henderson at that campfire, what would you have done?\n\nFollow for a new gold story every day.",
+ "caption_options": [
+  {
+   "text": "He found the Klondike's gold first. One insult made sure he never got rich.\n\nIn the summer of 1896 Robert Henderson, a prospector from Nova Scotia, was panning a Yukon creek he named Gold Bottom. Heading for supplies, he met George Carmack and Carmack's brothers-in-law, Skookum Jim and Tagish Charlie, Tagish men. Henderson told Carmack to come and stake near him, but said he did not want Indigenous men on his creek, and later refused to sell them tobacco. So the three tried Rabbit Creek instead. In August 1896 they struck gold there; by Jim and Charlie's account, Jim found it while washing a dishpan. They renamed it Bonanza Creek, staked their claims and went to register, and nobody told Henderson. By the time he heard, more than 200 claims were staked. About 100,000 people set out for the Klondike. Henderson never became wealthy. In 1929 Canada's Historic Sites and Monuments Board named him co-discoverer of the Klondike with Carmack.\n\nIf you had been Henderson at that campfire, what would you have done?\n\nFollow for a new gold story every day.",
+   "pick": true
+  },
+  {
+   "text": "Robert Henderson told one man about his gold and insulted the other two. They found the Klondike.\n\nIn 1896 Henderson, from Nova Scotia, found gold on Gold Bottom creek and invited George Carmack to stake near him, but not Carmack's brothers-in-law, Skookum Jim and Tagish Charlie. In August the three struck gold on Rabbit Creek, renamed Bonanza, and never told him. More than 200 claims were staked before he heard. He was named co-discoverer in 1929, and never got rich.\n\nWhat would you have done at that campfire?",
+   "pick": false
+  },
+  {
+   "text": "The biggest gold strike in the Yukon, lost to one rude sentence.\n\nRobert Henderson found gold in 1896 and told George Carmack, but did not want Skookum Jim and Tagish Charlie staking near him. Weeks later he learned they had struck gold on Bonanza Creek and more than 200 claims were taken. About 100,000 people followed. Henderson never became wealthy.\n\nWould you have told Henderson about the gold?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truestory",
+  "#klondike",
+  "#goldrush",
+  "#yukon",
+  "#storytime"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truestory",
+    "#klondike",
+    "#goldrush",
+    "#yukon",
+    "#storytime"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#history",
+    "#klondikegoldrush",
+    "#prospecting",
+    "#canadianhistory"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldpanning",
+    "#betrayal",
+    "#yukonhistory",
+    "#historystory",
+    "#karma"
+   ],
+   "pick": false
+  }
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=story-klondike-henderson",
+ "sources": [
+  "The Canadian Encyclopedia, Discovering Gold in the Klondike (https://thecanadianencyclopedia.ca/en/article/klondike-gold-rush-feature): Henderson from Nova Scotia; Gold Bottom; going downstream for supplies he met 'George Washington Carmack and his brothers-in-law, Skookum Jim and Tagish Charley'; 'There's a chance for you, George, but I don't want any damn Siwashes staking on that creek'; refused to sell them tobacco; camp on August 16, find the next day; a 'thumb-sized nugget'; Jim and Charley said Jim, 'washing a dishpan in the creek, made the find' while Carmack claimed it; they went to register 'without giving a thought to telling Henderson'; Henderson 'never became wealthy' and 'is now credited as co-discoverer'",
+  "Doug Whyte, Robert Henderson's Search for Recognition, Great Unsolved Mysteries in Canadian History (https://canadianmysteries.ca/sites/klondike/contenders/controversy/3332en.html): born 1857 in Pictou County, Nova Scotia; met at the junction of the Yukon and Klondike rivers; discovery 17 August 1896; reliable sources agree Skookum Jim panned the first gold; Henderson learned weeks later from latecomers that 'more than two hundred claims had been staked on Bonanza and Eldorado'; on 17 May 1929 the Historic Sites and Monuments Board adopted a plaque naming Robert Henderson and George W. Carmack; 'never a wealthy man'; died 1933",
+  "Patricia Ellis, The Discovery of Gold in the Klondike, Summer of 1896 (https://canadianmysteries.ca/sites/klondike/context/3307en.html): 'The date was August 17, 1896'; Skookum Jim found the rich ground on Rabbit (Bonanza) Creek; they did not tell Henderson; all the rich ground quickly staked; Henderson died in 1933 in Vancouver",
+  "Henderson the Racist, Great Unsolved Mysteries in Canadian History (https://canadianmysteries.uvic.ca/sites/klondike/contenders/controversy/3299en.html): Henderson refused food and tobacco; Carmack never shared the news; he heard of the strike from miners",
+  "Canadian History Ehx, The Prospector Who Lost Out On A Fortune (https://canadaehx.substack.com/p/the-prospector-who-lost-out-on-a): he named the creek Gold Bottom; Carmack married to Keish's sister; Carmack 'never told him'; 'a small pension'; died 1933 in British Columbia",
+  "HISTORY.com, The Last Great Gold Rush (https://www.history.com/articles/the-last-great-gold-rush): Keish (Skookum Jim) and Ka'a Goox (Dawson Charlie) with Carmack; strike on August 16; 'Some 100,000 stampeders eventually set off for the Klondike'",
+  "US National Park Service, What Was the Klondike Gold Rush? (https://www.nps.gov/klgo/learn/goldrush.htm): 'In August, 1896, Skookum Jim and his family found gold near the Klondike River'; '100,000 hopeful miners'"
+ ],
+ "notes": "A49 29 Dec 2026. Playbook 29 Dec: 147 spoken words; frame 1 states object and outcome in one glance ('One insult cost him the Klondike'); no money figure is sourced for the strike itself, so the figure lands in scene 9 (100,000 stampeders, HISTORY and NPS) and 'more than two hundred claims' in scene 8; title leads with the named person and place. Twist (nobody tells Henderson) at about 60%. Choices: date said only as 'August 1896' (sources give 14, 16 or 17 August); the slur is not spoken or shown, Tally says 'an insult: no Indigenous men on his creek' (Canadian Encyclopedia quote is in the lesson only); Jim as finder is 'Jim is washing a pan' per Jim and Charlie's account (Canadian Encyclopedia, Whyte, Ellis, NPS) while Carmack claimed it; 'later he even refuses them tobacco' (sources: refused to sell, or refused food and tobacco) (Whyte: three weeks later; Canadian Encyclopedia places it at Gold Bottom); co-discoverer named by the Historic Sites and Monuments Board, 17 May 1929 (Whyte), said as 'Canada'; 'never gets rich' (Canadian Encyclopedia 'never became wealthy'). Left out: the $200 a month post (Whyte: a salary, others: a pension), the Hunker claim, Kate Carmack. 'Rabbit Creek' renamed Bonanza is in the caption only.",
+ "words": 147,
+ "planned_seconds": 58,
+ "twist_at_word": 88
+}
