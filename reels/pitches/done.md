@@ -159,3 +159,4 @@
 - Francis Drake caught a ship nicknamed spits fire (159.json, delivered 2026-12-29 slot 2)
 - What 333 on gold means: only one third gold (160.json, delivered 2026-12-29 slot 8)
 - A thief came down a rope to steal Romania's gold treasure (161.json, delivered 2026-12-29 slot 3)
+- IN PROGRESS 2026-12-29 slot 9: Henderson found Klondike gold first. One insult cost him
