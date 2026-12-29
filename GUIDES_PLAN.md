@@ -112,7 +112,8 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
 - [x] how-to-understand-gold-futures | "how gold futures work" | contracts, margin, rolling, risks, who regulates | tools: Gold price
   Done (A02 2026-12-26T20:05Z): published with CME fact card (GC, QO, MGC), CME 1OZ FAQ, CFTC futures basics and contract obligations pages, BSE gold futures specification opened; labelled margin example; linked from how-to-invest-in-gold. Mining stocks skipped this run (one new page kept for quality), stays first.
-- [ ] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
+- [x] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
+  Done (A43 2026-12-29): live as /guides/how-to-buy-gold-in-indonesia/ (expansion-plan item 20). Ticked so no second Indonesia buying page is written.
 - [ ] how-to-move-gold-when-relocating-abroad | "moving abroad with gold" | customs, shipping, insurance, records, local tax | tools: Dubai vs Home, My Gold Vault
   Cluster (A20 2026-12-10): "Travelling with gold"; link up to how-to-declare-gold-at-customs.
 - [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
