@@ -1,0 +1,31 @@
+{
+  "id": "sample-161",
+  "series": "tally",
+  "title": "A thief came down a rope to steal Romania's gold treasure",
+  "caption": "In 1875, a thief came down a rope to steal Romania's gold treasure.\n\nIn 1837 two stone-cutters at Pietroasele in Romania found a hoard of Gothic gold from the 4th century, later nicknamed the Hen with the Golden Chicks. There were 22 pieces. They were sold to a merchant, and the treasure later reached the Museum of Antiquities in Bucharest.\n\nIn November 1875 a former seminary student, a skilled acrobat, cut a hole and came down on a rope to take it. He got away with the gold, but the police caught him. Some pieces were cut up, some gold was melted, and the neck ring with its runic inscription was damaged. Only 12 of the 22 pieces survive today.\n\nWould you have caught him? Tell us in the comments.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#truecrime",
+    "#history",
+    "#romania",
+    "#treasure",
+    "#heist"
+  ],
+  "link": "https://www.goldtallyinternational.com/gold-price/eur/?utm_source=instagram&utm_medium=social&utm_campaign=tally-pietroasele-treasure",
+  "slot_utc": null,
+  "sources": [
+    "Le Petit Journal Bucarest, L'histoire fabuleuse du tresor de Pietroasele (opened 2026-12-29 by the slot 3 builder via search then fetch): 'découvert en 1837'; Ion Lemnaru and his father-in-law Stan Avram, quarrying limestone at Pietroasele, Buzau county; sold to Anastase Verusi for 'deux boeufs'; 'Initialement composé de 22 pièces', 'il n'en reste plus que 12'; theft of 20 November 1875 from the Museum of Antiquities in the University Palace, entry by rope; 'l'auteur du crime fut arrêté et jugé'; half of the runic collar lost. https://lepetitjournal.com/bucarest/communaute/lhistoire-fabuleuse-du-tresor-de-pietroasele-255399",
+    "Gandul, 25 Jan 2025, Povestea tezaurului de la Pietroasa sau Closca cu puii de aur (opened 2026-12-29): 'Closca cu puii de aur'; 'taranii pietrari Ion Lemnaru si Stan Avram'; late 4th century; thief 'fiu de preot, student seminarist, acrobat pasionat de circ'; hole 'prin tavan'; 'A fost arestat de politisti'; one piece sold to a jeweller-watchmaker 'care ar fi topit-o'; 'O parte din obiecte au fost deteriorate'; 'Numai 12 au fost recuperate'. https://www.gandul.ro/cultura/povestea-tezaurului-de-la-pietroasa-sau-closca-cu-puii-de-aur-despre-cum-a-fost-descoperit-furat-salvat-dintr-un-incendiu-si-retinut-de-sovietici-20412612",
+    "Newsweek Romania, 2 Dec 2024, Cum s-a furat tezaurul de la Pietroasa (opened 2026-12-29): found March to April 1837 in Buzau county; 'compus initial din 22 de piese', 'doar 12'; 20 November 1875, University building in Bucharest; 'fost student seminarist', 'excelent acrobat'; cut the ceiling and came down a rope; the neck ring 'grav mutilat prin taiere'; a fragment of the large dish 'topit in creuzet'. https://newsweek.ro/timp-liber/cum-s-a-furat-tezaurul-de-la-pietroasa-metoda-hotului-demna-de-tom-cruise-in-misiune-imposibila",
+    "The Vintage News, 24 Nov 2016 (opened 2026-12-29): found 1837 by Ion Lemnaru and Stan Avram; sold to a merchant named Verussi; 'There were 22 pieces in total, but only 12 have survived'; 'a neck ring with a Runic inscription'; late 4th to early 5th century. https://www.thevintagenews.com/2016/11/24/the-pietroasele-treasure-late-4th-century-hoard-of-gothic-gold-artifacts-discovered-in-an-ancient-grave-in-romania/",
+    "Wikiwand, Ring of Pietroassa (opened 2026-12-29): a gold torc-like necklace found in 1837 at Pietroassa (now Pietroasele), Buzau County, with a runic inscription. https://wikiwand.com/en/Ring_of_Pietroassa",
+    "Builder notes: sources disagree on floor or ceiling, so the voice says 'cut a hole and came down on a rope'; the oxen price (one source) and the thief's name (spellings differ) are left out; the trip to Russia is left out (1916 vs 1917); 'some gold was melted' rests on Newsweek (crucible) and Gandul (reportedly melted by a jeweller)."
+  ],
+  "sfx_events": 43,
+  "video": "samples-161.mp4",
+  "cover": "samples-161-cover.jpg",
+  "duration": 47.66,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
