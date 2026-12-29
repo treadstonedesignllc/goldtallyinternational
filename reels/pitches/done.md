@@ -160,4 +160,4 @@
 - What 333 on gold means: only one third gold (160.json, delivered 2026-12-29 slot 8)
 - A thief came down a rope to steal Romania's gold treasure (161.json, delivered 2026-12-29 slot 3)
 - Henderson found Klondike gold first. One insult cost him (162.json, delivered 2026-12-29 slot 9)
-- IN PROGRESS 2026-12-29 slot 4: A tiny anchor on your gold points to Birmingham's assay office
+- A tiny anchor on your gold points to Birmingham's assay office (163.json, delivered 2026-12-29 slot 4)
