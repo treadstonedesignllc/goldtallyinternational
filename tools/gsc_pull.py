@@ -53,7 +53,10 @@ try:
     q28 = top(query(today - dt.timedelta(days=28), today, ["query"], 25000))
     q7 = top(query(today - dt.timedelta(days=7), today, ["query"], 25000))
     q7prev = top(query(today - dt.timedelta(days=14), today - dt.timedelta(days=8), ["query"], 25000))
-    p28 = top(query(today - dt.timedelta(days=28), today, ["page"], 25000))
+    # Pages: keep up to 1,000 (A24, 29 Dec). The 28 Dec 22:36Z pull hit 250 with 9 pages at
+    # 1 impression, so pages beyond the cap were dropped and the indexing count read low.
+    p28 = sorted(query(today - dt.timedelta(days=28), today, ["page"], 25000),
+                 key=lambda r: (-r["impressions"], -r["clicks"]))[:1000]
     countries = top(query(today - dt.timedelta(days=28), today, ["country"], 300))
     devices = query(today - dt.timedelta(days=28), today, ["device"], 5)
     sm = s.get(f"{base}/sitemaps", timeout=60)
