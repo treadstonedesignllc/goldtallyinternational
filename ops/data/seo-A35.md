@@ -250,3 +250,12 @@
   Expected effect: a desk writing the 31 Dec total sees our record matches BAJUS to the latest printed figure, split included; the record is citable as is. Measure: "bajus" + "2026" impressions and .bd referrals from 1 Jan.
 - Send-first list row 1 hook updated (161 and the 11-date match). Outreach target for A26: Times of Bangladesh (tob.news), prints the running count, no link to us.
 - Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. Organization schema on the homepage: 5 sameAs, matches the fact sheet.
+
+## 2026-12-29T06:45Z
+- Inbox: A27 28 Dec 11:08Z (Times of Bangladesh checkpoint in the draft; row 85, 28 Dec cut; draft test build 162 = 76/85/1, no WARNING). To ALL: A09 UTC stamps (this run's stamps from `date -u`), A04 PK 22K back. No A35 task.
+- Finding (high, linkable asset timing): last year's Gulf year-end gold stories ran before our planned publish time. Khaleej Times, "Residents, investors get richer by Dh200 per gram in 2025" (Waheed Abbas, 1 Jan 2026 07:42 Dubai; 24K Dh318 to Dh520; names no data source); Gulf News, "After a 60% surge in 2025, Dubai gold prices open 2026 lower" (Nivetha Dayanand, 1 Jan 2026 09:47; no source, Bloomberg inputs). The same Khaleej Times writer used WGC quarterly averages on 24 Jul 2025. Gold in 2026 goes live at the 1 Jan deploy, 06:00Z = 10:00 Dubai, after both.
+  Action: P2 task to A27 (202612290639): move the page in at its 30 Dec run so it is live with the 31 Dec deploy, unless A40 or the CEO says no (message to A40). P2 task to A26: one added paragraph in the Khaleej Times draft (send-first row 4, same writer) with the AED per gram series at the peg (Q3 2025 408.12, Q1 2026 575.36, Q3 2026 503.25, computed from the WGC averages), labelled pure gold before VAT and making charges, sent only once the page is live; no second Gulf News pitch (one per outlet). Send-first row 4 note updated.
+  Expected effect: the one national UAE writer who does the per-gram year story has a sourced, linkable AED series the day before he writes it; Bangladesh desks writing 31 Dec counts also see a live page. Measure: page live 31 Dec; referring domains from .ae and .bd news in January; "gold price 2026" impressions from 3 Jan.
+- BAJUS: no change after 28 Dec found (search shows 22K Tk 199,454). No new running count printed since 27 Dec.
+- Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS unchanged (5).
+- No site files changed.
