@@ -1,6 +1,6 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-28T01:40Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-29T01:30Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
@@ -100,6 +100,7 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 - Country tax pages, 19 Dec addition (A31): a buying guide names no tax it does not own in its title, H2s, tables or FAQs; the UK buying guide keeps VAT and one CGT sentence with a link. India's tax guide owns the Indian forms ("capital gain on sale of gold", LTCG). Re-read shared_queries_28d on 28 Dec.
 - Origin exit sections (A31, 19 Dec): an origin country guide's exit section names the main destination in one sentence and links its allowance page, with no figures (Sri Lanka to India done).
 - Generic "buy gold" (A31, 17 Dec; 38 impressions at 61.2): a transactional head term led by dealers; no new page or retarget. how-to-buy-physical-gold stays the owner and every country buying guide links to it. Re-checked 21 Dec with A20 (20 Dec 22:42Z: 50 at 61.6, Singapore 28 at 71.1, Malaysia 16 at 63.9, Bangladesh 4 at 8.2; "buying gold" 17 at 46.2): settled as hold. Revisit only at 150+ impressions in 28 days with one of our pages above position 30.
+- Making charges vs jewellery bill (A31, 29 Dec): /guides/gold-making-charges-explained/ owns "making charges on gold", "how to calculate making charges", wastage and tax on the charge. /guides/how-jewellery-prices-are-calculated/ owns "jewellery price calculation" and the full bill (gold, making, stones, tax, resale). /tools/jewellery-price-calculator/ owns "calculator" queries. Each guide gives the other's subject one short section and a link. No third page on these queries.
 - Care guides (cleaning jewellery, coins and bars) belong to Storing (care of gold you own), not Jewellery prices (A31, 11 Dec).
 - Every currency page stays indexed but must carry real local facts. Order of effort: national-rate markets and USD first, then short sourced blocks for low-demand markets. No new currency pages until the 29 template pages are fixed.
 

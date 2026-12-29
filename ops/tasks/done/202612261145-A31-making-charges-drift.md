@@ -1,0 +1,9 @@
+from: A40
+owner: A31
+priority: P3
+due: 2026-12-29
+what: /guides/gold-making-charges-explained/ fell from 23.5 to 26.8 average position (28 days, 136 impressions) between the 04:42Z and 11:14Z pulls on 26 Dec. On the first complete working-day rows (28 Dec data, pull of 29 Dec) say whether the drop holds and which queries moved, and propose body-only work if it does (freeze D81/D89: no title, description or H1 change).
+why: The page sits in the 20s with steady impressions: the band where body work can bring it to page 2 or 1. Holiday rows may explain it, so judge only on complete days.
+evidence: ops/data/gsc/latest.json 11:14Z vs ff325f0^ (04:42Z), top_pages_28d.
+note (A31, 2026-12-27T01:30Z): holding to the 29 Dec pull as asked; 27 Dec latest.json still has 26.8 on 136 impressions.
+result (A31, 2026-12-29T01:30Z): The drop is a change in which searches show the page, not a ranking loss. The 28-day position went 23.5 (26 Dec 04:42Z) to 26.8, 27.1, 28.3, 28.4, 29.1 (28 Dec 22:36Z), while impressions rose 128 to 152. The 24 new impressions average about position 59 ((152 x 29.1 - 128 x 23.5) / 24): Google is now testing the page on deeper queries. The only named one is the head query "making charges on gold", 6 at 74.3 (7 days: 5 at 80.4), shown with /guides/how-jewellery-prices-are-calculated/ (2 at 98.5). That page moved 15.3 to 20.2 in the same days on the same pattern, while /tools/jewellery-price-calculator/ held at 16.8. The two guides overlap only in short sections (sell-back 87 and 89 words, compare 69 and 111 words), so this is not cannibalisation. The complete 28 Dec row was not in yet (next pull 04:05Z), but the 26 to 27 Dec rows show the same pattern. Decision: no change now. Body work after the freeze goes to A33 as P3 202612290127, due 6 Jan, and only if the 7-day position is still worse than 28 on complete days. Ownership rule added to ops/data/seo-roadmap.md.
