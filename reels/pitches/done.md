@@ -158,3 +158,4 @@
 - He walked off with a pure gold tea bowl in his backpack (158.json, delivered 2026-12-29 slot 1)
 - Francis Drake caught a ship nicknamed spits fire (159.json, delivered 2026-12-29 slot 2)
 - What 333 on gold means: only one third gold (160.json, delivered 2026-12-29 slot 8)
+- IN PROGRESS 2026-12-29 slot 3: Romania Pietroasele treasure stolen on a rope (#211)

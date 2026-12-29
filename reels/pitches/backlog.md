@@ -58,7 +58,7 @@ Added 2026-12-29 by A13: pitches 209 to 218, every source opened today (web fetc
 - Visuals: a big galleon with a cartoon cannon puff and the word CACAFUEGO on its stern on "spits fire"; chests, a small gold pile and a mountain of silver bars sliding across to a smaller ship on "26 tons"; the name on the stern flipping to CACAPLATA on "spits silver".
 - Note: say "spits fire" and "spits silver" (LOC's gloss is "emit"); keep the joke clean. Gold is the smaller part of the haul (80 lb vs 26 tons of silver): Tally can say so. No modern money value. History.com is the only opened page with the cargo figures: credit "one account".
 
-### 211. [crime] A student stole Romania's "Hen with the Golden Chicks" through a ceiling (added 2026-12-29) victim: gold
+### 211. [crime] A student stole Romania's "Hen with the Golden Chicks" through a ceiling (added 2026-12-29) victim: gold IN PROGRESS 2026-12-29 slot 3 (161.json)
 - Format: crime, famous treasure (Romania), channel YT and IG.
 - Hook: Romania's golden treasure was found, sold for two oxen, then stolen.
 - Story: a person (Dumitru Pantazescu, a seminarian who had been a circus acrobat), a want (the Pietroasele treasure, Gothic gold of the 4th century, in a museum in Bucharest), an obstacle (a locked display room), an ending (caught, and most of the gold saved, but some pieces damaged and one melted).
