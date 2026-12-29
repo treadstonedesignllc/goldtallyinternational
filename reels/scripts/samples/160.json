@@ -1,1 +1,484 @@
-{}
+{
+ "id": "160",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "curious",
+ "title": "What 333 on gold means: only one third gold",
+ "lesson": "The stamp 333 is a fineness in thousandths: 333 parts in 1,000 are gold (33.3%, 8 karat) and the rest is other metals such as copper and silver. Germany's fineness law of 16 July 1884, still in force, lets gold and silver jewellery be made, sold and stamped at any fineness, if the fineness is stated in thousandths. In Austria a 333 piece does not count as gold jewellery; the Austrian minimum for gold jewellery is 585.",
+ "surprise": "A ring sold and stamped as gold in Germany is only one third gold, and across the border in Austria the same ring no longer counts as gold jewellery.",
+ "on_screen_hook": "333 gold. Only one third gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "ring333",
+    "pos": "left",
+    "size": 600,
+    "stamp_cue": "333.",
+    "pie_cue": "third"
+   },
+   "title": "333 gold. Only one third gold.",
+   "highlight": [
+    "333",
+    "third"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "333.",
+     "s": "impact"
+    },
+    {
+     "at": "third",
+     "s": "impact"
+    }
+   ],
+   "say": "Your gold says 333. That means only one third of it is gold."
+  },
+  {
+   "type": "gold333",
+   "mode": "grid",
+   "title": "333 parts in every 1,000",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "num_cue": "333",
+   "k_cue": "8",
+   "hold": 0.2,
+   "sfx": [
+    {
+     "at": "333",
+     "s": "riser"
+    },
+    {
+     "at": "gold.",
+     "s": "ding"
+    },
+    {
+     "at": "8",
+     "s": "impact"
+    }
+   ],
+   "say": "333 parts in every 1,000 are gold. That's 8 karat."
+  },
+  {
+   "type": "gold333",
+   "mode": "metals",
+   "title": "The other two thirds",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "q_cue": "thirds",
+   "cu_cue": "copper",
+   "ag_cue": "silver",
+   "ot_cue": "metals",
+   "hold": 0.2,
+   "sfx": [
+    {
+     "at": "thirds?",
+     "s": "pop"
+    },
+    {
+     "at": "Copper,",
+     "s": "impact"
+    },
+    {
+     "at": "silver",
+     "s": "pop"
+    },
+    {
+     "at": "metals.",
+     "s": "pop"
+    }
+   ],
+   "say": "The other two thirds? Copper, silver and other metals."
+  },
+  {
+   "type": "gold333",
+   "mode": "law",
+   "title": "Germany, law of 1884",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "de_cue": "Germany,",
+   "year_cue": "1884,",
+   "force_cue": "force,",
+   "any_cue": "any",
+   "hold": 0.2,
+   "sfx": [
+    {
+     "at": "Germany,",
+     "s": "whoosh"
+    },
+    {
+     "at": "1884,",
+     "s": "impact"
+    },
+    {
+     "at": "force,",
+     "s": "ding"
+    },
+    {
+     "at": "any",
+     "s": "impact"
+    }
+   ],
+   "say": "In Germany, that's legal gold. A law from 1884, still in force, lets jewellery be stamped at any fineness."
+  },
+  {
+   "type": "gold333",
+   "mode": "bars",
+   "title": "The catch",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "low_cue": "stamp",
+   "thou_cue": "thousandths.",
+   "hold": 0.2,
+   "sfx": [
+    {
+     "at": "catch:",
+     "s": "riser"
+    },
+    {
+     "at": "stamp",
+     "s": "pop"
+    },
+    {
+     "at": "thousandths.",
+     "s": "ding"
+    }
+   ],
+   "say": "The catch: the stamp must give the gold in thousandths."
+  },
+  {
+   "type": "gold333",
+   "mode": "border",
+   "title": "The twist",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "at_cue": "Austria",
+   "no_cue": "no",
+   "floor_cue": "585.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Austria",
+     "s": "pop"
+    },
+    {
+     "at": "no",
+     "s": "impact"
+    },
+    {
+     "at": "585.",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist. Carry that ring into Austria and it no longer counts as gold jewellery. Austria starts at 585."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "wall": false,
+   "hold": 0.2,
+   "prop": {
+    "type": "ring333",
+    "pos": "left",
+    "size": 600,
+    "stamp_cue": "333.",
+    "read_cue": "read"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Same",
+     "s": "pop"
+    },
+    {
+     "at": "door.",
+     "s": "impact"
+    },
+    {
+     "at": "number.",
+     "s": "ding"
+    }
+   ],
+   "say": "Same ring, same 333. Gold in Germany, not next door. Look inside yours and read the number."
+  },
+  {
+   "type": "end",
+   "line": "333 = 33.3% gold, 8 karat",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your gold says 333. That means only one third of it is gold.\n333 is a fineness mark in thousandths: 333 parts in every 1,000 are pure gold, 33.3%, which is 8 karat. The other two thirds are copper, silver and other metals such as zinc or tin.\nIn Germany it is legal gold jewellery: the fineness law of 1884, still in force, lets gold and silver jewellery be stamped at any fineness, as long as the fineness is given in thousandths.\nThe twist: in Austria a 333 piece does not count as gold jewellery. Austria's floor for gold jewellery is 585, which is 14 karat.\nSave this for the next time you check a stamp. What number is inside your ring?",
+ "hashtags": [
+  "#gold",
+  "#333gold",
+  "#goldstamp",
+  "#8karat",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-333-gold",
+ "sources": [
+  "Gesetz über den Feingehalt der Gold- und Silberwaren (FeinGehG), full text on jurawelt.com (opened for A46, 29 Dec 2026): \"Ausfertigungsdatum: 16.07.1884\"; in force 1 January 1888 (§10); last amended 31.8.2015. §1: \"Gold- und Silberwaren dürfen zu jedem Feingehalt angefertigt und feilgehalten werden.\" §5(1): \"Schmucksachen von Gold und Silber dürfen in jedem Feingehalt gestempelt werden und ist in diesem Fall der letztere in Tausendteilen anzugeben.\" The 585 figure in §2(1) applies to Geräte (utensils), not jewellery. https://jurawelt.com/gesetze/liste-f/feingehg-gesetz-ueber-den-feingehalt-der-gold-und-silberwaren/ (official text: https://www.gesetze-im-internet.de/feingehg/BJNR001200884.html, refused to the fetch tool today; A45 quoted it on 29 Dec)",
+  "Gold & Co (Austria), lexicon '333er Gold: Schmuck mit 8 Karat' (opened 29 Dec 2026): \"besteht jedoch nur zu 33,3% aus purem Gold, die übrigen 66,6% aus anderen Metallen, wie z. B. Kupfer, Silber, Zink oder Zinn\"; \"In Karat entspricht 333er Gold 8 Karat.\"; \"Ein Schmuckstück aus 333er Gold zählt daher in Österreich nicht als Goldschmuck\"; Austrian minimum for gold jewellery 585. https://www.goldundco.at/lexikon/333er-gold-8-karat/",
+  "WKO (Austrian Economic Chamber), Punzierung, 1 Aug 2025 (opened 29 Dec 2026): gold items \"mit einem Mindestfeingehalt von 585 Tausendstel\" are tested and stamped under the Punzierungsgesetz; lower finenesses must be stated exactly on the label. https://www.wko.at/branchen/handel/juwelen-uhren-kunst-antiquitaeten-briefmarken/punzierung.html",
+  "GOV.UK, Hallmarking is the law: guidance summary (opened 29 Dec 2026, context only, not in the voice): \"the fineness mark of 9 carat gold is 375. This tells us that the alloy must have at least 375 parts gold per 1,000.\" https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary",
+  "Arithmetic: 8 / 24 = 33.3%; 333 / 1,000 = 33.3%."
+ ],
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "Your gold says 333. That means only one third of it is gold.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "note": "Pick. Playbook shape 'Your gold says X. That means Y.' 333 thousandths = 33.3% (FeinGehG §5(1) thousandths rule; Gold & Co: 33.3% pure gold). The reel delivers why: 8 karat, the rest is other metals, German law allows any fineness, Austria does not count it.",
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "Two thirds of this gold ring isn't gold.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "note": "No stamp in the line, so the viewer cannot check their own piece; second choice."
+  },
+  {
+   "n": 3,
+   "hook": "This ring is legal gold in Germany. Not in Austria.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "Needs a second to land; no number."
+  },
+  {
+   "n": 4,
+   "hook": "333 gold is only 33.3% gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "Flat, no 'your'."
+  },
+  {
+   "n": 5,
+   "hook": "Your 8 karat gold is two thirds copper and silver.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "truth 4: the rest can include zinc or tin, and the shares vary; 'copper and silver' alone overstates."
+  },
+  {
+   "n": 6,
+   "hook": "Cross one border and your gold ring stops being gold jewellery.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 25,
+   "usable": true,
+   "note": "Twist given away first; unclear which ring until later."
+  },
+  {
+   "n": 7,
+   "hook": "The weakest gold stamp in Germany says 333.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 3,
+   "worldwide": 3,
+   "visual": 4,
+   "total": 20,
+   "usable": false,
+   "note": "truth 3: German law sets no jewellery floor; 333 is only the lowest common stamp."
+  },
+  {
+   "n": 8,
+   "hook": "Your ring says 333. Half of the world wouldn't call it gold.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 2,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 2: 'half of the world' is not sourced. Rejected."
+  },
+  {
+   "n": 9,
+   "hook": "Germany lets jewellers stamp gold at any purity.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 3,
+   "visual": 2,
+   "total": 21,
+   "usable": false,
+   "note": "Rule first, no object, low punch."
+  },
+  {
+   "n": 10,
+   "hook": "Is your 333 gold really gold?",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "Question opening (three of three lost in slot 8)."
+  },
+  {
+   "n": 11,
+   "hook": "Your gold is stamped 333. Your gold is a third gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": true,
+   "note": "Repetitive; weaker rhythm than the pick."
+  },
+  {
+   "n": 12,
+   "hook": "This 333 ring is legal gold. In Austria it isn't.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": true,
+   "note": "Close, but twist spent in frame 1."
+  },
+  {
+   "n": 13,
+   "hook": "The gold of the poor: 333.",
+   "shock": 2,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 4,
+   "worldwide": 3,
+   "visual": 3,
+   "total": 18,
+   "usable": false,
+   "note": "Dealer nickname, reads as a judgement; truth 4 as a nickname only."
+  },
+  {
+   "n": 14,
+   "hook": "1884 law: any gold purity can be stamped.",
+   "shock": 2,
+   "curiosity": 3,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 2,
+   "visual": 2,
+   "total": 17,
+   "usable": false,
+   "note": "Context first trivia; loses."
+  },
+  {
+   "n": 15,
+   "hook": "Your 333 gold ring is fake.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "False: 333 is real, legal, truthfully stamped. Rejected."
+  }
+ ],
+ "from": "reels/viral/2026-12-29.json"
+}
