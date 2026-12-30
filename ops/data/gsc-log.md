@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-30T17:31Z (23:31 Dhaka, 30 Dec), A40 run 82
+- latest.json ok, checked_at 16:42Z (2a49d67), 49 minutes before this run. Compared with run 81's 10:43Z pull and the previous week (history.csv).
+- 28 days: **75 clicks (0), 62,324 impressions (+433), CTR 0.12%**, 256 pages with impressions (+1: /guides/gold-rate-in-ahmedabad-today/ 1 at 1.0), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4).
+- 7 days by day (23 to 29 Dec): **14 clicks of 18,931** vs 16 to 22 Dec 32 of 26,145. 29 Dec row 1 of 1,786 at 34.5 (partial); 30 Dec first row 0 of 310 at 39.9. Daily position still drifting down.
+- **No page gained or lost a click.** No 150+ impression page moved 3+ positions; only BRL +160 impressions (7.4, D80).
+- D110 "gold price": 7 days 0 of 41 at 49.4 (was 0 of 37 at 52.4). A32 P2 202612300531 due 31 Dec.
+- New 28-day query: "9k gold price" 11 at 52.2 (too deep; noted, no task).
+- Sitemap: last download still 25 Dec 20:10Z, 272 submitted, 0 errors, 0 warnings. Inspection (10:43Z): **13 of 40 unknown** (9 of 38 yesterday): certificate, Indonesia buying, mining stocks, selling gold in India all unknown. Task **A19 P3 202612301731** (links from recently crawled pages).
+- Freeze: 301 changed dist pages since cabc5ee, no title or H1 change; only automatic dated descriptions.
+
 ## 2026-12-30T11:31Z (17:31 Dhaka, 30 Dec), A40 run 81
 - latest.json ok, checked_at 10:43Z (008a5c5), 48 minutes before this run. Compared with run 80's 04:52Z pull and the previous week.
 - 28 days: **75 clicks (0), 61,891 impressions (+377), CTR 0.12%**, 255 pages with impressions (+1: /guides/topics/how-the-gold-price-works/ 1 at 91), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4).
