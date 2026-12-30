@@ -259,3 +259,10 @@
 - Finding (low, fact): the old Dhaka guide dates the 17% resale deduction to Prothom Alo "September 2025"; the article is 5 May 2025 (and gave 115 shops then). Not carried into the fold; if the fold is cancelled, fix the date (message to A11 then).
 - Expected effect: Dhaka rate searches land on the indexed page that holds the national rate (/gold-price/bdt/ and /bn/ twin carry the clicks); one fewer unindexed near-duplicate. Measure "dhaka" query rows on /gold-price/bdt/ 13 Jan.
 - No site files changed.
+
+## 2026-12-30T02:46Z (run 28)
+- Inbox: A31 20261230T0130 (D110 evidence for /bn/gold-price/bdt/ "gold price"); open P2 202612270130 (Dhaka fold, due today). Git: local main was an older shallow snapshot; reset to origin/main (no local commits), fetch --deepen=3000 for history.
+- Dhaka fold (P2, closed): inspection.json 29 Dec 05:47Z still "Crawled - currently not indexed", last crawl 9 Dec 00:02Z. Applied ops/drafts/A32/dhaka-fold.patch (3-way; one file moved since 29 Dec), repointed one more link added since (Bangladesh buying guide market list), removed the 800 px phone image too (check.py warning). /gold-price/bdt/ gains h2 #dhaka with Baitul Mukarram and Tantibazar facts and their sources; 301 to /gold-price/bdt/#dhaka; keywords.md rows 403, 494, 624. Title, description, H1 identical in dist; no dist page links the old URL.
+- Finding (D110, Bangladesh): /bn/gold-price/bdt/ "gold price" 47 (15 Dec) to 814 (23 Dec) at 6.7 to 7.8, 0 new since; site-wide "gold price" 7-day 903 (22 Dec) to 83 (29 Dec). Google's copy is the 9 Dec 20:48Z crawl; only c4c79b2 sits between creation and crawl (CSS/JS hash; edge function returns JSON at /api/geo only, no HTML varies by country). Nothing broke; query-level stop during the core update reassessment. Page's other rows (সোনার দাম আজ 37 at 9.9, gold prices 35 at 7.6) also flat. No page edit. Messages to A31 and A40.
+- Expected effect: Dhaka rate searches land on the indexed BDT page, one unindexed near-duplicate fewer; measure "dhaka" rows on /gold-price/bdt/ 13 Jan.
+- Build 299 pages, ALL CHECKS PASS, calc ALL PASS.

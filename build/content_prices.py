@@ -449,7 +449,13 @@ def _bajus_block():
 <p>This is a dated record, not a live price. BAJUS may have announced a newer rate since {when}. Every earlier change, with all four grades and a news report for each, is in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
 <h2>Worked example: a half vori 22K ring</h2>
 <p>A half vori (8 ana) piece weighs 5.832 g. At the 22K rate of Tk {g22:,} per gram, the gold costs 5.832 × {g22:,} = Tk {half:,.0f}, VAT included. With an example making charge of 6%, Tk {mk:,.0f}, the bill comes to Tk {half + mk:,.0f}. Making charges differ by shop and design, so ask for yours as an amount in taka. The <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> does this sum for any weight.</p>
-<p>For where to buy in the capital, see the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> pages, and our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>'''
+<h2 id="dhaka">Gold rate in Dhaka</h2>
+<p>The gold rate in Dhaka is the BAJUS rate in the table above. One rate applies nationwide, so a Dhaka shop starts from the same price per vori as a shop in Chattogram or Sylhet. What differs from shop to shop is the making charge and the deduction when you sell, so ask for both as amounts in taka, and ask which BAJUS announcement the shop is using, because BAJUS can change the rate more than once in a day.</p>
+<ul>
+<li><strong>Baitul Mukarram.</strong> The market at the national mosque complex in central Dhaka has 120 jewellery establishments, according to <a href="https://en.prothomalo.com/business/local/i1glxekwmb" rel="noopener" target="_blank">Prothom Alo (30 January 2026)</a>.</li>
+<li><strong>Tantibazar, Old Dhaka.</strong> The historic centre of gold making in the city, and home of the wholesale gold traders. It now has more than 2,500 gold shops, mostly staffed by salespeople rather than craftsmen, and the Bangladesh Jewellers Association says Dhaka's gold artisans have fallen from about 15,000 to between 4,000 and 5,000 (<a href="https://www.tbsnews.net/features/panorama/last-goldsmiths-tantibazar-1411111" rel="noopener" target="_blank">The Business Standard, 14 April 2026</a>).</li>
+</ul>
+<p>For the other big cities, see the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> and <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a> pages; for the whole process, our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>'''
 
 
 # National shop rate tables (local-rates.json) for currency pages other than BDT.

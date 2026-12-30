@@ -144,7 +144,7 @@ def _hero_art(slug, kind):
 # people most likely to want them, so those guides show one aside card linking the page in the local language.
 LOCAL_PRICE = {
     "bn": ("Bangla", "/bn/gold-price/bdt/", "আজকের Gold এর দাম", "BAJUS rate per vori and gram, in Bangla",
-           ["bajus-gold-price-history", "bringing-gold-to-bangladesh", "gold-rate-in-chattogram-today", "gold-rate-in-dhaka-today", "gold-rate-in-sylhet-today",
+           ["bajus-gold-price-history", "bringing-gold-to-bangladesh", "gold-rate-in-chattogram-today", "gold-rate-in-sylhet-today",
             "how-to-buy-gold-in-bangladesh"]),
     "hi": ("Hindi", "/hi/gold-price/inr/", "भारत में Gold का भाव", "IBJA rate per gram and 10 grams in India, in Hindi",
            ["bringing-gold-to-india-from-abroad", "check-bis-hallmark-huid", "gold-rate-in-ahmedabad-today", "gold-rate-in-bangalore-today", "gold-rate-in-chennai-today", "gold-rate-in-coimbatore-today", "gold-rate-in-delhi-today",

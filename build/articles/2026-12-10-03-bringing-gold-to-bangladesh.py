@@ -28,7 +28,7 @@ guide("bringing-gold-to-bangladesh", "Gold Allowance in Bangladesh: 100 g Duty F
 <h2>How much duty on a gold bar?</h2>
 <p>Duty is a fixed amount per bhori, not a percentage, so it does not change with the gold price. The table shows the duty for common bar sizes, next to the bar's value at our <strong>example</strong> price of {money(_bd_g, "BDT", 0)} per gram of 24K gold.</p>
 {tbl(["Bar weight", "Customs duty", "Example bar value"], _bd_rows, "Customs duty on gold bars brought into Bangladesh")}
-<p>One bhori, also called a vori, is 11.664 grams, so 117 grams is just over 10 bhori. Convert weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and compare with local prices on the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page or the <a href="/guides/gold-rate-in-dhaka-today/">gold rate in Dhaka</a>.</p>
+<p>One bhori, also called a vori, is 11.664 grams, so 117 grams is just over 10 bhori. Convert weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and compare with local prices on the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page, which also covers <a href="/gold-price/bdt/#dhaka">buying in Dhaka</a>.</p>
 
 <h2>How to declare gold at Dhaka, Chattogram and Sylhet airports</h2>
 <ol>

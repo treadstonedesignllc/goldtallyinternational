@@ -236,7 +236,7 @@ def bdt_page():
 <ul>
 <li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: ভরি, আনা, রতিতে প্রতিটি গহনা যোগ করুন, BAJUS রেটে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।</li>
 <li><a href="/gold-price/bdt/">Gold price in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
-<li><a href="/guides/gold-rate-in-dhaka-today/">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
+<li><a href="/gold-price/bdt/#dhaka">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
 <li><a href="/bn/guides/how-to-buy-gold-in-bangladesh/">বাংলাদেশে Gold কেনার নিয়ম</a>: ভ্যাট, মজুরি, রসিদ আর বিক্রিতে কত কাটে। বাংলায়।</li>
 <li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব, ক্যারেট অনুযায়ী হিসাব ও উদাহরণ। বাংলায়।</li>
 <li><a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a>: ১০০ গ্রাম গহনা শুল্কমুক্ত, ১১৭ গ্রাম বারে ভরিপ্রতি ৫,০০০ টাকা শুল্ক। বাংলায়।</li>

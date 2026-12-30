@@ -41,7 +41,7 @@ guide("how-to-track-the-gold-price", "How to track the gold price: spot, benchma
 <p>In many countries a trade body publishes the rate jewellers use each day. Unlike spot, these usually include import duty or tax and are in local units.</p>
 <ul>
 <li><strong>India.</strong> IBJA polls prices from the physical market twice a day. According to its published method, rates include import duty and exclude GST. The <a href="/gold-price/inr/">gold price in Indian rupees</a> page shows the spot equivalent.</li>
-<li><strong>Bangladesh.</strong> BAJUS sets prices per bhori for 22K, 21K, 18K and traditional gold, and since June 2026 its prices include VAT. Our <a href="/guides/gold-rate-in-dhaka-today/">Dhaka gold rate</a> page explains the local units.</li>
+<li><strong>Bangladesh.</strong> BAJUS sets prices per bhori for 22K, 21K, 18K and traditional gold, and since June 2026 its prices include VAT. Our <a href="/gold-price/bdt/">gold price in Bangladesh</a> page gives the BAJUS rate per vori and per gram.</li>
 <li><strong>Dubai.</strong> Local news reports daily rates per gram in dirhams for 24K, 22K, 21K and 18K. See <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>.</li>
 </ul>
 <p>The gap between the local rate and spot converted to your currency is mostly duty, tax and local supply and demand. The <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a> tool shows that gap for your country.</p>

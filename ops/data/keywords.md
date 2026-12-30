@@ -400,7 +400,7 @@ One owner page per query (A31 rule). Answers A40's messages 20261214T0533, T1134
 | work out zakat on gold 7 at 84.1 | /tools/zakat-on-gold-calculator/ | confirm against the step-by-step guide |
 | koto vori gold thakle jakat dite hoy 5 at 7.8 (romanised Bangla) | /bn/guides/zakat-on-gold-explained/ | |
 | সোনার দাম আজ 37 at 9.9 | /bn/gold-price/bdt/ | |
-| পুরোনো সোনা বিক্রি করলে কত কাটে, সোনা বদল কর্তন, gold exchange deduction bangladesh (no GSC data yet) | /bn/gold-price/bdt/#sell-old-gold | A12 18 Dec: 9% exchange, 15% cash (Dhaka Tribune 2 Dec 2026); English forms stay on Dhaka and Chattogram rate guides |
+| পুরোনো সোনা বিক্রি করলে কত কাটে, সোনা বদল কর্তন, gold exchange deduction bangladesh (no GSC data yet) | /bn/gold-price/bdt/#sell-old-gold | A12 18 Dec: 9% exchange, 15% cash (Dhaka Tribune 2 Dec 2026); English forms stay on /gold-price/bdt/#dhaka and the Chattogram rate guide |
 Research 15 Dec: Google's Malaysia Year in Search 2026 (11 Dec 2026) names no gold or zakat entry in its text (top news: Rahmah cash aid); Malay forms stay as listed in By market. https://blog.google/intl/en-my/products/explore-get-answers/year-in-search-2026-what-malaysians-searched-celebrated-and-asked-ai-this-year/
 Effect on the queues (15 Dec): order kept in both plans (A31 accepted the December focus 15 Dec); demand notes on ten-tola-bar-guide and vori-to-gram.
 
@@ -491,7 +491,7 @@ Long tail: the plans lead with questions we can answer better than anyone; head 
 | gold rate today in the Philippines, Saudi gold price Philippines | rate | PH | en | /gold-price/php/ (and /gold-price/21k/ for 21K in other currencies) | Prices by country and city | live | P2 |
 | gold price Canada, Australia, euro, Switzerland, Hong Kong and other currencies | rate | world | en | /gold-price/<currency>/ | Prices by country and city | live | P2 |
 | 24k, 22k, 21k, 18k, 14k, 10k, 9k gold price per gram | rate | world | en | /gold-price/<karat>/ | Karats and purity | live | P1 |
-| gold price in Dhaka today | rate | BD | en | /guides/gold-rate-in-dhaka-today/ | Prices by country and city | live | P2 |
+| gold price in Dhaka today | rate | BD | en | /gold-price/bdt/#dhaka (folded 30 Dec 2026, 301) | Prices by country and city | live | P2 |
 | gold price in Chittagong today | rate | BD | en | /guides/gold-rate-in-chattogram-today/ | Prices by country and city | live | P3 |
 | gold rate in Karachi, Lahore today | rate | PK | en | /guides/gold-rate-in-karachi-today/, -lahore-today/ | Prices by country and city | live | P2 |
 | gold rate in Mumbai, Delhi, Chennai, Kerala, Hyderabad, Kolkata today | rate | IN | en | /guides/gold-rate-in-<city>-today/ | Prices by country and city | live | P1 |
@@ -621,7 +621,7 @@ All other unchecked plan lines keep the query written on their plan line as thei
 Local query forms and their one owner page (from the A32 market map, ops/data/seo-A32.md). City pages only where the rate is local or the page carries distinct local facts (market by name, local unit, local rules). Where the rate is national, the currency page owns it and city pages link up.
 | Market | Local query forms | Owner page | Gap or next step |
 |---|---|---|---|
-| Bangladesh | gold price in BD, vori rate, bhori rate, BAJUS rate, 22 carat per vori, sanaton gold | /gold-price/bdt/; Dhaka and Chattogram pages for the cities; traditional-gold-bangladesh (planned) for sanaton | Sylhet only with distinct facts |
+| Bangladesh | gold price in BD, vori rate, bhori rate, BAJUS rate, 22 carat per vori, sanaton gold | /gold-price/bdt/; /gold-price/bdt/#dhaka for Dhaka (folded 30 Dec), Chattogram page; traditional-gold-bangladesh (planned) for sanaton | Sylhet only with distinct facts |
 | India | gold rate today, 22 carat rate per 10 grams, 916 gold rate, KDM, city rates, pavan rate (Kerala), sovereign rate (Chennai) | /gold-price/inr/; 6 city pages; what-is-916-gold | Bengaluru, Ahmedabad, Pune city pages only with local association, market and unit facts |
 | Pakistan | gold rate in Pakistan, tola rate, sarafa rate, 10 gram rate | /gold-price/pkr/; Karachi, Lahore | Islamabad only with distinct facts |
 | UAE | gold rate in Dubai, 22K rate Dubai, gold rate per tola Dubai, gold price UAE | /gold-price/aed/; Abu Dhabi, Sharjah | no more UAE city pages |
