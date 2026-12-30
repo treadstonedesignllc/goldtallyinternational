@@ -363,6 +363,7 @@ def ondate_tool():
 <dl class="kv"><dt>Per troy ounce</dt><dd data-o="oz"></dd><dt>Per 10 g</dt><dd data-o="g10"></dd><dt>Per tola (11.6638 g)</dt><dd data-o="tola"></dd></dl>
 <div><div class="lbl">Change to the latest close</div><div data-o="chg" style="font-weight:600;color:#fff"></div></div>
 <div class="note" data-o="note">The daily price history is loading.</div>
+<p class="tool-next">Bought gold around that date? Add it to <a href="/my-gold/">My Gold Vault</a> with the year and price you paid to see what it is worth each day, or set a free <a href="/alerts/">price alert</a> to get an email when 24K gold reaches a price per gram you choose.</p>
 <div><div class="formula-h">Closes around that date, 24K, US dollars</div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">Daily closes around the chosen date</caption><thead><tr><th scope="col">Date</th><th scope="col">Per troy ounce</th><th scope="col">Per gram</th></tr></thead><tbody data-o="around"></tbody></table></div></div>
 {formula()}
