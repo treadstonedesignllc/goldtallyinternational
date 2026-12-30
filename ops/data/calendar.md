@@ -1,6 +1,6 @@
 # 30-day content calendar
 
-Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-27T06:45Z.
+Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-30T06:45Z.
 Window: 27 December 2026 to 26 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
 
 | Date | Event | What people ask | Page and deadline |
@@ -9,7 +9,7 @@ Window: 27 December 2026 to 26 January 2027, with the next dates after it. Each 
 | Dec to Jan | Gulf winter travel to India (Baggage Rules 2026) | how much gold can I bring from Dubai to India | /guides/bringing-gold-to-india-from-abroad/ (live 10 Dec), pillar /guides/how-to-declare-gold-at-customs/ (live 11 Dec, US section) for US returning travellers |
 | 31 Dec | UK: last day to report a 2025 to 2026 gain through the real time Capital Gains Tax service (GOV.UK report-and-pay page, updated 14 Dec 2026: report by 31 December 2026, pay by 31 January 2027) | do I have to tell HMRC I sold gold, by when | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ (states this example); UK tax queries rising ("do you pay tax on selling gold" 21 at 82.7, pull 20 Dec 04:36Z); social and email reminder from 22 Dec, no advice |
 | 31 Dec | end of the US tax year for individuals | tax on gold sold this year, do dealers report to the IRS | /guides/how-to-pay-tax-on-selling-gold-in-the-us/ (live 10 Dec); /guides/how-to-know-when-gold-dealers-report-to-the-irs/ (live 11 Dec) |
-| 1 Jan | US gift tax annual exclusion rises to $20,000 for 2027 gifts (Money Talks News 19 Nov 2026; Morgan Lewis LawFlash 10 Nov 2026: "$20,000 per recipient for 2027", lifetime exemption $15.48 million; Revenue Procedure number still to be read on irs.gov before use; rp-26-25 on irs.gov is the Trump accounts safe harbor, not the 2027 adjustments, A18 29 Dec) | how much gold can I give without tax | how-to-give-gold-as-a-gift (planned) |
+| 1 Jan | US gift tax annual exclusion rises to $20,000 for 2027 gifts (Money Talks News 19 Nov 2026; Morgan Lewis LawFlash 10 Nov 2026: "$20,000 per recipient for 2027", lifetime exemption $15.48 million; confirmed on irs.gov 30 Dec: IR-2026-133 of 5 Nov 2026 and Rev. Proc. 2026-35, "For calendar year 2027, the annual exclusion for gifts increases to $20,000, up from $19,000", estate basic exclusion $15,480,000) | how much gold can I give without tax | how-to-give-gold-as-a-gift (planned) |
 | 1 to 8 Jan | new year | gold price in 2026 review, gold price history | gold-price-history-explained (CONTENT_PLAN, no predictions) |
 | 15 Jan (Friday) | Makar Sankranti and Thai Pongal (Drik Panchang 2027 page: Sankranti moment 09:14 PM 14 Jan, New Delhi; Prokerala: Pongal 15 January 2027, opened 23 Dec); wedding season resumes in India | gold rate in Chennai and Kerala, wedding gold | city pages for Chennai and Kerala |
 | mid Jan | zakat searches rise before Ramadan | zakat on gold and silver, nisab today | /guides/zakat-on-silver/ and /guides/is-gold-investment-halal/ (both live 11 Dec); push from mid January |
