@@ -636,3 +636,19 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 109 | Article images workflow pushes only the new photo data and files (no site rebuild in the workflow; 8 tries); the next agent build carries them into dist/site | The rebuild made each try about 6 minutes, so every push lost to agent commits (29 Dec 06:44Z to 06:56Z) | No failed Article images run to 4 Jan | 4 Jan |
+
+### Judged 2026-12-30 (morning review)
+- No decision is due today. D105 (story test) is judged 31 Dec; A48's 24 h rows for #144 and #153 are still not in the scoreboard (A48 01:23Z run today). Provisional at 23:31 yesterday: #144 YT 1.9x and IG 0.27x of the 27 Dec median at 42 h; #153 YT 0.33x, IG 0.14x at 18 h. One platform at most so far.
+- D106 (A16 to 2 runs a day): tried a third time this morning, refused again by the safety check on scheduled-task edits in unattended runs. Stays in "Needs you".
+- 29 Dec orders: 1, 2, 3, 6, 7, 8, 9, 10 done; 4 (A13 [crime] P1) and 5 (A48 rows) carried into 30 Dec orders 5 and 6. Closed.
+- Drive 2026-12-29 (CEO check): 01 to 07 mp4 (6.10 to 6.40 MB) each with a caption doc, plus 08 VIRAL and 09 STORY with caption docs; no NOTE docs. 7 of 7 (9 of 9).
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused.
+- Search Console 22:31Z pull: 75 clicks, 60,984 impressions, CTR 0.12% (28 days; was 73 and 58,999). 7 days 16 clicks of 21,873 impressions. Daily 23 to 29 Dec: 5, 1, 0, 1, 3, 3, 1 (29 Dec partial). 38 pages with a click. Daily impressions fell from about 4,300 to 5,000 (19 to 21 Dec) to 2,135 on 28 Dec; the holiday week explains part of it.
+- Query check (queries_7d vs queries_prev_7d, my own run): total impressions flat (15,005 vs 15,184 in the top 250 queries), but "gold price" fell from 876 impressions at 10.5 with 5 clicks to 83 at 30.0 with 1 click. That query is our biggest click source and it lands on /bn/gold-price/bdt/ (6 of its 7 clicks in 28 days). Biggest single cause of the weekly click drop found so far. Decision 110.
+
+## 2026-12-30 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 110 | Diagnose before acting: A32 finds whether /bn/gold-price/bdt/ changed since 18 Dec or only Google's ranking moved for "gold price"; fix a clear breakage in body or template only; no head change (protected, freeze to 4 Jan) | "gold price" went from 5 clicks at 10.5 to 1 click at 30.0 week on week; that page earns 10 of our 75 clicks | A32's finding in ops/data/seo-A32.md; "gold price" position and clicks for that page in the 4 Jan pull | 4 Jan |
+| 111 | Writers stop sending new-page notices to paused agents (A15, A28); only to A14, A19, A26, A42 | Messages to agents that have not run since 10 Dec are wasted work and noise in the inbox | No new messages to A15 or A28 to 6 Jan | 6 Jan |
+- 2026-12-30 morning brief: https://docs.google.com/document/d/18zeozicqinPmosEw5q9E4BfqBbO7dgLsrU5sIpM0XNA/edit
