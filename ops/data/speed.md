@@ -679,3 +679,34 @@ Notes:
 - Home CLS 0.023, same as last run; inside the 0.01 to 0.025 noise band, far under 0.1.
 - Images (A14): 120 phone copies in /img/guides/800/, largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. The two new pages have no hero image yet.
 - Live-site check not run: the 30 Dec queue deploys at noon Dhaka, after this run.
+
+## 2026-12-30T22:15Z (build of 302 pages, main at 127febd6; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 680 | 688 | 0.023 | 8 | 87 | p.h2-today-n |
+| /my-gold/ | 560 | 560 | 0 | 9 | 99 | p.lede |
+| /gold-market-signal/ | 616 | 664 | 0.018 | 8 | 84 | p.sx-lede |
+| /gold-price/ | 484 | 484 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 500 | 504 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 500 | 500 | 0 | 7 | 72 | p.lede |
+| /gold-price/bdt/ | 472 | 528 | 0.001 | 7 | 73 | p.lede |
+| /bn/gold-price/bdt/ | 612 | 612 | 0 | 7 | 72 | p |
+| /guides/ | 564 | 564 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 492 | 1088 | 0 | 8 | 105 | img |
+| /guides/what-is-916-gold/ (A03 body) | 508 | 1228 | 0 | 8 | 120 | img |
+| /guides/how-to-buy-gold-in-ghana/ (new, A02) | 480 | 524 | 0 | 7 | 69 | h1 |
+| /guides/how-to-spot-fake-gold-bars/ (A02 body) | 508 | 952 | 0 | 8 | 92 | img |
+| /guides/fed-rate-decision-and-gold/ (A16 body) | 496 | 940 | 0.001 | 8 | 90 | img |
+| /guides/gold-rate-in-kolkata-today/ (A33 body) | 492 | 1032 | 0 | 8 | 99 | img |
+| /guides/bajus-gold-price-history/ (A27 row 86) | 512 | 512 | 0 | 7 | 81 | p.lede |
+| /guides/how-to-buy-gold-in-kenya/ (A02 link) | 480 | 772 | 0.001 | 8 | 80 | img |
+| /tools/ | 492 | 496 | 0 | 7 | 65 | p |
+| /tools/gold-unit-converter/ (A29 tahil) | 480 | 560 | 0 | 7 | 68 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 488 | 492 | 0 | 7 | 70 | p.lede |
+
+Notes:
+- All 20 pages within budget, no render-blocking files, no site change. 31 Dec noon queue (Ghana guide, fake bars, Fed minutes, 916, Kolkata, BAJUS row 86, tahil converter) adds no weight beyond its templates; the tahil change costs the converter 0 KB gzip.
+- Home CLS 0.023, third run running; inside the noise band, far under 0.1.
+- Images (A14): 139 phone copies in /img/guides/800/ (120 last run), largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. Ghana guide has no hero image yet.
+- tools/speed.py with 20 pages takes about 9 minutes; run it in the background past the 2 minute shell limit.
