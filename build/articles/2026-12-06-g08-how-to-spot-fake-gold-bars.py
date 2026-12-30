@@ -84,4 +84,4 @@ guide("how-to-spot-fake-gold-bars", "How to Spot Fake Gold Bars: Weight, Size an
                ("MKS PAMP: VERISCAN bullion authentication technology achieved LBMA accreditation (1 March 2023)", "https://www.mkspamp.com/veriscantms-bullion-authentication-technology-achieved-lbma-accreditation"),
                ("Evident: Raising the bar for gold bullion testing (ultrasonic testing of gold bars)", "https://ims.evidentscientific.com/en/applications/ut-testing-gold-bars"),
                ("Sigma Metalytics: Precious Metals Verifier user guide (resistivity measurement)", "https://www.sigmametalytics.com/_files/ugd/cdfbbc_f81f08b9d4864aa2b757ff93fac3e3b8.pdf")],
-      updated="2026-12-31", date="2026-12-06", cat="howto")
+      updated="2026-12-30", date="2026-12-06", cat="howto")

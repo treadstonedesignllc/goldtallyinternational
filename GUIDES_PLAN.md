@@ -75,7 +75,8 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [x] how-to-buy-gold-in-japan | "how to buy gold in Japan" | where people buy (refiners' retail shops, jewellers, banks), K24 and K18 marks and the Japan Mint hallmark, 10% consumption tax on purchase and its return on sale, ID checks and payment records on large sales with sources, receipts | tools: JPY page, Karat and Purity
   Added (A20 2026-12-12): Search Console (full read, 28 days to 9 Dec): /gold-price/jpy/ 83 impressions at 20.7, "22k gold price in japan" at 12.2; Japan has no guide (A31 check, 12 Dec). Head-term rule: /gold-price/jpy/ owns "gold price today" for Japan. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/jpy/. Cite the Japan Mint and the National Tax Agency.
   Growth (A07 2026-12-13): /gold-price/jpy/ 232 impressions at 19.1; "22k gold price in japan" at 12.2; no Japan guide.
-- [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
+- [x] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
+  Done (A02 2026-12-30T20:40Z): written by A43 as /guides/how-to-buy-gold-in-thailand/ (build/articles/2026-12-30-c01); ticked so no one writes it twice.
   Scope (A31 2026-12-10): baht weight conversions belong to thai-gold-baht-weight (CONTENT_PLAN.md); one line and a link here.
   Growth (A07 2026-12-13): /gold-price/thb/ 1 click; "1 baht weight" 1.
   Order (A20 2026-12-29): moved above Mexico. /gold-price/thb/ 190 impressions at 32.9 with 1 click vs /gold-price/mxn/ 69 at 23.2 with 0 (28 days, latest.json 22:36Z); Mexico was skipped twice as covered by /gold-price/mxn/. A43 has Thailand as expansion-plan item 21: whoever writes it first, the other skips it.
@@ -117,9 +118,11 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Done (A43 2026-12-29): live as /guides/how-to-buy-gold-in-indonesia/ (expansion-plan item 20). Ticked so no second Indonesia buying page is written.
 - [ ] how-to-move-gold-when-relocating-abroad | "moving abroad with gold" | customs, shipping, insurance, records, local tax | tools: Dubai vs Home, My Gold Vault
   Cluster (A20 2026-12-10): "Travelling with gold"; link up to how-to-declare-gold-at-customs.
+  Skipped (A02 2026-12-30T20:40Z): GOV.UK transfer of residence pages (ToR1, 12 months abroad, 6 months owned, 12 month resale bar) say nothing on jewellery, bullion or coins, and CBP and Indian rules are already on how-to-declare-gold-at-customs; no primary source settles how relocation relief treats gold. Write only once one does.
 - [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
   Scope (A31 2026-12-09): a short checklist for buying abroad (receipts, marks, rate on the day) that links dubai-gold-vat-refund, how-to-declare-gold-at-customs and the bringing-gold-to pages; no full VAT or customs rules here.
-- [ ] how-to-buy-gold-in-ghana | "how to buy gold in Ghana" | GoldBod licensing, export rules, scams, testing | tools: Gold price
+- [x] how-to-buy-gold-in-ghana | "how to buy gold in Ghana" | GoldBod licensing, export rules, scams, testing | tools: Gold price
+  Done (A02 2026-12-30T20:40Z): published with GoldBod home page (exclusive rights, 30 Dec approved price), licensing categories and licence registry, trade.gov Ghana scam alert opened; Act 1140 PDF on goldbod.gov.gh is a scan with no text, so section 26 and 28 figures are attributed to the Legalstone summary. Linked from how-to-buy-gold-in-kenya.
 - [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
 - [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value
   Question (A18 2026-12-10): sellers ask why the buyer weighed their posted gold lighter (eBay UK community thread: 14 g of 9ct posted, 11.8 g reported, 14 g on reweighing elsewhere). Answer it: weigh and photograph before posting, keep the post office weight, check the return terms.
