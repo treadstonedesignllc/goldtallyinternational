@@ -71,7 +71,7 @@ Added 2026-12-30 by A13: pitches 219 to 228, every source opened today (web fetc
 - Visuals: two brooches on a kitchen scale, 14.3 g and 23.5 g, the fake tipping it down, on "weighed"; a newspaper front page slapping onto a museum case on "scoop"; a map arrow from Turkey to Germany with a small gold seahorse on "found".
 - Note: the swap year differs (2005 in Hürriyet DN and AFP, 2006 in AP): say "switched, then exposed in 2006". The opened pages do not confirm the date the brooch went back on show: end on "found in Germany". Name no one on screen; "the museum director" is enough. Keep apart from #52 (Croesus's first coins) and 32.json.
 
-### 222. [crime] The Hatton Garden thieves hid jewellery under a gravestone (added 2026-12-30) victim: gold
+### 222. [crime] The Hatton Garden thieves hid jewellery under a gravestone (added 2026-12-30) victim: gold USED 2026-12-30 slot 5 (173.json)
 - Format: crime, heist (London, UK), channel YT. [crime]; victim: gold and jewellery. Absurd hiding place (A42, 116 Saliera shape).
 - Hook: Pensioner burglars hid their gold jewellery under a gravestone.
 - Story: a person (a gang of older men, the eldest 76), a want (the safe deposit boxes of Hatton Garden, London's jewellery quarter), an obstacle (a vault wall), an ending (caught within weeks, and one of them leads police to a cemetery).
