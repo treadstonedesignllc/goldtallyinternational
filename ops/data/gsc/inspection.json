@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-30T04:52Z",
+ "checked_at": "2026-12-30T10:43Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -14,7 +14,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/hi/gold-price/inr/",
@@ -87,9 +89,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-nepal/",
@@ -137,19 +137,6 @@
    ]
   },
   {
-   "url": "/guides/bringing-gold-to-the-philippines/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-the-philippines/",
-   "userCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-the-philippines/",
-   "lastCrawlTime": "2026-12-26T04:16:41Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
-  },
-  {
    "url": "/guides/gold-rate-in-bangalore-today/",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -157,34 +144,6 @@
    "googleCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-bangalore-today/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-bangalore-today/",
    "lastCrawlTime": "2026-12-26T00:29:04Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
-  },
-  {
-   "url": "/guides/bringing-gold-to-kenya/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-kenya/",
-   "userCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-kenya/",
-   "lastCrawlTime": "2026-12-26T00:46:47Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
-  },
-  {
-   "url": "/guides/bringing-gold-to-bangladesh/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-bangladesh/",
-   "userCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-bangladesh/",
-   "lastCrawlTime": "2026-12-26T04:42:53Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -248,9 +207,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/sgd/",
@@ -263,9 +220,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/jpy/",
@@ -368,7 +323,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/gold-rate-in-jeddah-today/",
@@ -397,21 +354,6 @@
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
    "sitemap": null
-  },
-  {
-   "url": "/guides/leaving-oman-with-gold/",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "indexingState": "INDEXING_ALLOWED",
-   "googleCanonical": "https://www.goldtallyinternational.com/guides/leaving-oman-with-gold/",
-   "userCanonical": "https://www.goldtallyinternational.com/guides/leaving-oman-with-gold/",
-   "lastCrawlTime": "2026-12-26T00:35:55Z",
-   "crawledAs": "MOBILE",
-   "robotsTxtState": "ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
   },
   {
    "url": "/guides/gold-rate-in-lagos-today/",
@@ -542,6 +484,88 @@
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-sell-a-gold-certificate/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-buy-gold-in-indonesia/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-understand-gold-mining-stocks/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/selling-gold-in-india/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/gold-price/brl/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/gold-price/brl/",
+   "userCanonical": "https://www.goldtallyinternational.com/gold-price/brl/",
+   "lastCrawlTime": "2026-12-10T04:04:39Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/gold-price/bdt/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/gold-price/bdt/",
+   "userCanonical": "https://www.goldtallyinternational.com/gold-price/bdt/",
+   "lastCrawlTime": "2026-12-12T16:53:04Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   }
  ],
  "errors": []
