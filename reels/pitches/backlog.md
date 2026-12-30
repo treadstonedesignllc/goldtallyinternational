@@ -60,7 +60,7 @@ Added 2026-12-30 by A13: pitches 219 to 228, every source opened today (web fetc
 - Visuals: a storeroom drawer sliding open with empty velvet slots on "vanished"; a phone screen auction tile reading £ with a tiny number under an ancient gold ring on "a few pounds"; a gold earring with a snipped-off corner on "gold removed".
 - Note: no criminal charge or court verdict on the opened pages: never name the accused on screen; say "the museum sued a former curator, who denies it" or leave him out. Counts differ by date (1,500 missing, 1,800 stolen or damaged): say "about 1,500". The $60,000 and $48 are one listing, not a value of the haul. Keep apart from 52.json and other British Museum objects (Oxus #194).
 
-### 221. [crime] A museum's gold seahorse was swapped for a fake that weighed more (added 2026-12-30) victim: gold
+### 221. [crime] A museum's gold seahorse was swapped for a fake that weighed more (added 2026-12-30) victim: gold USED 2026-12-30 slot 3 (170.json)
 - Format: crime, museum inside job (Turkey), channel YT and IG. [crime]; victim: gold. Absurd-fate shape (A42, 116 Saliera): the fake gave itself away by its weight.
 - Hook: The fake gold brooch weighed 23.5 grams. The real one, 14.3.
 - Story: a person (the director of the Uşak museum), a want (money, he later admitted, to pay gambling debts), an obstacle (the brooch was the star of a hoard Turkey had fought decades to get back), an ending (a newspaper scoop, a 13-year sentence, and the brooch found in Germany years later).
