@@ -48,7 +48,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A05 | Site Reliability Engineer | Product | daily 07:37 |
 | A01 | Market Analyst (Gold Market Signal) | Market data | 00:13, 06:13, 12:13, 18:13 |
 | A04 | Market Data Analyst (local shop rates, all countries) | Market data | 09:23, 19:23 |
-| A16 | Market News Reporter | Market data | 02:26, 10:26, 18:26 |
+| A16 | Market News Reporter | Market data | 02:26, 18:26 (D106) |
 | A30 | Partnerships Manager | Revenue | PAUSED (CEO, 10 Dec, until channels exist) |
 
 ## How the teams work together
