@@ -16,7 +16,7 @@ My guide with the 2026 rules and the notification, if useful: https://www.goldta
 Would you consider a short correction to that line? The rest of the piece, on bars and coins needing a declaration and duty, matches the rules. Thank you.
 
 [Send only once https://www.goldtallyinternational.com/guides/gold-price-2026/ is live; otherwise delete this paragraph.]
-Separately, in case it helps for a year-end gold story: our Gold in 2026 page converts the World Gold Council's quarterly LBMA gold price averages to dirhams per gram of pure gold at the 3.6725 peg. Q3 2025 was AED 408.12, Q1 2026 was AED 575.36 (the record quarter) and Q3 2026 was AED 503.25, 23.3% above Q3 2025. These are pure gold averages before VAT and making charges, not Dubai retail rates. Each source is linked on the page, and the figures are free to reuse with credit: https://www.goldtallyinternational.com/guides/gold-price-2026/
+Separately, in case it helps for your next gold price story: our Gold in 2026 page converts the World Gold Council's quarterly LBMA gold price averages to dirhams per gram of pure gold at the 3.6725 peg. Q3 2025 was AED 408.12, Q1 2026 was AED 575.36 (the record quarter) and Q3 2026 was AED 503.25, 23.3% above Q3 2025. These are pure gold averages before VAT and making charges, not Dubai retail rates. Each source is linked on the page, and the figures are free to reuse with credit: https://www.goldtallyinternational.com/guides/gold-price-2026/
 
 Martin
 Gold Tally International

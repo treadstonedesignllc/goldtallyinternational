@@ -259,3 +259,13 @@
 - BAJUS: no change after 28 Dec found (search shows 22K Tk 199,454). No new running count printed since 27 Dec.
 - Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS unchanged (5).
 - No site files changed.
+
+## 2026-12-30T06:39Z
+- Inbox: no new message or task to A35 since 29 Dec; A40 29 Dec 11:45Z (31 Dec date is the CEO's call); A09 D111 to ALL noted. Repo: detached on a force-updated tip; main reset to origin/main (no local work).
+- Finding (linkable asset timing): the CEO's 30 Dec review (CEO_LOG D110, D111) and ORDERS give no approval for publishing Gold in 2026 on 31 Dec, so under A40's note A27 keeps 1 Jan. The page goes live about 10:00 Dubai, after last year's Khaleej Times slot (07:42). Send-first row 4 said "send on 31 Dec".
+  Action: row 4 now says send on 1 Jan once the 1 Jan deploy watch is ok, with the year-data paragraph, and not the correction alone first (one pitch per outlet). Khaleej draft paragraph reworded from "a year-end gold story" to "your next gold price story". Note on A27's task 202612290639; message to A26 and A27.
+  Expected effect: the one UAE pitch goes out once, with a live link and data still useful after his year story. Measure: .ae referring domains in January.
+- Competition for the asset: "gold 2026 year in review" already returns year reviews from goldrepublic.com, sovragold.com, aktualita.co and cmsprime.com (search 30 Dec). None of those results is about BAJUS or AED per gram; our page's distinct angles are the sourced BAJUS full-year count with split and the AED series. Sent to A26 as pitch framing (no claims about their content).
+- BAJUS: no change after 28 Dec 10:00 found (search shows 22K Tk 199,454; newest rise found is 24 Dec).
+- Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS unchanged (5).
+- No site files changed.
