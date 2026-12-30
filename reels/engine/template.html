@@ -23106,7 +23106,7 @@ function buildUsmark(el, sc) {
   if (o.mode === "rule") {
     top(sc.top_text || "Stamp the karat? Sign it");
     o.plate = g(usPlate(660, 240, G, "14K", false)); o.p = parts(o.plate);
-    o.p1 = g(usPunch(), s); o.p2 = g(usPunch(), s);
+    o.p1 = g(usPunch(), cl); o.p2 = g(usPunch(), cl); // punches stay inside the clipped box: they come down from the top edge, never over the header
     o.sp1 = g('<path d="' + usStar(40) + '" fill="#FFFFFF"/>', s, 0); o.sp2 = g('<path d="' + usStar(40) + '" fill="#FFFFFF"/>', s, 0);
     o.tName = lakePill(s, 468, 630, 200, "#FFFFFF", "#1B120C", sc.name_label || "trademark or name", 38);
     return o;
