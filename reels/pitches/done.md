@@ -168,4 +168,4 @@
 - British Museum treasures were offered online for 40 pounds (168.json, delivered 2026-12-30 slot 2)
 - Reed family's doorstop was gold. They sold it (169.json, delivered 2026-12-30 slot 8)
 - The fake gold seahorse weighed more than the real one (170.json, delivered 2026-12-30 slot 3)
-- IN PROGRESS 2026-12-30 slot 9: Mel Fisher hunted gold 16 years. It cost him his son
+- Mel Fisher hunted gold 16 years. It cost him his son (171.json, delivered 2026-12-30 slot 9)
