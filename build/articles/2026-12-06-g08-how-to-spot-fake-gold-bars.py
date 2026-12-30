@@ -29,17 +29,28 @@ guide("how-to-spot-fake-gold-bars", "How to Spot Fake Gold Bars: Weight, Size an
 <li><strong>Weigh it</strong> on a scale accurate to 0.01 g and compare with the stated weight. Our <a href="/tools/gold-unit-converter/">unit converter</a> turns troy ounces or tola into grams.</li>
 <li><strong>Measure it</strong> with a digital caliper and compare length, width and thickness with the refiner's or mint's published specification. A fake of the right weight in a cheaper metal must be larger.</li>
 <li><strong>Inspect the marks.</strong> Compare fonts, logos, serial number format and finish with photos on the maker's website.</li>
-<li><strong>Check the packaging.</strong> Our guide on <a href="/guides/how-to-read-a-gold-assay-card/">how to read a gold assay card</a> shows what a genuine card states. Look for signs of tampering, wrong fonts, poor printing or a serial number that does not match the bar. Several refiners offer online or app based verification of their cards.</li>
+<li><strong>Check the packaging.</strong> Our guide on <a href="/guides/how-to-read-a-gold-assay-card/">how to read a gold assay card</a> shows what a genuine card states. Look for signs of tampering, wrong fonts, poor printing or a serial number that does not match the bar. Some makers let you check a bar against their own records; see <a href="#maker-checks">maker verification</a> below.</li>
 <li><strong>Use a magnet.</strong> Gold is not magnetic. If the item sticks, it is not solid gold. A magnet will not detect tungsten, which is not magnetic either. Our <a href="/guides/magnet-test-for-gold/">magnet test for gold</a> guide explains what the test proves and what it misses.</li>
 </ol>
 
 <h2>Professional tests</h2>
-{tbl(["Test", "What it shows", "Limits"], [
-    ["XRF analyser", "Composition of the surface, without damage", "Reads only the surface layer; can miss a core"],
-    ["Electronic verifier", "Electrical conductivity through the item", "Needs the right sensor for the item's size"],
-    ["Ultrasound", "Hidden inserts inside a bar", "Specialist equipment"],
-    ["Fire assay", "Exact purity", "Destroys a sample; used by refiners"]], "Professional gold tests")}
+<p>Dealers and refiners use machines that test a bar without cutting it. The LBMA, which sets the standard for large bars traded in London, names three such methods in its Physical Market Guidelines: X-ray fluorescence (XRF), ultrasound and eddy current. It also states that there is currently no definitive non-destructive test it can endorse, so each one is a screen, not proof.</p>
+{tbl(["Test", "What it checks", "What the LBMA or maker says about its limits"], [
+    ["XRF analyser", "Metals in the surface, without damage", "X-rays generally reach less than 10 microns, so plating can deceive it (LBMA)"],
+    ["Eddy current (electromagnetic) verifier", "Electrical resistivity, read through a small induced current", "Accurate only to a certain depth and only under the probe; not definitive (LBMA)"],
+    ["Ultrasonic tester", "Echoes from inserts, air pockets or trapped material inside", "Gives no information on fineness (LBMA)"],
+    ["Fire assay", "Exact purity", "Destroys a sample; used by refiners"]], "Tests used on gold bars and their limits")}
+<h3>Why XRF alone can miss a tungsten core</h3>
+<p>An XRF gun reads only a thin surface layer. A tungsten block wrapped in real gold shows a gold surface, so the reading can say 999.9 while the inside is a different metal. Evident, a maker of testing equipment, pairs portable XRF with ultrasound for this reason: XRF covers the surface and ultrasound shows whether the inside matches it.</p>
+<h3>How ultrasonic testing finds an insert</h3>
+<p>An ultrasonic tester sends high frequency sound pulses into the bar and listens for echoes. In a solid bar the main echo comes from the far side. An insert such as tungsten, or a hidden void, reflects sound earlier, so an extra echo appears before the back wall. The operator first sets the machine on a bar known to be good. PAMP described this method to the LBMA in 2009 as a rapid check it ran on every large bar it produced, with a slide showing a bar with a different metal inside, while calling it support for routine checks rather than a definitive test.</p>
+<h3>Electromagnetic verifiers</h3>
+<p>Handheld verifiers sold to dealers, such as the Sigma Metalytics Precious Metals Verifier, induce a small current in the item and measure its resistivity, which differs from metal to metal. The maker states that a counterfeit can match the resistivity or the density of gold, but not both at once, so these devices are used together with a density check. The reading covers only a certain depth below the sensor, which is why the LBMA does not treat it as definitive.</p>
 <p>Many bullion dealers test items they buy. If you are unsure about something you already own, ask a reputable dealer or an assay office to test it before you rely on it. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> covers jewellery tests too.</p>
+
+<h2 id="maker-checks">Maker verification for minted bars</h2>
+<p>Small minted bars usually come sealed in an assay card that states the maker, weight, fineness and a serial number. The serial on the card must match the one struck on the bar. Read <a href="/guides/how-to-read-a-gold-assay-card/">how to read a gold assay card</a> for each line a genuine card carries.</p>
+<p>Some makers record each bar so a buyer can check it. PAMP's VERISCAN system captures the unique surface pattern of each bar at production and stores it; a scan with the VERISCAN phone app is compared with that record. According to MKS PAMP, bars can be scanned inside or outside their sealed card, and the technology received LBMA Security Feature accreditation under the Gold Bar Integrity programme in March 2023. It works only for PAMP products that carry the VERISCAN logo. For other makers, use only the verification method shown on the maker's own website, never a link or phone number printed on the card or sent by the seller.</p>
 
 <h2>Warning signs when buying</h2>
 <ul>
@@ -61,11 +72,16 @@ guide("how-to-spot-fake-gold-bars", "How to Spot Fake Gold Bars: Weight, Size an
 <p>Fake bars are often sold as part of a wider scam; <a href="/guides/how-to-avoid-gold-scams/">gold scams</a> describes the common schemes and where to report them. For buying safely in the first place, read <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> and <a href="/guides/how-to-buy-gold-online-safely/">how to buy gold online safely</a>. For coins, see <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a>, with official weights and diameters.</p>''',
       faqs=[("Can a magnet detect fake gold?", "A magnet catches fakes made with magnetic metals such as steel, but not tungsten, lead, copper or brass, which are not magnetic."),
             ("Why are fake gold bars made with tungsten?", "Tungsten's density is almost the same as gold's, so a tungsten core wrapped in gold can have the right weight and size."),
-            ("Does an XRF test detect tungsten filled bars?", "Not reliably. XRF reads the surface, so a thick gold layer can hide a core. Conductivity verifiers or ultrasound are used to check inside."),
+            ("Does an XRF test detect tungsten filled bars?", "Not reliably. According to the LBMA, XRF generally reads less than 10 microns into the metal, so a gold layer can hide a core. Ultrasonic testers are used to look for inserts inside the bar."),
             ("Does the water test prove a gold bar is real?", "No. It shows the density, which catches plated brass, copper or lead and lower karat gold, but tungsten is so close to gold that a 1 oz bar differs by only about 0.006 g in water."),
-            ("Is a gold bar in a sealed card always genuine?", "Not always. Cards can be copied. Buy from reputable sellers and use the refiner's verification service where one exists.")],
+            ("Is a gold bar in a sealed card always genuine?", "Not always. Cards can be copied. Check that the serial number on the card matches the bar, and use the maker's own verification service, such as PAMP's VERISCAN app, where one exists.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/24k/", "24K gold price today"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("Gold density", "19.32 g/cm³"), ("Tungsten density", "19.25 g/cm³"), ("Below spot price", "Red flag")],
       sources=[("LBMA: Density of gold (19.32 g/cm³ at room temperature; density used for detecting counterfeit or under-title gold)", "https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold"),
-               ("LBMA: Good Delivery current list of accredited gold refiners", "https://www.lbma.org.uk/good-delivery/gold-current-list")],
-      updated="2026-12-12", date="2026-12-06", cat="howto")
+               ("LBMA: Good Delivery current list of accredited gold refiners", "https://www.lbma.org.uk/good-delivery/gold-current-list"),
+               ("LBMA: Physical Market Guidelines, non-destructive testing (EDXRF, ultrasound, eddy current and their limits)", "https://www.lbma.org.uk/good-delivery/physical-market-guidelines"),
+               ("LBMA and PAMP (M. Genel and others, 2009): Use of ultrasonic analysis for the quality control of gold standard large bars", "https://cdn.lbma.org.uk/downloads/Events/Speeches-AR09/19.A-Genel-PAMP-USE-OF-ULTRASONIC-ANALYSIS-FOR-THE-QUALITY-CONTROL1.pdf"),
+               ("MKS PAMP: VERISCAN bullion authentication technology achieved LBMA accreditation (1 March 2023)", "https://www.mkspamp.com/veriscantms-bullion-authentication-technology-achieved-lbma-accreditation"),
+               ("Evident: Raising the bar for gold bullion testing (ultrasonic testing of gold bars)", "https://ims.evidentscientific.com/en/applications/ut-testing-gold-bars"),
+               ("Sigma Metalytics: Precious Metals Verifier user guide (resistivity measurement)", "https://www.sigmametalytics.com/_files/ugd/cdfbbc_f81f08b9d4864aa2b757ff93fac3e3b8.pdf")],
+      updated="2026-12-31", date="2026-12-06", cat="howto")
