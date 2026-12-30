@@ -2424,6 +2424,20 @@ function prop(type, label) {
         `<g class="gcptag"><rect x="60" y="8" width="280" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">CLEANING HACK</text></g>` +
         `<g class="gcpq" opacity="0"><text x="352" y="140" text-anchor="middle" font-family="Inter" font-weight="900" font-size="120" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
+    headstone: (() => {
+      // hook and loop prop (173.json): see the hatton block in template.html. A blank grey headstone on a night cemetery mound, gold jewellery glinting out from under its base, from frame 1, under a STOLEN JEWELS tag; on gold_cue the jewellery flashes and sparkles; on grave_cue a torch beam lands, the stone shakes and tips back to show more gold
+      const ok = typeof htLoot === "function";
+      return `<defs>${ok ? cwGrad("phsg") : ""}<radialGradient id="phsh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><linearGradient id="phsb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF6C8" stop-opacity=".7"/><stop offset="1" stop-color="#FFF6C8" stop-opacity="0"/></linearGradient><clipPath id="phsclip"><rect x="10" y="80" width="380" height="310" rx="30"/></clipPath></defs>` +
+        `<g clip-path="url(#phsclip)"><rect x="0" y="80" width="400" height="320" fill="#1A1D3A"/><circle cx="330" cy="130" r="26" fill="#F3EBC8"/><path d="M0 330 Q200 300 400 326 L400 400 L0 400Z" fill="#26362A"/>` +
+        `<g transform="translate(60 335)">${ok ? htStone(50, 80, false) : ""}</g><g transform="translate(345 330)">${ok ? htStone(44, 70, false) : ""}</g>` +
+        `<path class="hsbeam" d="M10 90 L240 330 L150 370Z" fill="url(#phsb)" opacity="0"/>` +
+        `<ellipse class="hsglow" cx="200" cy="350" rx="130" ry="55" fill="url(#phsh)" opacity=".6"/>` +
+        `<g class="hsloot"><g transform="translate(200 352) scale(1.05)">${ok ? htLoot("phsg") : ""}</g></g>` +
+        `<g class="hsstone"><g transform="translate(200 350)">${ok ? htStone(130, 200, true) : ""}</g></g>` +
+        `<g class="hsspark" opacity="0">` + [[120, 330], [280, 340], [200, 372], [150, 376]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -14 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z" fill="#FFFFFF"/>`).join("") + `</g></g>` +
+        `<rect x="10" y="80" width="380" height="310" rx="30" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="hstag"><rect x="70" y="8" width="260" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">STOLEN JEWELS</text></g>`;
+    })(),
     bahtchain: (() => {
       // hook and loop prop (172.json): a generic gold chain hanging in a U with a white tag reading 1 BAHT, from frame 1; on price_cue a red PRICE? tag pops beside it and a red cross strikes it; on weight_cue the chain bounces, a brass weight icon pops and a green IT'S A WEIGHT pill lands
       return `<defs><linearGradient id="pbcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pbch" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
@@ -3146,4 +3160,24 @@ function bmCabinet(w, rows, cols) { // storeroom cabinet of shallow drawers, bot
   const dh = 70, h = rows * dh + 30; let d = '';
   for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const x = -w / 2 + 15 + c * (w - 30) / cols, y = -h + 15 + r * dh, dw = (w - 30) / cols - 10; d += '<rect x="' + x.toFixed(1) + '" y="' + y + '" width="' + dw.toFixed(1) + '" height="' + (dh - 10) + '" rx="6" fill="#A8845A" stroke="#4A3418" stroke-width="4"/><rect x="' + (x + dw / 2 - 22).toFixed(1) + '" y="' + (y + 24) + '" width="44" height="12" rx="6" fill="#4A3418"/>'; }
   return '<rect x="' + (-w / 2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" rx="10" fill="#6A4E2E" stroke="#2A1A0A" stroke-width="6"/>' + d;
+}
+/* hatton helpers (173.json): faceless figure, blank headstone, gold jewellery heap, wheelie bin full of gold */
+function htPerson(col, cap) { // faceless figure, feet at 0,0, about 200 tall; cap = flat cap
+  return swPerson(col) + (cap ? '<path d="M-30 -186 Q0 -214 30 -186 L40 -182 L-30 -180Z" fill="#10131C"/>' : '');
+}
+function htStone(w, h, lit) { // blank rounded headstone, base centre 0,0
+  return '<path d="M' + (-w / 2) + ' 0 L' + (-w / 2) + ' ' + (-h + w / 2) + ' A' + (w / 2) + ' ' + (w / 2) + ' 0 0 1 ' + (w / 2) + ' ' + (-h + w / 2) + ' L' + (w / 2) + ' 0Z" fill="' + (lit ? "#9AA3AE" : "#5C6470") + '" stroke="#262A32" stroke-width="6"/>' +
+    '<path d="M' + (-w / 2 + 16) + ' ' + (-h + w / 2 + 10) + ' A' + (w / 2 - 16) + ' ' + (w / 2 - 16) + ' 0 0 1 ' + (w / 2 - 16) + ' ' + (-h + w / 2 + 10) + '" stroke="' + (lit ? "#C4CBD3" : "#78808C") + '" stroke-width="5" fill="none"/>';
+}
+function htLoot(g) { // a small heap of gold jewellery (chain, ring, pendant), centre 0,0, about 150 wide
+  return '<path d="M-70 10 Q-40 -26 -6 4 Q24 30 60 -4" stroke="#7A5210" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M-70 10 Q-40 -26 -6 4 Q24 30 60 -4" stroke="url(#' + g + ')" stroke-width="7" fill="none" stroke-dasharray="6 5" stroke-linecap="round"/>' +
+    '<ellipse cx="-34" cy="18" rx="24" ry="15" fill="none" stroke="#7A5210" stroke-width="12"/><ellipse cx="-34" cy="18" rx="24" ry="15" fill="none" stroke="url(#' + g + ')" stroke-width="7"/>' +
+    '<path d="M36 6 l16 20 l-16 20 l-16 -20z" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="4"/><circle cx="36" cy="26" r="5" fill="#E5534B"/>' +
+    '<path d="M-6 -18 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z" fill="#FFFFFF"/>';
+}
+function htBin(g) { // wheelie bin stuffed with gold, base centre 0,0, about 150 wide, 210 tall
+  return '<path d="M-70 -170 L70 -170 L58 -10 L-58 -10Z" fill="#2E4A3A" stroke="#14201A" stroke-width="6" stroke-linejoin="round"/><path d="M-62 -130 L62 -130 M-60 -90 L60 -90" stroke="#24392D" stroke-width="5"/>' +
+    '<circle cx="-46" cy="-6" r="16" fill="#1A1C22" stroke="#4A4E58" stroke-width="5"/><circle cx="46" cy="-6" r="16" fill="#1A1C22" stroke="#4A4E58" stroke-width="5"/>' +
+    '<g transform="translate(0 -176)"><ellipse rx="70" ry="22" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="5"/>' + [[-40, -14], [0, -24], [36, -12], [-14, -4], [20, 0]].map(p => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="13" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="4"/>').join("") + '<rect x="-30" y="-44" width="44" height="22" rx="4" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="4"/></g>' +
+    '<path d="M-74 -190 L74 -196 L76 -184 L-72 -178Z" fill="#24392D" stroke="#14201A" stroke-width="5" transform="rotate(-24 -74 -184)"/>';
 }
