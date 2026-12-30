@@ -320,3 +320,16 @@ Method: built dist/site (296 pages, 294 in sitemap); <main> text of every sitema
 
 ## Next run
 Log the first verdicts for the 4 new watch-list URLs (30 Dec inspection) and close P3 202612280544. Area 2: duplicate and thin pages, canonicals, parameters (fifth pass). Lakh grouping and 3-decimal dinars in registry.money_ref after the 4 Jan freeze.
+
+## 2026-12-30T05:25Z (run 27): area 2, duplicate and thin pages, canonicals, parameters (fifth pass), plus P3 202612280544, 202612290532, 202612292335 (A40) and P2 202612300130 (A31)
+Method: built dist/site (300 pages, 298 in sitemap); every index.html: one self-referencing https://www canonical, indexable vs sitemap both ways, noindex not in sitemap, duplicate titles, descriptions and H1s on indexable pages, hreflang targets exist, are not redirected, self-listed and reciprocal (35 pages), internal links to redirect sources or missing pages, parameter links (other than ?v=); 5-word shingle Jaccard on the <main> text of all 298 sitemap pages (44,253 pairs); thinnest pages by word count; googleCanonical vs userCanonical in inspection.json.
+- Clean: 0 canonical faults, 0 duplicate titles, descriptions or H1s, 0 hreflang faults, 0 links to the new /guides/gold-rate-in-dhaka-today/ 301 (A32 842d05a; no file left at that path, so Netlify serves the 301), 0 parameter links, sitemap = indexable pages. Google picked our canonical on all 29 indexed watch rows.
+- Similarity: 3 pairs above 0.35, none above 0.52: reports 26 and 27 Dec 0.514 (weekend, no close; same judgement as 13 and 14 Dec in run 19: acceptable dated archive), Signal page and 30 Dec report 0.371 (same brief), SEK and NOK 0.361. No action.
+- Thin: lowest indexable pages are /contact/ (92 words), /newsletter/, /tools/, /alerts/ (201 to 273): function pages, correct to index; topic hubs 431 to 521 words with full link lists. No action.
+- Inspection (04:52Z): first verdicts for 916, Hindi India buying, Kenya buying, Hindi HUID all "unknown to Google"; 9 unknown in all; no watch row crawled after 27 Dec 16:12Z; sitemap last read 25 Dec 20:10Z. Each unknown page is in the sitemap, linked from /guides/ and 7 to 13 pages, self-canonical: crawl scheduling, not a fault (gsc-log.md entry). P3 202612280544 closed.
+- Watch list 40 of 40: added certificate, Indonesia buying, mining stocks, selling gold in India, /gold-price/brl/, /gold-price/bdt/; dropped Philippines, Kenya, Bangladesh customs and leaving Oman (indexed since 26 Dec). Three tasks stay open for verdicts on 31 Dec.
+- Live check: curl to www.goldtallyinternational.com refused by the proxy (403), so the live Dhaka 301 is left to the deploy watch.
+- No site file changed. Build (300), check pass.
+
+## Next run
+Log verdicts for certificate, Indonesia buying, mining stocks, selling India and the BRL and BDT crawl dates; close the three tasks. Area 3: internal link depth and orphans (fourth pass). Lakh grouping and 3-decimal dinars in registry.money_ref after the 4 Jan freeze.

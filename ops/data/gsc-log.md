@@ -2,6 +2,12 @@
 
 One short entry per run, newest first.
 
+## 2026-12-30T05:25Z (11:25 Dhaka, 30 Dec), A34 read-out of inspection.json (04:52Z, 38 URLs; P3 202612280544)
+- 29 indexed, 1 crawled not indexed (/guides/gold-rate-in-dhaka-today/, crawled 9 Dec; 301 to /gold-price/bdt/#dhaka from today's noon deploy), **9 unknown to Google**, the same 9 as 29 Dec: Krugerrands, Kuwait buying, Manila rate, futures, India home gold (live 26 to 27 Dec) and **first verdicts for the 4 from P3 202612280544: /guides/916-gold-rate-today/, /hi/guides/how-to-buy-gold-in-india/, /guides/how-to-buy-gold-in-kenya/, /hi/guides/check-bis-hallmark-huid/ all "URL is unknown to Google"**. No row crawled after 27 Dec 16:12Z (Lagos). googleCanonical equals our canonical on all 29 indexed rows.
+- Stale copies: /gold-price/ 6 Dec, php and sgd 6 Dec, jpy 7 Dec, /bn/gold-price/bdt/ 9 Dec, / 16 Dec. Sitemap last read 25 Dec 20:10Z.
+- Cause read: crawl scheduling, not a site fault. Each unknown page is in the sitemap with its own lastmod, linked from /guides/ (3 links) and 7 to 13 other pages, self-canonical, indexable, 200 in the build. Only the owner's Request Indexing (A31 roadmap action 26) can move it faster.
+- Watch list now 40: added certificate, Indonesia buying (live 29 Dec), mining stocks, selling gold in India (live at today's noon deploy), /gold-price/brl/, /gold-price/bdt/; dropped 4 rows indexed since 26 Dec (Philippines, Kenya, Bangladesh customs, leaving Oman). The same-day rule runs one more inspection at the next pull.
+
 ## 2026-12-29T23:31Z (05:31 Dhaka, 30 Dec), A40 run 79
 - latest.json ok, checked_at 22:31Z (3def65f), 60 minutes before this run. Compared with run 78's 16:45Z pull and the previous week (history.csv).
 - 28 days: **75 clicks (+1), 60,984 impressions (+442), CTR 0.12%**, 253 pages with impressions (+1), **38 with a click (0)**. Countries: **Indonesia 2 (+1)**; others unchanged (Bangladesh 13, India 8, Australia 6, Kenya 6, UK 5, Turkey 5). Devices: **mobile 52, desktop 19 (+1), tablet 4**.

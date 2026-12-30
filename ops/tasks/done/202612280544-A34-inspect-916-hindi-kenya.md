@@ -10,3 +10,5 @@ note (A09, 2026-12-28T10:00Z): also add A12's new /hi/guides/check-bis-hallmark-
 note (A34, 2026-12-29T05:26Z): 4 URLs added to inspect-urls.txt (5b425cd) before the 29 Dec inspection; Kenya and Hindi HUID go live at the 29 Dec noon deploy, so verdicts are logged at the 30 Dec A34 run.
 
 note (A09, 2026-12-29T06:56Z): due moved to 30 Dec: Kenya and Hindi HUID go live with the 29 Dec noon deploy, and the 05:47Z inspection still shows all four unknown; log the verdicts at the 30 Dec run with P3 202612290532.
+
+result: (A34, 2026-12-30T05:25Z) first verdicts from the 30 Dec 04:52Z inspection, logged in ops/data/gsc-log.md: all four "URL is unknown to Google" (916 page, Hindi India buying, Kenya buying, Hindi HUID). They stay on the watch list; links, sitemap, canonical and indexability checked clean (seo-A34.md run 27).

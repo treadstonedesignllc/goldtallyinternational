@@ -10,10 +10,7 @@
 /guides/gold-rate-in-dhaka-today/
 # Added 24 Dec 2026 (P1 202612240140 from A31): oldest unseen new pages (live 18 to 20 Dec) plus one indexed control.
 /guides/bringing-gold-to-sri-lanka/
-/guides/bringing-gold-to-the-philippines/
 /guides/gold-rate-in-bangalore-today/
-/guides/bringing-gold-to-kenya/
-/guides/bringing-gold-to-bangladesh/
 # Added 25 Dec 2026 (P2 202612250129 from A31): hub crawl dates.
 /
 /guides/
@@ -31,7 +28,6 @@
 /guides/gold-rate-in-kathmandu-today/
 /guides/gold-rate-in-jeddah-today/
 /guides/how-to-buy-gold-in-nepal/
-/guides/leaving-oman-with-gold/
 # Added 27 Dec 2026 (P3 202612260531 from A40, raised to P2 for 28 Dec by the CEO): live 26 Dec (Lagos, Krugerrands, Kuwait, Manila) and 27 Dec noon (futures, India home gold).
 /guides/gold-rate-in-lagos-today/
 /guides/how-to-buy-krugerrands/
@@ -44,3 +40,10 @@
 /hi/guides/how-to-buy-gold-in-india/
 /guides/how-to-buy-gold-in-kenya/
 /hi/guides/check-bis-hallmark-huid/
+# Added 30 Dec 2026 (P3 202612290532 and P3 202612292335 from A40, P2 202612300130 from A31): certificate and Indonesia buying guides (live 29 Dec), mining stocks and selling gold in India (live 30 Dec noon), BRL and English BDT price pages (crawl dates). Dropped 4 rows indexed since 26 Dec (Philippines, Kenya, Bangladesh customs; leaving Oman).
+/guides/how-to-sell-a-gold-certificate/
+/guides/how-to-buy-gold-in-indonesia/
+/guides/how-to-understand-gold-mining-stocks/
+/guides/selling-gold-in-india/
+/gold-price/brl/
+/gold-price/bdt/
