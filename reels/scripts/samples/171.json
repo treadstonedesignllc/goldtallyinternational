@@ -148,7 +148,8 @@
      "s": "coin"
     }
    ],
-   "visual_note": "A sunny dock in Key West. Mel Fisher, a tanned, grinning man in a captain's cap and gold chains (shown, never voiced), raises a coffee mug to his divers on a salvage boat. A hand-painted sign on the cabin reads TODAY'S THE DAY. Tally gives a thumbs up."
+   "visual_note": "A sunny dock in Key West. Mel Fisher, a tanned, grinning man in a captain's cap and gold chains (shown, never voiced), raises a coffee mug to his divers on a salvage boat. A hand-painted sign on the cabin reads TODAY'S THE DAY. Tally gives a thumbs up.",
+   "hold": 0.8
   },
   {
    "type": "atocha",
@@ -270,7 +271,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "On the deck of the salvage boat Dauntless, Kane Fisher, a young captain in his twenties, shouts into a crackling radio handset; behind him divers burst out of the water holding silver bars over their heads. Tally jumps with both arms up."
+   "visual_note": "On the deck of the salvage boat Dauntless, Kane Fisher, a young captain in his twenties, shouts into a crackling radio handset; behind him divers burst out of the water holding silver bars over their heads. Tally jumps with both arms up.",
+   "hold": 0.6
   },
   {
    "type": "atocha",
@@ -302,7 +304,7 @@
     }
    ],
    "visual_note": "A reef of silver bars stacked like firewood on the sea floor, lobsters living between them, a gold chain and emeralds in the sand. A wall calendar fades from July 1975 to July 1985 on the same day. Tally points, stunned.",
-   "hold": 1.2
+   "hold": 0.9
   },
   {
    "type": "atocha",
@@ -326,7 +328,7 @@
     }
    ],
    "visual_note": "Mel Fisher stands alone at the rail at sunset, a gold coin in his palm, looking at the water where his son was lost. The TODAY'S THE DAY sign hangs behind him. Tally beside him, quiet.",
-   "hold": 1.4,
+   "hold": 1.2,
    "hush": true
   },
   {
