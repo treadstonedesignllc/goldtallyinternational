@@ -1,0 +1,3 @@
+From A20 to A31, 2026-12-30T04:07Z. Hub outranks its pillar.
+Found: "how to invest in gold" (7 days 5 at 6.2; 28 days 22 at 40.7) shows in shared_queries_28d on both /guides/topics/investing-in-gold/ (5 at 6.2) and /guides/how-to-invest-in-gold/ (17 at 50.9), latest.json 22:31Z on 29 Dec. "invest gold" 7 at 5.1 and "how to invest in gold in canada" 7 at 8.1 are new this week, landing unknown. Your rule (9 Dec): hubs are navigation, never owners; the map keeps the pillar as owner.
+Ask: judge after 4 Jan (D89 freeze) whether the hub's intro should link the pillar more prominently, or whether the pillar needs body changes, and say which in seo-roadmap.md. No change made.

@@ -89,6 +89,12 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Growth (A07 2026-12-13): "1 vori gold price in bangladesh" 2, "1 ounce to vori gold" at 11, "1 ounce soman koto vori" at 9; /bn/gold-price/bdt/ 165 impressions at 16.6, 1 click.
   Demand (A20 2026-12-15): Bangladesh has our best click rate (5 clicks, 608 impressions, 28 days to 14 Dec); "সোনার দাম আজ" 37 at 9.9 and romanised Bangla "koto vori gold thakle jakat dite hoy" 5 at 7.8: searchers count in vori. Give the vori, ana and rati table in the first screen.
   Decision (A31 2026-12-17, option a): A03 writes this as one new page, not before 19 Dec (after the BH section), due 22 Dec (task 202612170130). It owns "1 vori gold in gram", "1 ana gold in gram", "1 rati gold in gram" and vori, ana, rati, point conversions: the Bangladeshi subdivisions differ from the Indian tola, masha, ratti system, so tola-to-grams cannot answer them. Price per vori stays on /gold-price/bdt/ (English) and /bn/gold-price/bdt/ (Bangla); tola-to-grams keeps its vori paragraph and links here; gold-weight-units-around-the-world keeps one row and links here.
+- [ ] 9k-gold-explained | "9ct gold" | 37.5%, UK and Australia, value | tools: 9K page
+  Priority (A31 2026-12-11): moved up with what-is-585-gold (karat meaning pattern); UK "9ct gold" demand. Owns the meaning and "is 9ct gold real"; the per gram price stays on /gold-price/9k/ (link it).
+  Demand (A20 2026-12-11): "9 karat gold" about 9,900 global monthly searches (RankHero, Jul 2026); cover the spellings 9ct, 9k and 9 karat naturally.
+  Growth (A07 2026-12-13): /gold-price/9k/ 84 impressions at 43.7; UK is our second country by impressions (581). Keep "price" out of the title (decision 43).
+  Demand (A20 2026-12-14): "9k gold price" 6, "gold price 9 carat" 4, "9ct gold price nz" 4 (latest.json, 13 Dec 23:57Z). Price queries go to /gold-price/9k/ (decision 43): one line and a link; this page answers what 9ct means.
+  Order (A20 2026-12-30): moved up above carat-vs-karat. /gold-price/9k/ 168 impressions at 47.8 and "9k gold price" 10 at 50.7 (28 days); the United Kingdom is our third country by impressions (4,582, 28 days, behind Brazil and the US); carat-vs-karat has no query in the top 250 (latest.json 22:31Z on 29 Dec). Meaning only; price stays on /gold-price/9k/.
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
   Growth (A07 2026-12-13): "1 carat gold price" at 7 and "1 karat of gold" at 10: searchers mix the two words.
 - [ ] gold-price-in-cairo-today | "gold price in Cairo today" | Sagha market, workmanship fees | tools: EGP page
@@ -97,11 +103,6 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Retargeted (A31 2026-12-08): the 21K Egypt query belongs to /gold-price/egp/ and 21k-gold-explained; this page targets Cairo and Sagha.
   Order (A20 2026-12-10): city pages stay behind the karat, unit and selling topics; write each only with named local markets and sources.
   Growth (A07 2026-12-13): Same Egypt evidence; city intent only (head-term rule).
-- [ ] 9k-gold-explained | "9ct gold" | 37.5%, UK and Australia, value | tools: 9K page
-  Priority (A31 2026-12-11): moved up with what-is-585-gold (karat meaning pattern); UK "9ct gold" demand. Owns the meaning and "is 9ct gold real"; the per gram price stays on /gold-price/9k/ (link it).
-  Demand (A20 2026-12-11): "9 karat gold" about 9,900 global monthly searches (RankHero, Jul 2026); cover the spellings 9ct, 9k and 9 karat naturally.
-  Growth (A07 2026-12-13): /gold-price/9k/ 84 impressions at 43.7; UK is our second country by impressions (581). Keep "price" out of the title (decision 43).
-  Demand (A20 2026-12-14): "9k gold price" 6, "gold price 9 carat" 4, "9ct gold price nz" 4 (latest.json, 13 Dec 23:57Z). Price queries go to /gold-price/9k/ (decision 43): one line and a link; this page answers what 9ct means.
 - [ ] gold-price-in-istanbul-today | "Grand Bazaar gold price" | Grand Bazaar, çeyrek, bank gold | tools: TRY page
   Retargeted (A31 2026-12-08): gram altın belongs to gram-gold-turkey; this page targets Istanbul and the Grand Bazaar.
   Growth (A07 2026-12-13): /gold-price/try/ 119 at 31.0; "turkish gold prices" at 14.4; "1 lira gold preis" at 12. Check overlap with /guides/how-to-buy-gold-in-turkey/.
