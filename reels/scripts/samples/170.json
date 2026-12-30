@@ -1,1 +1,326 @@
-{}
+{
+ "id": "sample-170",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "rise",
+ "title": "The fake gold seahorse weighed more than the real one",
+ "lesson": "The Lydian Hoard, from the land of King Croesus in western Turkey (6th century BC), was dug out illegally and sold abroad in the 1960s, then came back to Turkey. Its star piece, a gold winged seahorse brooch shown at the Usak museum, was stolen and replaced with a fake in 2005; an anonymous tip exposed it in 2006. The fake weighed 23.5 grams, the original 14.3 grams. The museum director admitted selling it and other artefacts to pay gambling debts and was jailed for 13 years in 2009. The brooch was found in Germany in 2012 and returned to Turkey in 2013.",
+ "surprise": "The fake that replaced a 2,500-year-old gold brooch weighed 23.5 grams, far more than the real gold one's 14.3 grams.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.3,
+   "title": "The fake gold brooch weighed more than the real one.",
+   "highlight": [
+    "fake",
+    "more"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "scale",
+    "pos": "left",
+    "label": "FAKE 23.5 g"
+   },
+   "sfx": [
+    {
+     "at": "treasure",
+     "s": "whoosh"
+    },
+    {
+     "at": "fake.",
+     "s": "impact"
+    },
+    {
+     "at": "more!",
+     "s": "ding"
+    }
+   ],
+   "say": "A museum's gold treasure was swapped for a fake. And the fake weighed more!"
+  },
+  {
+   "type": "seahorse",
+   "mode": "ask",
+   "title": "Where it began",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "q_cue": "how",
+   "place_cue": "western",
+   "king_cue": "Croesus,",
+   "age_cue": "2,500",
+   "sfx": [
+    {
+     "at": "how",
+     "s": "pop"
+    },
+    {
+     "at": "western",
+     "s": "whoosh"
+    },
+    {
+     "at": "Croesus,",
+     "s": "coin"
+    },
+    {
+     "at": "2,500",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "So how does one treasure vanish twice? It starts in western Turkey, in the land of King Croesus, over 2,500 years ago."
+  },
+  {
+   "type": "seahorse",
+   "mode": "loot",
+   "title": "Gone once",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "year_cue": "1960s,",
+   "dig_cue": "dug",
+   "sold_cue": "abroad.",
+   "back_cue": "back.",
+   "sfx": [
+    {
+     "at": "1960s,",
+     "s": "whoosh"
+    },
+    {
+     "at": "dug",
+     "s": "impact"
+    },
+    {
+     "at": "abroad.",
+     "s": "whoosh"
+    },
+    {
+     "at": "back.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "In the 1960s, looters dug its gold out of burial mounds and sold it abroad. Years later, Turkey got it back."
+  },
+  {
+   "type": "seahorse",
+   "mode": "brooch",
+   "title": "The star piece",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "star_cue": "star",
+   "tiny_cue": "tiny",
+   "wing_cue": "wings,",
+   "museum_cue": "museum.",
+   "sfx": [
+    {
+     "at": "star",
+     "s": "riser"
+    },
+    {
+     "at": "tiny",
+     "s": "coin"
+    },
+    {
+     "at": "wings,",
+     "s": "whoosh"
+    },
+    {
+     "at": "museum.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "The star piece was a tiny gold brooch: a seahorse with wings, shown in a small Turkish museum."
+  },
+  {
+   "type": "seahorse",
+   "mode": "swap",
+   "title": "Gone twice",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "year_cue": "2005,",
+   "swap_cue": "swapped",
+   "notice_cue": "noticed,",
+   "tip_cue": "anonymous",
+   "tip2_cue": "2006.",
+   "sfx": [
+    {
+     "at": "2005,",
+     "s": "pop"
+    },
+    {
+     "at": "swapped",
+     "s": "whoosh"
+    },
+    {
+     "at": "noticed,",
+     "s": "pop"
+    },
+    {
+     "at": "anonymous",
+     "s": "whoosh"
+    },
+    {
+     "at": "2006.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.4,
+   "say": "In 2005, it was quietly swapped for a fake. Nobody noticed, until an anonymous tip in 2006."
+  },
+  {
+   "type": "seahorse",
+   "mode": "scale",
+   "title": "The twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "fake_cue": "23.5",
+   "real_cue": "14.3.",
+   "heavy_cue": "14.3.",
+   "sfx": [
+    {
+     "at": "23.5",
+     "s": "impact"
+    },
+    {
+     "at": "real",
+     "s": "whoosh"
+    },
+    {
+     "at": "14.3.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.5,
+   "say": "Here's the twist. The fake weighed 23.5 grams. The real gold one? Just 14.3."
+  },
+  {
+   "type": "seahorse",
+   "mode": "inside",
+   "title": "The thief",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "dir_cue": "director.",
+   "debt_cue": "gambling",
+   "jail_cue": "13",
+   "sfx": [
+    {
+     "at": "thief?",
+     "s": "pop"
+    },
+    {
+     "at": "director.",
+     "s": "impact"
+    },
+    {
+     "at": "gambling",
+     "s": "pop"
+    },
+    {
+     "at": "13",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "The thief? The museum's own director. He admitted selling treasures to pay gambling debts, and got 13 years in prison."
+  },
+  {
+   "type": "seahorse",
+   "mode": "found",
+   "title": "Found",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "found_cue": "Germany.",
+   "home_cue": "home.",
+   "clue_cue": "weight.",
+   "sfx": [
+    {
+     "at": "2012,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Germany.",
+     "s": "ding"
+    },
+    {
+     "at": "home.",
+     "s": "coin"
+    },
+    {
+     "at": "weight.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.5,
+   "say": "In 2012, the real seahorse turned up in Germany. A year later, it came home. Sometimes the best clue is the weight."
+  },
+  {
+   "type": "end",
+   "line": "The fake weighed more than the gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A museum's gold treasure was swapped for a fake, and the fake weighed more.\n\nThe Lydian Hoard comes from the land of King Croesus in western Turkey, more than 2,500 years ago. In the 1960s it was dug out of burial mounds illegally and sold abroad. Years later, it came back to Turkey.\n\nIts star piece was a tiny gold brooch shaped like a seahorse with wings, shown at the museum in Usak. In 2005 it was stolen and replaced with a copy. Nobody noticed until an anonymous tip in 2006.\n\nThe twist: the fake weighed 23.5 grams. The real gold brooch weighed just 14.3 grams.\n\nThe museum's own director admitted selling it and other pieces to pay gambling debts, and was jailed for 13 years in 2009. In 2012 the real seahorse turned up in Germany, and in 2013 it went home to Turkey.\n\nWould you have spotted the fake? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#ancientgold",
+  "#museum",
+  "#history",
+  "#turkey"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-lydian-seahorse",
+ "sources": [
+  "The History Blog, 28 Nov 2012, 'Gold hippocampus from Lydian Hoard found' (opened 2026-12-30 by the slot 3 builder): 'It was stolen and replaced with a fake in 2005. Working on an anonymous tip, authorities found out in 2006.'; 'It weighed 23.5 grams; the original weighed 14.3 grams.'; 'He admitted that he had sold the hippocampus and other artifacts to pay off gambling debts.'; 'sentenced to 13 years in prison'; 'the hippocampus has been found in Germany'. https://www.thehistoryblog.com/archives/date/2012/11/28",
+  "CoinsWeekly, 13 Dec 2012, 'Gambling debts paid off by museum plundering' (opened 2026-12-30): 'In 1965 it was sold abroad after being dug out illegally'; 'in 2006, it was unveiled to be a fake'; 'In 2009 he was condemned and jailed for 13 years.' https://coinsweekly.com/gambling-debts-paid-off-by-museum-plundering",
+  "Anadolu Agency, 6 Mar 2013, 'Stolen brooch back in Turkish museum' (opened 2026-12-30): the 'golden-winged seahorse brooch' 'has been returned to Turkey'; 'stolen from the archeology museum in the Aegean province of Usak in 2005'; found in Hagen, Germany; 'The treasures are believed to date back to 6th century BC.' https://www.aa.com.tr/en/turkey/stolen-brooch-back-in-turkish-museum/268231",
+  "Looting Matters, 26 Nov 2012, 'Lydian Hoard brooch recovered in Germany' (opened 2026-12-30): 'a gold hippocamp brooch was stolen (in 2005) from the local museum where the hoard was displayed'. https://lootingmatters.blogspot.com/2012/11/lydian-hoard-brooch-recovered-in-germany.html"
+ ]
+}
