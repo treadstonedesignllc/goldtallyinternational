@@ -1,0 +1,532 @@
+{
+ "id": "viral-2026-12-30",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "Reed family's doorstop was gold. They sold it",
+ "lesson": "In 1799 Conrad Reed found a yellow rock of about 17 pounds in Little Meadow Creek on his family's farm in Cabarrus County, North Carolina. Nobody could identify it and it was used as a doorstop for about three years. In 1802 a jeweller in Fayetteville identified it as gold and bought it for the price John Reed asked, $3.50, which NC Historic Sites calls one tenth of one percent of its true value. It is the first documented gold find in the United States.",
+ "surprise": "A gold nugget held a farmhouse door open for years and was then sold for one tenth of one percent of its worth.",
+ "on_screen_hook": "Their doorstop was gold. They sold it.",
+ "words": 104,
+ "reveal_at_word": 68,
+ "planned_seconds": "about 35 at 3.0 words a second; 36 to 38 with holds and hits. Hold the render to 38 s; do not pad past 105 words.",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "This family's doorstop was a gold nugget. They sold it for almost nothing.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "note": "Pick. Loss and cause in one breath, statement, no money figure (#162 shape). Doorstop: NC Historic Sites history page, NCpedia, Hall of Fame, Littleton; 'almost nothing' is paid off by the official 'one-tenth of one percent of its true value'.",
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "Their doorstop was gold. They sold it.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 29,
+   "usable": true,
+   "note": "Used as the on-screen hook (7 words). Less detail than the spoken pick."
+  },
+  {
+   "n": 3,
+   "hook": "He sold a 17 pound gold nugget for $3.50.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "True, but a money figure leads; the playbook says money-led openings lose."
+  },
+  {
+   "n": 4,
+   "hook": "He sold his gold for a thousandth of its worth.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 27,
+   "usable": true,
+   "note": "True (one tenth of one percent, NC Historic Sites); weaker image than the doorstop. Kept as the reveal."
+  },
+  {
+   "n": 5,
+   "hook": "This doorstop started America's first gold rush.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 26,
+   "usable": false,
+   "note": "'First gold rush' is in the Hall of Fame and Littleton only; the state says 'first documented gold find'. Truth 4: not usable."
+  },
+  {
+   "n": 6,
+   "hook": "A boy found 17 pounds of gold. His family used it as a doorstop.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 27,
+   "usable": true,
+   "note": "True; 14 words, slower; no loss in frame 1."
+  },
+  {
+   "n": 7,
+   "hook": "They held their door open with gold for three years.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 28,
+   "usable": true,
+   "note": "True (NC Historic Sites: 'for three years was used as a doorstop'); misses the sale."
+  },
+  {
+   "n": 8,
+   "hook": "Nobody knew it was gold, so they sold it.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 2,
+   "total": 24,
+   "usable": false,
+   "note": "True but abstract; no object to see."
+  },
+  {
+   "n": 9,
+   "hook": "He asked $3.50 for a gold nugget. He got it.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "Money figure first."
+  },
+  {
+   "n": 10,
+   "hook": "The first gold found in America was a doorstop.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 25,
+   "usable": false,
+   "note": "Needs 'documented' and 'United States'; as written overclaims. Not usable."
+  },
+  {
+   "n": 11,
+   "hook": "This rock held a door open. It was gold.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 29,
+   "usable": true,
+   "note": "Strong, 29. No loss in the line; close second."
+  },
+  {
+   "n": 12,
+   "hook": "The worst deal in gold history started with a doorstop.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 2,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "Superlative no source states. Rejected."
+  },
+  {
+   "n": 13,
+   "hook": "A boy went fishing and found 17 pounds of gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "Fishing in NCpedia, Hall of Fame, Littleton, not the state page; no loss."
+  },
+  {
+   "n": 14,
+   "hook": "Your doorstop could be gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "Implies a real chance for the viewer; misleading. Rejected."
+  },
+  {
+   "n": 15,
+   "hook": "A farmer sold a fortune in gold for a week's pay.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 25,
+   "usable": false,
+   "note": "'A week's pay' only on Littleton's page in this run (state teacher guide refused to the fetch tool). Truth 4."
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "This family's doorstop was a gold nugget. They sold it for almost nothing.",
+  "total": 30,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "Their doorstop was gold. They sold it.",
+   "highlight": [
+    "gold.",
+    "sold"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "nugget.",
+     "s": "impact"
+    },
+    {
+     "at": "sold",
+     "s": "impact"
+    }
+   ],
+   "say": "This family's doorstop was a gold nugget. They sold it for almost nothing.",
+   "visual_note": "Frame 1, no set-up: an old wooden farmhouse door held open by a big, lumpy yellow rock on the floor; Tally leans on the rock and points at it; on 'nugget' the rock flashes gold with a hard hit. Same image as the last story scene so the loop closes."
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "1799.",
+     "s": "whoosh"
+    },
+    {
+     "at": "rock",
+     "s": "pop"
+    }
+   ],
+   "say": "North Carolina, 1799. A boy, Conrad Reed, finds a heavy yellow rock in the farm's creek.",
+   "visual_note": "NEW VISUAL: a small creek on a farm, a '1799' label; a boy in plain generic farm clothes (no real likeness, shown, never voiced) lifts a heavy yellow rock out of the water with both hands; Tally on the bank."
+  },
+  {
+   "type": "number",
+   "label": "The yellow rock weighed",
+   "value": 17,
+   "suffix": " pounds",
+   "sub": "Nobody knew what it was.",
+   "cue": "17",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "17",
+     "s": "impact"
+    },
+    {
+     "at": "door",
+     "s": "whoosh"
+    },
+    {
+     "at": "years.",
+     "s": "ding"
+    }
+   ],
+   "say": "17 pounds. Nobody knows what it is. It holds the door open for three years.",
+   "visual_note": "The rock drops onto a scale with a thud on '17'; then it slides to the door and holds it open while a calendar flips three times on 'three years'."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "jeweller.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Gold.",
+     "s": "impact"
+    }
+   ],
+   "say": "Then his father takes it to a jeweller. The jeweller knows at once. Gold.",
+   "visual_note": "A jeweller's counter, '1802, Fayetteville' label; a farmer sets the rock down; the jeweller (shown, never voiced) holds a loupe and the rock glows on 'Gold.'"
+  },
+  {
+   "type": "statement",
+   "kicker": "The price Reed asked",
+   "text": "$3.50",
+   "highlight": [
+    "$3.50"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "cents.",
+     "s": "coin"
+    },
+    {
+     "at": "Sold.",
+     "s": "impact"
+    }
+   ],
+   "say": "Reed asks for three dollars and fifty cents. Sold.",
+   "visual_note": "A few coins slide across the counter to the farmer; the rock slides the other way. Hard hit on 'Sold.'"
+  },
+  {
+   "type": "number",
+   "label": "What he was paid",
+   "value": 0.1,
+   "decimals": 1,
+   "suffix": "%",
+   "sub": "of its true value",
+   "cue": "tenth",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "tenth",
+     "s": "riser"
+    },
+    {
+     "at": "worth.",
+     "s": "impact"
+    }
+   ],
+   "say": "One tenth of one percent of what it was worth.",
+   "visual_note": "A bar of 1,000 small gold squares; only one stays lit for Reed, 999 slide to the jeweller's side. The jeweller then shows a long gold bar (the nugget, fluxed); do not say or show 'melted'."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "The first documented gold find in the US",
+   "highlight": [
+    "first",
+    "documented"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh"
+    },
+    {
+     "at": "first",
+     "s": "impact"
+    },
+    {
+     "at": "States.",
+     "s": "ding"
+    }
+   ],
+   "say": "The twist? That creek was the first documented gold find in the United States.",
+   "visual_note": "Back at the creek; a 'Little Meadow Creek, 1799' sign lifts up and turns into a plaque 'First documented gold find in the United States'. Generic sign, no state seals or emblems."
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Check",
+     "s": "pop"
+    },
+    {
+     "at": "open.",
+     "s": "impact"
+    }
+   ],
+   "say": "Check what's holding your door open.",
+   "visual_note": "Loop: the camera pushes back to the frame 1 doorway, the yellow rock holding the door, so the replay lands on 'This family's doorstop was a gold nugget.'"
+  },
+  {
+   "type": "end",
+   "line": "Their doorstop was a 17 pound gold nugget",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "Reed family's doorstop was gold. They sold it",
+   "pick": true
+  },
+  {
+   "text": "Their doorstop was a 17 pound gold nugget"
+  },
+  {
+   "text": "He sold a gold nugget for 0.1% of its worth"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "This family's doorstop was a gold nugget. They sold it for almost nothing.\nNorth Carolina, 1799: Conrad Reed found a heavy yellow rock in Little Meadow Creek on his family's farm. It weighed about 17 pounds. Nobody could tell what it was, so it held the door open for about three years.\nIn 1802 a jeweller in Fayetteville knew it at once: gold. John Reed asked $3.50, and the jeweller paid it. North Carolina's historic sites call that one tenth of one percent of its true value.\nThe twist: that creek is the first documented gold find in the United States.\nSave this for the next time someone calls an old rock junk. What is holding your door open?",
+   "pick": true
+  },
+  {
+   "text": "Their doorstop was gold. They sold it.\nIn 1799 a boy found a 17 pound yellow rock in a creek in North Carolina. For about three years it held the family's door open. In 1802 a jeweller saw what it was, and the boy's father, John Reed, sold it for $3.50: one tenth of one percent of its worth.\nThat creek became the first documented gold find in the United States.\nSave this for the next rock you nearly throw away. What would you have asked for it?"
+  },
+  {
+   "text": "This rock held a door open. It was gold.\nConrad Reed found it in Little Meadow Creek, North Carolina, in 1799: about 17 pounds. Nobody knew what it was. In 1802 a Fayetteville jeweller did, and paid the asked price of $3.50.\nThe twist: it was the first documented gold find in the United States.\nSave this for later. Would you have known it was gold?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#goldnugget",
+    "#history",
+    "#goldrush",
+    "#northcarolina"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldnugget",
+    "#didyouknow",
+    "#americanhistory"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#nugget",
+    "#treasure",
+    "#history",
+    "#isitrealgold"
+   ]
+  }
+ ],
+ "caption": "This family's doorstop was a gold nugget. They sold it for almost nothing.\nNorth Carolina, 1799: Conrad Reed found a heavy yellow rock in Little Meadow Creek on his family's farm. It weighed about 17 pounds. Nobody could tell what it was, so it held the door open for about three years.\nIn 1802 a jeweller in Fayetteville knew it at once: gold. John Reed asked $3.50, and the jeweller paid it. North Carolina's historic sites call that one tenth of one percent of its true value.\nThe twist: that creek is the first documented gold find in the United States.\nSave this for the next time someone calls an old rock junk. What is holding your door open?",
+ "hashtags": [
+  "#gold",
+  "#goldnugget",
+  "#history",
+  "#goldrush",
+  "#northcarolina"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-reed-doorstop",
+ "sources": [
+  "NC Historic Sites, Reed Gold Mine history (opened 30 Dec 2026): \"one Sunday in 1799\"; \"Reed's son Conrad found a large yellow rock in Little Meadow Creek on the Reed farm in Cabarrus County.\"; \"This rock reportedly weighed 17 pounds\"; \"for three years was used as a doorstop at the Reed house\"; \"In 1802 a Fayetteville jeweler identified the gold nugget. He purchased it for the asked price of $3.50\" \"one-tenth of one percent of its true value\"; \"the first documented gold find in the United States\"; 1803: Peter \"unearthed a 28-pound nugget\". https://historicsites.nc.gov/all-sites/reed-gold-mine/history",
+  "NC Department of Natural and Cultural Resources, John Reed and the North Carolina Gold Rush (opened 30 Dec 2026): \"In 1799, Reed's son, Conrad, found a 17-pound yellow rock in Little Meadow Creek.\"; \"used as a doorstop for years\"; \"In 1802, a merchant in Fayetteville paid the family $3.50 for it.\"; \"the merchant received $3,600 from its sale\"; \"the first documented discovery of gold in the United States\". https://www.dncr.nc.gov/blog/2013/05/28/john-reed-and-the-north-carolina-gold-rush",
+  "NC highway historical marker L-7, Reed Gold Mine (DNCR, opened 30 Dec 2026): \"Gold discovered there 1799.\"; \"a seventeen-pound yellow rock in the stream\"; \"used as a doorstop for over three years\"; \"three dollars and fifty cents, which they quickly accepted\". https://dncr.nc.gov/blog/2024/01/11/reed-gold-mine-l-7",
+  "NCpedia, Reed Gold Mine (opened 30 Dec 2026): \"a convenient doorstop for three years\"; a silversmith in Concord \"could not identify the rock\"; \"A jeweler in Fayetteville\" knew the metal at once; \"Reed asked what he felt to be a \"big price\" -- $3.50\"; \"roughly $3,600 worth of gold\"; the jeweller later \"showed him a bar of gold six to eight inches long\". https://ncpedia.org/printpdf/13609",
+  "National Mining Hall of Fame, Conrad Reed (opened 30 Dec 2026): \"weighed 17 pounds!\"; \"There it sat for three years\"; \"accepted $3.50 in payment\"; \"approximately $3,600 at that time\"; \"a bar of gold 8 inches long\". https://mininghalloffame.org/hall-of-fame/conrad-reed",
+  "Littleton Coin Company blog, Doorstop sets off America's first gold rush (opened 30 Dec 2026): \"there it stayed for about 3 years\"; \"John took the doorstop to a jeweler in Fayetteville\"; \"a week's wage - $3.50\". https://blog.littletoncoin.com/doorstop-sets-off-americas-first-gold-rush"
+ ],
+ "sources_checked": "30 Dec 2026, A46: the four brief URLs (historicsites.nc.gov teacher's guide, Wikipedia, coinweek.com, cmstory.org) were refused to the fetch tool (PROVENANCE_REQUIRED). Every spoken and on-screen fact was re-confirmed on seven pages that did open: NC Historic Sites history page (official), DNCR blog, DNCR marker L-7, NCpedia, National Mining Hall of Fame, Littleton Coin, UNC Libraries. Spoken facts: 1799, Conrad Reed, creek on the farm, 17 pounds (all seven), nobody could identify it (NCpedia, Hall of Fame, Littleton), doorstop three years (state history page, NCpedia, Hall of Fame; L-7 'over three'), father to a jeweller who knew at once (NCpedia; state page 'identified'; DNCR and L-7 say 'merchant'), $3.50 asked and paid (all), one tenth of one percent of its true value (state history page), first documented gold find in the United States (state history page, DNCR). Kept out: 'melted' (sources say fluxed, then a bar), Conrad's age 12 (not on the state pages), 'a week's pay' (one page today), $3,600 (sources say $3,600 or over $3,000), 'America's first gold rush' (two non-official pages), the extra $1,000 (oral tradition), 'he got rich' (the mine was later worked with enslaved labour).",
+ "caption_note": "The routine asks for a last caption line that is a question for comments; the playbook (A48, 30 Dec, instruction 3) asks for a save line. Each caption ends with a save line followed by one question.",
+ "visual_note": "New visuals needed (see each scene's visual_note): frame 1 farmhouse door held open by a big yellow rock that flashes gold; a farm creek with a boy (generic 1799 clothes, shown, not voiced) lifting the rock; the rock on a scale (17) then holding the door while a calendar flips three times; a jeweller's counter with a loupe ('1802, Fayetteville'); coins one way, the rock the other; a 1,000-square bar with one square lit; a creek sign turning into a 'first documented gold find' plaque; push back to the frame 1 door for the loop. A suggested new scene type 'reeddoor' with modes door, creek, scale, jeweller, deal, tenth, plaque, loop and a hook prop 'doorrock'; until it exists the scenes use story, number and statement. No flags, seals, real likenesses or modern money values.",
+ "end_note": "The twist (first documented gold find in the United States) sits before a one-line loop, 'Check what's holding your door open.', which pushes back into the frame 1 doorway so the replay lands on 'This family's doorstop was a gold nugget.'"
+}
