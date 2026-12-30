@@ -42,7 +42,7 @@ guide("how-to-buy-gold-in-ghana", "How to Buy Gold in Ghana: GoldBod Rules, Lice
 {tbl(["GoldBod window, 30 Dec 2026", "LBMA price used (US$ an ounce)", "Discount", "Price per pound", "With miners' bonus"], [
     ["10:30 AM to 2:59 PM", "3,548.30 (LBMA AM)", "0%", "GHS 9,879.00", "GHS 10,179.00"],
     ["From 3:00 PM", "3,553.15 (LBMA PM)", "0%", "GHS 9,893.00", "GHS 10,193.00"]], "GoldBod approved purchase prices, 30 December 2026 (published figures, not a forecast)")}
-<p>The GHS 300 bonus is a temporary payment to licensed miners. For the dollar price of gold right now, see the <a href="/gold-price/usd/">gold price in US dollars</a>; to value a piece of jewellery by weight and karat, use the <a href="/tools/gold-value-calculator/">Gold Value Calculator</a>.</p>
+<p>The "pound" in these prices is a unit of Ghana's local gold trade, not the 453.6 g pound used for other goods: a 453.6 g pound of gold at the LBMA price above would be worth far more than GHS 9,879. Ask the buyer how many grams it counts as a pound before you compare a price per pound with a price per gram. The GHS 300 bonus is a temporary payment to licensed miners. For the dollar price of gold right now, see the <a href="/gold-price/usd/">gold price in US dollars</a>; to value a piece of jewellery by weight and karat, use the <a href="/tools/gold-value-calculator/">Gold Value Calculator</a>.</p>
 
 <h2>Gold scams linked to Ghana</h2>
 <p>Ghana is a common setting for advance fee fraud involving gold. The US Commercial Service in Accra lists the purchase, sale or payment in gold among the schemes it sees and advises extreme caution with any deal to buy, sell, trade or transport gold, noting that scammers often forge the documents. Common signs:</p>
