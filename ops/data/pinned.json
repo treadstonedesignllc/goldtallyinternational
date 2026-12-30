@@ -958,5 +958,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/tools/gold-unit-converter/|c": {
+  "when_dhaka": "2026-12-31 07:30",
+  "board": "gold-calculators",
+  "title": "Gold unit converter: grams, troy ounces, tola, vori, pavan and tael",
+  "postiz": [
+   {
+    "postId": "cmyadfx5400kzqu072n30eerm",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-hold-gold-in-an-ira/|b": {
+  "when_dhaka": "2026-12-31 11:30",
+  "board": "gold-basics",
+  "title": "Gold IRA rules: what the IRS allows and how it works",
+  "postiz": [
+   {
+    "postId": "cmyadfzjo0001pl0731uwcdoc",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-pay-zakat-on-gold-step-by-step/|b": {
+  "when_dhaka": "2026-12-31 15:30",
+  "board": "zakat-on-gold",
+  "title": "How to pay zakat on gold: a step by step method",
+  "postiz": [
+   {
+    "postId": "cmyadg21300l3qu07ezjzy1a9",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/tola-to-grams/|b": {
+  "when_dhaka": "2026-12-31 19:30",
+  "board": "gold-facts",
+  "title": "Tola to Grams: 1 Tola = 11.6638 g, Gold Price per Tola",
+  "postiz": [
+   {
+    "postId": "cmyadg4e400jdqr06s5qla0i4",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-turkey/|b": {
+  "when_dhaka": "2026-12-31 23:30",
+  "board": "gold-buying-guide",
+  "title": "How to buy gold in Turkey: gram altın, coins, bilezik",
+  "postiz": [
+   {
+    "postId": "cmyadg6to00jfqr06ytgipka9",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
