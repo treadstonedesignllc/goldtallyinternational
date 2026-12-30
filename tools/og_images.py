@@ -179,7 +179,7 @@ def describe(p, guides):
         if g and ("locker" in parts[1] or "store-gold" in parts[1]):  # storage guides are not "Selling gold" (A14, 21 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Storing gold"
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', locker_art(), "ink big"
-        if g and ("futures" in parts[1] or "invest" in parts[1] or "etf" in parts[1]):  # investing guides (incl. halal investing) got tola or hallmark emblems (A14, 27 Dec)
+        if g and ("futures" in parts[1] or "invest" in parts[1] or "etf" in parts[1] or "mining-stocks" in parts[1]):  # mining stocks had "Karats and purity" and the 22K/24K bars (A14, 30 Dec); investing guides (incl. halal investing) got tola or hallmark emblems (A14, 27 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Investing in gold"
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g:
