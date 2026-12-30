@@ -71,6 +71,7 @@ guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Wort
 <h2>What a buyer deducts and why</h2>
 <p>A scrap buyer does not keep the gold. It sells it on, directly or through a collector, to a refinery that melts, assays and purifies it. The LBMA describes most jewellery scrap reaching refiners through intermediary collectors, and says larger collectors may melt items into a crude bar before sending them. In North America, its refining study says large retailers and pawnbrokers usually deal directly with refiners on the LBMA Good Delivery List, while smaller shops use aggregators.</p>
 <p>Each step takes a cut. Trade magazine JCK reported in September 2026 that one New York refiner, United Precious Metal Refining, charges a flat $100 or 2% to 3% of the gold's value, whichever is larger. In the same article, a buyer advised jewellers to pay the public 50% to 70% of gold content. Those figures describe one refiner and one adviser, not a rule, but they show why a high street offer sits well below the full metal value.</p>
+<p>Market buyers work the same way. In Lagos and Abuja, used gold is often bought by traders known as "Aboki" testers, who test it, buy it and resell it at a margin, as a Lagos jewellery retailer describes them (Azarai, April 2026). Their offer sits below the world value of the gold content, so work that value out first: our <a href="/guides/gold-rate-in-lagos-today/">gold rate in Lagos</a> page gives it per gram in naira for 24K to 18K.</p>
 
 <h2>How buyers test scrap gold</h2>
 <p>The JCK article lists the checks a careful buyer makes before paying:</p>
@@ -105,4 +106,5 @@ guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Wort
                ("LBMA: Spotlight on North American Gold and Silver Refining, chapter 3, recycling", "https://www.lbma.org.uk/publications/spotlight-on-north-american-gold-silver-refining/chapter-3-recycling"),
                ("World Gold Council: Gold Demand Trends Q3 2026, supply", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/supply"),
                ("JCK, 16 September 2026: When the gold rush broke the refining pipeline", "https://www.jckonline.com/editorial-article/refining-pipeline-scrap-gold/"),
-               ("NIST Office of Weights and Measures: Conversion factors for precious metal sales", "https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf")])
+               ("NIST Office of Weights and Measures: Conversion factors for precious metal sales", "https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf"),
+               ("Azarai: Dubai gold vs Italian gold vs Saudi gold in Nigeria (April 2026, retailer's guide)", "https://www.azarai.com/blogs/learn/dubai-gold-vs-italian-gold-vs-saudi-gold-nigeria")])
