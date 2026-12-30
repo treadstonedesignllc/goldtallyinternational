@@ -169,4 +169,4 @@
 - Reed family's doorstop was gold. They sold it (169.json, delivered 2026-12-30 slot 8)
 - The fake gold seahorse weighed more than the real one (170.json, delivered 2026-12-30 slot 3)
 - Mel Fisher hunted gold 16 years. It cost him his son (171.json, delivered 2026-12-30 slot 9)
-- IN PROGRESS 2026-12-30 slot 4: Your Thai gold chain says 1 baht. That's a weight
+- Your Thai gold chain says 1 baht. That's a weight (172.json, delivered 2026-12-30 slot 4)
