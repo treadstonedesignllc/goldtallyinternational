@@ -49,7 +49,7 @@ Added 2026-12-30 by A13: pitches 219 to 228, every source opened today (web fetc
 - Visuals: sparks flying off a door edge on "grinder"; a glass case with five glowing nuggets, one huge, labelled Bolivia, Urals 1833, California, Australia 1990, on "nuggets"; a suitcase opening at an airport gate to show dull melted lumps on "melted".
 - Note: say "about a kilo of melted gold was found with her", not "the nuggets were melted": JPost says the link was still being checked. Values differ (€600,000 raw gold early, €1.5 million later): leave money out. Do not name the suspect; she is charged, not convicted. Keep apart from #141 (bracelet melted in Cairo) and 149.json (Assen helmet).
 
-### 220. [crime] The British Museum lost gold jewellery from its own storerooms (added 2026-12-30) victim: gold
+### 220. [crime] The British Museum lost gold jewellery from its own storerooms (added 2026-12-30) victim: gold USED 2026-12-30 slot 2 (168.json)
 - Format: crime, museum inside job (United Kingdom), channel YT and IG. [crime]; victim: gold (ancient gold jewellery and gems).
 - Hook: About 1,500 treasures vanished from the British Museum. Some sold for pounds.
 - Story: a person (the museum's own staff, then an outside expert who spotted items online), a want (to find what was missing from storerooms nobody had fully listed), an obstacle (many pieces were never photographed or catalogued), an ending (about 650 found again, around 1,000 still missing, and some gold cut off for good).

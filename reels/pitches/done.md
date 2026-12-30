@@ -165,4 +165,4 @@
 - Your gold says 足金. In Hong Kong that's 999. In mainland China, 990 (165.json, delivered 2026-12-29 slot 6)
 - This police squad has chased stolen gold since 1907 (166.json, delivered 2026-12-29 slot 7)
 - A thief cut through two doors for 6 kg of museum gold (167.json, delivered 2026-12-30 slot 1)
-- IN PROGRESS 2026-12-30 slot 2: pitch #220 British Museum missing gold jewellery (168.json)
+- British Museum treasures were offered online for 40 pounds (168.json, delivered 2026-12-30 slot 2)
