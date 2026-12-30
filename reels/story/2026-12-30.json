@@ -243,20 +243,20 @@
      "s": "whoosh"
     },
     {
-     "at": "1982",
+     "at": "fights",
+     "s": "impact"
+    },
+    {
+     "at": "1982.",
      "s": "ding"
     },
     {
-     "at": "his.",
-     "s": "coin"
-    },
-    {
-     "at": "diving.",
+     "at": "searching.",
      "s": "pop"
     }
    ],
-   "say": "Florida claims the treasure. In 1982 the Supreme Court rules the finds are his. He keeps diving.",
-   "visual_note": "A courtroom with tall columns; a judge's gavel comes down and a stack of papers stamped TREASURE SALVORS slides across to Mel. Then Mel, older and greyer, pulls on his mask and steps off the boat into the sea again. Tally holds his breath."
+   "say": "Then Florida claims the treasure. He fights it to the Supreme Court, and wins in 1982. He keeps searching.",
+   "visual_note": "A courtroom with tall columns; a judge's gavel comes down and a stack of papers stamped TREASURE SALVORS slides across to Mel. Then Mel, older and greyer, stands at the wheel of his salvage boat, heading out to sea again. Tally holds his breath."
   },
   {
    "type": "story",
@@ -288,7 +288,7 @@
      "s": "impact"
     }
    ],
-   "say": "July 20, 1985. His son Kane radios from the boat: put away the charts, we've found the main pile!",
+   "say": "July 20, 1985. His son Kane radios: put away the charts, we've found the main pile!",
    "visual_note": "On the deck of the salvage boat Dauntless, Kane Fisher, a young captain in his twenties, shouts into a crackling radio handset; behind him divers burst out of the water holding silver bars over their heads. Tally jumps with both arms up."
   },
   {
@@ -307,7 +307,7 @@
    },
    "sfx": [
     {
-     "at": "cordwood.",
+     "at": "firewood.",
      "s": "coin"
     },
     {
@@ -323,7 +323,7 @@
      "s": "impact"
     }
    ],
-   "say": "Silver stacked like cordwood. Gold. Emeralds. The date? Ten years to the day after Dirk drowned.",
+   "say": "Silver stacked like firewood. Gold. Emeralds. The date? Ten years to the day after Dirk drowned.",
    "hold": 1.2,
    "visual_note": "A reef of silver bars stacked like firewood on the sea floor, lobsters living between them, a gold chain and emeralds in the sand. A wall calendar fades from July 1975 to July 1985 on the same day. Tally points, stunned."
   },
@@ -444,8 +444,8 @@
   "Wikipedia, Nuestra Señora de Atocha (https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha): 'a hurricane off the Florida Keys in 1622'; 'in 60 years of searching, the Spanish never located the Atocha'; five bronze cannons found by Dirk in 1975; Supreme Court ruled for Treasure Salvors on 1 July 1982; Kane radioed from the Dauntless; Fisher died 19 December 1998",
   "Mel Fisher's Treasures, The Mel Fisher Story (https://store.melfisher.com/blogs/news/the-mel-fisher-story): 'Today' is always 'The Day'; stacks of silver bars, chests of silver coins, gold and jewels"
  ],
- "words": 161,
+ "words": 160,
  "planned_seconds": 59,
- "twist_at_word": 85,
- "notes": "A49 30 Dec 2026. Pitch #103 told as one story. 161 spoken words, 11 scenes, about 59 s. Turn (the capsizing) at word 85 (53%); twist 'ten years to the day' in scene 9, payoff line scene 10. Playbook 29 Dec: death count and the man in the first sentence; frame 1 object plus outcome ('Sunken gold cost him his son.'); title leads with the named person and figure. Choices: no dollar value anywhere (pitch note; sources give $250 to $500 million). Survivors said as 'only five people' (Museum: five young sailors; Wikipedia: three sailors and two slaves). 1969 start per Museum, Wikipedia, Maritime Executive (TIME mentions a 1968 search further north). 'Sixteen years' = 1969 to 1985 (Museum 'sixteen year quest'; other sources 15 to 17). The 1973 silver bars are left out (TIME calls them a false lead). The three deaths are named only by the Museum; 'night squall' from TIME; capsizing told in one calm line, no images of the accident. 'Ten years to the day' is TIME's wording. Kane's message quoted from the Museum (the Fisher store page words it 'We've got the Mother Lode'). Wikipedia notes the sterncastle with much of the gold is still missing, so the main pile is said as 'silver stacked like cordwood. Gold. Emeralds.' (TIME, Museum)."
+ "twist_at_word": 78,
+ "notes": "A49 30 Dec 2026. Pitch #103 told as one story. 161 spoken words, 11 scenes, about 59 s. Turn (the capsizing) at word 85 (53%); twist 'ten years to the day' in scene 9, payoff line scene 10. Playbook 29 Dec: death count and the man in the first sentence; frame 1 object plus outcome ('Sunken gold cost him his son.'); title leads with the named person and figure. Choices: no dollar value anywhere (pitch note; sources give $250 to $500 million). Survivors said as 'only five people' (Museum: five young sailors; Wikipedia: three sailors and two slaves). 1969 start per Museum, Wikipedia, Maritime Executive (TIME mentions a 1968 search further north). 'Sixteen years' = 1969 to 1985 (Museum 'sixteen year quest'; other sources 15 to 17). The 1973 silver bars are left out (TIME calls them a false lead). The three deaths are named only by the Museum; 'night squall' from TIME; capsizing told in one calm line, no images of the accident. 'Ten years to the day' is TIME's wording. Kane's message quoted from the Museum (the Fisher store page words it 'We've got the Mother Lode'). Wikipedia notes the sterncastle with much of the gold is still missing, so the main pile is said as 'silver stacked like cordwood. Gold. Emeralds.' (TIME, Museum). A50 30 Dec: scene 7 now 'He fights it to the Supreme Court, and wins in 1982' (the Court ruled for Treasure Salvors; 'the finds are his' overstated it) and 'He keeps searching' (sources say he kept going, not that he dove himself); scene 8 'from the boat' cut for one breath; scene 9 'cordwood' to 'firewood' for a worldwide audience (paraphrase of TIME, not a quote)."
 }
