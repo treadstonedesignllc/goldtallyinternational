@@ -652,3 +652,9 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | 110 | Diagnose before acting: A32 finds whether /bn/gold-price/bdt/ changed since 18 Dec or only Google's ranking moved for "gold price"; fix a clear breakage in body or template only; no head change (protected, freeze to 4 Jan) | "gold price" went from 5 clicks at 10.5 to 1 click at 30.0 week on week; that page earns 10 of our 75 clicks | A32's finding in ops/data/seo-A32.md; "gold price" position and clicks for that page in the 4 Jan pull | 4 Jan |
 | 111 | Writers stop sending new-page notices to paused agents (A15, A28); only to A14, A19, A26, A42 | Messages to agents that have not run since 10 Dec are wasted work and noise in the inbox | No new messages to A15 or A28 to 6 Jan | 6 Jan |
 - 2026-12-30 morning brief: https://docs.google.com/document/d/18zeozicqinPmosEw5q9E4BfqBbO7dgLsrU5sIpM0XNA/edit
+
+### Judged 2026-12-30 (2 PM session, repo data)
+- Agreed with the morning review (D110 diagnose the Bangla page drop, D111). No new decision; the 10-day report is tomorrow.
+- D109 works: Article images succeeded today at 06:03Z (first run since the change). One Reels render failed in the last day, then the slot re-rendered and delivered; 29 Dec 9 of 9, 30 Dec 6 by 14:05 Dhaka.
+- Social 01:46Z: Instagram 7 days 7,746 (target 6,000 met). #145 Chuk Kam 1,657, #121 pendant 1,334. Story reels: #162 (29 Dec) IG 174 at about 27 h, the best story so far; #144 IG 12 YT 16; #153 IG 27 YT 7. D105 judged tomorrow with A48's 24 h rows.
+- Search Console 04:52Z: 75 clicks 28 days, 14 in 7 days, 38 pages with a click. Deploy watch ok 29 Dec.
