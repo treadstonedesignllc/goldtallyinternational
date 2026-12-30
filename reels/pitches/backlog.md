@@ -313,7 +313,7 @@ Added 2026-12-30 by A13: pitches 219 to 228, every source opened today (web fetc
 - Visuals: a spade hitting gold in a field by a fountain on "found"; letters dangling from a crown and swinging one by one into R-E-C-C... on "letters"; one crown fading to a dotted outline in an empty case on "1921".
 - Note: say "crowns and crosses", not a count of crowns. The 1941 return was a wartime exchange between governments (History Blog only): say "came back to Spain in 1941" and leave out who arranged it. Where in Madrid it was stolen from is not on the opened pages.
 
-### 204. [crime] Brazil won the World Cup trophy forever. Thieves took it anyway (added 2026-12-28) victim: gold DRAFTED reels/drafts/2026-12-30-world-cup-trophy-stolen-rio.json (A36, 30 Dec)
+### 204. [crime] Brazil won the World Cup trophy forever. Thieves took it anyway (added 2026-12-28) victim: gold DRAFTED reels/drafts/2026-12-30-world-cup-trophy-stolen-rio.json (A36, 30 Dec) USED 2026-12-30 slot 7 (175.json). Builder searched, then fetched Wikipedia, Fox News, FourFourTwo and Goal; every voice line confirmed; "The glass held, so" cut; new scene type rimet and hook prop rimetcup (generic cup). Render 47.0 s, -14.3 LUFS
 - Format: crime, famous object (Brazil), channel YT. [crime]; victim: gold-plated trophy.
 - Hook: Brazil won the World Cup trophy forever. Thieves took it anyway.
 - Story: a person (a gang of burglars in Rio), a want (football's most famous gold trophy), an obstacle (bulletproof glass at the football federation), an ending (convicted, but the trophy is never seen again).
