@@ -1,114 +1,120 @@
 {
-  "updated": "2026-12-30T00:22:00Z",
-  "price_note": "Spot gold traded near $3,540 an ounce in early Asian trade on Wednesday 30 December, after falling more than 1% on Tuesday 29 December, FXStreet reported at 22:58 GMT.",
+  "updated": "2026-12-30T06:15:00Z",
+  "price_note": "Spot gold was little changed at $3,553.71 an ounce at 01:51 GMT on Wednesday 30 December after touching its lowest level since 25 November, Reuters reported, and FXStreet said it hit a monthly low of $3,538 in Asian trade before moving back above $3,550.",
   "fundamental": {
-    "score": -0.48,
+    "score": -0.75,
     "confidence": "Medium"
   },
-  "headline": "Gold near $3,540 and on course for its weakest year since 2013 as traders wait for the Fed minutes",
-  "summary": "Spot gold traded near $3,540 an ounce in early Asian trade on 30 December, FXStreet reported, after Reuters had it little changed at $3,587.25 at 14:09 GMT on 29 December; it is about 36% below its January record of $5,594.82 and heading for its weakest year since 2013. The US 10-year Treasury yield closed at 5.063% after touching 5.105%, and CME's FedWatch tool showed an 83.8% chance of a US rate rise in January and about 62.1% for March, with the minutes of the Fed's December meeting due on 30 December. Ships were struck in and near the Strait of Hormuz on 28 and 29 December, including the MV Ocean Freedom, where an Indian seafarer died, and Iran repeated that it will not negotiate while sanctions and the US naval blockade remain. Bearish weight is 7 and bullish weight 3 out of 11, with one neutral factor, a raw reading of -0.73, adjusted by 0.25 towards zero to -0.48 because a January rate rise is already largely priced in; confidence is medium. The reading is less negative than the last brief mainly because central bank buying is back in the factors, sourced in this run.",
+  "headline": "Gold near $3,550 at its lowest since 25 November, with the dollar near a 21-month high before the Fed minutes",
+  "summary": "Spot gold was little changed at $3,553.71 an ounce at 01:51 GMT on 30 December after touching its lowest level since 25 November, Reuters reported; it is down more than 17% this year and more than 36% below its January record of $5,594.82. Traders see an 84% chance of a US rate rise in January on CME's FedWatch tool, and the US dollar index was near a 21-month high of 106.83, FXStreet reported, with the minutes of the Fed's December meeting due at 19:00 GMT today. More tankers were struck in and near the Strait of Hormuz overnight, Iran's Revolutionary Guards said two tankers hit naval mines, and a tanker was hit at Saudi Arabia's Jazan refinery. Bearish weight is 7 and bullish weight 2 out of 10, with one neutral factor, a raw reading of -1.00, adjusted by 0.25 towards zero to -0.75 because a January rate rise is already largely priced in; confidence is medium. The reading is more negative than the last brief mainly because central bank buying is not in the factors this time, as no new figures were found in this run.",
   "factors": [
     {
-      "name": "US interest rates and Treasury yields",
+      "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "CME's FedWatch tool showed an 83.8% chance of a 25 basis point US rate rise in January and about 62.1% for March, FXStreet reported on 29 December, after the Fed raised rates twice this year and signalled more increases next year. The 10-year Treasury yield touched 5.105%, a near four-week high, and closed 2.8 basis points higher at 5.063%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Traders see an 84% chance of a US rate rise in January, according to CME's FedWatch tool, Reuters reported on 30 December. The Fed raised its policy rate this month to a range of 4.00% to 4.25% and signalled more increases next year. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "FXStreet: Gold slumps below $3,550, set for weakest year since 2013 ahead of Fed Minutes",
-        "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258"
+        "title": "Business Recorder (Reuters): Gold hovers near more than one-month low ahead of Fed minutes",
+        "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The dollar touched a near two-week high against major currencies on 29 December, Reuters reported, and the US dollar index is set for its strongest yearly performance since 2015, FXStreet reported. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
+      "detail": "The US dollar index was near a 21-month high of 106.83 against major currencies on 30 December and has gained more than 8% in 2026, on course for its largest yearly rise since 2015, FXStreet reported. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold prices steady as traders eye Fed minutes",
-        "url": "https://www.brecorder.com/news/40455902/gold-prices-steady-as-traders-eye-fed-minutes"
+        "title": "FXStreet: Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes",
+        "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-sees-a-profit-taking-pullback-ahead-of-fomc-minutes-202612300245"
       }
     },
     {
       "name": "Year-end selling",
       "direction": "bearish",
       "weight": 1,
-      "detail": "Gold is heading for its worst annual performance since 2013 and is down about 36% from its record of $5,594.82 an ounce set in January, Reuters reported. Jim Wyckoff of American Gold Exchange said he expects quieter trading as the year winds down.",
+      "detail": "Gold touched its lowest level since 25 November on 30 December and is on track for its biggest yearly fall since 2013, down more than 17% this year, Reuters reported. Dilin Wu of Pepperstone said the important signal for gold will be a shift in rate expectations.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold prices steady as traders eye Fed minutes",
-        "url": "https://www.brecorder.com/news/40455902/gold-prices-steady-as-traders-eye-fed-minutes"
+        "title": "Business Recorder (Reuters): Gold hovers near more than one-month low ahead of Fed minutes",
+        "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
       }
     },
     {
       "name": "Iran, the Strait of Hormuz and shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "The Antigua and Barbuda-flagged MV Ocean Freedom was hit by a drone in the Strait of Hormuz on 28 December and an Indian seafarer died, Gulf News reported; two tankers were struck off Oman the same day, and the Qatari gas carrier Bu Samra was also hit. US President Donald Trump said the US has total control of the strait, while Iran's Foreign Ministry spokesman Esmaeil Baghaei said Iran will not negotiate unless sanctions are lifted and the naval blockade ends. Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "UKMTO reported a tanker struck by an unknown projectile in the Strait of Hormuz late on 29 December and another struck at Saudi Arabia's Jazan refinery early on 30 December, with all crews safe, Gulf News reported. Iran's Revolutionary Guards said two tankers using unauthorised routes hit naval mines overnight and that the strait is under its control, Trend reported. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
-        "title": "Gulf News: Trump claims total control of Strait of Hormuz as two tankers hit off Oman",
-        "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
-      }
-    },
-    {
-      "name": "Central bank gold buying",
-      "direction": "bullish",
-      "weight": 1,
-      "detail": "China's central bank extended its gold buying to 25 months in a row, adding roughly 20 tonnes in November and lifting its holdings to 2,455 tonnes, World Gold Council analyst Krishan Gopaul said, Kitco reported. Alexander Zumpfe of Heraeus said central bank buying, government debt concerns and geopolitical uncertainty give gold underlying support, Reuters reported on 29 December.",
-      "source": {
-        "title": "Kitco: China extends gold-buying streak to 25 months as central bank demand remains strong",
-        "url": "https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
+        "title": "Gulf News: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
       }
     },
     {
       "name": "US strikes on Cuba",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Iran's Foreign Minister Abbas Araghchi called the US a significant and urgent threat to global peace after the US attacks on Cuba, Al Jazeera reported, and President Trump threatened further attacks, FXStreet reported. So far the dollar, rather than gold, has drawn most of the safe-haven demand.",
+      "detail": "Iranian security chief Mohsen Rezaei called the US attack on Cuba illegal, and adviser Mohammad Mokhber reportedly urged Cuba to retaliate, Gulf News reported. So far the dollar, rather than gold, has drawn most of the safe-haven demand.",
       "source": {
-        "title": "Al Jazeera: Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+        "title": "Gulf News: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
       }
     }
   ],
   "news": [
     {
-      "date": "2026-12-29",
-      "title": "Spot gold drops to near $3,540 in early Asian trade on Wednesday as the 10-year Treasury yield closes at 5.063%",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258",
-      "impact": "bearish",
-      "why": "Rising yields and an 83.8% chance of a January Fed rate rise raise the cost of holding gold, which pays no interest."
+      "date": "2026-12-30",
+      "title": "A tanker is struck by an unidentified projectile at Saudi Arabia's Jazan refinery; crew safe, UKMTO says",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+      "impact": "bullish",
+      "why": "Attacks spreading to Saudi energy sites add to the risk to Gulf oil supplies, which usually supports demand for safe assets."
     },
     {
-      "date": "2026-12-29",
-      "title": "Spot gold holds at $3,587.25 at 14:09 GMT as traders put an 85% chance on a January Fed rate rise",
+      "date": "2026-12-30",
+      "title": "Iran's Revolutionary Guards say two tankers hit naval mines in the Strait of Hormuz and the strait is under their control",
+      "source": "Trend",
+      "url": "https://www.trend.az/iran/4262798.html",
+      "impact": "bullish",
+      "why": "Iran's warning to ships without its transit authorisation keeps the risk to energy shipping high."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Spot gold holds at $3,553.71 at 01:51 GMT after its lowest level since 25 November; 84% chance of a January Fed rate rise",
       "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40455902/gold-prices-steady-as-traders-eye-fed-minutes",
+      "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Gold hits a monthly low of $3,538 in Asian trade as the dollar index sits near a 21-month high of 106.83",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-sees-a-profit-taking-pullback-ahead-of-fomc-minutes-202612300245",
+      "impact": "bearish",
+      "why": "A stronger dollar makes gold more expensive for buyers who use other currencies."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Iranian officials condemn the US strikes on Cuba and an adviser urges Cuba to retaliate",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
       "impact": "neutral",
-      "why": "Jim Wyckoff of American Gold Exchange said a stronger dollar and yields are likely to limit gains, while Heraeus pointed to central bank buying as underlying support."
+      "why": "The strikes add geopolitical risk, but the dollar has drawn more safe-haven demand than gold."
     },
     {
       "date": "2026-12-29",
-      "title": "Trump says the US has total control of the Strait of Hormuz; Iran sets conditions for any talks",
+      "title": "UKMTO reports another tanker hit by an unknown projectile in the Strait of Hormuz, its 11th tanker report this month",
       "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
+      "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
       "impact": "bullish",
-      "why": "Iran's refusal to talk while sanctions and the blockade remain keeps tension in the Gulf high."
+      "why": "Repeated attacks on ships raise the risk to energy supplies."
     },
     {
       "date": "2026-12-29",
-      "title": "Iran's foreign minister calls the US an urgent threat to global peace after the US attacks on Cuba",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
-      "impact": "neutral",
-      "why": "The strikes add geopolitical risk, but so far the dollar has drawn more safe-haven demand than gold."
-    },
-    {
-      "date": "2026-12-28",
-      "title": "The MV Ocean Freedom is hit by a drone in the Strait of Hormuz and an Indian seafarer dies; two tankers are struck off Oman",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
-      "impact": "bullish",
-      "why": "Repeated attacks on ships raise the risk to energy supplies, which usually supports demand for safe assets."
+      "title": "Gold falls more than 1% below $3,600 as the dollar index rises 0.26% to a 2026 high of 106.69",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809",
+      "impact": "bearish",
+      "why": "FXStreet said bets on a January Fed rate rise rose from 82% to 85%, and the Conference Board consumer confidence index fell to 92.2 from 102.4."
     }
   ],
   "calendar": [
@@ -142,17 +148,13 @@
     }
   ],
   "watch": [
-    "The minutes of the Fed's December meeting on 30 December, and whether bets on a January rate rise (about 84% to 85%) and a March rise (about 62% to 64%) change.",
-    "US Treasury yields, after the 10-year yield touched 5.105% on 29 December, and the US dollar.",
-    "Further attacks on ships in and near the Strait of Hormuz and Iran's conditions for talks with the US.",
-    "Whether the situation in Cuba escalates after the US strikes and threats of further attacks.",
+    "The minutes of the Fed's December meeting at 19:00 GMT on 30 December, and whether bets on a January rate rise (84%) change.",
+    "The US dollar index, near a 21-month high of 106.83, and US Treasury yields.",
+    "Further attacks on ships in and near the Strait of Hormuz and on Saudi energy sites.",
+    "Whether the situation in Cuba escalates after the US strikes.",
     "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January and December inflation on 13 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-15T12:13:00Z",
-      "fundamental": -0.55
-    },
     {
       "updated": "2026-12-15T12:21:00Z",
       "fundamental": -0.55
@@ -388,6 +390,10 @@
     {
       "updated": "2026-12-30T00:22:00Z",
       "fundamental": -0.48
+    },
+    {
+      "updated": "2026-12-30T06:15:00Z",
+      "fundamental": -0.75
     }
   ]
 }
