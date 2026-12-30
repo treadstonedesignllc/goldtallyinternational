@@ -2424,6 +2424,16 @@ function prop(type, label) {
         `<g class="gcptag"><rect x="60" y="8" width="280" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">CLEANING HACK</text></g>` +
         `<g class="gcpq" opacity="0"><text x="352" y="140" text-anchor="middle" font-family="Inter" font-weight="900" font-size="120" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
+    rimetcup: (() => {
+      // hook and loop prop (175.json): see the rimet block in template.html. A generic gold cup (jrCup) on a square green plinth with three stars, from frame 1, in a warm glow; on keep_cue a gold KEPT FOR GOOD ribbon wraps the plinth; on stole_cue the cup flickers out and leaves a dashed gold outline with a red ?. ghost: true starts as the outline (no ribbon); the ? bobs and pops on q_cue
+      const ok = typeof jrCup === "function";
+      return `<defs>${ok ? cwGrad("prcg") : ""}<radialGradient id="prch" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="rcglow" cx="200" cy="220" rx="200" ry="190" fill="url(#prch)" opacity=".55"/>` +
+        `<g class="rcall"><g class="rcsolid"><g transform="translate(200 392) scale(1.08)">${ok ? jrCup("url(#prcg)", "#7A5210", 6) : ""}</g></g>` +
+        `<g class="rcghost" opacity="0"><g transform="translate(200 392) scale(1.08)">${ok ? jrCup("", "#F0C75A", 7, { dash: true }) : ""}</g></g>` +
+        `<g class="rcrib" opacity="0"><path d="M38 300 L362 300 L350 330 L362 360 L38 360 L50 330Z" fill="#F0C75A" stroke="#7A5210" stroke-width="5" stroke-linejoin="round"/><text x="200" y="342" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1B120C">KEPT FOR GOOD</text></g>` +
+        `<g class="rcq" opacity="0"><text x="200" y="210" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g></g>`;
+    })(),
     headstone: (() => {
       // hook and loop prop (173.json): see the hatton block in template.html. A blank grey headstone on a night cemetery mound, gold jewellery glinting out from under its base, from frame 1, under a STOLEN JEWELS tag; on gold_cue the jewellery flashes and sparkles; on grave_cue a torch beam lands, the stone shakes and tips back to show more gold
       const ok = typeof htLoot === "function";
@@ -3201,4 +3211,22 @@ function usPlate(w, h, G, karat, logo, opt) { opt = opt || {}; const kh = h * .5
     '<g class="usbox"><rect x="' + (bx - bw / 2) + '" y="' + (-bh / 2) + '" width="' + bw + '" height="' + bh + '" rx="' + (h * .1) + '" fill="none" stroke="#7A5210" stroke-width="' + (h * .045).toFixed(1) + '" stroke-dasharray="' + (h * .1).toFixed(1) + ' ' + (h * .07).toFixed(1) + '"/></g>' +
     '<g class="uslogo" transform="translate(' + bx + ' 0)"' + (logo ? '' : ' opacity="0"') + '>' + usLogo(kh * .46) + '</g>' +
     '<g class="usq" transform="translate(' + bx + ' 0)" opacity="0"><text x="0" y="' + (kh * .36) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + kh.toFixed(1) + '" fill="#E5534B" stroke="#FFFFFF" stroke-width="' + (kh * .06).toFixed(1) + '" paint-order="stroke">?</text></g>';
+}
+
+/* rimet helpers (175.json): a GENERIC squat, wide two-handled gold cup on a long stem and a square green plinth with three small stars. Not a copy of any real trophy: no figure, no wings, no marks, no lettering.
+   jrCup(fill, stroke, sw, opt): base centre 0,0, about 260 wide and 330 tall. opt.dash = dashed outline only; opt.stars = false hides the three stars; opt.plinth = false draws the cup without its plinth. */
+function jrCupPath() { // bowl, handles and stem as one outline, base of stem at 0,-110
+  return 'M-118 -318 L118 -318 Q116 -246 66 -214 Q34 -196 18 -186 L14 -150 Q34 -142 36 -122 L-36 -122 Q-34 -142 -14 -150 L-18 -186 Q-34 -196 -66 -214 Q-116 -246 -118 -318Z';
+}
+function jrHandles() { return 'M-112 -296 Q-176 -300 -170 -258 Q-164 -222 -96 -226 M112 -296 Q176 -300 170 -258 Q164 -222 96 -226'; }
+function jrCup(fill, stroke, sw, opt) {
+  opt = opt || {}; const dash = opt.dash ? ' stroke-dasharray="22 14"' : '', f = opt.dash ? 'none' : fill;
+  const pl = opt.plinth === false ? '' : '<rect x="-84" y="-122" width="168" height="122" rx="8" fill="' + (opt.dash ? 'none' : '#1F7A4A') + '" stroke="' + (opt.dash ? stroke : '#0E3A22') + '" stroke-width="' + sw + '"' + dash + '/>' +
+    (opt.dash ? '' : '<rect x="-84" y="-122" width="168" height="16" fill="#2E9A5E"/><rect x="-76" y="-18" width="152" height="10" fill="#165A36"/>') +
+    (opt.stars === false || opt.dash ? '' : '<g class="jrstars">' + [-46, 0, 46].map((x, k) => '<path class="jrst' + k + '" transform="translate(' + x + ' -62)" d="' + usStar(17) + '" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/>').join('') + '</g>');
+  return pl + '<path d="' + jrHandles() + '" stroke="' + stroke + '" stroke-width="' + (opt.dash ? sw : sw + 14) + '" fill="none" stroke-linecap="round"' + dash + '/>' +
+    (opt.dash ? '' : '<path d="' + jrHandles() + '" stroke="' + fill + '" stroke-width="14" fill="none" stroke-linecap="round"/>') +
+    '<path d="' + jrCupPath() + '" fill="' + f + '" stroke="' + stroke + '" stroke-width="' + sw + '" stroke-linejoin="round"' + dash + '/>' +
+    '<ellipse cx="0" cy="-318" rx="118" ry="20" fill="' + (opt.dash ? 'none' : '#7A5210') + '" stroke="' + stroke + '" stroke-width="' + sw + '"' + dash + '/>' +
+    (opt.dash ? '' : '<path d="M-86 -292 Q-80 -244 -44 -222" stroke="#FFFBEA" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/><rect x="-22" y="-176" width="44" height="12" rx="6" fill="' + stroke + '" opacity=".5"/>');
 }
