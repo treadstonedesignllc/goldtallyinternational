@@ -7,7 +7,7 @@ _in_steps = [
     ("Report it in your return", "Show the gain under the head capital gains in your income tax return, and keep the purchase and sale records."),
 ]
 
-_ing = g(24, "INR")
+_ing = float(round(g(24, "INR")))  # whole rupees, so the sale price in the table is 50 times the per gram price shown
 _cost_pg = 4800.0  # example purchase cost per gram, not a historical rate
 _w = 50.0
 _sale = _w * _ing
@@ -81,7 +81,7 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Capital Gains Tax on Gold in I
             ("Is gold jewellery I wear taxed when I sell it?", "Yes, a gain can be taxed. The Income Tax Department treats gold, silver and platinum jewellery as capital assets even when kept for personal use.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/inr/", "Gold price in India today"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("Long term after", "24 months"), ("Long term rate", "12.5%"), ("Rule in force from", "23 July 2024")],
-      howto=_in_steps, date="2026-12-10", updated="2026-12-15", cat="howto",
+      howto=_in_steps, date="2026-12-10", updated="2026-12-30", cat="howto",
       sources=[("Income Tax Department: Tax on long-term capital gains (tutorial, as amended by Finance Act 2025)", "https://incometaxindia.gov.in/Tutorials/15-%20LTCG.pdf"),
                ("Income Tax Department: Section 112, tax on long-term capital gains", "https://www.incometaxindia.gov.in/w/section-112-63"),
                ("Income Tax Department: Tax on short-term capital gains", "https://www.incometaxindia.gov.in/w/tax-on-short-term-capital-gains%E2%80%8B"),
@@ -90,4 +90,5 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Capital Gains Tax on Gold in I
                ("Income Tax Department: Income-tax Act, 2025 comes into force from 1 April 2026 (press release)", "https://www.incometaxindia.gov.in/documents/d/guest/press-release-income-tax-act-2025-comes-into-force-from-01-april-2026-pdf"),
                ("Business Today: SGB exemption limited to original subscribers held to maturity, from 1 April 2026", "https://www.businesstoday.in/personal-finance/investment/story/up-to-39-tax-on-sgb-gains-investors-face-up-tough-tax-trap-after-budget-2026-clarifies-exemption-rules-514178-2026-02-02"),
                ("NISM: How Budget 2026 changes Sovereign Gold Bond taxation", "https://www.nism.ac.in/blog/how-budget-2026-changes-sovereign-gold-bond-sgb-taxation")],
-      corrections=[("2026-12-10", "Updated Sovereign Gold Bond redemption to the rule in force from 1 April 2026, corrected the Gold Monetisation Scheme year to 2015 and narrowed the indexation answer to land or buildings acquired before 23 July 2024.")])
+      corrections=[("2026-12-30", "In the worked example, the sale price of 50 g was worked out from the unrounded example price per gram, so it did not equal 50 times the price per gram shown in the text (for example ₹506,680 against 50 x ₹10,134 = ₹506,700). The example now uses the price per gram in whole rupees, so the sale price, the gain and the tax follow from the figures on the page."),
+                   ("2026-12-10", "Updated Sovereign Gold Bond redemption to the rule in force from 1 April 2026, corrected the Gold Monetisation Scheme year to 2015 and narrowed the indexation answer to land or buildings acquired before 23 July 2024.")])
