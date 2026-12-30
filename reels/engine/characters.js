@@ -1856,6 +1856,58 @@ function gkTiles(w, h, fill, line) { // bathroom tiles
   for (let y = 0; y <= h; y += 78) t += '<path d="M0 ' + y + ' L' + w + ' ' + y + '" stroke="' + (line || "#B3D2D8") + '" stroke-width="4"/>';
   return t;
 }
+// ---------- parisgold helpers (167.json): the gold nuggets taken from a Paris natural history museum, 16 September 2025. Generic drawings only: plain doors, a plain glass case, rough nuggets, dull melted lumps, a generic suitcase and plane; no museum name or logo, no likeness of anyone, nobody named
+function pgNugget(g, k, seed) { // rough natural nugget, centre 0,0, about 80k wide; g = gold gradient id
+  const v = [[-38, 6], [-44, -14], [-26, -26], [-14, -40], [4, -34], [22, -42], [34, -26], [46, -10], [38, 10], [32, 30], [10, 32], [-8, 40], [-24, 30], [-40, 24]];
+  const r = (i) => 1 + .14 * Math.sin((seed || 1) * 3.7 + i * 1.9);
+  let d = ''; v.forEach((p, i) => { const x = p[0] * r(i), y = p[1] * r(i + 5); d += (i ? (i % 2 ? ' Q' : ' ') : 'M') + x.toFixed(1) + ' ' + y.toFixed(1); }); d += 'Z';
+  return '<g transform="scale(' + (k || 1) + ')"><path d="' + d + '" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="4" stroke-linejoin="round"/>' +
+    '<path d="M-20 -14 Q-10 -22 2 -18 M10 -4 Q20 -10 26 0 M-14 14 Q-4 20 8 16" stroke="#B07D22" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="-12" cy="-16" rx="10" ry="6" fill="#FFFBE6" opacity=".8"/></g>';
+}
+function pgDots(k) { // dashed outline where a nugget was, centre 0,0
+  return '<g transform="scale(' + (k || 1) + ')"><path d="M-38 6 Q-44 -14 -26 -26 Q-14 -40 4 -34 Q22 -42 34 -26 Q46 -10 38 10 Q32 30 10 32 Q-8 40 -24 30 Q-40 24 -38 6Z" fill="none" stroke="#FFE7A0" stroke-width="5" stroke-dasharray="10 8"/></g>';
+}
+function pgLump(k) { // dull melted lump of gold, centre 0,0, about 90k wide
+  return '<g transform="scale(' + (k || 1) + ')"><path d="M-46 16 Q-50 -6 -30 -12 Q-20 -24 0 -20 Q24 -26 38 -12 Q52 -2 46 16 Q30 26 0 24 Q-30 28 -46 16Z" fill="#B8923E" stroke="#5E4410" stroke-width="4" stroke-linejoin="round"/><path d="M-28 -4 Q-6 -12 14 -6" stroke="#8A6A24" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="-16" cy="-8" rx="8" ry="4" fill="#E8D08A" opacity=".55"/></g>';
+}
+function pgDoor(w, h) { // plain metal security door, bottom centre 0,0; class pgslit is the cut line (stroke-dasharray 400), class pgleaf is the door leaf
+  return '<rect x="' + (-w / 2 - 12) + '" y="' + (-h - 12) + '" width="' + (w + 24) + '" height="' + (h + 12) + '" fill="#1A1A24"/>' +
+    '<g class="pgleaf"><rect x="' + (-w / 2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" rx="4" fill="#6E7688" stroke="#2A2E3A" stroke-width="5"/>' +
+    '<rect x="' + (-w / 2 + 16) + '" y="' + (-h + 20) + '" width="' + (w - 32) + '" height="' + (h * .38) + '" rx="3" fill="none" stroke="#545C6E" stroke-width="4"/>' +
+    '<rect x="' + (-w / 2 + 16) + '" y="' + (-h * .5) + '" width="' + (w - 32) + '" height="' + (h * .38) + '" rx="3" fill="none" stroke="#545C6E" stroke-width="4"/>' +
+    '<rect x="' + (w / 2 - 30) + '" y="' + (-h * .55) + '" width="14" height="40" rx="5" fill="#C9D0DA"/>' +
+    '<path class="pgslit" d="M' + (w / 2 - 44) + ' ' + (-h * .78) + ' L' + (w / 2 - 44) + ' ' + (-h * .2) + '" stroke="#FFB23C" stroke-width="7" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/></g>';
+}
+function pgSparks() { // spray of grinder sparks from 0,0 toward the left and down
+  let p = ''; for (let k = 0; k < 14; k++) { const a = Math.PI * (.55 + k * .06), L = 40 + (k * 37) % 60; p += '<path d="M' + (8 * Math.cos(a)).toFixed(1) + ' ' + (8 * Math.sin(a)).toFixed(1) + ' L' + (L * Math.cos(a)).toFixed(1) + ' ' + (L * Math.sin(a)).toFixed(1) + '" stroke="' + (k % 3 ? '#FFD24A' : '#FFFFFF') + '" stroke-width="' + (k % 2 ? 4 : 6) + '" stroke-linecap="round"/>'; }
+  return p + '<circle r="12" fill="#FFF3C4"/>';
+}
+function pgTorch() { // blowtorch, nozzle at 0,0 pointing right; class pgflame is the flame
+  return '<g class="pgflame"><path d="M0 0 Q30 -18 70 0 Q30 18 0 0Z" fill="#3A8CFF" opacity=".85"/><path d="M0 0 Q20 -9 44 0 Q20 9 0 0Z" fill="#CFE8FF"/></g>' +
+    '<rect x="-60" y="-8" width="60" height="16" rx="4" fill="#9AA4AE" stroke="#3A3E48" stroke-width="3"/><rect x="-110" y="-24" width="54" height="80" rx="14" fill="#C8402E" stroke="#5A1A10" stroke-width="4"/>';
+}
+function pgCase(w, h, broken) { // plain glass display case, bottom centre 0,0
+  return '<rect x="' + (-w / 2 - 14) + '" y="-6" width="' + (w + 28) + '" height="70" rx="6" fill="#3E3650" stroke="#1A1424" stroke-width="4"/>' +
+    '<rect x="' + (-w / 2) + '" y="' + (-h) + '" width="' + w + '" height="' + (h - 6) + '" rx="6" fill="#9CC4E8" fill-opacity=".14" stroke="#CFE3F4" stroke-width="5"/>' +
+    (broken ? '<path class="pgcrack" d="M' + (-w * .1) + ' ' + (-h * .62) + ' L' + (-w * .26) + ' ' + (-h * .9) + ' M' + (-w * .1) + ' ' + (-h * .62) + ' L' + (w * .12) + ' ' + (-h * .84) + ' M' + (-w * .1) + ' ' + (-h * .62) + ' L' + (-w * .3) + ' ' + (-h * .4) + ' M' + (-w * .1) + ' ' + (-h * .62) + ' L' + (w * .2) + ' ' + (-h * .5) + '" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>' :
+      '<path d="M' + (-w / 2 + 20) + ' ' + (-h + 20) + ' L' + (-w / 2 + 60) + ' -30" stroke="#FFFFFF" stroke-width="6" opacity=".22"/>');
+}
+function pgSuitcase(open) { // generic suitcase, bottom centre 0,0, about 200 wide; open: lid tipped back and a dark inside
+  const body = '<rect x="-100" y="-130" width="200" height="130" rx="16" fill="#5A3E8A" stroke="#241838" stroke-width="6"/><path d="M-60 -130 L-60 0 M60 -130 L60 0" stroke="#3E2A62" stroke-width="6"/><circle cx="-76" cy="6" r="10" fill="#241838"/><circle cx="76" cy="6" r="10" fill="#241838"/>';
+  return open ? '<path d="M-100 -130 L-130 -250 L70 -250 L100 -130 Z" fill="#6A4E9A" stroke="#241838" stroke-width="6" stroke-linejoin="round"/>' + body + '<rect x="-86" y="-122" width="172" height="30" rx="8" fill="#1A1228"/>'
+    : body + '<path d="M-30 -130 L-30 -158 L30 -158 L30 -130" stroke="#241838" stroke-width="10" fill="none"/>';
+}
+function pgPlane() { // generic plane silhouette pointing right, centre 0,0, about 300 wide (no airline marks)
+  return '<path d="M-150 0 Q-150 -18 -120 -20 L120 -20 Q160 -16 160 0 Q160 16 120 20 L-120 20 Q-150 18 -150 0Z" fill="#E8EEF6" stroke="#5A6A80" stroke-width="4"/><path d="M-20 -14 L-70 -90 L-40 -90 L40 -14 Z M-20 14 L-60 80 L-34 80 L36 14 Z M-130 -16 L-150 -70 L-126 -70 L-96 -18 Z" fill="#C9D4E0" stroke="#5A6A80" stroke-width="4" stroke-linejoin="round"/>' +
+    [-80, -50, -20, 10, 40, 70, 100].map(x => '<circle cx="' + x + '" cy="-4" r="5" fill="#5A6A80"/>').join("");
+}
+function pgMuseum(w) { // generic columned museum front, bottom centre 0,0, w wide (no name, no logo)
+  const h = w * .5; let c = ''; for (let k = 0; k < 6; k++) { const x = -w / 2 + w * .1 + k * w * .16; c += '<rect x="' + (x - 12).toFixed(1) + '" y="' + (-h * .78).toFixed(1) + '" width="24" height="' + (h * .7).toFixed(1) + '" fill="#D8CDB8" stroke="#6A5E4A" stroke-width="3"/>'; }
+  let win = ''; for (let k = 0; k < 5; k++) { const x = -w / 2 + w * .18 + k * w * .16; win += '<rect x="' + (x - 18).toFixed(1) + '" y="' + (-h * .62).toFixed(1) + '" width="36" height="' + (h * .4).toFixed(1) + '" rx="16" fill="#FFD98A" opacity=".75"/>'; }
+  return '<rect x="' + (-w / 2) + '" y="' + (-h * .82) + '" width="' + w + '" height="' + (h * .82) + '" fill="#B8AC96" stroke="#5A4E3A" stroke-width="4"/>' + win + c +
+    '<path d="M' + (-w / 2 - 20) + ' ' + (-h * .82) + ' L0 ' + (-h * 1.12) + ' L' + (w / 2 + 20) + ' ' + (-h * .82) + ' Z" fill="#C8BCA6" stroke="#5A4E3A" stroke-width="4" stroke-linejoin="round"/>' +
+    '<rect x="' + (-w / 2 - 20) + '" y="-14" width="' + (w + 40) + '" height="14" fill="#8A7E6A"/>';
+}
 // ---------- goldsquad helpers (166.json): a generic gold squad badge (no crown, no state emblem, no real insignia), a gold nugget, a bicycle and a mine headframe
 // gold nugget, centre 0,0, about 80 wide; g = id of a gold gradient
 function gsNugget(g) {
@@ -2136,6 +2188,17 @@ function prop(type, label) {
         `<g class="e2tag"><rect x="30" y="6" width="340" height="80" rx="40" fill="#F0C75A" stroke="#1B120C" stroke-width="6"/><text class="e2num" x="200" y="64" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#1B120C">$20</text></g>` +
         `<g class="e2lock" opacity="0"><rect x="40" y="326" width="320" height="68" rx="34" fill="#1F3A68" stroke="#FFE7A0" stroke-width="5"/><text x="200" y="372" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFE7A0">10 LOCKED AWAY</text></g>` +
         `<g class="e2q" opacity="0"><text x="330" y="190" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="#E5534B" stroke="#FFFFFF" stroke-width="5">?</text></g>`;
+    })(),
+    nuggetcase: (() => { // hook prop (167.json): see the parisgold block in template.html. Two plain metal doors and a glass case of four glowing gold nuggets from frame 1; on cut_cue grinder sparks fly and a glowing cut runs down the first door, then the second; on gold_cue the nuggets vanish to dashed outlines, the case shakes and a red STOLEN tag pops
+      const ok = typeof pgNugget === "function";
+      return `<defs>${ok ? cwGrad("pgpg") : ""}<radialGradient id="pgph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<g class="pgd1"><g transform="translate(52 330)">${ok ? pgDoor(76, 230) : ""}</g></g><g class="pgd2"><g transform="translate(140 330)">${ok ? pgDoor(76, 230) : ""}</g></g>` +
+        `<g class="pgsp" opacity="0">${ok ? pgSparks() : ""}</g>` +
+        `<g class="pgcs"><ellipse class="pgglow" cx="292" cy="250" rx="130" ry="110" fill="url(#pgph)" opacity=".5"/>` +
+        `<g transform="translate(292 330)">${ok ? pgCase(200, 190) : ""}</g>` +
+        `<g class="pgdots" opacity="0"><g transform="translate(246 236)">${ok ? pgDots(.55) : ""}</g><g transform="translate(330 224)">${ok ? pgDots(.5) : ""}</g><g transform="translate(290 292)">${ok ? pgDots(.95) : ""}</g></g>` +
+        `<g class="pgnugs"><g transform="translate(246 236)">${ok ? pgNugget("pgpg", .55, 2) : ""}</g><g transform="translate(330 224)">${ok ? pgNugget("pgpg", .5, 3) : ""}</g><g transform="translate(290 292)">${ok ? pgNugget("pgpg", .95, 1) : ""}</g></g></g>` +
+        `<g class="pgtag" opacity="0"><rect x="170" y="40" width="236" height="76" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="288" y="94" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">STOLEN</text></g>`;
     })(),
     squadbadge: (() => { // hook prop (166.json): see the goldsquad block in template.html. A big generic GOLD SQUAD badge (navy, gold rim, 1907 ribbon, a gold nugget in its centre) from frame 1; it settles up into place on police_cue; on stolen_cue the nugget streaks off to the left with a dark blur and the socket is left empty; on year_cue the 1907 ribbon flashes and the empty socket shines
       return `<defs><linearGradient id="gspg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="gsph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
