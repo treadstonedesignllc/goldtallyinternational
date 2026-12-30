@@ -19,6 +19,14 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-30T14:47Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-30-world-cup-trophy-stolen-rio | 9 | 9 | 8 | 8 | 8.5 | 8.5 | USED (175.json, slot 7, built before this check) | Searched, then fetched Wikipedia, Fox News (print), FourFourTwo, Goal and A&E (direct fetch refused first). Every voice line of 175.json confirmed; date kept as 'December 1983' (19 vs 20 Dec), convictions and giver of the replica left out (sources differ: FIFA, Brazil). 'Wooden back' rests on Fox alone ('plywood backing'), no source contradicts it: kept. Draft fixed: 'The glass held, so' cut (FourFourTwo: glass casing 'breached'), matching 175. Delivered reel needs no fix. check.py ok on draft and 175.json. |
+
+- Note: when sources disagree on what a trophy or object is made of, count them and name the majority with the material (Fox, Goal, FourFourTwo: gold-plated sterling silver; A&E alone: solid gold) (World Cup trophy, 30 Dec).
+
 ## Drafts, checked 2026-12-30T09:45Z
 
 | draft | H | S | St | C | A | total | status | notes |
