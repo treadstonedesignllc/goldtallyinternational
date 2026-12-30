@@ -172,3 +172,4 @@
 - Your Thai gold chain says 1 baht. That's a weight (172.json, delivered 2026-12-30 slot 4)
 - Burglars stole millions in gold. Some ended up under a gravestone (173.json, delivered 2026-12-30 slot 5)
 - In the US, a 14K stamp isn't meant to stand alone (174.json, delivered 2026-12-30 slot 6)
+- IN PROGRESS 2026-12-30 slot 7: Brazil won the World Cup trophy forever. Thieves took it anyway
