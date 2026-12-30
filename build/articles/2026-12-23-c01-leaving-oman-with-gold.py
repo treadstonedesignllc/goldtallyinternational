@@ -84,7 +84,7 @@ guide("leaving-oman-with-gold", "Leaving Oman With Gold: The OMR 6,000 Declarati
 <h2>Where you land: one line per country</h2>
 <p>Oman Customs only checks that you declare. What you pay depends on where you arrive:</p>
 <ul>
-<li><strong>India:</strong> 40 g of jewellery duty free for a woman and 20 g for anyone else, after more than a year abroad; bars and coins always pay duty. See <a href="/guides/bringing-gold-to-india-from-abroad/">bringing gold to India</a>, and <a href="/guides/how-much-gold-can-you-keep-at-home-in-india/">how much gold you can keep at home in India</a> for the income tax search limits once it is there.</li>
+<li><strong>India:</strong> 40 g of jewellery duty free for a woman and 20 g for anyone else, after more than a year abroad; bars and coins always pay duty. See <a href="/guides/bringing-gold-to-india-from-abroad/">bringing gold to India</a> (also <a href="/hi/guides/bringing-gold-to-india-from-abroad/" hreflang="hi">in Hindi</a>), and <a href="/guides/how-much-gold-can-you-keep-at-home-in-india/">how much gold you can keep at home in India</a> for the income tax search limits once it is there.</li>
 <li><strong>Pakistan:</strong> personal jewellery in reasonable quantity, with no gram or tola limit in the Baggage Rules. See <a href="/guides/bringing-gold-to-pakistan/">bringing gold to Pakistan</a>.</li>
 <li><strong>Bangladesh:</strong> 100 g of jewellery duty free once a year, plus one bar of up to 117 g with duty. See <a href="/guides/bringing-gold-to-bangladesh/">bringing gold to Bangladesh</a>.</li>
 <li><strong>Nepal:</strong> 25 g duty free for a man and 50 g for a woman, up to 100 g more with duty. See <a href="/guides/bringing-gold-to-nepal/">bringing gold to Nepal</a>.</li>

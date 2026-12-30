@@ -18,7 +18,7 @@ _lt = _gain * 0.125 * 1.04
 guide("how-to-pay-tax-on-selling-gold-in-india", "Capital Gains Tax on Gold in India: 12.5% After 24 Months", "Tax on selling gold in India",
       "Tax on selling gold in India: held over 24 months, the gain pays 12.5% without indexation; held less, your slab rate. Inherited gold, SGBs and an example.",
       "bill", 8, EX + f'''
-<p><strong>In India, gold held for more than 24 months is a long term capital asset, and the gain on selling it is taxed at 12.5%, without indexation, for transfers on or after 23 July 2024.</strong> Gold held for 24 months or less gives a short term gain, which is added to your total income and taxed at your normal slab rates. Gold jewellery counts as a capital asset even if you wear it, so the same rules apply to jewellery, coins and bars.</p>
+<p><strong>In India, gold held for more than 24 months is a long term capital asset, and the gain on selling it is taxed at 12.5%, without indexation, for transfers on or after 23 July 2024.</strong> Gold held for 24 months or less gives a short term gain, which is added to your total income and taxed at your normal slab rates. Gold jewellery counts as a capital asset even if you wear it, so the same rules apply to jewellery, coins and bars. The same rules are explained <a href="/hi/guides/how-to-pay-tax-on-selling-gold-in-india/" hreflang="hi">in Hindi</a>.</p>
 <p class="callout">Tax rules change. This page reflects the Income Tax Department's published guidance as checked in December 2026. Confirm the current rates and your own position with a chartered accountant or the Income Tax Department before you file.</p>
 
 <h2>Step by step</h2>
