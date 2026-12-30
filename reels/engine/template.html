@@ -27549,7 +27549,7 @@ function buildHatton(el, sc) {
       '<rect x="0" y="560" width="936" height="140" fill="#1A1622"/><rect x="560" y="580" width="220" height="100" rx="10" fill="#6E7682" stroke="#0E1018" stroke-width="6"/><circle cx="670" cy="630" r="34" fill="#4A5260" stroke="#0E1018" stroke-width="6"/><path d="M670 600 L670 660 M640 630 L700 630" stroke="#C9CED6" stroke-width="6"/><text x="300" y="640" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#8A8098">BASEMENT</text>');
     o.shaft = g('<rect x="400" y="40" width="136" height="600" fill="#15121E" stroke="#0E1018" stroke-width="6"/><path d="M420 40 L420 640 M516 40 L516 640" stroke="#3A3448" stroke-width="5"/>');
     o.lightS = g('<rect x="400" y="40" width="136" height="600" fill="#FFD86A" opacity=".28"/><path d="M468 120 L468 500" stroke="#FFD86A" stroke-width="10" stroke-dasharray="20 18"/><path d="M440 480 L468 530 L496 480" stroke="#FFD86A" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>', cl, 0);
-    o.men = [0, 1, 2].map(k => at(250 + k * 80, 160, '<g transform="scale(.5)">' + htPerson(["#1E2230", "#2A2238", "#22283A"][k], true) + '</g>', cl, 0));
+    o.men = [0, 1, 2].map(k => at(250 + k * 80, 160, '<g transform="scale(.5)">' + htPerson(["#8A93A6", "#A89A86", "#7E8AA0"][k], true) + '</g>', cl, 0));
     frame();
     o.tGang = pill(468, 210, "#FFFFFF", "#1B120C", sc.gang_label || "A GANG OF OLDER MEN", 38);
     o.tAge = pill(250, 300, "#F0C75A", "#1B120C", sc.age_label || "OLDEST: 76", 40);
@@ -27603,7 +27603,7 @@ function buildHatton(el, sc) {
     o.loot1 = at(470, 562, htLoot(G), cl, 0); o.loot2 = at(690, 604, '<g transform="scale(.8)">' + htLoot(G) + '</g>', cl, 0);
     o.head = at(470, 560, htStone(130, 210, true), cl);
     o.flat = at(690, 600, '<path d="M-90 -14 L90 -14 L100 8 L-100 8Z" fill="#9AA3AE" stroke="#262A32" stroke-width="6" stroke-linejoin="round"/>', cl);
-    o.trio = at(-200, 640, '<g transform="scale(.55)"><g transform="translate(-110 0)">' + htPerson("#151A26", true) + '</g>' + htPerson("#4A4038") + '<g transform="translate(110 0)">' + htPerson("#151A26", true) + '</g></g>', cl);
+    o.trio = at(-200, 640, '<g transform="scale(.55)"><g transform="translate(-110 0)">' + htPerson("#151A26", true) + '</g>' + htPerson("#A89A86") + '<g transform="translate(110 0)">' + htPerson("#151A26", true) + '</g></g>', cl);
     frame();
     o.tOct = pill(640, 70, "#F0C75A", "#1B120C", sc.oct_label || "OCTOBER 2015", 38);
     o.tGuard = pill(240, 200, "#1F3A68", "#FFE7A0", sc.guard_label || "UNDER ARMED GUARD", 34);
