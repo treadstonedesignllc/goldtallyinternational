@@ -1,0 +1,30 @@
+{
+  "id": "sample-168",
+  "series": "tally",
+  "title": "British Museum treasures were offered online for 40 pounds",
+  "caption": "Treasures from the British Museum were offered online for just £40.\n\nOn 16 August 2023 the museum announced that items from its collection had been found stolen, missing or damaged. About 1,500 objects, mainly ancient gems and gold jewellery: gold rings, earrings and other pieces, some from around 1500 BC.\n\nThey vanished from the museum's storerooms, it is believed over about 20 years, and pieces were sold online. One piece of Roman jewellery, reportedly worth £25,000 to £50,000, was offered with a starting price of £40. Experts had warned the museum that pieces matching its collection were for sale; the warnings were ignored.\n\nThe twist: around 350 items had parts of their gold removed, which the museum says is unlikely ever to be recovered.\n\nSo far 654 objects have come back, and the hunt for the rest goes on. No criminal charges have been brought.\n\nEven museum gold needs counting. How would you keep track of 1,500 tiny treasures? Tell us in the comments.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#truecrime",
+    "#britishmuseum",
+    "#museum",
+    "#history",
+    "#ancientgold"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-british-museum-missing-gold",
+  "slot_utc": null,
+  "sources": [
+    "British Museum, 'Recovery of missing items' (opened 2026-12-30 by the slot 2 builder via search then fetch): 'On 16 August 2023, the Museum announced that a number of items of jewellery from the collection had been found to be stolen, missing or damaged'; 'Gold rings, ear-rings and other pieces of jewellery'; 'especially from the Late Bronze Age (about 15th to 11th century BC) and the Hellenistic and Roman periods'; 'we have now recovered 654 items'. https://www.britishmuseum.org/our-work/departments/recovery-missing-items",
+    "Museums Association, 21 May 2024 (opened 2026-12-30): 'approximately 1,500 objects, mainly classical gems and gold jewellery'; 'It is believed the objects were taken over a 20-year period and sold via online platforms such as eBay'; 'around 350 items had portions of gold removed, which the institution says is unlikely to be recoverable'; 'No criminal charges have been brought in relation to the case'. https://www.museumsassociation.org/museums-journal/news/2024/05/british-museum-announces-return-of-more-stolen-and-missing-objects/",
+    "Euronews, 17 May 2024 (opened 2026-12-30): items 'had vanished from its storerooms'; 'dating from 1,500BC to the 19th century'; 'expert antiquarians had warned the British Museum that items which matched those in its collection were appearing for sale on eBay, some for as little as £40 (€46), but these warnings were ignored'. https://www.euronews.com/2024/05/17/british-museum-recovers-268-more-missing-artefacts-following-theft-scandal",
+    "The Art Newspaper, 18 Aug 2023 (opened 2026-12-30): a piece of Roman jewellery 'reportedly worth between £25,000 and £50,000' was 'offered with a minimum price of £40'. https://www.theartnewspaper.com/2023/08/18/media-reports-identify-objects-stolen-from-the-british-museum-posted-on-ebay",
+    "Artnet, 5 Jan 2026 (opened 2026-12-30): 'the recovery of 654 objects'; gold being melted down 'a depressing possibility'. https://news.artnet.com/art-world/british-museum-treasure-hunter-stolen-antiquities-recovery-2734597"
+  ],
+  "sfx_events": 49,
+  "video": "samples-168.mp4",
+  "cover": "samples-168-cover.jpg",
+  "duration": 63.07,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
