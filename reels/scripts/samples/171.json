@@ -1,1 +1,383 @@
-{}
+{
+ "id": "171",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-30",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: waves and a low drone; a heavy hit on 'son.' and thunder under the 1622 storm",
+  "2": "rise: a hopeful steel drum and strings on 'today's the day', a lift on the cannon, then near silence and one low note on the capsizing",
+  "3": "rebuild then quiet: slow drums under the court and the dive, a burst on 'main pile!', a single piano under 'ten years to the day' and 'Today was the day.'"
+ },
+ "title": "Mel Fisher hunted gold 16 years. It cost him his son",
+ "on_screen_hook": "Sunken gold cost him his son.",
+ "lesson": "The Spanish galleon Nuestra Señora de Atocha sank in a hurricane off the Florida Keys in 1622 with 265 people aboard; five survived. She carried 24 tons of silver in 1,038 ingots, 125 gold bars and discs and contraband emeralds. Spain searched for 60 years and never found her. Mel Fisher and Treasure Salvors began searching in 1969 with the daily motto 'Today's the day!'. In 1975 his son Dirk found five bronze cannon that identified the Atocha; days later Dirk, his wife Angel and diver Rick Gage died when their salvage boat capsized at night in a squall. Florida claimed the wreck; in 1982 the US Supreme Court ruled for Treasure Salvors. On 20 July 1985 his son Kane, captain of the Dauntless, radioed 'Put away the charts; we've found the main pile!', ten years to the day after Dirk drowned. Fisher died in 1998.",
+ "surprise": "The day Mel Fisher's crew finally found the Atocha's main pile, after 16 years, was ten years to the day after his son Dirk drowned looking for it.",
+ "acts": {
+  "1": "scenes 1 to 3: the hook, the 1622 hurricane, the gold and silver aboard and Spain's 60 failed years",
+  "2": "scenes 4 to 6: Mel Fisher and 'today's the day', Dirk's five cannon, the capsizing (turn, about 55%)",
+  "3": "scenes 7 to 11: Florida and the Supreme Court, Kane's radio call, ten years to the day (twist), 'Today was the day. Dirk never saw it.', sign-off"
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "bay",
+   "camera": "punch",
+   "title": "Sunken gold cost him his son.",
+   "highlight": [
+    "gold",
+    "son."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sunken",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "son.",
+     "s": "impact"
+    }
+   ],
+   "say": "A man hunts sunken gold for sixteen years. It costs him his son.",
+   "visual_note": "Turquoise water over white sand off the Florida Keys. A gold bar glints on the sea floor; above it, on the surface, a small salvage boat rocks alone at dusk. Tally at the right, wide eyed, pointing down.",
+   "instant": true,
+   "prop": {
+    "type": "afhook",
+    "pos": "left",
+    "size": 600,
+    "top": 575,
+    "son_cue": "son.",
+    "gold_cue": "gold"
+   }
+  },
+  {
+   "type": "atocha",
+   "mode": "storm",
+   "act": 1,
+   "title": "The hurricane",
+   "say": "1622. A hurricane sinks the Spanish galleon Atocha off the Florida Keys. Only five people survive.",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1622.",
+     "s": "ding"
+    },
+    {
+     "at": "hurricane",
+     "s": "impact"
+    },
+    {
+     "at": "five",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A tall Spanish galleon with red crosses on its sails heels over in black storm waves and lightning; sailors cling to rigging as the ship slides under. Five small figures hold on to floating wreckage. Tally shields his eyes."
+  },
+  {
+   "type": "atocha",
+   "mode": "hoard",
+   "act": 1,
+   "title": "Aboard",
+   "say": "Aboard: tons of silver, emeralds, and 125 gold bars and discs. Spain searches sixty years. Never a trace.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "silver,",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "sixty",
+     "s": "whoosh2"
+    },
+    {
+     "at": "trace.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Cutaway of the sunken hold: stacked silver bars, a pile of green emeralds and gold bars and round gold discs glowing in the dark. Above, Spanish longboats drag hooks across the water as seasons change around them. Tally counts on his fingers."
+  },
+  {
+   "type": "atocha",
+   "mode": "motto",
+   "act": 2,
+   "title": "Today's the day",
+   "say": "1969. Mel Fisher starts searching. Every morning he tells his crew: today's the day.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "1969.",
+     "s": "ding"
+    },
+    {
+     "at": "morning",
+     "s": "pop"
+    },
+    {
+     "at": "day.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A sunny dock in Key West. Mel Fisher, a tanned, grinning man in a captain's cap and gold chains (shown, never voiced), raises a coffee mug to his divers on a salvage boat. A hand-painted sign on the cabin reads TODAY'S THE DAY. Tally gives a thumbs up."
+  },
+  {
+   "type": "atocha",
+   "mode": "cannon",
+   "act": 2,
+   "title": "Five bronze cannon",
+   "say": "Years of false leads. Then in 1975 his son Dirk finds five bronze cannon. The Atocha.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "leads.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "1975",
+     "s": "ding"
+    },
+    {
+     "at": "cannon.",
+     "s": "impact"
+    },
+    {
+     "at": "Atocha.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Calendar pages fly off a cabin wall. Underwater, Dirk Fisher, a young diver in his early twenties, sweeps sand away to reveal five green bronze cannon in a row; he raises a fist to the boat above. Tally leaps."
+  },
+  {
+   "type": "atocha",
+   "mode": "capsize",
+   "act": 2,
+   "title": "Days later",
+   "say": "Days later, a night squall capsizes their boat. Dirk, his wife Angel and diver Rick Gage drown.",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "Days",
+     "s": "whoosh"
+    },
+    {
+     "at": "squall",
+     "s": "impact"
+    },
+    {
+     "at": "drown.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Night, rain and wind. A salvage boat lies on its side in dark water, its lights going out one by one. Shown from far away, no bodies, no struggle. Then still water and an empty dock at dawn. Tally lowers his head.",
+   "hold": 1.0,
+   "hush": true
+  },
+  {
+   "type": "atocha",
+   "mode": "court",
+   "act": 3,
+   "title": "The fight",
+   "say": "Then Florida claims the treasure. He fights it to the Supreme Court, and wins in 1982. He keeps searching.",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "Florida",
+     "s": "whoosh"
+    },
+    {
+     "at": "fights",
+     "s": "impact"
+    },
+    {
+     "at": "1982.",
+     "s": "ding"
+    },
+    {
+     "at": "searching.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "A courtroom with tall columns; a judge's gavel comes down and a stack of papers stamped TREASURE SALVORS slides across to Mel. Then Mel, older and greyer, stands at the wheel of his salvage boat, heading out to sea again. Tally holds his breath."
+  },
+  {
+   "type": "atocha",
+   "mode": "radio",
+   "act": 3,
+   "title": "The main pile",
+   "say": "July 20, 1985. His son Kane radios: put away the charts, we've found the main pile!",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "1985.",
+     "s": "ding"
+    },
+    {
+     "at": "radios",
+     "s": "whoosh"
+    },
+    {
+     "at": "charts,",
+     "s": "pop"
+    },
+    {
+     "at": "pile!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "On the deck of the salvage boat Dauntless, Kane Fisher, a young captain in his twenties, shouts into a crackling radio handset; behind him divers burst out of the water holding silver bars over their heads. Tally jumps with both arms up."
+  },
+  {
+   "type": "atocha",
+   "mode": "pile",
+   "act": 3,
+   "title": "Ten years to the day",
+   "say": "Silver stacked like firewood. Gold. Emeralds. The date? Ten years to the day after Dirk drowned.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "firewood.",
+     "s": "coin"
+    },
+    {
+     "at": "Gold.",
+     "s": "coin"
+    },
+    {
+     "at": "date?",
+     "s": "pop"
+    },
+    {
+     "at": "drowned.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A reef of silver bars stacked like firewood on the sea floor, lobsters living between them, a gold chain and emeralds in the sand. A wall calendar fades from July 1975 to July 1985 on the same day. Tally points, stunned.",
+   "hold": 1.2
+  },
+  {
+   "type": "atocha",
+   "mode": "ending",
+   "act": 3,
+   "title": "Today was the day",
+   "say": "Today was the day. Dirk never saw it.",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "Today",
+     "s": "ding"
+    },
+    {
+     "at": "saw",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Mel Fisher stands alone at the rail at sunset, a gold coin in his palm, looking at the water where his son was lost. The TODAY'S THE DAY sign hangs behind him. Tally beside him, quiet.",
+   "hold": 1.4,
+   "hush": true
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "Today was the day. Dirk never saw it.",
+   "cta": "A new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves."
+  }
+ ],
+ "caption": "He searched 16 years for a sunken Spanish galleon full of gold and silver. The day he found it was the worst date on his calendar.\n\nIn 1622 the Nuestra Señora de Atocha sank in a hurricane off the Florida Keys with 265 people aboard; only five survived. She carried 24 tons of silver in 1,038 ingots, 125 gold bars and discs and a hoard of emeralds. Spanish salvagers searched for 60 years and never found a trace. In 1969 Mel Fisher and his Treasure Salvors crew began looking, and every morning he told them, \"Today's the day!\" In 1975 his son Dirk found five bronze cannon from the Atocha. Days later Dirk, his wife Angel and diver Rick Gage were killed when their salvage boat capsized at night in a squall. Fisher kept going. Florida claimed the wreck; in 1982 the US Supreme Court ruled in favour of his company. On 20 July 1985 his son Kane, captain of the Dauntless, radioed: \"Put away the charts; we've found the main pile!\" It was ten years to the day after Dirk died.\n\nWould you have kept diving after losing your son?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truestory",
+  "#shipwreck",
+  "#treasure",
+  "#atocha",
+  "#storytime"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-silver-vs-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-atocha-fisher",
+ "sources": [
+  "Mel Fisher Maritime Museum, 1622 Galleons (https://www.melfisher.org/copy-of-1622-galleons): 'sank with 265 people onboard'; 'Only five young sailors survived'; '24 tons of silver bullion in 1038 ingots'; '125 gold bars and discs'; 'For the next 60 years, Spanish salvagers searched for the galleon, but they never found a trace'; 'In 1969, Mel Fisher and his Treasure Salvors crew began a sixteen year quest'; 'Today's the day!'; 'In 1975, Mel's son Dirk found five bronze cannon whose markings would clinch identification with the Atocha'; 'Only days later, Dirk and his wife Angel, with diver Rick Gage, were killed when their salvage boat capsized and sank'; the US Supreme Court ruled the items 'belonged to Fisher and Treasure Salvors'; 'on July 20, 1985, Kane Fisher, captain of the salvage vessel Dauntless, sent a jubilant message ... Put away the charts; we've found the main pile!'; main pile: silver bars and coins, gold bars, emeralds",
+  "TIME, Sunken Treasure: We Found It! We Found It! (August 1985) (https://time.com/archive/6672163/sunken-treasure-we-found-it-we-found-it): sank 1622 'in a hurricane's high winds'; 'Today's the day!'; 'Ten years to the day before last month's discovery, the Fishers' eldest son Dirk, 21, Dirk's wife and another diver were drowned when their salvage ship ... capsized at night during a squall'; 'In 1982 the Supreme Court ruled in favor of Fisher's claim'; a reef of silver bars 'stacked up like cordwood'",
+  "AP via CBS News, Treasure Hunter Mel Fisher Dies (20 Dec 1998) (https://www.cbsnews.com/news/treasure-hunter-mel-fisher-dies/): 'Today's the day.'; lost a son and daughter-in-law when their boat capsized in 1975; won a battle against Florida's attempt to seize part of the treasure; died aged 76",
+  "Maritime Executive, The World's Most Valuable Shipwreck (20 Jul 2020) (https://maritime-executive.com/editorials/the-world-s-most-valuable-shipwreck-the-nuestra-senora-de-atocha): 'hit by a hurricane and sank in 1622'; 'Only five survived'; '125 gold bars and discs'; 'In 1969 ... Mel Fisher started looking'; 'Today's the day!'; five cannons; three crew (a diver, his son and his wife) lost; Florida wanted ownership or a percentage",
+  "Wikipedia, Nuestra Señora de Atocha (https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha): 'a hurricane off the Florida Keys in 1622'; 'in 60 years of searching, the Spanish never located the Atocha'; five bronze cannons found by Dirk in 1975; Supreme Court ruled for Treasure Salvors on 1 July 1982; Kane radioed from the Dauntless; Fisher died 19 December 1998",
+  "Mel Fisher's Treasures, The Mel Fisher Story (https://store.melfisher.com/blogs/news/the-mel-fisher-story): 'Today' is always 'The Day'; stacks of silver bars, chests of silver coins, gold and jewels"
+ ],
+ "words": 160,
+ "planned_seconds": 59,
+ "twist_at_word": 78,
+ "notes": "A49 30 Dec 2026. Pitch #103 told as one story. 161 spoken words, 11 scenes, about 59 s. Turn (the capsizing) at word 85 (53%); twist 'ten years to the day' in scene 9, payoff line scene 10. Playbook 29 Dec: death count and the man in the first sentence; frame 1 object plus outcome ('Sunken gold cost him his son.'); title leads with the named person and figure. Choices: no dollar value anywhere (pitch note; sources give $250 to $500 million). Survivors said as 'only five people' (Museum: five young sailors; Wikipedia: three sailors and two slaves). 1969 start per Museum, Wikipedia, Maritime Executive (TIME mentions a 1968 search further north). 'Sixteen years' = 1969 to 1985 (Museum 'sixteen year quest'; other sources 15 to 17). The 1973 silver bars are left out (TIME calls them a false lead). The three deaths are named only by the Museum; 'night squall' from TIME; capsizing told in one calm line, no images of the accident. 'Ten years to the day' is TIME's wording. Kane's message quoted from the Museum (the Fisher store page words it 'We've got the Mother Lode'). Wikipedia notes the sterncastle with much of the gold is still missing, so the main pile is said as 'silver stacked like cordwood. Gold. Emeralds.' (TIME, Museum). A50 30 Dec: scene 7 now 'He fights it to the Supreme Court, and wins in 1982' (the Court ruled for Treasure Salvors; 'the finds are his' overstated it) and 'He keeps searching' (sources say he kept going, not that he dove himself); scene 8 'from the boat' cut for one breath; scene 9 'cordwood' to 'firewood' for a worldwide audience (paraphrase of TIME, not a quote). A51 30 Dec: built as 171.json with new scene type atocha (modes storm, hoard, motto, cannon, capsize, court, radio, pile, ending) and hook prop afhook; every person a faceless figure told apart by clothes and hat; the capsizing shown from far away with no people in the water; music by act cinematic, rise, cinematic, ducked under the capsizing and the ending.",
+ "music_by_act": {
+  "1": "cinematic",
+  "2": "rise",
+  "3": "cinematic"
+ }
+}

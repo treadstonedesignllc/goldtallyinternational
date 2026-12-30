@@ -2150,6 +2150,20 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    afhook: (() => { // hook prop (171.json): see the atocha block in template.html. From frame 1: dusk over the Florida Keys, a small salvage boat alone on the surface, and below it gold bars and coins glowing on the white sand; 16 YEARS tag from frame 1; on son_cue the boat's light goes out, it rolls, and a red HIS SON stamp lands
+      const ok = typeof afDefs === "function" && typeof afBoat === "function";
+      const bars = ok ? [[150, 352], [200, 360], [250, 350], [176, 336], [226, 336]].map(([x, y]) => `<g transform="translate(${x} ${y})">${afBar("gold", 46)}</g>`).join("") + [[110, 362], [292, 364], [310, 350]].map(([x, y]) => `<g transform="translate(${x} ${y})">${afDisc(12)}</g>`).join("") : "";
+      return `<defs>${ok ? afDefs("paf") : ""}<linearGradient id="afgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="afhullaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C8D2DC"/></linearGradient><clipPath id="pafc"><rect x="10" y="80" width="380" height="310" rx="36"/></clipPath></defs>` +
+        `<g clip-path="url(#pafc)"><rect x="10" y="80" width="380" height="110" fill="url(#afduskpaf)"/><circle cx="320" cy="170" r="30" fill="#FFC46A" opacity=".9"/>` +
+        `<rect x="10" y="180" width="380" height="220" fill="url(#afdeeppaf)"/><path d="M10 380 Q120 360 220 372 Q320 384 390 366 L390 400 L10 400Z" fill="url(#afsandpaf)"/>` +
+        `<path d="M110 190 L90 390 L150 390Z M250 190 L240 390 L300 390Z" fill="#FFFFFF" opacity=".07"/>` +
+        `<ellipse class="afhglow" cx="210" cy="352" rx="150" ry="50" fill="url(#afhpaf)" opacity=".8"/>${bars}` +
+        `<g class="afhboat"><g transform="scale(.36)">${ok ? afBoat("", "") : ""}</g><circle class="afhlamp" cx="4" cy="-70" r="18" fill="url(#afhpaf)"/></g>` +
+        `<path class="afhwave" d="M10 186 Q60 178 110 186 T210 186 T310 186 T410 186 L410 196 L10 196Z" fill="#2AA8C8" opacity=".85"/></g>` +
+        `<rect x="10" y="80" width="380" height="310" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="afhtag" opacity="0"><rect x="90" y="8" width="220" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">16 YEARS</text></g>` +
+        `<g class="afhson" opacity="0"><rect x="80" y="236" width="240" height="74" rx="12" fill="#FFFFFF" fill-opacity=".92" stroke="#E5534B" stroke-width="9"/><text x="200" y="288" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">HIS SON</text></g>`;
+    })(),
     kdhook: (() => { // hook prop (162.json): see the klondike block in template.html. A Yukon creek at dusk from frame 1: a bearded prospector (Henderson) stands with his back turned and arms crossed while two men walk off to the right carrying a glowing pan whose gold sparks stream away up the valley; YUKON 1896 tag from frame 1; on insult_cue a red speech bubble "Not them." pops over him; on miss_cue a red MISSED IT stamp lands
       const ok = typeof kdMan === "function" && typeof kdDefs === "function";
       const man = (o, x, y, k, f) => ok ? `<g transform="translate(${x} ${y}) scale(${k})${f ? " scale(-1 1)" : ""}">${kdMan(o)}</g>` : "";
