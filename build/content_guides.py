@@ -934,7 +934,7 @@ guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price",
 <p><strong>Melt value = weight in grams × (karat ÷ 24) × price of pure gold per gram.</strong> For example, 30 g of 18K gold contains 22.5 g of pure gold. At the example price, its melt value is {money(_sm)}. Every offer can now be read as a share of that number.</p>''' + "".join(
           f"<h2>{i + 4}. {n}</h2><p>{t}</p>" for i, (n, t) in enumerate(sell_steps[3:])) + f'''
 <h2>How much will a buyer pay for my gold?</h2>
-<p>No buyer pays the full melt value, because the gold has to be tested, refined and sold on, and the buyer keeps a margin. The US Commodity Futures Trading Commission puts it plainly: a dealer "will always sell metal above the spot price and buy it back below the spot price". How far below depends on the buyer and the item. As one published reference point, the Royal Mint in the UK says it buys back gold bullion coins and bars at 96% of the live gold price, based on the LBMA morning or afternoon price, and vaulted gold at 98% of its bid price. Plain jewellery usually needs refining, so offers for it are compared in the same way but start from its gold content only.</p>
+<p>No buyer pays the full melt value, because the gold has to be tested, refined and sold on, and the buyer keeps a margin. The US Commodity Futures Trading Commission puts it plainly: a dealer "will always sell metal above the spot price and buy it back below the spot price". How far below depends on the buyer and the item. As one published reference point, the Royal Mint in the UK says it buys back gold bullion coins and bars at 96% of the live gold price, based on the LBMA AM or PM price, and gold stored in its vault at 98% of its current gold bid price. Its buy-back terms add that posted metal is assayed first and then priced on the LBMA AM or PM price of the next working day, so the final figure can differ from a quote taken on the day you post it, and a posted sale cannot be cancelled. Plain jewellery usually needs refining, so offers for it are compared in the same way but start from its gold content only.</p>
 <p><strong>Offer as a percentage of melt = offer ÷ melt value × 100.</strong> Three example offers for the same 30 g of 18K gold:</p>
 {tbl(["Buyer", "Example offer", "Share of melt value", "Gap to melt value"], [[b, money(_sm * p), f"{p * 100:.0f}%", money(_sm * (1 - p))] for b, p in _so], "Comparing three example offers for 30 g of 18K gold")}
 <p>The offers and percentages are examples to show the method, not typical market rates. Ask every buyer the same question, "what do you pay per gram for 18K, after all fees?", and the comparison takes one line.</p>
@@ -968,8 +968,9 @@ guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price",
       howto=sell_steps,
       sources=[("US Commodity Futures Trading Commission: 10 things to ask before buying physical gold, silver or other metals (dealer spread, buy-back price)", "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/Metals10Things.html"),
                ("The Royal Mint: How to sell your gold (buyback at 96% of the live gold price, updated November 2023)", "https://www.royalmint.com/invest/sell-your-precious-metals/how-to-sell-your-gold/"),
+               ("The Royal Mint: Buy back of bullion terms (96% of the gold content value, priced on the LBMA AM or PM price after assay)", "https://www.royalmint.com/terms/buy-back-of-bullion/"),
                ("US Code of Federal Regulations: 16 CFR 23.3, misrepresentation as to gold content (gold filled, rolled gold plate, electroplate)", "https://www.law.cornell.edu/cfr/text/16/23.3")],
-      updated="2026-12-10")
+      updated="2026-12-30")
 
 
 # 9 ---------------------------------------------------------------

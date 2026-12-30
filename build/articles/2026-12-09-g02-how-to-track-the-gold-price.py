@@ -30,8 +30,9 @@ guide("how-to-track-the-gold-price", "How to track the gold price: spot, benchma
 <p>The spot price is the price for gold delivered now in the wholesale market, quoted per troy ounce in US dollars. It is what most live charts show. It is not what a shop charges: retail prices add a premium, making charges and any tax. Our guide to the <a href="/guides/gold-spot-price-explained/">spot price</a> explains how it is formed, and the <a href="/gold-price/">live gold price</a> page shows spot converted to 36 currencies, per gram, ounce and tola.</p>
 
 <h2>The LBMA Gold Price: the daily benchmark</h2>
-<p>According to the LBMA, the LBMA Gold Price is set in two electronic auctions each London business day, at 10:30 and 15:00 UK time. A chairperson sets a price for each round, and participants enter how many ounces they want to buy or sell, until the two sides balance. ICE Benchmark Administration runs the auction and administers the price.</p>
-<p>Live results go to subscribers of services such as Reuters and Bloomberg. The LBMA's own website shows the price with a delay to midnight on the auction day. Contracts, central banks and funds often use this price for valuations, which is why it matters even to people who never trade.</p>
+<p>According to the LBMA, the LBMA Gold Price is set in two electronic auctions each London business day, at 10:30 and 15:00 UK time. A chairperson sets a price for each round, and participants enter how many ounces they want to buy or sell. According to IBA's methodology, rounds last 30 seconds, and the auction ends when buying and selling differ by no more than the tolerance, normally 10,000 ounces. ICE Benchmark Administration runs the auction and administers the price.</p>
+<p>The LBMA publishes a notice of holiday changes each December. For 2025 and 2026 it said no LBMA prices would be published on 25 and 26 December 2025 or 1 January 2026, and there would be no gold PM auction on 24 or 31 December 2025. On those days a chart can show a flat line or an older benchmark, so check the date of the last auction.</p>
+<p>Live results go to subscribers of services such as Reuters and Bloomberg. The prices in the 16 other currencies are indicative prices for settlement only, according to the LBMA. The LBMA's own website shows the price with a delay to midnight on the auction day. Contracts, central banks and funds often use this price for valuations, which is why it matters even to people who never trade.</p>
 
 <h2>COMEX futures and the Shanghai benchmark</h2>
 <p>CME Group's <a href="/guides/how-to-understand-gold-futures/">COMEX gold futures</a> contract, code GC, covers 100 troy ounces and is quoted in US dollars and cents per ounce. Because it trades nearly 23 hours a day, some websites show the nearest futures contract when they show a live gold chart, so a quoted figure can differ slightly from spot.</p>
@@ -67,6 +68,8 @@ guide("how-to-track-the-gold-price", "How to track the gold price: spot, benchma
             ("Why do websites show slightly different gold prices?", "Some show spot, some show the front month COMEX futures price, and some update at different times. Check the source and time stamp of each.")],
       tools=[("/gold-price/", "Live gold price"), ("/alerts/", "Gold price alerts"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("LBMA auctions", "10:30 and 15:00 UK"), ("COMEX contract", "100 troy oz"), ("1 troy ounce", "31.1035 g")],
-      howto=_tr_steps, date="2026-12-09", cat="howto",
+      howto=_tr_steps, date="2026-12-09", updated="2026-12-30", cat="howto",
       sources=[('LBMA: LBMA Gold Price', 'https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price'),
-               ('CME Group: gold futures and options fact card (PDF)', 'https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf')])
+               ('CME Group: gold futures and options fact card (PDF)', 'https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf'),
+               ('ICE Benchmark Administration: LBMA Gold Price and LBMA Silver Price calculation methodology (PDF)', 'https://www.ice.com/publicdocs/LBMA_Gold_Price_and_LBMA_Silver_Price_Calculation_Methodology.pdf'),
+               ('LBMA: Market and LBMA price auction closing times 2025 (15 December 2025)', 'https://www.lbma.org.uk/articles/market-and-lbma-price-auction-closing-times-2025')])

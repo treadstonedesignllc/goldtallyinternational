@@ -26,7 +26,8 @@ guide("how-to-know-when-gold-dealers-report-to-the-irs", "Do gold dealers report
 ], "When gold dealers and sellers report to the IRS")}
 
 <h2>Form 8300: cash over $10,000</h2>
-<p>The IRS Form 8300 reference guide says a trade or business must file Form 8300 when it receives more than $10,000 in cash in the course of its business, in one transaction or in related transactions. The form is due within 15 days of receiving the cash, and the business must send the payer a written statement by 31 January of the following year.</p>
+<p>The IRS Form 8300 reference guide says a trade or business must file Form 8300 when it receives more than $10,000 in cash in the course of its business, in one transaction or in related transactions. The form is due within 15 days of receiving the cash, or on the next business day if the 15th day falls on a weekend or holiday, and the business must send the payer a written statement by 31 January of the following year.</p>
+<p>Since 1 January 2024, a business must file Form 8300 electronically if it is required to file at least 10 information returns of other types in the calendar year. Forms 8300 themselves do not count toward the 10, and a business cannot ask for a waiver from e-filing Form 8300 alone, according to the same IRS guide.</p>
 <p>What counts as cash matters:</p>
 <ul>
 <li><strong>Always cash:</strong> US and foreign currency and coins.</li>
@@ -58,7 +59,7 @@ guide("how-to-know-when-gold-dealers-report-to-the-irs", "Do gold dealers report
             ("Do gold dealers have to file suspicious activity reports?", "FinCEN says its rule for dealers in precious metals does not require them to file suspicious activity reports, but it strongly encourages voluntary filing.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/usd/", "Gold price in US dollars")],
       keyfigs=[("Form 8300 trigger", "Over $10,000 in cash"), ("Filing deadline", "15 days"), ("Aggregation window", "24 hours")],
-      howto=_irs_steps, date="2026-12-11", updated="2026-12-13", cat="howto",
+      howto=_irs_steps, date="2026-12-11", updated="2026-12-30", cat="howto",
       corrections=[("2026-12-13", "The page dated the IRS correction to the Form 1099-B precious metals section 28 June 2026. The IRS page gives no posting date; the National Coin and Bullion Association reports it was posted on 30 January 2026. The page now says so.")],
       sources=[("IRS: Form 8300 reference guide", "https://irs.gov/businesses/small-businesses-self-employed/irs-form-8300-reference-guide"),
                ("IRS: Correction to the 2025 and 2026 Instructions for Form 1099-B, sales of precious metals", "https://www.irs.gov/forms-pubs/correction-to-the-2025-and-2026-instructions-for-form-1099-b-page-5-under-sales-of-precious-metals"),
