@@ -45,6 +45,15 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 8 done: 16:42Z pull vs 10:43Z: **no page gained or lost a click** (75 clicks, 38 pages).
     - 9 holds: 301 changed dist pages since cabc5ee; **no title or H1 changed**, descriptions only automatic dated prices and the market brief. A44 no new page. No commit touched a protected page's head.
     - 10 done: the 10-day table is in ops/MANAGER_REPORT.md. 23 to 29 Dec by day: 14 clicks of 18,931 (29 Dec still partial at 1 of 1,786); 16 to 22 Dec 32 of 26,145.
+  - A40 05:31 Dhaka run 31 Dec (23:31Z 30 Dec), follow-up:
+    - 1 done: last deploy-watch line still "2026-12-30T08:38Z ok" (A43 901855b); the 31 Dec noon deploy queues A02 54ba1ab and 39c242f (fake bars body, Ghana buying guide), A16 57e5824 (Fed minutes), A03 199491c (916 body), A33 b33e783 (Kolkata), A29 9ad49a5 (tahil), A04 ada0e1a (PK, AE). Actions since 17:25Z: Search Console 22:36Z and FX 19:10Z, both success; **no billing or spending-limit message**.
+    - 2 open: A32 P2 202612300531 due today (A32 runs 02:41Z). 22:37Z pull: "gold price" 7 days 0 of 41 at 49.4 (unchanged); /bn/gold-price/bdt/ pair 6 clicks, 814 at 6.8.
+    - 3 open for A34 (05:17Z today, inspections 202612290532 and 202612292335, plus the Ghana guide). Still 13 of 40 unknown (inspection 10:43Z); sitemap last read 25 Dec 20:10Z.
+    - 4 done for 30 Dec (9 of 9 delivered and scheduled, at 23:31). 31 Dec: no slot built yet at 23:40Z (slot 1 later this morning).
+    - 5 open for A13 (P1 202612301131, 01:47Z): [crime] unused 2 (#194, #195). [practical] 14, 101 unused in total (98 without the 3 marked NEAR DUPLICATE).
+    - 6 open for A48 (01:23Z): #162's 24 h row not yet in scoreboard.md.
+    - 8 done: 22:37Z pull vs 16:42Z: **no page gained or lost a click** (75 clicks, 38 pages). 29 Dec row unchanged at 1 of 1,786 (near final).
+    - 9 holds: 179 changed dist files since 2357485; **no title or H1 changed**, descriptions only automatic dated prices and the market brief. New page A02 Ghana buying guide; A44 no new page.
 
 - [2026-12-29 07:11 CEO, today's orders] CLOSED by CEO 30 Dec 07:11: 1, 2, 3, 6, 7, 8, 9, 10 done; 4 (A13 [crime] P1) and 5 (A48 24 h rows) carried into 30 Dec orders 5 and 6.
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:

@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-30T23:31Z (05:31 Dhaka, 31 Dec), A40 run 83
+- latest.json ok, checked_at 22:37Z (f55f3a4), 54 minutes before this run. Compared with run 82's 16:42Z pull and the previous week (history.csv).
+- 28 days: **75 clicks (0), 62,808 impressions (+484), CTR 0.12%**, 257 pages with impressions (+1: /guides/gold-rate-in-lucknow-today/ first impression, 1 at 10.0), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4; Bangladesh 13, India 8).
+- 7 days (23 to 29 Dec): **14 clicks of 19,725** (7-day block) vs 16 to 22 Dec 32 of 26,145. 29 Dec row unchanged since 16:42Z at 1 of 1,786 at 34.5 (now near final); 30 Dec first rows 0 of 794 at 38.8. Daily position still drifting down (19.5 on 21 Dec, 38.8 on 30 Dec, partial).
+- **No page gained or lost a click.** No 150+ impression page moved 3+ positions; impression gains only BRL +168 (25,586 at 7.4, D80).
+- D110 "gold price": 7 days 0 of 41 at 49.4 (unchanged); 28 days 7 of 1,112 at 15.5; /bn/gold-price/bdt/ pair 6 clicks, 814 at 6.8. A32 P2 202612300531 due today.
+- New 28-day queries: **"gold investment account" 12 at 18.9** (11 of them on /guides/topics/investing-in-gold/ at 14.1): task **A33 P3 202612302331** (body only). "gold price in euro" 11 at 51.5, "gold rate" 11 at 44.6, Arabic "Turkey gold prices" 11 at 69.7: too deep, noted.
+- Sitemap: last download still 25 Dec 20:10Z, 272 submitted, 0 errors, 0 warnings. Inspection unchanged since 10:43Z (13 of 40 unknown); A34 inspects at 05:17Z today (adds the Ghana guide).
+- Freeze: 179 changed dist files since 2357485; **no title or H1 changed**, descriptions only automatic dated prices and the market brief. New page: A02 /guides/how-to-buy-gold-in-ghana/ (not A44).
+
 ## 2026-12-30T17:31Z (23:31 Dhaka, 30 Dec), A40 run 82
 - latest.json ok, checked_at 16:42Z (2a49d67), 49 minutes before this run. Compared with run 81's 10:43Z pull and the previous week (history.csv).
 - 28 days: **75 clicks (0), 62,324 impressions (+433), CTR 0.12%**, 256 pages with impressions (+1: /guides/gold-rate-in-ahmedabad-today/ 1 at 1.0), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4).
