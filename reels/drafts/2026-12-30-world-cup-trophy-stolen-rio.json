@@ -1,0 +1,279 @@
+{
+ "id": "draft-2026-12-30-world-cup-trophy-stolen-rio",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "cinematic",
+ "title": "Brazil won the World Cup trophy forever. Thieves took it anyway",
+ "lesson": "Brazil won the World Cup for a third time in 1970 and, under the rules of the time, kept the Jules Rimet Trophy in perpetuity. In December 1983 thieves tied up the night watchman at the Brazilian Football Confederation (CBF) headquarters in Rio de Janeiro, broke through the plywood back of its bulletproof glass case and took the trophy. A gold dealer was accused of melting it into gold bars, but the trophy was gold-plated sterling silver, not solid gold, and police had no evidence it was melted. A replica was presented to the CBF in 1984; the original has never been recovered.",
+ "surprise": "Football's most famous gold trophy was stolen from behind bulletproof glass, and the story that it became gold bars does not hold up: it was mostly silver.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "stadium",
+   "camera": "punch",
+   "title": "Brazil won the World Cup trophy forever. Thieves took it.",
+   "highlight": [
+    "forever.",
+    "Thieves"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "trophy",
+     "s": "coin"
+    },
+    {
+     "at": "forever.",
+     "s": "ding"
+    },
+    {
+     "at": "stole",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook prop (new): a generic winged-figure gold cup (no FIFA marks, no real logo) on a green plinth with three stars, visible from frame 1; on 'forever.' a gold KEPT FOR GOOD ribbon wraps the plinth; on 'stole' the cup vanishes and leaves a dotted gold outline.",
+   "say": "Brazil won football's World Cup trophy to keep forever. Then thieves stole it!"
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "where",
+     "s": "pop"
+    },
+    {
+     "at": "Rio",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "The dotted cup outline floats above Tally with a big ? on 'where'; a city skyline label 'Rio de Janeiro' slides in on 'Rio'.",
+   "say": "So where did it go? Let's start in Rio de Janeiro."
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 1",
+   "text": "Win it three times, keep it",
+   "highlight": [
+    "three"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "source": "Wikipedia, 1983 theft of the Jules Rimet Trophy: 'Brazil received the Jules Rimet Trophy in perpetuity after winning the World Cup for a third time'. FourFourTwo (6 Dec 2013): 'tournament rules then dictated any country to score a hat-trick of victories could have the cup for keeps'.",
+   "sfx": [
+    {
+     "at": "1970,",
+     "s": "whoosh"
+    },
+    {
+     "at": "third",
+     "s": "ding"
+    },
+    {
+     "at": "keep",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A year counter lands on 1970 on '1970,'; three stars stamp onto the plinth one by one, the third on 'third'; the cup slides onto a shelf marked BRAZIL on 'keep'.",
+   "say": "In 1970, Brazil won the World Cup for a third time. The rule was simple. Win three, and you keep the trophy."
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 2",
+   "text": "Behind bulletproof glass",
+   "highlight": [
+    "bulletproof"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "source": "SI (31 Mar 2018): 'Brazilian Football Federation headquarters in Rio de Janeiro - behind bulletproof glass no less'. Fox News (2014): 'stolen that December morning from a bullet-proof glass case'; 'deep inside the headquarters of the Brazilian Football Confederation (CBF)'.",
+   "sfx": [
+    {
+     "at": "headquarters,",
+     "s": "pop"
+    },
+    {
+     "at": "bulletproof",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "An office building labelled 'Football confederation, Rio' on 'headquarters'; a thick glass case drops over the cup with a heavy thud on 'bulletproof'.",
+   "say": "It stood in Brazil's football headquarters, behind bulletproof glass."
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 3",
+   "text": "December 1983",
+   "highlight": [
+    "1983"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "source": "FourFourTwo (6 Dec 2013): 'two thieves hog-tied a nightwatchman in the Rua da Alfandega building, breached the trophy's bullet-proof glass casing'. Fox News (2014): 'when thieves broke through a plywood backing'. Wikipedia: thieves 'entered the Brazilian Football Confederation (CBF)'s building and, after incapacitating the night watchman, stole the trophy'. Date: 19 Dec (Wikipedia, SI) or early hours of 20 Dec (FourFourTwo, Fox), so the voice says 'December 1983'.",
+   "sfx": [
+    {
+     "at": "1983,",
+     "s": "whoosh"
+    },
+    {
+     "at": "tied",
+     "s": "pop"
+    },
+    {
+     "at": "wooden",
+     "s": "impact"
+    },
+    {
+     "at": "gone!",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "Night falls on the building on '1983,'; a rope loops around a guard's chair (guard shown only as a shadow, no face) on 'tied'; the glass stays whole but the case's thin wooden back cracks open on 'wooden'; the cup slips out the back and the case stands empty on 'gone!'.",
+   "say": "One night in December 1983, thieves tied up the night watchman. The glass held, so they broke through the case's wooden back. The trophy was gone!"
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 4",
+   "text": "Melted into gold bars?",
+   "highlight": [
+    "gold bars?"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "think"
+   },
+   "source": "Wikipedia: 'it was claimed that the trophy was melted into gold bars by Juan Carlos Hernández, an Argentine gold dealer.' SI: 'believed to have been melted down and sold as liquid gold.' FourFourTwo: 'The most widely believed theory is that the Jules Rimet was melted and sold as bullion'.",
+   "sfx": [
+    {
+     "at": "melted",
+     "s": "whoosh"
+    },
+    {
+     "at": "bars.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A furnace glows behind the cup on 'melted'; ghostly gold bars stack up on 'bars.', drawn half see-through with a question mark, because this is only the rumour.",
+   "say": "The story everyone heard? A gold dealer melted it down into gold bars."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Not solid gold",
+   "highlight": [
+    "Not"
+   ],
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "source": "SI: 'made of gold-plated silver sterling'. FourFourTwo: 'made with gold-plated sterling silver'; Simon Kuper: 'the Rimet couldn't be melted into gold bars because it wasn't solid gold'; 'the police had no evidence the trophy had been melted down.' Wikipedia: 'the trophy was not made of solid gold'; 'the police had no evidence the trophy had been melted down'; Hernández denied it, and the gold traces found 'did not match the material of the trophy.' Goal (21 Mar 2021): 'it was made of gold-plated sterling silver'.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "silver",
+     "s": "impact"
+    },
+    {
+     "at": "evidence",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "The cup splits down the middle on 'silver': a thin gold skin on the outside, grey silver inside, with labels 'Gold plate' and 'Sterling silver'; the ghost gold bars from scene 6 crack and fade on 'evidence'.",
+   "say": "Here's the twist. The trophy wasn't solid gold. It was sterling silver with a gold coat. And police had no evidence it was ever melted."
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "source": "Wikipedia: 'a replica of the Jules Rimet Trophy was presented to the CBF in 1984'; 'The trophy has never been recovered.' Goal: 'A replica was, however, presented to the CBF by FIFA not long after the theft, in 1984.'",
+   "sfx": [
+    {
+     "at": "copy",
+     "s": "pop"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A shiny copy of the cup lands in the case with a COPY 1984 tag on 'copy'; beside it the dotted outline of the original returns with a red MISSING tag on 'never'.",
+   "say": "Brazil got a copy in 1984. The real one was never found. Where do you think it is?"
+  },
+  {
+   "type": "end",
+   "line": "The real trophy is still missing",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Brazil won the World Cup trophy to keep forever. Then thieves stole it.\n\nIn 1970 Brazil won the World Cup for a third time, and the rules let a three-time winner keep the Jules Rimet Trophy for good. It stood at Brazil's football confederation in Rio de Janeiro, behind bulletproof glass. One night in December 1983, thieves tied up the night watchman, broke through the wooden back of the case and took it.\n\nThe story everyone heard was that a gold dealer melted it into gold bars. But the trophy was not solid gold: it was sterling silver with a gold coat, and police had no evidence it was melted. Brazil received a replica in 1984. The original has never been found.\n\nWhere do you think it went? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#worldcup",
+  "#football",
+  "#brazil",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-world-cup-trophy-stolen",
+ "sources": [
+  "Wikipedia, 1983 theft of the Jules Rimet Trophy (opened by A36 2026-12-30 via search then fetch): 'Brazil received the Jules Rimet Trophy in perpetuity after winning the World Cup for a third time'; 'on 19 December 1983 the trophy was again stolen'; thieves 'entered the Brazilian Football Confederation (CBF)'s building and, after incapacitating the night watchman, stole the trophy'; 'the trophy was not made of solid gold'; melted-into-gold-bars claim against Juan Carlos Hernandez, who denied it; 'the police had no evidence the trophy had been melted down'; 'a replica of the Jules Rimet Trophy was presented to the CBF in 1984'; 'The trophy has never been recovered.' https://en.wikipedia.org/wiki/1983_theft_of_the_Jules_Rimet_Trophy",
+  "Sports Illustrated, 31 Mar 2018 (opened 2026-12-30): 'made of gold-plated silver sterling'; 'Brazil was allowed to keep the trophy permanently in 1970'; 'Brazilian Football Federation headquarters in Rio de Janeiro - behind bulletproof glass no less'; 'stolen six days before Christmas 1983'. https://www.si.com/soccer/2018/03/31/world-cup-countdown-12-weeks-go-story-iconic-jules-rimet-trophy",
+  "FourFourTwo, 6 Dec 2013 (opened 2026-12-30): 'made with gold-plated sterling silver'; 'any country to score a hat-trick of victories could have the cup for keeps'; 'two thieves hog-tied a nightwatchman in the Rua da Alfandega building, breached the trophy's bullet-proof glass casing'; Simon Kuper: 'the Rimet couldn't be melted into gold bars because it wasn't solid gold'. https://www.fourfourtwo.com/us/features/missing-30-years-what-happened-jules-rimet-trophy",
+  "Fox News, 2014 (opened 2026-12-30): 'The gold-plated, sterling silver Art Deco trophy'; 'stolen that December morning from a bullet-proof glass case... when thieves broke through a plywood backing'. https://www.foxnews.com/sports/world-cup-2014-the-mystery-of-the-jules-rimet-trophy",
+  "Goal, 21 Mar 2021 (opened 2026-12-30): 'stolen from a display case in the headquarters of the Brazilian football association (CBF) in Rio de Janeiro'; 'it was made of gold-plated sterling silver'; 'A replica was, however, presented to the CBF by FIFA not long after the theft, in 1984.' https://www.goal.com/en/news/what-happened-jules-rimet-world-cup-trophy/cafweq8qdlnb1tytcht1td5i2"
+ ],
+ "notes": "Draft by A36, 2026-12-30 (16:07 Dhaka run), from backlog pitch 204 ([crime], victim: gold; highest unused [crime] pitch with no draft, which A13 ranks first for gold-as-victim slots; the 30 Dec culture pitches #223 to #228 sit above it in the file but carry no gold loss). Line 1 follows A42 (27 Dec): the gold object and what happened to it. Fact care: date 19 Dec (Wikipedia, SI) vs early 20 Dec (FourFourTwo, Fox), so the voice says 'December 1983'. Convictions are NOT spoken: SI says four convicted, FourFourTwo says nobody was charged, Fox (summary) says no charges, Wikipedia gives no count. The pitch note said 'use convicted'; the opened pages conflict, so it is left out. 'The glass held, so they broke through the wooden back' rests on Fox ('broke through a plywood backing') and FourFourTwo ('breached the ... casing'); if A39 finds that too strong, cut 'The glass held, so' and keep 'they broke through the case's wooden back'. No weight, height or Kodak maker spoken (single source or not found). The gold dealer is not named in voice. Replica: Wikipedia and Goal (presented 1984; Goal says by FIFA). Kept apart from 49.json (World Cup winners keep a copy; it mentions in one line that the old trophy was stolen), 74.json and 87.json (trophies, no theft) and #35 (1966 theft, Pickles the dog): schedule apart from 49.json. Generic winged-figure cup only, no FIFA marks. New visuals are visual_notes; the existing 'trophy' scene type (49.json, modes specs, old, museum, replica) may cover scenes 3 and 8, and a new scene type such as 'rimet' with modes keep, glass, night, furnace, split, missing would cover scenes 3 to 8. Link: the gold plated vs gold filled vs vermeil guide (the twist is plating), not the facts page."
+}
