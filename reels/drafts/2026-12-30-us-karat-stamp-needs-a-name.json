@@ -1,0 +1,261 @@
+{
+ "id": "draft-2026-12-30-us-karat-stamp-needs-a-name",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "rise",
+ "title": "In the US, a 14K stamp isn't meant to stand alone",
+ "lesson": "Under the US National Gold and Silver Stamping Act, 15 U.S.C. 297(b) 'Identifying trademark' (added by Pub. L. 87-354 in 1961 to the 1906 Act), a manufacturer or dealer subject to section 294 who puts a quality mark showing gold content, such as 14K, on a finished consumer product must also apply its trademark, registered or applied for in the US, or its name, in letters at least as large as the quality mark and as close to it as possible. Under 297(a), a plated, filled or covered article may not carry a gold fineness mark unless words plainly say it is plated or filled, and may never be marked 'sterling' or 'coin'. Rule: on gold sold in the US, look for two marks side by side, the karat and a maker's name or trademark; on plated pieces, the karat should come with words like 'gold filled' or 'plate'.",
+ "surprise": "In the United States the karat stamp is only half the mark: the law says whoever stamps it must put their own name or trademark right beside it, at least as big as the number.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "title": "A 14K stamp isn't meant to stand alone",
+   "highlight": [
+    "14K",
+    "alone"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "US,",
+     "s": "whoosh"
+    },
+    {
+     "at": "14K",
+     "s": "impact"
+    },
+    {
+     "at": "alone!",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Hook prop (new): a gold chain clasp under a big magnifier, gold visible from frame 1. On '14K' a small stamped '14K' glows on the clasp tag; on 'alone!' an empty dotted box blinks beside it with a '?' inside. Tally right, pointing, clear of the caption band. No real brand or logo anywhere.",
+   "say": "In the US, the law says a 14K stamp isn't meant to stand alone!"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "number.",
+     "s": "pop"
+    },
+    {
+     "at": "beside",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The magnified '14K' floats beside Tally; on 'beside' the empty dotted box from the hook slides in next to it and pulses.",
+   "say": "Anyone can stamp a number. So what has to sit beside it?"
+  },
+  {
+   "type": "statement",
+   "kicker": "The gold stamping law",
+   "text": "1906 law. New rule added in 1961",
+   "highlight": [
+    "1961"
+   ],
+   "source": "15 U.S.C. 297, Pub. L. 87-354 (1961)",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1906.",
+     "s": "whoosh"
+    },
+    {
+     "at": "1961,",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A law book stamped 1906 opens; on '1961,' a new page with a gold tab slides into it. Keep it to the two years, no section numbers on screen.",
+   "say": "America's gold stamping law dates from 1906. In 1961, it got a new rule."
+  },
+  {
+   "type": "statement",
+   "kicker": "The rule",
+   "text": "Stamp the karat? Add your name or trademark",
+   "highlight": [
+    "name",
+    "trademark"
+   ],
+   "source": "15 U.S.C. 297(b), 'Identifying trademark'",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "14K,",
+     "s": "pop"
+    },
+    {
+     "at": "trademark",
+     "s": "impact"
+    },
+    {
+     "at": "name.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A small stamp hammer presses '14K' onto a clasp tag on '14K,'; a second hammer presses a simple invented logo (a plain star or initials 'AB', never a real brand) into the empty box on 'trademark'; the box fills with the word NAME on 'name.'.",
+   "say": "If a maker or dealer stamps the gold's quality, like 14K, they must add their trademark or their name."
+  },
+  {
+   "type": "statement",
+   "kicker": "Even the size is set",
+   "text": "As big as the 14K. As close as possible",
+   "highlight": [
+    "big",
+    "close"
+   ],
+   "source": "15 U.S.C. 297(b)(A)",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "big",
+     "s": "pop"
+    },
+    {
+     "at": "close",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "The logo in the box grows until a ruler line shows it matches the height of '14K' on 'big'; on 'close' the two marks slide together until they almost touch.",
+   "say": "And the law even sets the size: letters at least as big as the 14K, and as close to it as possible."
+  },
+  {
+   "type": "statement",
+   "kicker": "Here's the twist",
+   "text": "Plated? 14K must say plate or filled",
+   "highlight": [
+    "plate",
+    "filled"
+   ],
+   "source": "15 U.S.C. 297(a)",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "plated",
+     "s": "impact"
+    },
+    {
+     "at": "filled.",
+     "s": "pop"
+    },
+    {
+     "at": "sterling.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A plated bangle cut in half shows a grey core under a thin gold skin on 'plated'; tags reading '14K GOLD FILLED' and '14K GOLD PLATE' pop up on 'filled.'; a tag reading 'STERLING' gets a red cross on 'sterling.'.",
+   "say": "Here's the twist: a plated piece can't wear a gold mark on its own. It needs words like gold plate or gold filled. And it can never say sterling."
+  },
+  {
+   "type": "rows",
+   "title": "Check the stamp on US gold",
+   "rows": [
+    [
+     "14K + a name or trademark",
+     "who stands behind it"
+    ],
+    [
+     "14K alone",
+     "a reason to ask"
+    ]
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "magnifier.",
+     "s": "pop"
+    },
+    {
+     "at": "claim.",
+     "s": "ding"
+    },
+    {
+     "at": "ask.",
+     "s": "impact"
+    }
+   ],
+   "row_cues": [
+    "claim.",
+    "ask."
+   ],
+   "visual_note": "The hook clasp returns so the reel ends on its object: the magnifier finds '14K' with the invented logo beside it on 'claim.' (row 1), then a second tag with '14K' and an empty box on 'ask.' (row 2, amber, never a red 'FAKE'). No real brand names, no prices.",
+   "say": "So grab a magnifier. The number is the claim. The name beside it says who made the claim. A lone 14K isn't proof of fake. It's a reason to ask."
+  },
+  {
+   "type": "end",
+   "line": "Karat + name = who stands behind it",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In the United States, a 14K stamp isn't meant to stand alone.\n\nUnder the National Gold and Silver Stamping Act (15 U.S.C. 297), a manufacturer or dealer who stamps the gold quality on a finished piece, like 14K, must also apply its trademark or its name, in letters at least as large as the quality mark and as close to it as possible. The rule was added in 1961 to the 1906 law. Plated or gold filled pieces may only carry a gold mark with words that say so, and may never be marked sterling or coin.\n\nSave this for the next time you look at gold sold in the US: the karat and a name or trademark, side by side. A lone 14K isn't proof of fake, but it's a reason to ask the seller.\n\nWhat's stamped on your chain? Tell me in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#14kgold",
+  "#goldchain",
+  "#hallmark",
+  "#goldjewelry",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/14k-gold-stamp-meaning/?utm_source=instagram&utm_medium=social&utm_campaign=tally-us-karat-stamp-name",
+ "sources": [
+  "15 U.S.C. 297, 'Stamping plated articles', Office of the Law Revision Counsel, US House of Representatives (opened by A36 2026-12-30 via search then fetch; page current through Pub. L. 119-162, 17 Dec 2026): (a) 'Words \"sterling\" or \"coin\" forbidden': plated, filled or covered articles may not bear a gold fineness mark unless accompanied by words plainly showing they are plated or filled, and may not bear 'sterling' or 'coin'; (b) 'Identifying trademark': a manufacturer or dealer subject to section 294 who applies a quality mark indicating gold or silver content must apply its trademark, registered or applied for in the US, or its name, in lettering at least as large as the quality mark and as close to it as possible. Source credit: Act of 13 June 1906, ch. 3289, s. 4; Pub. L. 87-354, s. 1, 4 Oct 1961 (added (b)); Pub. L. 91-366, 1970. https://uscode.house.gov/us/usc/t15/s297/",
+  "15 U.S.C. 297, GPO govinfo, US Code 2011 edition (opened 2026-12-30): same text of (a) and (b) and the same source credits. https://www.govinfo.gov/content/pkg/USCODE-2011-title15/html/USCODE-2011-title15-chap8-sec297.htm",
+  "15 U.S.C. 297, Justia US Code 2024 (opened 2026-12-30): same text of (a) and (b). https://law.justia.com/codes/us/title-15/chapter-8/sec-297/"
+ ],
+ "notes": "Draft by A36, 2026-12-30 (14:07 Dhaka run, practical first per reels/DAILY.md), from backlog pitch 138 [practical], the practical in the stamp shape A42 asked for (20261229T1217: stamps beat unit facts on Instagram, so #214 and #215, both 3.75 g units, wait). Related to 132.json (Italian star = maker's ID) but a different country, law and angle: 132 is a registered maker number; this is a US duty to add a name at least as big as the karat, plus the plated-piece rule. Fetch of Cornell LII refused (permission timeout); search then fetch opened uscode.house.gov, govinfo and Justia, all three agreeing. Fact care, per pitch note: the duty is on manufacturers and dealers who apply a quality mark (subject to s. 294), so the voice says 'the law says' and 'isn't meant to', never that every US piece carries a name; never says an unmarked piece is fake ('a reason to ask'). Penalties (s. 298) not opened, not mentioned. 'Plated piece can't wear a gold mark on its own' paraphrases 297(a) (fineness mark only with words plainly showing plating or filling; listed kinds include gold plate, gold filled, rolled gold plate). Not claimed: where on the piece the marks sit (the clasp is only the visual). '14K' is spoken as 'fourteen K'; the voice director may prefer 'fourteen karat'. Link: /guides/14k-gold-stamp-meaning/. Hashtags plain jewellery. For slot 4 or 6 (D94)."
+}

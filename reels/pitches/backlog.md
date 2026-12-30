@@ -1043,7 +1043,7 @@ Added 2026-12-30 by A13: pitches 219 to 228, every source opened today (web fetc
 - Visuals: a toothbrush with a white blob scrubbing a ring, zoom to tiny scratch lines appearing on "scratch"; a sink with a bowl of warm soapy water and a soft brush, the ring sparkling on "mild soap"; a red cross over a gritty paste jar on "nothing gritty".
 - Note: Jewelers Mutual is an insurer (commercial interest, no product named); GIA is the anchor. Build on a different day from #135 (both mention toothpaste). Distinct from #89 (pool chlorine: one line only here). Gemstones: say "plain gold"; ultrasonic cleaners left out.
 
-### 138. [practical] In the US, a gold karat stamp needs a name beside it (added 2026-12-22) pattern: practical
+### 138. [practical] In the US, a gold karat stamp needs a name beside it (added 2026-12-22) pattern: practical DRAFTED 2026-12-30-us-karat-stamp-needs-a-name.json
 - Format: practical, marks on gold people own or buy (United States), channel IG.
 - Hook: In the US, a karat stamp needs a maker's mark beside it.
 - Story: a person (a buyer checking a "14K" chain), a want (to trust the stamp), an obstacle (anyone can stamp a number), an ending (a second mark that makes someone answerable).
