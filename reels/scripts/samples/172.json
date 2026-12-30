@@ -1,1 +1,284 @@
-{}
+{
+ "id": "sample-172",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "Your Thai gold chain says 1 baht. That's a weight",
+ "lesson": "In Thailand gold is sold by the baht weight, not the gram. For gold bars one baht is 15.244 grams; Thai jewellery uses a slightly lighter baht of 15.16 grams. Thai gold is traditionally 96.5% pure, often described as 23 karat. The Gold Traders Association, founded in 1983, announces buying and selling prices each trading day in Thai baht per baht weight of 96.5% gold, and may change them many times in a volatile day. The baht is also a weight (the tical); the currency took its name from it, but the two are now separate. Rule: a 1 baht necklace holds about 15.16 grams of 96.5% gold.",
+ "surprise": "The '1 baht' on Thai gold is a weight, not a price, and the necklace baht is lighter than the bar baht: 15.16 grams against 15.244.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.3,
+   "wall": false,
+   "prop": {
+    "type": "bahtchain",
+    "pos": "left",
+    "size": 600,
+    "price_cue": "price.",
+    "weight_cue": "weight!"
+   },
+   "title": "1 baht of gold is a weight, not a price.",
+   "highlight": [
+    "weight,"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "baht.",
+     "s": "whoosh"
+    },
+    {
+     "at": "price.",
+     "s": "pop"
+    },
+    {
+     "at": "weight!",
+     "s": "impact"
+    }
+   ],
+   "say": "Your Thai gold chain says one baht. That's not its price. It's its weight!"
+  },
+  {
+   "type": "baht",
+   "mode": "ask",
+   "title": "Money or gold?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "money_cue": "money",
+   "q_cue": "baht?",
+   "sfx": [
+    {
+     "at": "money",
+     "s": "coin"
+    },
+    {
+     "at": "baht?",
+     "s": "ding"
+    }
+   ],
+   "say": "But baht is Thailand's money too. So how much gold is one baht?"
+  },
+  {
+   "type": "baht",
+   "mode": "name",
+   "title": "The weight gave the money its name",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "weight_cue": "weight.",
+   "name_cue": "name",
+   "sep_cue": "separate.",
+   "sfx": [
+    {
+     "at": "weight.",
+     "s": "whoosh"
+    },
+    {
+     "at": "name",
+     "s": "coin"
+    },
+    {
+     "at": "separate.",
+     "s": "pop"
+    }
+   ],
+   "say": "The baht is also an old weight. Thailand's money took its name from it. Now the two are separate."
+  },
+  {
+   "type": "baht",
+   "mode": "bar",
+   "title": "One baht of gold bar",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "item_cue": "bars,",
+   "g_cue": "15.244",
+   "oz_cue": "half",
+   "sfx": [
+    {
+     "at": "bars,",
+     "s": "whoosh"
+    },
+    {
+     "at": "15.244",
+     "s": "impact"
+    },
+    {
+     "at": "half",
+     "s": "ding"
+    }
+   ],
+   "say": "For gold bars, one baht weighs 15.244 grams. That's about half a troy ounce."
+  },
+  {
+   "type": "baht",
+   "mode": "purity",
+   "title": "How pure",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "pct_cue": "96.5%",
+   "k_cue": "23",
+   "k22_cue": "91.6%.",
+   "sfx": [
+    {
+     "at": "96.5%",
+     "s": "riser"
+    },
+    {
+     "at": "23",
+     "s": "pop"
+    },
+    {
+     "at": "91.6%.",
+     "s": "ding"
+    }
+   ],
+   "say": "And Thai gold is usually 96.5% pure. People call it 23 karat. 22 karat is only about 91.6%."
+  },
+  {
+   "type": "baht",
+   "mode": "board",
+   "title": "Who sets the price",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "per_cue": "baht",
+   "gta_cue": "Association",
+   "many_cue": "many",
+   "sfx": [
+    {
+     "at": "baht",
+     "s": "pop"
+    },
+    {
+     "at": "Association",
+     "s": "impact"
+    },
+    {
+     "at": "many",
+     "s": "ding"
+    }
+   ],
+   "say": "Shops price it by the baht weight. The Gold Traders Association announces that price each trading day. Sometimes many times a day!"
+  },
+  {
+   "type": "baht",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "lighter_cue": "lighter",
+   "g_cue": "15.16",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "lighter",
+     "s": "whoosh"
+    },
+    {
+     "at": "15.16",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist: your necklace uses a lighter baht! For jewellery, one baht is 15.16 grams."
+  },
+  {
+   "type": "baht",
+   "mode": "check",
+   "title": "Check your gold",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "item_cue": "necklace",
+   "g_cue": "15.16",
+   "ask_cue": "Ask",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "necklace",
+     "s": "whoosh"
+    },
+    {
+     "at": "15.16",
+     "s": "pop"
+    },
+    {
+     "at": "Ask",
+     "s": "ding"
+    }
+   ],
+   "say": "So check yours: a one baht necklace should weigh about 15.16 grams. Ask to see the scale."
+  },
+  {
+   "type": "end",
+   "line": "1 baht of jewellery gold = about 15.16 g",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your Thai gold chain says \"1 baht\". That's a weight, not a price.\n\nIn Thailand gold is sold by the baht weight. The weight unit gave its name to Thailand's money, but the two are now separate. For gold bars one baht is 15.244 grams, about half a troy ounce. Thai jewellery uses a slightly lighter baht of 15.16 grams. Thai gold is usually 96.5% pure, often called 23 karat, and the Gold Traders Association announces buying and selling prices per baht of 96.5% gold every trading day.\n\nSave this: a 1 baht necklace should weigh about 15.16 grams. Ask to see the scale.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#thaigold",
+  "#goldnecklace",
+  "#goldjewellery",
+  "#goldfacts",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-thai-gold-baht-weight",
+ "sources": [
+  "BullionStar, 'Thailand Gold Market: Thai Gold, the Baht Weight and How Gold Is Traded' (re-opened by the slot 4 builder 2026-12-30 via search then fetch): 'For gold bars, one baht equals 15.244 grams, or about 0.49 troy ounces.'; 'Thai gold jewellery is traditionally measured using a slightly lighter baht of 15.16 grams.'; 'a standard purity of 96.5%, often described as 23 karat (strictly about 23.16 karat)'; 'The weight unit gave its name to the Thai currency, but the two are now separate.'; 'Each trading day it announces buying and selling prices in Thai baht per baht weight of 96.5% gold, for both gold bars and jewellery.'; 'When gold prices are volatile, the association may change its price many times in a single day.' https://www.bullionstar.com/gold-university/thailand-gold-market",
+  "Wikipedia, 'Tical (unit)' (re-opened 2026-12-30): 'defined as 15.244 grams (0.5377oz) for bullion' and '15.16 grams (0.535oz) for jewellery'; it 'formed the basis of the modern currencies the Myanmar kyat and the Thai baht'. https://en.wikipedia.org/wiki/Tical_(unit)",
+  "LBMA / Metals Focus, 'Spotlight on Thailand', Chapter 3 Retail Investment (re-opened 2026-12-30): 'Thai gold typically adheres to a 96.5% purity standard for both jewellery and small investment bars.'; '1 baht equals 15.24 grams.' https://www.lbma.org.uk/publications/spotlight-on-thailand/chapter-3-retail-investment",
+  "Arithmetic: 22 karat = 22/24 = 91.67%, the usual 916 stamp."
+ ]
+}
