@@ -658,3 +658,4 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 - D109 works: Article images succeeded today at 06:03Z (first run since the change). One Reels render failed in the last day, then the slot re-rendered and delivered; 29 Dec 9 of 9, 30 Dec 6 by 14:05 Dhaka.
 - Social 01:46Z: Instagram 7 days 7,746 (target 6,000 met). #145 Chuk Kam 1,657, #121 pendant 1,334. Story reels: #162 (29 Dec) IG 174 at about 27 h, the best story so far; #144 IG 12 YT 16; #153 IG 27 YT 7. D105 judged tomorrow with A48's 24 h rows.
 - Search Console 04:52Z: 75 clicks 28 days, 14 in 7 days, 38 pages with a click. Deploy watch ok 29 Dec.
+- 2026-12-30 20:30 Dhaka: D106 applied with the owner present: A16 now runs at 02:26 and 18:26 Dhaka (updated_at 14:30Z).
