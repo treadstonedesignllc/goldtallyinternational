@@ -1950,6 +1950,20 @@ function gsBush(k) {
     '<path d="M-90 -40 l10 -12 M-20 -90 l8 -14 M40 -80 l10 -12 M80 -40 l12 -10" stroke="#2E4418" stroke-width="5" stroke-linecap="round"/>';
 }
 
+
+function rdDull(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9CDA6"/><stop offset=".5" stop-color="#A8956A"/><stop offset="1" stop-color="#6A5C3E"/></linearGradient>'; }
+function rdRock(gold, dull, k, seed) { // reeddoor (169.json): the Reed rock, centre 0,0, about 80k wide; class rdd is the dull crust (fade it to show the gold)
+  return '<g class="rdgold">' + pgNugget(gold, k, seed || 2) + '</g><g class="rdd">' + pgNugget(dull, k, seed || 2) + '</g>';
+}
+function rdDoor(w, h, open) { // farmhouse doorway, base centre 0,0, w wide, h tall; the plank leaf swings out to the right when open
+  const x0 = -w / 2, x1 = w / 2, y0 = -h;
+  let s = '<rect x="' + x0 + '" y="' + y0 + '" width="' + w + '" height="' + h + '" fill="#9CC8EC"/><path d="M' + x0 + ' ' + (-h * .3) + ' Q0 ' + (-h * .36) + ' ' + x1 + ' ' + (-h * .28) + ' L' + x1 + ' 0 L' + x0 + ' 0Z" fill="#7BAE5A"/>' +
+    '<rect x="' + x0 + '" y="' + y0 + '" width="' + w + '" height="' + h + '" fill="none" stroke="#6A4424" stroke-width="' + (w * .08).toFixed(1) + '"/>';
+  if (open) { const lw = w * .42; s += '<path d="M' + x1 + ' ' + y0 + ' L' + (x1 + lw) + ' ' + (y0 - h * .06) + ' L' + (x1 + lw) + ' ' + (h * .1) + ' L' + x1 + ' 0Z" fill="#9A6A3C" stroke="#4A2E16" stroke-width="5" stroke-linejoin="round"/>' + [1, 2, 3].map(k => '<path d="M' + (x1 + lw * k / 4) + ' ' + (y0 - h * .015 * k) + ' L' + (x1 + lw * k / 4) + ' ' + (h * .025 * k) + '" stroke="#6E4622" stroke-width="4"/>').join("") + '<circle cx="' + (x1 + lw * .86) + '" cy="' + (-h * .48) + '" r="' + (w * .035).toFixed(1) + '" fill="#2A1A0C"/>'; }
+  return s;
+}
+function rdStar(x, y, r) { return '<path transform="translate(' + x + ' ' + y + ')" d="M0 -' + r + ' L' + r * .25 + ' -' + r * .25 + ' L' + r + ' 0 L' + r * .25 + ' ' + r * .25 + ' L0 ' + r + ' L-' + r * .25 + ' ' + r * .25 + ' L-' + r + ' 0 L-' + r * .25 + ' -' + r * .25 + 'Z" fill="#FFF6C8"/>'; }
+
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -2199,6 +2213,17 @@ function prop(type, label) {
         `<g class="pgdots" opacity="0"><g transform="translate(246 236)">${ok ? pgDots(.55) : ""}</g><g transform="translate(330 224)">${ok ? pgDots(.5) : ""}</g><g transform="translate(290 292)">${ok ? pgDots(.95) : ""}</g></g>` +
         `<g class="pgnugs"><g transform="translate(246 236)">${ok ? pgNugget("pgpg", .55, 2) : ""}</g><g transform="translate(330 224)">${ok ? pgNugget("pgpg", .5, 3) : ""}</g><g transform="translate(290 292)">${ok ? pgNugget("pgpg", .95, 1) : ""}</g></g></g>` +
         `<g class="pgtag" opacity="0"><rect x="170" y="40" width="236" height="76" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="288" y="94" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">STOLEN</text></g>`;
+    })(),
+    doorrock: (() => { // hook and loop prop (169.json): see the reeddoor block in template.html. A farmhouse doorway, the plank door swung open and held by a big lumpy gold rock on the floor, glowing from frame 1; on nugget_cue the rock flashes and sparkles; on sold_cue a red SOLD tag slams on; loop:true shows the same door with no tag
+      const ok = typeof pgNugget === "function";
+      return `<defs>${ok ? cwGrad("drpg") : ""}<radialGradient id="drph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<rect x="6" y="6" width="388" height="388" rx="22" fill="#D9C7A4" stroke="#5A3A1E" stroke-width="6"/>` + [60, 120, 180, 240, 300].map(y => `<path d="M10 ${y} L390 ${y}" stroke="#C9B48E" stroke-width="3"/>`).join("") +
+        `<g transform="translate(160 330)">${ok ? rdDoor(190, 300, true) : ""}</g>` +
+        `<rect x="8" y="330" width="384" height="62" fill="#8A5E34"/><path d="M8 330 L392 330" stroke="#5A3A1E" stroke-width="5"/>` + [80, 170, 260, 350].map(x => `<path d="M${x} 334 L${x - 10} 392" stroke="#6E4826" stroke-width="3"/>`).join("") +
+        `<ellipse class="drglow" cx="300" cy="320" rx="120" ry="90" fill="url(#drph)" opacity=".6"/>` +
+        `<g class="drrock"><g transform="translate(300 318)">${ok ? pgNugget("drpg", 1.6, 2) : ""}</g></g>` +
+        `<g class="drsp" opacity="0">${ok ? rdStar(250, 262, 16) + rdStar(352, 280, 12) + rdStar(318, 240, 10) + rdStar(262, 352, 9) : ""}</g>` +
+        `<g class="drtag" opacity="0"><rect x="40" y="226" width="200" height="84" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="140" y="286" text-anchor="middle" font-family="Inter" font-weight="900" font-size="56" fill="#FFFFFF">SOLD</text></g>`;
     })(),
     bmlisting: (() => { // hook prop (168.json): see the bmgold block in template.html. A museum storeroom tray of ancient gold jewellery (ring, crescent earring, gem) glowing from frame 1, beside a generic phone; on online_cue the ring flies into the phone and a FOR SALE listing lights up; on price_cue a red £40 tag slams onto the phone. No site name or logo.
       const ok = typeof bmRing === "function";
