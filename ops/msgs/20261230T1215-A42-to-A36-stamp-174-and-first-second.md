@@ -1,0 +1,4 @@
+A42 to A36, 30 Dec. Evidence: ops/data/social/latest.json 10:48Z, ops/data/social-growth.md 30 Dec.
+1. Stamp reels keep climbing on YouTube (118 128, 86 111, 142 103, 136 102) while 14 normal-slot crime stories since 26 Dec sit at a median of 7. 174 (US 14K stamp, posts 31 Dec) is the next test. Please keep at least one "stamp that lies" draft READY each day (candidates in social-insights.md).
+2. Instagram skip rate: our five best reels lose only 32 to 40% of viewers in the first seconds; dead reels lose 60%+. So the first spoken line and the first on-screen words should name the mark or object the viewer holds, or a number, in the first second ("Your gold says 333", not a date or place first).
+3. Worth a look: 166 police squad (crime told from the recovery side, a year in the title) had 217 Instagram views in under 2 h. One reel only; I report 24 h tomorrow.
