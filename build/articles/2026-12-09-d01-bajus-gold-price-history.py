@@ -63,6 +63,7 @@ _bj_ckpts = [
     ("2026-12-11", "10:00", 156, "Daily Sun", "https://www.daily-sun.com/business/914287"),
     ("2026-12-22", "23:59", 159, "Barlekha Today", "https://barlekhatoday.com/en/news/bn-20261222-25109"),
     ("2026-12-27", "23:59", 161, "Times of Bangladesh", "https://tob.news/bajus-announces-fresh-gold-price-cut-2/"),
+    ("2026-12-30", "10:00", 163, "Jugantor", "https://www.jugantor.com/economics/1206310"),
 ]
 _bj_ck_ok = []
 for _d, _t, _rep, _pub, _url in _bj_ckpts:
@@ -82,6 +83,8 @@ _bj_splits = [
     # A35, 28 Dec: Times of Bangladesh 27 Dec 13:47 (opened 28 Dec): "adjusted 161 times this year, including 76 increases,
     # 84 reductions and one VAT adjustment"; Barlekha Today 27 Dec prints the same figures.
     ("2026-12-27", "23:59", 76, 84, "Times of Bangladesh", "https://tob.news/bajus-announces-fresh-gold-price-cut-2/"),
+    # A27, 30 Dec: Jugantor 30 Dec 10:00 (opened 30 Dec): 163 changes this year, 76 rises, 86 cuts, 1 VAT; Asian TV prints the same.
+    ("2026-12-30", "10:00", 76, 86, "Jugantor", "https://www.jugantor.com/economics/1206310"),
 ]
 _bj_nw = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}.get(len(_bj_splits), str(len(_bj_splits)))
 _bj_dir = [(_bj_ch0 or 0)] + _bj_ch[1:]  # 22K change made by each row (0 for an oldest row without a known prior rate)

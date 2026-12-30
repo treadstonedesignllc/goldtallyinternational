@@ -4,7 +4,7 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-06-20",
- "checked": "2026-12-28",
+ "checked": "2026-12-30",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
@@ -1589,6 +1589,32 @@
     }
    ],
    "note": "22K down Tk 1,050 from Tk 200,504 (27 Dec); 21K down Tk 1,050, 18K down Tk 875, traditional down Tk 700, per bdnews24. Effective 10:00 Monday, 28 Dec, per Barlekha Today and Ajker Patrika. Same rates as the 2 Dec morning cut. 22K Tk 17,100 a gram (bdnews24). Silver unchanged."
+  },
+  {
+   "effective": "2026-12-30",
+   "time": "10:00",
+   "k22": 198405,
+   "k21": 189482,
+   "k18": 162771,
+   "trad": 132678,
+   "sources": [
+    {
+     "publisher": "Jugantor",
+     "title": "Gold prices fall further in the local market (in Bangla)",
+     "url": "https://www.jugantor.com/economics/1206310"
+    },
+    {
+     "publisher": "Asian TV",
+     "title": "Gold prices fall again (in Bangla)",
+     "url": "https://www.asiantvonline.com/news/economy/78514/92d0-20261230"
+    },
+    {
+     "publisher": "Bangla Tribune",
+     "title": "Gold prices fall again (in Bangla)",
+     "url": "https://www.banglatribune.com/business/news/990752/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE"
+    }
+   ],
+   "note": "22K down Tk 1,049 from Tk 199,454 (28 Dec); 21K down Tk 991, 18K down Tk 875, traditional down Tk 700. Effective 10:00 Wednesday, 30 Dec, per Jugantor and Asian TV. Bangla Tribune gives 22K Tk 17,010 a gram; RisingBD and Dhaka Tribune Bangla print the same rates. Jugantor and Asian TV: 163 changes in 2026 (76 rises, 86 cuts, 1 VAT adjustment). Silver unchanged."
   }
  ]
 }

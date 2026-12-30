@@ -3,18 +3,18 @@
   "BD": {
     "currency": "BDT",
     "body": "Bangladesh Jewellers Association (BAJUS)",
-    "source_url": "https://bdnews24.com/business/ib9x9zg7cy",
+    "source_url": "https://www.jugantor.com/economics/1206310",
     "sources": [
-      "https://bdnews24.com/business/ib9x9zg7cy",
-      "https://barlekhatoday.com/en/news/bn-20261228-27698"
+      "https://www.jugantor.com/economics/1206310",
+      "https://www.banglatribune.com/business/news/990752/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE"
     ],
-    "announced": "2026-12-28",
-    "updated": "2026-12-28T11:10:00Z",
+    "announced": "2026-12-30",
+    "updated": "2026-12-30T11:07:00Z",
     "gold": {
-      "22": 17100,
-      "21": 16330,
-      "18": 14030,
-      "trad": 11435
+      "22": 17010,
+      "21": 16245,
+      "18": 13955,
+      "trad": 11375
     },
     "silver": {
       "22": 275,
