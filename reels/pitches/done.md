@@ -166,4 +166,4 @@
 - This police squad has chased stolen gold since 1907 (166.json, delivered 2026-12-29 slot 7)
 - A thief cut through two doors for 6 kg of museum gold (167.json, delivered 2026-12-30 slot 1)
 - British Museum treasures were offered online for 40 pounds (168.json, delivered 2026-12-30 slot 2)
-- IN PROGRESS 2026-12-30 slot 8: Reed family's doorstop was gold. They sold it
+- Reed family's doorstop was gold. They sold it (169.json, delivered 2026-12-30 slot 8)
