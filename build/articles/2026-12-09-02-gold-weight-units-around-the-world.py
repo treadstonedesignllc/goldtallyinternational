@@ -36,7 +36,7 @@ guide("gold-weight-units-around-the-world", "Gold Weight Units in Grams: Tola, T
 <p>Vietnam quotes gold in millions of dong per lượng, also called cây. One lượng is 37.5 g and is divided into 10 chỉ of 3.75 g each. The standard SJC bar weighs one lượng, with smaller bars of 5 chỉ, 2 chỉ and 1 chỉ. Travellers must declare gold jewellery of 300 g (8 lượng) or more, and may not carry gold bars in or out of Vietnam: see <a href="/guides/bringing-gold-to-vietnam/">bringing gold to Vietnam</a>.</p>
 
 <h2>Baht weight in Thailand</h2>
-<p>Thailand prices gold per baht weight, not per gram. One baht weight is 15.244 g of gold at 96.5% purity, which the Thai market calls 23 karat, and it divides into 4 saleung. The Gold Traders Association, founded in 1983, publishes the daily baht prices for 96.5% and 99.99% gold; see the <a href="/gold-price/thb/">gold price in Thailand</a> per baht. Because the purity is part of the unit, a Thai baht price already reflects 96.5% gold, not pure gold.</p>
+<p>Thailand prices gold per baht weight, not per gram. One baht weight is 15.244 g of gold at 96.5% purity, which the Thai market calls 23 karat, and it divides into 4 saleung. The Gold Traders Association, founded in 1983, publishes the daily baht prices for 96.5% and 99.99% gold; see the <a href="/gold-price/thb/">gold price in Thailand</a> per baht. Because the purity is part of the unit, a Thai baht price already reflects 96.5% gold, not pure gold. For how VAT applies to bars and ornaments bought in baht weight, see <a href="/guides/how-to-buy-gold-in-thailand/">how to buy gold in Thailand</a>.</p>
 
 <h2>Sovereign, pawn and mithqal</h2>
 <ul>

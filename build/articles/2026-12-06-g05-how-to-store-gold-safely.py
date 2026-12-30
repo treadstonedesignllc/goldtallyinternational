@@ -23,7 +23,7 @@ guide("how-to-store-gold-safely", "Where to Store Gold Safely: Home, Safe Deposi
 </ul>
 
 <h2>Can I keep gold in a bank?</h2>
-<p>Yes, in a safe deposit box (called a locker in South Asia), but the box is rented space, not a deposit. The bank usually does not know what is inside and does not insure it. Some banks also sell gold accounts that hold metal for you; those are covered in <a href="/guides/how-to-buy-gold-from-a-bank/">how to buy gold from a bank</a>.</p>
+<p>Yes, in a safe deposit box (called a locker in South Asia), but the box is rented space, not a deposit. The bank usually does not know what is inside and does not insure it. Some banks also sell gold accounts that hold metal for you; those are covered in <a href="/guides/how-to-buy-gold-from-a-bank/">how to buy gold from a bank</a>. Read whether such an account is a deposit or custody: under Indonesia's bullion rules, for example, custody gold stays out of the institution's bankruptcy estate while deposited gold does not (<a href="/guides/how-to-buy-gold-in-indonesia/">how to buy gold in Indonesia</a>).</p>
 <p>What the rules say in two large markets:</p>
 {tbl(["Country", "Rule", "What it means for gold in a box"], [
     ["United States", "FDIC Consumer News (2018): the contents of safe deposit boxes are not insured; under federal law a box is not a deposit account", "Deposit insurance never pays for lost gold. Ask whether your home or renter's policy covers the box."],
