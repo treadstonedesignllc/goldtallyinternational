@@ -260,3 +260,23 @@ New since review 21: 0 photos. The 29 Dec "Article images" run (52465917760) sta
 Filter-word tally (first run that logged it), across the 36 "no photo" guides: fashion 4,635, decoration 2,929, currency 2,130, woman 1,800, christmas 1,642, portrait 1,633, hand 1,196, cryptocurrency 1,020, cash 971, bitcoin 965, celebration 943, interior 791. Changes in tools/pexels_images.py: fashion, decoration, celebration and interior no longer block on their own (people, faces, hands, models, christmas still do); "currency" no longer blocks bar and bullion phrases (still blocks coins); a word the phrase itself asks for is never a reject, so sterling-silver-value ("sterling silver spoons") can now get a photo.
 Workflow fix (.github/workflows/article-images.yml): the search runs once; on a rejected push it resets to the newest main, merges only this run's new entries and files, rebuilds and pushes again, up to 6 tries.
 Expect more photos on 30 Dec than usual, from the loosened words: review each by eye.
+
+## Review 23, 2026-12-30T06:25Z
+New since review 22: 32 photos from today's "Article images" run 52691505623 (started 06:03Z, 46 minutes after its slot; one push, commit 07f5689, after the noon deploy line). The 6-try merge fix worked. Contact sheets of all 32 viewed.
+Kept 20, alt rewritten from what the photo shows and alt_seen set (the run had used the search phrase as alt; two were false: bringing-gold-to-the-usa "travel documents on airport tray", how-to-buy-gold-in-kuwait "card payment terminal"): 916-gold-rate-today, bringing-gold-to-indonesia, -kenya, -the-uk, -the-usa, -turkey, gold-rate-in-colombo, -faisalabad, -kathmandu, -peshawar, -riyadh, how-to-buy-gold-in-kuwait, -nepal, -oman, how-to-diversify-with-gold, how-to-hold-gold-in-an-ira (render of a bullion vault), leaving-oman-with-gold, leaving-qatar-with-gold, leaving-saudi-arabia-with-gold, what-is-585-gold. Note: 916, Faisalabad and Riyadh show near-identical bangle shots by one photographer.
+Rejected 12 (files and entries deleted, ids in image_rejects.json; tools/pexels_images.py now blocks stainless, steel, feather, dreamcatcher, horse, enamel, rupee, banknote, obsidian, snowflake, wooden, lacquer, and user flutie8211):
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| bringing-gold-to-nepal | Pixabay 5077259 | feather dreamcatcher costume earrings, not gold | gold earrings -> gold necklace on dark cloth |
+| gold-rate-in-coimbatore-today | Pixabay 498635 | grey patterned costume cuff | gold bangles -> gold necklace pendant |
+| gold-rate-in-islamabad-today | Pixabay 736024 | painted wooden bangles, not gold | gold bangles set -> gold necklace set |
+| gold-rate-in-jaipur-today | Pixabay 331723 | enamel horse costume earrings | gold earrings jhumka -> gold necklace stones |
+| gold-rate-in-sylhet-today | Pixabay 1283150 | rhinestone costume pieces with a religious figure pendant | gold necklace in jewellery shop display -> gold bangles stack |
+| how-much-gold-can-you-keep-at-home-in-india | Pixabay 878319 | steel cable bracelet | gold bangles in jewellery box -> gold jewellery box |
+| how-to-buy-gold-bars | Pixabay 6384979 | bar stamped with a company name (Global InterGold), a brand | gold bars closeup -> gold bullion bars stack |
+| how-to-buy-gold-in-qatar | Pixabay 5043243 | out of focus, blurred foreground | gold necklaces in jewellery shop window display -> gold necklace closeup |
+| how-to-buy-gold-in-sri-lanka | Pixabay 878320 | steel cable bracelet | gold bangles in jewellery shop display -> gold chain necklace closeup |
+| how-to-buy-gold-in-thailand | Pixabay 947888 | green glass costume necklace | gold chain necklaces in a shop window display -> gold chain bracelet |
+| how-to-buy-krugerrands | Pixabay 4395556 | Indian 5 rupee circulation coins, wrong country, not a bullion coin | gold bullion coins stacked on dark table -> gold coin closeup |
+| sterling-silver-value | Pixabay 665711 | snowflake obsidian stone bracelet, not table silver | sterling silver spoons and tableware -> antique silver spoons |

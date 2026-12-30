@@ -95,9 +95,14 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "ship", "boat", "bow", "figurehead", "portsmouth", "relic", "holy", "saint", "church", "religion", "seashell",
        "seashells", "shell", "shells", "beach", "plug", "fontaine", "sink",
        # A14 review 21 (28 Dec): goldfish for "gold coin scale" (fish scales), skull rings, diamond ring in a gilded casket
-       "fish", "goldfish", "aquarium", "underwater", "koi", "skull", "skulls", "crossbones", "casket", "carton"}
+       "fish", "goldfish", "aquarium", "underwater", "koi", "skull", "skulls", "crossbones", "casket", "carton",
+       # A14 review 23 (30 Dec): steel cable bangles, feather dreamcatcher earrings, enamel horse earrings, rupee coins,
+       # snowflake obsidian bracelet, wooden bangles
+       "stainless", "steel", "feather", "feathers", "dreamcatcher", "horse", "horses", "enamel", "rupee", "rupees",
+       "banknote", "obsidian", "snowflake", "wooden", "lacquer"}
 # Photographers whose gold bars all carry one company's logo and slogan.
-BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
+BAD_USERS = {"global_intergold", "flutie8211",  # flutie8211: Global InterGold branded bar (30 Dec)
+             "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
 # A gold photo must also show a gold object, not just a golden colour.
 OBJECTS = {"jewelry", "jewellery", "ring", "rings", "necklace", "bracelet", "bracelets", "coin", "coins", "bar", "bars",
