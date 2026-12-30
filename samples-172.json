@@ -1,0 +1,29 @@
+{
+  "id": "sample-172",
+  "series": "tally",
+  "title": "Your Thai gold chain says 1 baht. That's a weight",
+  "caption": "Your Thai gold chain says \"1 baht\". That's a weight, not a price.\n\nIn Thailand gold is sold by the baht weight. The weight unit gave its name to Thailand's money, but the two are now separate. For gold bars one baht is 15.244 grams, about half a troy ounce. Thai jewellery uses a slightly lighter baht of 15.16 grams. Thai gold is usually 96.5% pure, often called 23 karat, and the Gold Traders Association announces buying and selling prices per baht of 96.5% gold every trading day.\n\nSave this: a 1 baht necklace should weigh about 15.16 grams. Ask to see the scale.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#thaigold",
+    "#goldnecklace",
+    "#goldjewellery",
+    "#goldfacts",
+    "#jewelry"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-thai-gold-baht-weight",
+  "slot_utc": null,
+  "sources": [
+    "BullionStar, 'Thailand Gold Market: Thai Gold, the Baht Weight and How Gold Is Traded' (re-opened by the slot 4 builder 2026-12-30 via search then fetch): 'For gold bars, one baht equals 15.244 grams, or about 0.49 troy ounces.'; 'Thai gold jewellery is traditionally measured using a slightly lighter baht of 15.16 grams.'; 'a standard purity of 96.5%, often described as 23 karat (strictly about 23.16 karat)'; 'The weight unit gave its name to the Thai currency, but the two are now separate.'; 'Each trading day it announces buying and selling prices in Thai baht per baht weight of 96.5% gold, for both gold bars and jewellery.'; 'When gold prices are volatile, the association may change its price many times in a single day.' https://www.bullionstar.com/gold-university/thailand-gold-market",
+    "Wikipedia, 'Tical (unit)' (re-opened 2026-12-30): 'defined as 15.244 grams (0.5377oz) for bullion' and '15.16 grams (0.535oz) for jewellery'; it 'formed the basis of the modern currencies the Myanmar kyat and the Thai baht'. https://en.wikipedia.org/wiki/Tical_(unit)",
+    "LBMA / Metals Focus, 'Spotlight on Thailand', Chapter 3 Retail Investment (re-opened 2026-12-30): 'Thai gold typically adheres to a 96.5% purity standard for both jewellery and small investment bars.'; '1 baht equals 15.24 grams.' https://www.lbma.org.uk/publications/spotlight-on-thailand/chapter-3-retail-investment",
+    "Arithmetic: 22 karat = 22/24 = 91.67%, the usual 916 stamp."
+  ],
+  "sfx_events": 35,
+  "video": "samples-172.mp4",
+  "cover": "samples-172-cover.jpg",
+  "duration": 50.18,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
