@@ -3002,6 +3002,13 @@ function prop(type, label) {
         `<rect x="140" y="348" width="120" height="38" rx="6" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/><text x="200" y="377" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#1B120C">1921</text></g>` +
         `<g class="gztag" opacity="0"><path d="M200 -6 L200 32" stroke="#FFFFFF" stroke-width="4"/><rect x="70" y="30" width="260" height="76" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="83" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">MISSING</text></g>`;
     })(),
+    uskchain: (() => {
+      // hook and loop prop (174.json): a generic gold chain hanging in a U with a gold clasp plate engraved 14K and a dashed empty box beside it, from frame 1; on k_cue the 14K glows and thumps; on alone_cue the empty box blinks and a red ? pops inside it; no real maker's mark
+      return `<defs><linearGradient id="pukg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pukh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="ukglow" cx="200" cy="230" rx="200" ry="170" fill="url(#pukh)" opacity=".55"/>` +
+        `<g class="ukall"><g transform="translate(200 50)">${typeof bhChain === "function" ? bhChain(300, 170, "url(#pukg)", 1.25) : ""}</g>` +
+        `<g transform="translate(200 232)"><path d="M0 -12 L0 26" stroke="#7A5210" stroke-width="7"/><g class="ukplate" transform="translate(0 84)">${typeof usPlate === "function" ? usPlate(300, 116, "url(#pukg)", "14K", false, { hole: false }) : ""}</g></g></g>`;
+    })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
@@ -3180,4 +3187,18 @@ function htBin(g) { // wheelie bin stuffed with gold, base centre 0,0, about 150
     '<circle cx="-46" cy="-6" r="16" fill="#1A1C22" stroke="#4A4E58" stroke-width="5"/><circle cx="46" cy="-6" r="16" fill="#1A1C22" stroke="#4A4E58" stroke-width="5"/>' +
     '<g transform="translate(0 -176)"><ellipse rx="70" ry="22" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="5"/>' + [[-40, -14], [0, -24], [36, -12], [-14, -4], [20, 0]].map(p => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="13" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="4"/>').join("") + '<rect x="-30" y="-44" width="44" height="22" rx="4" fill="url(#' + g + ')" stroke="#7A5210" stroke-width="4"/></g>' +
     '<path d="M-74 -190 L74 -196 L76 -184 L-72 -178Z" fill="#24392D" stroke="#14201A" stroke-width="5" transform="rotate(-24 -74 -184)"/>';
+}
+
+/* usmark helpers (174.json): usLogo is an invented maker's mark (a five-point star in a ring), never a real brand; usPlate is a gold clasp plate, centre 0,0, w by h, with an engraved karat on the left and a dashed empty box on the right (classes usk, usbox, uslogo, usq) */
+function usStar(r) { let d = ""; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .45 : r; d += (i ? "L" : "M") + (rr * Math.cos(a)).toFixed(1) + " " + (rr * Math.sin(a)).toFixed(1) + " "; } return d + "Z"; }
+function usLogo(r, ink) { ink = ink || "#5E3F0A"; return '<circle r="' + r + '" fill="none" stroke="' + ink + '" stroke-width="' + (r * .14).toFixed(1) + '"/><path d="' + usStar(r * .66) + '" fill="' + ink + '"/>'; }
+function usPlate(w, h, G, karat, logo, opt) { opt = opt || {}; const kh = h * .5, bx = w * .22, bw = w * .34, bh = h * .62;
+  return '<rect x="' + (-w / 2 - 6) + '" y="' + (-h / 2 + 8) + '" width="' + (w + 12) + '" height="' + h + '" rx="' + (h * .22) + '" fill="#5E3F0A"/>' +
+    '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="' + (h * .22) + '" fill="' + G + '" stroke="#7A5210" stroke-width="' + Math.max(3, h * .04).toFixed(1) + '"/>' +
+    '<path d="M' + (-w / 2 + h * .25) + ' ' + (-h / 2 + h * .14) + ' L' + (w / 2 - h * .25) + ' ' + (-h / 2 + h * .14) + '" stroke="#FFFFFF" stroke-width="' + (h * .04).toFixed(1) + '" opacity=".55" stroke-linecap="round"/>' +
+    (opt.hole === false ? '' : '<circle cx="' + (-w / 2 + h * .2) + '" cy="0" r="' + (h * .07) + '" fill="#2A1C0A" opacity=".8"/>') +
+    '<g class="usk"><text x="' + (-w * .17) + '" y="' + (kh * .36) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + kh.toFixed(1) + '" fill="#5E3F0A" stroke="#FFE7A0" stroke-width="' + (kh * .03).toFixed(1) + '" paint-order="stroke">' + propEsc(karat || "") + '</text></g>' +
+    '<g class="usbox"><rect x="' + (bx - bw / 2) + '" y="' + (-bh / 2) + '" width="' + bw + '" height="' + bh + '" rx="' + (h * .1) + '" fill="none" stroke="#7A5210" stroke-width="' + (h * .045).toFixed(1) + '" stroke-dasharray="' + (h * .1).toFixed(1) + ' ' + (h * .07).toFixed(1) + '"/></g>' +
+    '<g class="uslogo" transform="translate(' + bx + ' 0)"' + (logo ? '' : ' opacity="0"') + '>' + usLogo(kh * .46) + '</g>' +
+    '<g class="usq" transform="translate(' + bx + ' 0)" opacity="0"><text x="0" y="' + (kh * .36) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + kh.toFixed(1) + '" fill="#E5534B" stroke="#FFFFFF" stroke-width="' + (kh * .06).toFixed(1) + '" paint-order="stroke">?</text></g>';
 }
