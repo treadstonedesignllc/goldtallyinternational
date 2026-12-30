@@ -230,7 +230,7 @@ tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold Unit Converter:
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Unit</th><th scope="col">Grams</th></tr></thead><tbody>
 <tr><th scope="row">Troy ounce</th><td>31.1034768</td></tr><tr><th scope="row">Tola</th><td>11.6638</td></tr>
 <tr><th scope="row">Vori or bhori, <a href="/gold-price/bdt/">Bangladesh</a></th><td>11.664</td></tr><tr><th scope="row">Pavan or sovereign, South India; pawn, <a href="/gold-price/lkr/">Sri Lanka</a></th><td>8</td></tr><tr><th scope="row">Pennyweight (dwt)</th><td>1.55517384</td></tr>
-<tr><th scope="row">Kilogram</th><td>1,000</td></tr><tr><th scope="row">Tael, Hong Kong</th><td>37.429</td></tr><tr><th scope="row">Tael, mainland China</th><td>50</td></tr><tr><th scope="row">Avoirdupois ounce</th><td>28.3495</td></tr></tbody></table></div>
+<tr><th scope="row">Kilogram</th><td>1,000</td></tr><tr><th scope="row">Tael, Hong Kong</th><td>37.429</td></tr><tr><th scope="row">Tael, mainland China</th><td>50</td></tr><tr><th scope="row">Tahil, Singapore</th><td>37.7994</td></tr><tr><th scope="row">Avoirdupois ounce</th><td>28.3495</td></tr></tbody></table></div>
 <p>Every conversion goes through grams: <strong>amount × grams per unit = grams</strong>, then <strong>grams ÷ grams per target unit</strong>.</p>
 <p>Gold is priced in troy ounces. A troy ounce is about 10% heavier than the ounce used for food and parcels, so never weigh gold on a scale set to ordinary ounces and compare it with a price per troy ounce.</p>''',
           [("How many grams are in a troy ounce?", "31.1034768 grams."), ("How many grams is 1 tola?", "11.6638 grams."),
@@ -238,6 +238,7 @@ tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold Unit Converter:
            ("How many grams is 1 pavan or sovereign of gold?", "8 grams. Jewellers in Tamil Nadu and Kerala price gold per pavan (sovereign) of 8 grams, and Sri Lanka quotes per pawn of 8 grams. The British gold sovereign coin is lighter: 7.98 grams, of which 7.32 grams is pure gold."),
            ("What is a pennyweight?", "One twentieth of a troy ounce, 1.555 grams. It is still used by some buyers in the United States."),
            ("Which tael does Gold Tally International use?", "Both common ones: the Hong Kong tael of 37.429 g, used in Hong Kong gold trading, and the 50 g tael used in mainland China."),
+           ("How many grams is 1 tahil?", "37.7994 grams. Singapore's Weights and Measures Act lists the tahil among its customary weights: 10 chee make 1 tahil and 16 tahils make 1 kati of 0.6048 kilogram (Third Schedule, as re-enacted by the <a href=\"https://sso.agc.gov.sg/Acts-Supp/30-2005/Published/20051220?DocDate=20051220\">Weights and Measures (Amendment) Act 2005</a>). It is not the Hong Kong gold tael of 37.429 grams, so 1 tahil is about 1.0099 Hong Kong taels."),
            ("How many troy ounces are in 1 kilogram of gold?", "32.1507 troy ounces. A 1 kg bar is about 32.15 oz t, and 100 g is 3.2151 oz t.")],
           [G("tola-to-grams", "Tola to grams", "The full tola table, plus masha and ratti."), G("how-to-sell-gold-safely", "How to sell gold safely", "Why pennyweight quotes can mislead."),
            G("22k-vs-24k-gold", "22K vs 24K gold", "Purity, price and which to buy.")])

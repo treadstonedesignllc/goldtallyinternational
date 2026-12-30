@@ -12,6 +12,7 @@
     TAEL_HK: 37.429,       // Hong Kong tael (leung)
     MACE_HK: 3.7429,       // Hong Kong mace (tsin), 1/10 of the gold tael (Customs and Excise Department)
     TAEL_CN: 50,           // mainland China market tael (liang)
+    TAHIL: 37.7994,        // Singapore tahil, Weights and Measures Act, Third Schedule (Customary Weights), Act 30 of 2005
     AVOZ: 28.349523125,    // avoirdupois ounce, not used for gold
     NISAB_GOLD_G: 85,
     NISAB_SILVER_G: 595,
@@ -44,6 +45,7 @@
     taelhk: { g: C.TAEL_HK, label: "Tael (Hong Kong)", short: "tael HK" },
     macehk: { g: C.MACE_HK, label: "Mace (gold, 3.7429 g)", short: "mace HK" },
     taelcn: { g: C.TAEL_CN, label: "Tael (China, 50 g)", short: "tael CN" },
+    tahil: { g: C.TAHIL,   label: "Tahil (Singapore, 37.7994 g)", short: "tahil" },
     avoz: { g: C.AVOZ,     label: "Ounce (avoirdupois)", short: "oz av" }
   };
   GT.toGrams = function (v, unit) { return (+v || 0) * GT.UNITS[unit].g; };

@@ -90,10 +90,10 @@ def value_tool(pfx="v", heading=True, k=14, nxt=False):
 
 def convert_tool():
     rows = [("g", "Grams"), ("ozt", "Troy ounces"), ("tola", "Tola (11.6638 g)"), ("vori", "Vori or bhori (11.664 g)"), ("pavan", "Pavan, sovereign or pawn (8 g)"), ("dwt", "Pennyweight"), ("kg", "Kilograms"),
-            ("taelhk", "Tael, Hong Kong (37.429 g)"), ("macehk", "Mace, Hong Kong gold (3.7429 g)"), ("taelcn", "Tael, mainland China (50 g)"), ("avoz", "Ounce, avoirdupois (not used for gold)")]
+            ("taelhk", "Tael, Hong Kong (37.429 g)"), ("macehk", "Mace, Hong Kong gold (3.7429 g)"), ("taelcn", "Tael, mainland China (50 g)"), ("tahil", "Tahil, Singapore (37.7994 g)"), ("avoz", "Ounce, avoirdupois (not used for gold)")]
     opts = "".join(f'<option value="{u}"{" selected" if u == "tola" else ""}>{t}</option>' for u, t in rows)
     g_of = {"g": 1, "ozt": _OZT, "tola": 11.6638, "vori": 11.664, "pavan": 8, "dwt": 1.55517384, "kg": 1000,
-            "taelhk": 37.429, "macehk": 3.7429, "taelcn": 50, "avoz": 28.349523125}  # GT.UNITS in calc.js
+            "taelhk": 37.429, "macehk": 3.7429, "taelcn": 50, "tahil": 37.7994, "avoz": 28.349523125}  # GT.UNITS in calc.js
     g = g_of["tola"]  # default input: 1 tola
     FROM_CLS = ' class="is-from"'
     cv = {u: _trim(g / g_of[u], 6 if u == "kg" else 4) for u, _ in rows}

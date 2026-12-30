@@ -24,7 +24,7 @@ const zs=GT.zakat({holdings:[{k:22,grams:50}],goldPerGram:g,silverPerGram:GT.sil
 console.log((zs.due?'FAIL':'PASS')+' 50g 22K below gold nisab');
 eq('silver nisab',GT.zakat({holdings:[],goldPerGram:g,silverPerGram:GT.silverPerGram(snap,'USD'),basis:'silver'}).nisab,788.14);
 eq('1 vori in g',GT.toGrams(1,'vori'),11.66);eq('10 vori in g (x100)',GT.toGrams(10,'vori')*100,11664);
-eq('1 HK tael in mace',GT.fromGrams(GT.toGrams(1,'taelhk'),'macehk'),10);eq('1 mace in g (x100)',GT.toGrams(1,'macehk')*100,374.29);
+eq('1 tahil in g (x10000)',Math.round(GT.toGrams(1,'tahil')*10000),377994);eq('16 tahil (1 kati) in g',GT.toGrams(16,'tahil'),604.79);eq('1 HK tael in mace',GT.fromGrams(GT.toGrams(1,'taelhk'),'macehk'),10);eq('1 mace in g (x100)',GT.toGrams(1,'macehk')*100,374.29);
 const zd=GT.zakat({holdings:[{k:22,grams:100}],goldPerGram:g,silverPerGram:GT.silverPerGram(snap,'USD'),basis:'gold',other:1000,debts:500});
 eq('zakat with debts net',zd.total,11008.45);eq('zakat with debts due',zd.zakat,275.21);eq('zakat in pure gold grams',zd.zakatGoldGrams,2.4);
 const zd2=GT.zakat({holdings:[{k:22,grams:100}],goldPerGram:g,silverPerGram:GT.silverPerGram(snap,'USD'),basis:'gold',debts:2000});
