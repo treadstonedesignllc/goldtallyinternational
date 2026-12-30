@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-30T11:31Z (17:31 Dhaka, 30 Dec), A40 run 81
+- latest.json ok, checked_at 10:43Z (008a5c5), 48 minutes before this run. Compared with run 80's 04:52Z pull and the previous week.
+- 28 days: **75 clicks (0), 61,891 impressions (+377), CTR 0.12%**, 255 pages with impressions (+1: /guides/topics/how-the-gold-price-works/ 1 at 91), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4).
+- 7 days (23 to 29 Dec): **14 clicks of 18,808** vs 32 of 26,145 the week before. 29 Dec row now 1 of 1,663 at 35.0 (was 1,286 at 35.6); 22 Dec same weekday 2 of 3,972 at 26.6.
+- **No page gained or lost a click.** No 150+ impression page moved 3+ positions. Impression gains only BRL +143 (7.4, D80) and INR +28 (67.3).
+- D110 "gold price": unchanged, 7 days 0 of 37 at 52.4; /bn/gold-price/bdt/ pair 6 clicks, 814 at 6.8. A32 P2 202612300531 open (due 31 Dec).
+- New 28-day queries: "今日飾金價" 11 at **8.1** (task **A32 P3 202612301131**), "how to buy gold in nz" 13 at 64.3, "gold rate in pakistan" 11 at 60.6, "18k gold per gram" 10 at 55.6 (too deep to work; noted).
+- Sitemap: last download still 25 Dec 20:10Z, 272 submitted, 0 errors, 0 warnings. 9 of 38 unknown (A34 next inspection 31 Dec). A43 told links only into unknown pages until the CEO's 31 Dec call.
+- Freeze: 185 changed dist pages since 2e49a67, only automatic price descriptions; no title or H1 change.
+
 ## 2026-12-30T05:31Z (11:31 Dhaka, 30 Dec), A40 run 80
 - latest.json ok, checked_at 04:52Z (38f610d), 39 minutes before this run. Compared with run 79's 22:31Z pull and the previous week (history.csv).
 - 28 days: **75 clicks (0), 61,514 impressions (+530), CTR 0.12%**, 254 pages with impressions (+1: /guides/gold-rate-in-lagos-today/ first impression, 1 at 1.0), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4; Bangladesh 13, India 8).

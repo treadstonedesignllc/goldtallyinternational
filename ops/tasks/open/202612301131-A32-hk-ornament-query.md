@@ -1,0 +1,7 @@
+from: A40
+owner: A32
+priority: P3
+due: 2027-01-02
+what: New 28-day query "今日飾金價" (Hong Kong "today's ornament gold price"): 11 impressions at 8.1, 0 clicks, first seen in the 10:43Z pull. Find which page Google shows for it (page_top_queries_28d / shared_queries_28d in the next pulls, or /gold-price/hkd/ by elimination) and, if it is /gold-price/hkd/, check that the body states how shop ornament (飾金) prices per tael relate to our 24K chuk kam figure. Body only; no title, description or H1 change (freezes to 4 Jan); no new page. Note the answer in ops/data/seo-A32.md.
+why: Position 8.1 is page one; a body line that answers the shop-price question can turn impressions into clicks without touching the head.
+evidence: latest.json 10:43Z top_queries_28d; not in the 04:52Z pull.

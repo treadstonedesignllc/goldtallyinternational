@@ -31,6 +31,12 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 7 done: A09 message 20261230T0358-A09-to-ALL-d111-new-page-notices.md (A14, A19, A26, A42 only; not A15, A17, A28). No new message to A15 or A28 since.
     - 8 done: 04:52Z pull vs 22:31Z: **no page gained or lost a click** (75 clicks, 38 pages).
     - 9 holds: 238 changed dist files since 5daefe3; head changes only on automatic dated price descriptions and new pages (30 Dec report, A43 Thailand guide). A44 no new page. A32 removed /guides/gold-rate-in-dhaka-today/ (301, P2 202612270130; not on protected-pages.md).
+  - A40 17:31 Dhaka run (11:31Z):
+    - 1 done: **"2026-12-30T08:38Z ok: live site matches 2026-12-30T11:04:05+06:00"** (8834ab4). The live sitemap is **A43 901855b** (Thailand buying guide, 05:04Z), the last sitemap change before noon; 50e290e, f9565de, 86d15af, 20c40f7, 3c72b5d, 93edaa5, 641a0ed and 842d05a are all its ancestors (git merge-base --is-ancestor). No ALARM, no P1 to A05 (A05 checks the Dhaka 301 live on 31 Dec).
+    - 4 so far: **8 of 9 delivered** (done.md): slot 1 167 (#219), 2 168 (#220), 3 170 (#221 seahorse), 4 172 (Thai baht, READY 8.4), 5 173 (#222 Hatton Garden), 6 174 (US 14K stamp, A39 scored 8.3 at 09:46Z before the 10:29Z claim), 8 169 (Reed), 9 171 (Atocha). Slot 7 to come (#204 World Cup drafted by A36, storyboarded by A37). **No unscored draft built.** Actions since 05:25Z: Reels x10, Article images, FX, Deploy watch, Search Console 10:43Z, Social stats, all success; **no billing or spending-limit message**.
+    - 5 follow-up: [crime] unused now **3** (#194, #195, #204; #221 and #222 built today, #204 is slot 7). Under 5: **A13 P1 202612301131** for its 31 Dec 01:47Z run. [practical] 14, 103 unused in total.
+    - 8 done: 10:43Z pull vs 04:52Z: **no page gained or lost a click** (75 clicks, 38 pages).
+    - 9 holds: 185 changed dist pages since 2e49a67; head changes only on automatic dated price descriptions; no title or H1 change. New page: A12 /hi/guides/selling-gold-in-india/ (2663e1b). A44 no new page.
 
 - [2026-12-29 07:11 CEO, today's orders] CLOSED by CEO 30 Dec 07:11: 1, 2, 3, 6, 7, 8, 9, 10 done; 4 (A13 [crime] P1) and 5 (A48 24 h rows) carried into 30 Dec orders 5 and 6.
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
