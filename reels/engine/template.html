@@ -24054,7 +24054,7 @@ function drawAtocha(o, sc, lt) {
     o.back.innerHTML = afWave(470, 26, lt * 2.4, "#1A2A40");
     o.front.innerHTML = afWave(540, 30, lt * 3 + 2, "url(#afseanight" + o.n + ")") + afWave(600, 22, lt * 3.6 + 4, "#0A1626", .9);
     const heel = 6 * Math.sin(lt * 1.6) + 26 * sink + (lt > h0 ? 6 : 0);
-    o.ship.setAttribute("transform", "translate(460 " + (520 + 6 * Math.sin(lt * 2) + 300 * sink * sink).toFixed(1) + ") rotate(" + heel.toFixed(2) + ") scale(.95)");
+    o.ship.setAttribute("transform", "translate(460 " + (548 + 6 * Math.sin(lt * 2) + 300 * sink * sink).toFixed(1) + ") rotate(" + heel.toFixed(2) + ") scale(.8)");
     const fl = Math.max(0, 1 - Math.abs(lt - h0) / .25) + Math.max(0, 1 - Math.abs(lt - (h0 + 2.2)) / .2) * .6;
     o.flash.setAttribute("opacity", (fl * .55).toFixed(2)); o.bolt.setAttribute("opacity", Math.min(1, fl * 1.5).toFixed(2));
     o.rain.setAttribute("transform", "translate(" + ((lt * 160) % 60).toFixed(1) + " " + ((lt * 700) % 140 - 70).toFixed(1) + ")");
@@ -24157,7 +24157,7 @@ function drawAtocha(o, sc, lt) {
     const k0 = cueT(sc, sc.name_cue || "Kane", .9), r0 = cueT(sc, sc.radio_cue || "radios:", k0 + .4), c0 = cueT(sc, sc.charts_cue || "charts,", r0 + .8), f0 = cueT(sc, sc.found_cue || "found", c0 + .5), p0 = cueT(sc, sc.pile_cue || "pile!", f0 + .6);
     o.sea.innerHTML = afWave(380, 6, lt * 2, "url(#afsea" + o.n + ")");
     const dq = eb(prog(lt, f0 - .2, .6));
-    o.divers.innerHTML = [0, 1].map(k => { const q = clamp(dq * 1.4 - k * .3, 0, 1); return '<g transform="translate(' + (560 + k * 200) + ' ' + (470 - 90 * q + 3 * Math.sin(lt * 3 + k)).toFixed(1) + ') scale(.62)">' + afMan({ who: "dirk", arms: "bar" }) + '</g>'; }).join("") + afWave(400, 6, lt * 2 + 1, "url(#afsea" + o.n + ")", .95);
+    o.divers.innerHTML = [0, 1].map(k => { const q = clamp(dq * 1.4 - k * .3, 0, 1); return '<g transform="translate(' + (600 + k * 180) + ' ' + (540 - 110 * q + 3 * Math.sin(lt * 3 + k)).toFixed(1) + ') scale(.45)">' + afMan({ who: "dirk", arms: "bar" }) + '</g>'; }).join("") + afWave(400, 6, lt * 2 + 1, "url(#afsea" + o.n + ")", .95);
     place(o.kane, afMan({ who: "kane", arms: lt > r0 - .2 ? "radio" : "down" }), 320, 600, 1.05);
     const cf = eo(prog(lt, c0 - .1, .9));
     o.charts.setAttribute("transform", "translate(" + (180 - 260 * cf).toFixed(1) + " " + (480 - 200 * cf).toFixed(1) + ") rotate(" + (-80 * cf).toFixed(1) + ")");
@@ -24174,7 +24174,7 @@ function drawAtocha(o, sc, lt) {
     const s0 = cueT(sc, sc.sil_cue || "Silver", .2), g0 = cueT(sc, sc.gold_cue || "Gold.", s0 + 1.4), e0 = cueT(sc, sc.em_cue || "Emeralds.", g0 + .6), d0 = cueT(sc, sc.date_cue || "date?", e0 + .8), t0 = cueT(sc, sc.ten_cue || "Ten", d0 + .5), w0 = cueT(sc, sc.stamp_cue || "drowned.", t0 + 1.4);
     o.stack.setAttribute("transform", "translate(0 " + (40 * (1 - eo(prog(lt, s0 - .2, .6)))).toFixed(1) + ")");
     popIn(o.tSil, eb(prog(lt, s0, .4)) * (1 - eo(prog(lt, d0 - .3, .3))), 270, 170);
-    pop(o.chain, g0, 360, 620, 1); pop(o.ems, e0, 640, 630, 1);
+    pop(o.chain, g0, 320, 390, 1.5); pop(o.ems, e0, 640, 395, 1.4);
     o.glow.setAttribute("opacity", (.4 + .2 * Math.sin(lt * 4)).toFixed(2));
     const dq = eo(prog(lt, d0 - .2, .4));
     o.dim.setAttribute("opacity", (.55 * dq).toFixed(2));
