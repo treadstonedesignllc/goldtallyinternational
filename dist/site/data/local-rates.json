@@ -48,31 +48,31 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.24newshd.tv/29-Dec-2026/gold-prices-rise-rs1-900-per-tola-pakistan",
-    "announced": "2026-12-29",
-    "updated": "2026-12-29T13:33:00Z",
+    "source_url": "https://english.aaj.tv/news/330487004/gold-prices-plunge-by-rs5900-per-tola-in-pakistan",
+    "announced": "2026-12-30",
+    "updated": "2026-12-30T13:28:00Z",
     "gold": {
-      "24": 32960
+      "24": 32454
     },
     "sources": [
-      "https://www.24newshd.tv/29-Dec-2026/gold-prices-rise-rs1-900-per-tola-pakistan"
+      "https://english.aaj.tv/news/330487004/gold-prices-plunge-by-rs5900-per-tola-in-pakistan",
+      "https://www.dialoguepakistan.com/en/business/gold-price-falls-rs5-900-per-tola-in-pakistan"
     ]
   },
   "AE": {
     "currency": "AED",
     "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
-    "source_url": "https://gulfnews.com/business/retail/dubai-gold-rates-drop-as-22k-hovers-near-dh400-1.500799078",
-    "announced": "2026-12-29",
-    "updated": "2026-12-29T13:33:00Z",
+    "source_url": "https://gulfnews.com/business/retail/dubai-22k-gold-finally-breaks-the-dh400-barrier-1.500800212",
+    "announced": "2026-12-30",
+    "updated": "2026-12-30T13:28:00Z",
     "gold": {
-      "24": 433.0,
-      "22": 400.75,
-      "18": 329.5,
-      "14": 257.0
+      "24": 429.0,
+      "22": 397.25,
+      "18": 326.5,
+      "14": 254.5
     },
     "sources": [
-      "https://gulfnews.com/business/retail/dubai-gold-rates-drop-as-22k-hovers-near-dh400-1.500799078",
-      "https://bazaartimes.com/uae-gold-prices-hold-steady-as-24k-stays-at-dh433-and-22k-at-dh400-75/"
+      "https://gulfnews.com/business/retail/dubai-22k-gold-finally-breaks-the-dh400-barrier-1.500800212"
     ]
   },
   "EG": {
