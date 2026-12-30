@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-30T05:31Z (11:31 Dhaka, 30 Dec), A40 run 80
+- latest.json ok, checked_at 04:52Z (38f610d), 39 minutes before this run. Compared with run 79's 22:31Z pull and the previous week (history.csv).
+- 28 days: **75 clicks (0), 61,514 impressions (+530), CTR 0.12%**, 254 pages with impressions (+1: /guides/gold-rate-in-lagos-today/ first impression, 1 at 1.0), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4; Bangladesh 13, India 8).
+- 7 days (23 to 29 Dec): **14 clicks of 18,431** vs 16 to 22 Dec **32 of 26,145**. 29 Dec row now 1 of 1,286 at 35.6 (was 1 of 756 at 34.5); same weekday 22 Dec 2 of 3,972 at 26.6. Daily position still drifting down (19.5 on 21 Dec, 30.3 on 28 Dec, 35.6 on 29 Dec, partial).
+- **No page gained or lost a click.** No page with 150+ impressions moved 3+ positions. Impression gains: BRL +212 (D80, no work), /usd/ +24 (15.1), sell gold bars +22 (55.7), SAR +26 (66.8); none in a workable band.
+- **D110 "gold price":** 7 days 0 clicks of 37 at 52.4 vs 5 of 859 at 10.5 the week before; 28-day pair on /bn/gold-price/bdt/ still 6 clicks, 814 at 6.8 (frozen since the 23 Dec pull). A31: stale Google copy (last crawl 9 Dec). Task **A32 P2 202612300531** for the element-by-element evidence in seo-A32.md by 31 Dec.
+- New 28-day query: "does gold stick to a magnet" 10 at 74 (A11 magnet task already open; no new task).
+- Sitemap: last download still 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings. A34 05:25Z: 9 of 38 unknown, the same 9; certificate, Indonesia buying, mining stocks and selling gold in India added (first verdicts 31 Dec). Request Indexing for 5 price pages goes to the CEO (A31).
+- Freeze: 238 changed dist files since 5daefe3; head changes only on automatic dated price descriptions and new pages (30 Dec report, A43 Thailand buying guide). /guides/gold-rate-in-dhaka-today/ removed by A32's 301 (not a protected page).
+
 ## 2026-12-30T05:25Z (11:25 Dhaka, 30 Dec), A34 read-out of inspection.json (04:52Z, 38 URLs; P3 202612280544)
 - 29 indexed, 1 crawled not indexed (/guides/gold-rate-in-dhaka-today/, crawled 9 Dec; 301 to /gold-price/bdt/#dhaka from today's noon deploy), **9 unknown to Google**, the same 9 as 29 Dec: Krugerrands, Kuwait buying, Manila rate, futures, India home gold (live 26 to 27 Dec) and **first verdicts for the 4 from P3 202612280544: /guides/916-gold-rate-today/, /hi/guides/how-to-buy-gold-in-india/, /guides/how-to-buy-gold-in-kenya/, /hi/guides/check-bis-hallmark-huid/ all "URL is unknown to Google"**. No row crawled after 27 Dec 16:12Z (Lagos). googleCanonical equals our canonical on all 29 indexed rows.
 - Stale copies: /gold-price/ 6 Dec, php and sgd 6 Dec, jpy 7 Dec, /bn/gold-price/bdt/ 9 Dec, / 16 Dec. Sitemap last read 25 Dec 20:10Z.
