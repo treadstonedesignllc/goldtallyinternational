@@ -1,17 +1,24 @@
 from registry import ref_mk
 _m916 = "".join(f'<a class="mk" href="{{CURBASE}}{_c.lower()}/{{CURSUFFIX}}">{ref_mk(_c, _n, 22)}</a>' for _c, _n in (("INR", "India"), ("AED", "United Arab Emirates"), ("MYR", "Malaysia"), ("SGD", "Singapore")))
 _m916 = f'<div class="markets" data-markets="INR,AED,MYR,SGD" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}" style="margin:18px 0">{_m916}</div>'
+_u916 = [["1 gram", "Unit for world prices", 1.0], ["8 grams", "Pavan or sovereign, South India and Sri Lanka", 8.0], ["10 grams", "Rate quote in India", 10.0], ["1 tola", "Pakistan and India", 11.6638], ["1 vori (bhori)", "Bangladesh", 11.664]]
+_u916 = [[_n, _w_use, f"{_g:g} g", f"{_g * 22 / 24:.3f} g", f"{_g * 2 / 24:.3f} g"] for _n, _w_use, _g in _u916]
 _r916 = [[f"{_w} g", f"{_w * 0.9167:.3f} g", money(melt(_w, 22)), money(melt(_w, 22, "INR"), "INR", 0), money(melt(_w, 22, "AED"), "AED")] for _w in (1, 5, 10, 20, 50)]
 
 guide("what-is-916-gold", "What Is 916 Gold? 22 Carat, 91.6% Pure, Hallmark Meaning", "916 gold",
       "916 gold is 22 carat gold, 91.6% pure. What 916 and 22K916 mean on hallmarks in India, the UK, the Gulf and Malaysia, and its value per gram.",
       "karat", 7, EX + f'''
-<p><strong>916 gold is 22 karat gold.</strong> The number means 916 parts of pure gold in every 1,000, or 91.6%. The remaining 8.4% is other metals, usually copper and silver, which make the gold harder and adjust its colour. If a ring, chain or bangle is stamped 916, it is being sold as 22K, and its gold is worth 91.67% of the price of pure gold, gram for gram.</p>
+<p><strong>916 gold is 22 karat gold, also written 22 carat or 22K.</strong> The number means 916 parts of pure gold in every 1,000, or 91.6%. The remaining 8.4% is other metals, usually copper and silver, which make the gold harder and adjust its colour. If a ring, chain or bangle is stamped 916, it is being sold as 22K, and its gold is worth 91.67% of the price of pure gold, gram for gram.</p>
 
 <h2>Where the number 916 comes from</h2>
 <p>Karats measure gold in parts of 24. 22 karat means 22 parts gold out of 24, and 22 divided by 24 is 0.9167. Hallmarks express purity in parts per thousand, so 0.9167 becomes 916 (some markets round it to 917). Both describe the same alloy. <a href="/guides/gold-karats-explained/">Gold karats explained</a> sets out the same sum for every karat from 24K to 9K.</p>
 {tbl(["Hallmark", "Karat", "Pure gold"], [["999 or 995", "24K", "99.9% or 99.5%"], ["958", "23K", "95.8%"], ["916", "22K", "91.6%"], ["875", "21K", "87.5%"], ["750", "18K", "75%"], ["585", "14K", "58.5%"], ["375", "9K", "37.5%"]], "Hallmark numbers and karats")}
 <p>For any other purity, the <a href="/tools/karat-purity-converter/">karat and purity converter</a> gives the percentage, the hallmark and the value per gram.</p>
+
+<h2>How much pure gold is in 916 jewellery?</h2>
+<p>Every gram of 916 gold holds 0.9167 g of pure gold and 0.0833 g of other metals. To find the pure gold in a piece, multiply its weight by 22 and divide by 24. A 20 g chain stamped 916 holds 18.333 g of pure gold. The table works this out for the units jewellers quote in different countries; the unit weights are on our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page.</p>
+{tbl(["Unit", "Where it is used", "Weight", "Pure gold in 916", "Other metals"], _u916, "Pure gold in 916 (22K) gold, by unit")}
+<p>The melt value of a 916 piece is its pure gold weight times the price of one gram of pure gold. A shop buying it back starts from that figure and deducts its margin, and the weight of any stones is taken off first. Use the <a href="/tools/gold-unit-converter/">gold unit converter</a> for other units.</p>
 
 <h2>How 916 is stamped in different countries</h2>
 <ul>
@@ -62,4 +69,4 @@ guide("what-is-916-gold", "What Is 916 Gold? 22 Carat, 91.6% Pure, Hallmark Mean
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grade 22K916, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
                ("UAE Federal Law No. 11 of 2015 on trade in and stamping of precious stones and metals (Article 2: 22 karat at 916; Article 7: hallmark contents)", "https://uaelegislation.gov.ae/en/legislations/1055/download"),
                ("Saudi Arabia, Implementing Regulation of the Law of Precious Metals and Gemstones, Ministerial Decision 74 of 2025 (Articles 3 and 4)", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones")],
-      date="2026-12-06", updated="2026-12-17")
+      date="2026-12-06", updated="2026-12-30")
