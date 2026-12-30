@@ -171,4 +171,4 @@
 - Mel Fisher hunted gold 16 years. It cost him his son (171.json, delivered 2026-12-30 slot 9)
 - Your Thai gold chain says 1 baht. That's a weight (172.json, delivered 2026-12-30 slot 4)
 - Burglars stole millions in gold. Some ended up under a gravestone (173.json, delivered 2026-12-30 slot 5)
-- IN PROGRESS 2026-12-30 slot 6: In the US, a 14K stamp is not meant to stand alone (174.json)
+- In the US, a 14K stamp isn't meant to stand alone (174.json, delivered 2026-12-30 slot 6)
