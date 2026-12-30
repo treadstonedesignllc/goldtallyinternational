@@ -2200,6 +2200,18 @@ function prop(type, label) {
         `<g class="pgnugs"><g transform="translate(246 236)">${ok ? pgNugget("pgpg", .55, 2) : ""}</g><g transform="translate(330 224)">${ok ? pgNugget("pgpg", .5, 3) : ""}</g><g transform="translate(290 292)">${ok ? pgNugget("pgpg", .95, 1) : ""}</g></g></g>` +
         `<g class="pgtag" opacity="0"><rect x="170" y="40" width="236" height="76" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="288" y="94" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">STOLEN</text></g>`;
     })(),
+    bmlisting: (() => { // hook prop (168.json): see the bmgold block in template.html. A museum storeroom tray of ancient gold jewellery (ring, crescent earring, gem) glowing from frame 1, beside a generic phone; on online_cue the ring flies into the phone and a FOR SALE listing lights up; on price_cue a red £40 tag slams onto the phone. No site name or logo.
+      const ok = typeof bmRing === "function";
+      return `<defs>${ok ? cwGrad("bmpg") : ""}<radialGradient id="bmph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="bmglow" cx="120" cy="270" rx="120" ry="90" fill="url(#bmph)" opacity=".55"/>` +
+        `<g transform="translate(120 280)">${ok ? bmTray(210, 130) : ""}</g>` +
+        `<g transform="translate(70 258)">${ok ? bmEarring("bmpg", .62) : ""}</g><g transform="translate(170 300)">${ok ? bmGem("bmpg", "#C8402E", .7) : ""}</g>` +
+        `<g class="bmslot" opacity="0"><g transform="translate(168 246)">${ok ? bmDots(64, 48) : ""}</g></g>` +
+        `<g class="bmring"><g transform="translate(168 250)">${ok ? bmRing("bmpg", .7) : ""}</g></g>` +
+        `<g transform="translate(318 200)">${ok ? bmPhone(150, 290) : ""}</g>` +
+        `<g class="bmlist" opacity="0"><rect x="257" y="98" width="122" height="30" rx="8" fill="#1F3A68"/><text x="318" y="120" text-anchor="middle" font-family="Inter" font-weight="900" font-size="20" fill="#FFE7A0">FOR SALE</text><rect x="262" y="138" width="112" height="100" rx="10" fill="#E6E9F0"/><g transform="translate(318 194)">${ok ? bmRing("bmpg", .85) : ""}</g><rect x="262" y="250" width="80" height="12" rx="6" fill="#B7BECC"/><rect x="262" y="270" width="60" height="12" rx="6" fill="#B7BECC"/></g>` +
+        `<g class="bmtag" opacity="0"><rect x="226" y="276" width="150" height="78" rx="14" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="301" y="333" text-anchor="middle" font-family="Inter" font-weight="900" font-size="52" fill="#FFFFFF">£40</text></g>`;
+    })(),
     squadbadge: (() => { // hook prop (166.json): see the goldsquad block in template.html. A big generic GOLD SQUAD badge (navy, gold rim, 1907 ribbon, a gold nugget in its centre) from frame 1; it settles up into place on police_cue; on stolen_cue the nugget streaks off to the left with a dark blur and the socket is left empty; on year_cue the 1907 ribbon flashes and the empty socket shines
       return `<defs><linearGradient id="gspg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="gsph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
         `<ellipse cx="200" cy="380" rx="150" ry="16" fill="#3A1A08" opacity=".35"/>` +
@@ -3044,4 +3056,33 @@ function psHen(id) { // cute gold hen with three chicks, base centre 0,0, about 
   const chick = (x, s) => '<g transform="translate(' + x + ' 0) scale(' + s + ')"><ellipse cx="0" cy="-26" rx="26" ry="24" fill="' + G + '" stroke="#7A5210" stroke-width="4"/><circle cx="14" cy="-48" r="16" fill="' + G + '" stroke="#7A5210" stroke-width="4"/><circle cx="19" cy="-51" r="3.5" fill="#1B120C"/><path d="M29 -48 L40 -45 L29 -41 Z" fill="#E58A2B"/><path d="M-6 -2 L-6 6 M6 -2 L6 6" stroke="#E58A2B" stroke-width="4" stroke-linecap="round"/></g>';
   return '<g class="psHenBody"><path d="M-40 -120 Q-60 -150 -30 -160 Q-10 -190 10 -158 Q40 -170 32 -128 Z" fill="#E5534B" stroke="#8A2A22" stroke-width="4"/><ellipse cx="-20" cy="-60" rx="95" ry="72" fill="' + G + '" stroke="#7A5210" stroke-width="5"/><path d="M-115 -80 Q-150 -120 -120 -140 Q-110 -110 -95 -100 Z" fill="' + G + '" stroke="#7A5210" stroke-width="5"/><circle cx="40" cy="-118" r="44" fill="' + G + '" stroke="#7A5210" stroke-width="5"/><circle cx="54" cy="-124" r="7" fill="#1B120C"/><circle cx="56" cy="-127" r="2.5" fill="#FFFFFF"/><path d="M80 -122 L104 -114 L80 -104 Z" fill="#E58A2B" stroke="#9A5A14" stroke-width="3"/><path d="M74 -100 Q84 -84 72 -80 Q66 -90 70 -100 Z" fill="#E5534B"/><path d="M-60 -70 Q-20 -30 30 -60" stroke="#B07D22" stroke-width="5" fill="none"/><path d="M-20 10 L-20 -6 M10 10 L10 -6" stroke="#E58A2B" stroke-width="6" stroke-linecap="round"/></g>' +
     '<g class="psChicks">' + chick(-150, .85) + chick(120, .9) + chick(180, .75) + '</g>';
+}
+
+/* ---------- bmgold helpers (168.json): generic ancient gold jewellery, a museum storeroom and an online listing. No museum name or logo, no site brand, nobody's likeness. ---------- */
+function bmGem(G, col, k) { // oval cameo-style gem in a gold setting, centre 0,0, about 80k wide
+  return '<g transform="scale(' + (k || 1) + ')"><ellipse rx="40" ry="30" fill="url(#' + G + ')" stroke="#7A5210" stroke-width="4"/><ellipse rx="29" ry="20" fill="' + (col || "#C8402E") + '" stroke="#1B120C" stroke-opacity=".35" stroke-width="3"/><path d="M-8 10 Q-14 -2 -4 -10 Q8 -14 10 -2 Q6 6 -2 4" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/><ellipse cx="-12" cy="-9" rx="8" ry="4" fill="#FFFFFF" opacity=".6"/></g>';
+}
+function bmRing(G, k, col) { // gold ring with a set stone, centre of the band 0,0, about 90k wide
+  return '<g transform="scale(' + (k || 1) + ')"><ellipse cx="0" cy="10" rx="40" ry="26" fill="none" stroke="#7A5210" stroke-width="16"/><ellipse cx="0" cy="10" rx="40" ry="26" fill="none" stroke="url(#' + G + ')" stroke-width="10"/><path d="M-26 -6 Q0 -20 26 -6" stroke="#FFF6D0" stroke-width="3" fill="none" opacity=".8"/><g transform="translate(0 -22)">' + bmGem(G, col || "#2F6FB0", .48) + '</g></g>';
+}
+function bmEarring(G, k) { // gold crescent earring with a hook and three bead drops, hook top at about 0,-60k
+  return '<g transform="scale(' + (k || 1) + ')"><path d="M0 -60 Q14 -60 12 -46 Q10 -36 0 -34" stroke="#7A5210" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-36 -30 Q0 40 36 -30 Q0 10 -36 -30 Z" fill="url(#' + G + ')" stroke="#7A5210" stroke-width="4" stroke-linejoin="round"/>' + [-22, 0, 22].map((x, i) => '<line x1="' + x + '" y1="' + (i === 1 ? 12 : -2) + '" x2="' + x + '" y2="' + (i === 1 ? 30 : 16) + '" stroke="#7A5210" stroke-width="3"/><circle cx="' + x + '" cy="' + (i === 1 ? 36 : 22) + '" r="7" fill="url(#' + G + ')" stroke="#7A5210" stroke-width="3"/>').join("") + '<circle cx="0" cy="-34" r="6" fill="url(#' + G + ')" stroke="#7A5210" stroke-width="3"/></g>';
+}
+function bmgChain(G, k) { // short gold chain necklace with a pendant, top ends at -90k,-40k and 90k,-40k
+  let c = ''; for (let i = 0; i <= 14; i++) { const t = i / 14, x = -90 + 180 * t, y = -40 + 80 * Math.sin(Math.PI * t); c += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="7" fill="url(#' + G + ')" stroke="#7A5210" stroke-width="2.5"/>'; }
+  return '<g transform="scale(' + (k || 1) + ')">' + c + '<path d="M-14 46 L14 46 L0 78 Z" fill="url(#' + G + ')" stroke="#7A5210" stroke-width="3" stroke-linejoin="round"/></g>';
+}
+function bmDots(w, h) { // dashed outline of a missing piece, centre 0,0
+  return '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="' + Math.min(w, h) * .45 + '" fill="none" stroke="#FFE7A0" stroke-width="4" stroke-dasharray="9 7"/>';
+}
+function bmTray(w, h) { // navy velvet storeroom tray, centre 0,0
+  return '<rect x="' + (-w / 2 - 10) + '" y="' + (-h / 2 - 10) + '" width="' + (w + 20) + '" height="' + (h + 20) + '" rx="16" fill="#8A6A44" stroke="#3A2A16" stroke-width="5"/><rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="10" fill="#22305A"/><rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h * .18 + '" rx="10" fill="#FFFFFF" opacity=".06"/>';
+}
+function bmPhone(w, h) { // generic smartphone, centre 0,0; class bmScr is the screen
+  return '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="' + w * .14 + '" fill="#1B1E24" stroke="#5A606C" stroke-width="6"/><rect class="bmScr" x="' + (-w / 2 + 14) + '" y="' + (-h / 2 + 30) + '" width="' + (w - 28) + '" height="' + (h - 60) + '" rx="12" fill="#F4F6FA"/><rect x="-24" y="' + (-h / 2 + 11) + '" width="48" height="9" rx="4.5" fill="#2A2E36"/>';
+}
+function bmCabinet(w, rows, cols) { // storeroom cabinet of shallow drawers, bottom centre 0,0
+  const dh = 70, h = rows * dh + 30; let d = '';
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const x = -w / 2 + 15 + c * (w - 30) / cols, y = -h + 15 + r * dh, dw = (w - 30) / cols - 10; d += '<rect x="' + x.toFixed(1) + '" y="' + y + '" width="' + dw.toFixed(1) + '" height="' + (dh - 10) + '" rx="6" fill="#A8845A" stroke="#4A3418" stroke-width="4"/><rect x="' + (x + dw / 2 - 22).toFixed(1) + '" y="' + (y + 24) + '" width="44" height="12" rx="6" fill="#4A3418"/>'; }
+  return '<rect x="' + (-w / 2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" rx="10" fill="#6A4E2E" stroke="#2A1A0A" stroke-width="6"/>' + d;
 }
