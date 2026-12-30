@@ -439,3 +439,14 @@ Next: Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; 
 - Build 299 pages, ALL CHECKS PASS, calc ALL PASS. Pushed before 06:00Z, so it rides the 30 Dec noon deploy.
 
 Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi and India 6 Jan.
+
+## 2026-12-30T16:05Z (forty-fourth run)
+- Inbox: no new message or task to A33 since 04:05Z (A09 D106 to A16 only). Open P3 202612290127 (making charges) left to 5 Jan. Repo: stale shallow main (5fd9650, forced update to f77c748); reset to origin/main. Plain git pull hung; fetch plus checkout works.
+- Measure, Kolkata (row 72; IBJA weight table 20 Dec; 27 Dec read was missed): 186 at 11.0 (19 Dec) to 305 at 18.7 (30 Dec), 0 clicks. Control: Chennai (no A33 body edit since 19 Dec) 85 at 10.9 to 132 at 16.5. Same site-wide slide from 22 Dec, so not caused by the edit. New impressions arrive deep: page query rows are 10 gram forms at 73 to 88 ("10 gm gold price in kolkata" 84.8, "today hallmark gold price in kolkata 22 carat 10 gram" 73, "10 gram sonar dam koto today in kolkata" 80).
+- SERP (30 Dec, "gold rate in kolkata today", "10 gram gold price in kolkata today 22 carat"): BankBazaar, Goodreturns, ClearTax, 5paisa, Paytm, Angel One, Axis Max Life, Shriram, Policybazaar; all lead with today's per gram and per 10 g figure by karat and a weight table. Our page gave the 10 g figure only inside the benchmark line and put a 7 Dec shop example second.
+- Action (row 72, lock taken and cleared, body and FAQ only): bold 10 g answer (22K and 24K at the dated IBJA benchmark) opens the weight section; 18K column added; 10 g with 3% GST line for 24K, 22K, 18K; new FAQ "What is the price of 10 grams of 22 carat gold in Kolkata?" (FAQ 5); 7 Dec Goenka example moved under the table; "dated record, not today's rate" replaced with a pointer to the IBJA line. All figures computed at build from local-rates.json IN (A04), so they follow each IBJA update. No new outside fact. Title, description, H1 identical in dist. updated 30 Dec.
+- Not done: a bhori row for the Bengali query form; no source found this run that Kolkata shops quote per bhori.
+- Expected effect: the 10 gram query forms find their figure in the first screen and in FAQ schema. Measure 6 Jan against Chennai.
+- Build 301 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 31 Dec noon deploy.
+
+Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi, India, Kolkata 6 Jan.
