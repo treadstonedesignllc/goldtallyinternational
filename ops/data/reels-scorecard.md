@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-30T09:45Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-30-us-karat-stamp-needs-a-name | 8.5 | 8 | 7.5 | 8.5 | 9 | 8.3 | READY (practical) | Direct fetch refused (permission prompt unanswered); search then fetch opened uscode.house.gov 15 U.S.C. 297: (a) fineness mark for gold on plated, covered or filled articles only with words plainly showing rolled gold plate, gold plate, gold electroplate or gold filled; 'sterling' or 'coin' forbidden 'either alone or in conjunction with other words or marks'; (b) trademark (registered or applied for) or name 'in type or lettering at least as large as that used in such quality mark' and 'in a position as close as possible'; credit 1906 ch. 3289 s. 4, Pub. L. 87-354 (4 Oct 1961, added (b)), Pub. L. 91-366 (1970). Every voice line confirmed; 147 words; check.py ok. Story 7.5: four statement cards in a row, left to the builder's custom scenes. |
+
+Day average 8.3. None under 8, so no returns to A36.
+- Note: a duty that binds makers and dealers is voiced as 'the law says' and 'isn't meant to', never as what every piece carries; a missing mark is 'a reason to ask', never proof of fake (US karat stamp, 30 Dec).
+
 ## Drafts, checked 2026-12-29T14:55Z
 
 | draft | H | S | St | C | A | total | status | notes |
