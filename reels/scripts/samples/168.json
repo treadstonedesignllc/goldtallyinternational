@@ -15,24 +15,88 @@
    "instant": true,
    "hold": 0.3,
    "title": "British Museum treasures, offered online for £40.",
-   "highlight": ["online", "£40."],
-   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
-   "prop": {"type": "bmlisting", "pos": "left", "size": 580, "left": 50, "top": 520, "online_cue": "online", "price_cue": "forty"},
-   "sfx": [{"at": "Treasures", "s": "whoosh"}, {"at": "online", "s": "whoosh"}, {"at": "forty", "s": "impact"}, {"at": "pounds!", "s": "ding"}],
+   "highlight": [
+    "online",
+    "£40."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "bmlisting",
+    "pos": "left",
+    "size": 580,
+    "left": 50,
+    "top": 520,
+    "online_cue": "online",
+    "price_cue": "forty"
+   },
+   "sfx": [
+    {
+     "at": "Treasures",
+     "s": "whoosh"
+    },
+    {
+     "at": "online",
+     "s": "whoosh"
+    },
+    {
+     "at": "forty",
+     "s": "impact"
+    },
+    {
+     "at": "pounds!",
+     "s": "ding"
+    }
+   ],
    "say": "Treasures from the British Museum were offered online for just forty pounds!"
   },
   {
    "type": "bmgold",
    "mode": "ask",
    "title": "How?",
-   "with": {"who": "tally", "expr": "thinking", "pose": "think"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
    "q_cue": "how",
    "city_cue": "London,",
    "year_cue": "2023.",
    "stolen_cue": "stolen,",
    "missing_cue": "missing",
    "damaged_cue": "damaged.",
-   "sfx": [{"at": "how", "s": "pop"}, {"at": "London,", "s": "whoosh"}, {"at": "2023.", "s": "ding"}, {"at": "stolen,", "s": "impact"}, {"at": "missing", "s": "impact"}, {"at": "damaged.", "s": "impact"}],
+   "sfx": [
+    {
+     "at": "how",
+     "s": "pop"
+    },
+    {
+     "at": "London,",
+     "s": "whoosh"
+    },
+    {
+     "at": "2023.",
+     "s": "ding"
+    },
+    {
+     "at": "stolen,",
+     "s": "impact"
+    },
+    {
+     "at": "missing",
+     "s": "impact"
+    },
+    {
+     "at": "damaged.",
+     "s": "impact"
+    }
+   ],
    "hold": 0.3,
    "say": "So how does a museum lose its own treasures? London, August 2023. The museum announces items are stolen, missing or damaged."
   },
@@ -40,14 +104,43 @@
    "type": "bmgold",
    "mode": "haul",
    "title": "What went missing",
-   "with": {"who": "tally", "expr": "surprised", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
    "count_cue": "1,500",
    "gems_cue": "gems",
    "gold_cue": "gold",
    "rings_cue": "rings,",
    "earrings_cue": "earrings,",
    "bc_cue": "BC.",
-   "sfx": [{"at": "1,500", "s": "riser"}, {"at": "gems", "s": "pop"}, {"at": "gold", "s": "coin"}, {"at": "rings,", "s": "coin"}, {"at": "earrings,", "s": "coin"}, {"at": "BC.", "s": "ding"}],
+   "sfx": [
+    {
+     "at": "1,500",
+     "s": "riser"
+    },
+    {
+     "at": "gems",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "rings,",
+     "s": "coin"
+    },
+    {
+     "at": "earrings,",
+     "s": "coin"
+    },
+    {
+     "at": "BC.",
+     "s": "ding"
+    }
+   ],
    "hold": 0.3,
    "say": "About 1,500 objects. Mostly ancient gems and gold jewellery. Gold rings, earrings, some from around 1500 BC."
   },
@@ -55,11 +148,32 @@
    "type": "bmgold",
    "mode": "stores",
    "title": "Gone, quietly",
-   "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
    "quiet_cue": "quietly,",
    "store_cue": "storerooms.",
    "years_cue": "20",
-   "sfx": [{"at": "vanished", "s": "whoosh"}, {"at": "quietly,", "s": "pop"}, {"at": "storerooms.", "s": "ding"}, {"at": "20", "s": "impact"}],
+   "sfx": [
+    {
+     "at": "vanished",
+     "s": "whoosh"
+    },
+    {
+     "at": "quietly,",
+     "s": "pop"
+    },
+    {
+     "at": "storerooms.",
+     "s": "ding"
+    },
+    {
+     "at": "20",
+     "s": "impact"
+    }
+   ],
    "hold": 0.3,
    "say": "They vanished quietly, from the museum's storerooms. It's believed this went on for about 20 years."
   },
@@ -67,12 +181,34 @@
    "type": "bmgold",
    "mode": "online",
    "title": "For sale",
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "sale_cue": "sale",
    "roman_cue": "Roman",
    "worth_cue": "worth",
+   "start_cue": "starting",
    "forty_cue": "40",
-   "sfx": [{"at": "sale", "s": "whoosh"}, {"at": "Roman", "s": "pop"}, {"at": "worth", "s": "coin"}, {"at": "40", "s": "impact"}],
+   "sfx": [
+    {
+     "at": "sale",
+     "s": "whoosh"
+    },
+    {
+     "at": "Roman",
+     "s": "pop"
+    },
+    {
+     "at": "worth",
+     "s": "coin"
+    },
+    {
+     "at": "40",
+     "s": "impact"
+    }
+   ],
    "hold": 0.4,
    "say": "Pieces turned up for sale online. One piece of Roman jewellery, reportedly worth tens of thousands of pounds, had a starting price of just 40."
   },
@@ -80,11 +216,32 @@
    "type": "bmgold",
    "mode": "warn",
    "title": "The warning",
-   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
    "expert_cue": "Experts",
    "warn_cue": "warned",
    "ignore_cue": "ignored.",
-   "sfx": [{"at": "Experts", "s": "whoosh"}, {"at": "warned", "s": "pop"}, {"at": "sale.", "s": "whoosh"}, {"at": "ignored.", "s": "impact"}],
+   "sfx": [
+    {
+     "at": "Experts",
+     "s": "whoosh"
+    },
+    {
+     "at": "warned",
+     "s": "pop"
+    },
+    {
+     "at": "sale.",
+     "s": "whoosh"
+    },
+    {
+     "at": "ignored.",
+     "s": "impact"
+    }
+   ],
    "hold": 0.3,
    "say": "Experts had warned the museum that pieces matching its collection were for sale. Those warnings were ignored."
   },
@@ -93,11 +250,32 @@
    "mode": "twist",
    "title": "The twist",
    "riser": true,
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "count_cue": "350",
    "gold_cue": "removed.",
    "unlikely_cue": "unlikely",
-   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "350", "s": "impact"}, {"at": "removed.", "s": "whoosh"}, {"at": "unlikely", "s": "impact"}],
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "350",
+     "s": "impact"
+    },
+    {
+     "at": "removed.",
+     "s": "whoosh"
+    },
+    {
+     "at": "unlikely",
+     "s": "impact"
+    }
+   ],
    "hold": 0.4,
    "say": "Here's the twist. Around 350 pieces had parts of their gold removed. The museum says that gold is unlikely ever to be recovered."
   },
@@ -105,11 +283,32 @@
    "type": "bmgold",
    "mode": "found",
    "title": "The hunt",
-   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
    "count_cue": "654",
    "hunt_cue": "hunt",
    "count2_cue": "counting.",
-   "sfx": [{"at": "654", "s": "riser"}, {"at": "back.", "s": "coin"}, {"at": "hunt", "s": "whoosh"}, {"at": "counting.", "s": "ding"}],
+   "sfx": [
+    {
+     "at": "654",
+     "s": "riser"
+    },
+    {
+     "at": "back.",
+     "s": "coin"
+    },
+    {
+     "at": "hunt",
+     "s": "whoosh"
+    },
+    {
+     "at": "counting.",
+     "s": "ding"
+    }
+   ],
    "hold": 0.4,
    "say": "So far, 654 objects have come back. The hunt for the rest goes on. Proof that even museum gold needs counting."
   },
@@ -117,13 +316,33 @@
    "type": "end",
    "line": "Museum treasures, offered online for £40",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
-   "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "Treasures from the British Museum were offered online for just £40.\n\nOn 16 August 2023 the museum announced that items from its collection had been found stolen, missing or damaged. About 1,500 objects, mainly ancient gems and gold jewellery: gold rings, earrings and other pieces, some from around 1500 BC.\n\nThey vanished from the museum's storerooms, it is believed over about 20 years, and pieces were sold online. One piece of Roman jewellery, reportedly worth £25,000 to £50,000, was offered with a starting price of £40. Experts had warned the museum that pieces matching its collection were for sale; the warnings were ignored.\n\nThe twist: around 350 items had parts of their gold removed, which the museum says is unlikely ever to be recovered.\n\nSo far 654 objects have come back, and the hunt for the rest goes on. No criminal charges have been brought.\n\nEven museum gold needs counting. How would you keep track of 1,500 tiny treasures? Tell us in the comments.\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#truecrime", "#britishmuseum", "#museum", "#history", "#ancientgold"],
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#britishmuseum",
+  "#museum",
+  "#history",
+  "#ancientgold"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-british-museum-missing-gold",
  "sources": [
   "British Museum, 'Recovery of missing items' (opened 2026-12-30 by the slot 2 builder via search then fetch): 'On 16 August 2023, the Museum announced that a number of items of jewellery from the collection had been found to be stolen, missing or damaged'; 'Gold rings, ear-rings and other pieces of jewellery'; 'especially from the Late Bronze Age (about 15th to 11th century BC) and the Hellenistic and Roman periods'; 'we have now recovered 654 items'. https://www.britishmuseum.org/our-work/departments/recovery-missing-items",
