@@ -64,7 +64,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Do You Pay Tax on Gold in the
     ["Rate for trustees and personal representatives", "24%", "GOV.UK, Capital Gains Tax rates and allowances"],
     ["Personal possession sold for £6,000 or less", "No gain to calculate", "HMRC helpsheet HS293 (2026)"],
     ["Cap on the gain when sold for £6,000 to £15,000", "5/3 of the amount above £6,000", "HMRC helpsheet HS293 (2026)"],
-    ["Total sale proceeds that must be reported even if gains are under £3,000", "More than £50,000", "GOV.UK, work out if you need to pay"],
+    ["Total sale proceeds that must be reported even if gains are under £3,000, if you are registered for Self Assessment", "More than £50,000", "GOV.UK, work out if you need to pay"],
     ["Real time service: report by", "31 December in the tax year after the gain", "GOV.UK, report and pay your Capital Gains Tax"],
     ["Real time service: pay by", "31 January after that", "GOV.UK, report and pay your Capital Gains Tax"],
 ], "UK capital gains tax figures relevant to selling gold, 2026 to 2027")}
@@ -112,7 +112,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Do You Pay Tax on Gold in the
 <p>If the bar and the Krugerrands were your only taxable gains in the tax year, you would add their gains together, subtract the £3,000 annual exempt amount, and pay 18% or 24% on the rest, depending on your taxable income. Run your own weights through the <a href="/tools/gold-value-calculator/">gold value calculator</a> and check today's sterling price on the <a href="/gold-price/gbp/">gold price in pounds</a> page.</p>
 
 <h2>Do you need to report a gold sale?</h2>
-<p>GOV.UK says there is no tax to pay if your total taxable gains for the year are under the annual exempt amount. If you are not already registered for Self Assessment, you must still report if the total sale proceeds were more than £50,000, a rule that applies from the 2023 to 2024 tax year onwards, even when your gains are below the allowance. Where to sell, and what UK buyers ask for, is covered in <a href="/guides/how-to-sell-gold-in-the-uk/">how to sell gold in the UK</a>.</p>
+<p>GOV.UK says there is no tax to pay if your total taxable gains for the year are under the annual exempt amount. If you are registered for Self Assessment, you must still report your gains on your tax return when the total sale proceeds for the year were more than £50,000, even when your gains are below the allowance. Where to sell, and what UK buyers ask for, is covered in <a href="/guides/how-to-sell-gold-in-the-uk/">how to sell gold in the UK</a>.</p>
 
 <h2>How to report and pay</h2>
 <ul>
@@ -128,10 +128,11 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Do You Pay Tax on Gold in the
             ("Do you pay capital gains tax on gold sovereigns?", "Not on sovereigns minted in 1837 or later. HMRC treats them as sterling currency, which is exempt under section 21(1)(b) of the Taxation of Chargeable Gains Act 1992. Sovereigns minted before 1837 are not legal tender and are treated as chattels."),
             ("Is gold jewellery exempt from capital gains tax?", "A piece sold for £6,000 or less has no gain to calculate. Between £6,000 and £15,000, the taxable gain is the lower of the actual gain and five thirds of the amount above £6,000. Items in a set sold to the same person share one £6,000 limit."),
             ("How can I avoid capital gains tax on gold legally?", "Gains on sovereigns minted in 1837 or later and on Britannias are not taxed. For other gold, each owner has a £3,000 tax free allowance per tax year, gifts to a husband, wife or civil partner carry no tax at the time (they may pay when they sell), losses can be set against gains, and gifts to charity carry no capital gains tax. Ask HMRC or a tax adviser about your own case."),
-            ("Do I have to report a gold sale if no tax is due?", "GOV.UK says you must report in Self Assessment if your total sale proceeds for the year were more than £50,000, even if your gains are under the £3,000 allowance.")],
+            ("Do I have to report a gold sale if no tax is due?", "GOV.UK says that if you are registered for Self Assessment you must report your gains on your tax return when your total sale proceeds for the year were more than £50,000, even if your gains are under the £3,000 allowance.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/gbp/", "Gold price in pounds"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("Annual exempt amount", "£3,000"), ("CGT rates", "18% and 24%"), ("Chattels limit", "£6,000")],
-      howto=_uk_steps, date="2026-12-10", updated="2026-12-26", cat="howto",
+      howto=_uk_steps, date="2026-12-10", updated="2026-12-31", cat="howto",
+      corrections=[("2026-12-31", "The reporting section said that people not registered for Self Assessment must report a sale when total proceeds pass £50,000. GOV.UK sets two conditions together: proceeds of more than £50,000 and being registered for Self Assessment. The section, the figures table and the FAQ now say so.")],
       sources=[("GOV.UK: Capital Gains Tax, gifts to your spouse or charity", "https://www.gov.uk/capital-gains-tax/gifts"),
                ("GOV.UK: Capital Gains Tax, if you make a loss", "https://www.gov.uk/capital-gains-tax/losses"),
                ("GOV.UK: Capital Gains Tax, what you pay it on", "https://www.gov.uk/capital-gains-tax/what-you-pay-it-on"),
