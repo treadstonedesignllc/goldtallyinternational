@@ -2231,6 +2231,21 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    dchook: (() => { // hook prop (180.json): see the darcy block in template.html. From frame 1: a hot desert valley with a lone wooden derrick, and at its foot a pile of gold bars glowing and half sunk in the sand; 7 YEARS tag from frame 1; on sand_cue the bars sink with a puff of sand; on nothing_cue the bars are gone and a red NOTHING stamp lands
+      const ok = typeof dcDefs === "function" && typeof dcDerrick === "function";
+      const bars = ok ? [[118, 332], [176, 336], [234, 332], [147, 314], [205, 314], [176, 296]].map(([x, y]) => `<g transform="translate(${x} ${y})">${dcBar(58)}</g>`).join("") : "";
+      return `<defs>${ok ? dcDefs("pdc") : ""}<clipPath id="pdcc"><rect x="10" y="80" width="380" height="310" rx="36"/></clipPath><clipPath id="pdcs"><rect x="0" y="0" width="400" height="342"/></clipPath></defs>` +
+        `<g clip-path="url(#pdcc)"><rect x="10" y="80" width="380" height="310" fill="url(#dchotpdc)"/><circle cx="90" cy="140" r="30" fill="#FFF6D0"/><circle cx="90" cy="140" r="54" fill="#FFF6D0" opacity=".3"/>` +
+        `<path d="M10 270 L80 230 L150 258 L230 214 L310 250 L390 226 L390 300 L10 300Z" fill="#D8A870" opacity=".85"/>` +
+        `<g transform="translate(300 330) scale(.62)">${ok ? dcDerrick(300, 70) : ""}</g>` +
+        `<ellipse class="dchglow" cx="176" cy="320" rx="120" ry="50" fill="url(#dchpdc)" opacity=".8"/>` +
+        `<g clip-path="url(#pdcs)"><g class="dchbars">${bars}</g></g>` +
+        `<path d="M10 340 Q110 328 200 342 Q300 354 390 336 L390 400 L10 400Z" fill="url(#dcsandpdc)"/>` +
+        `<g class="dchpuff" opacity="0">${[0, 1, 2, 3, 4].map(k => `<circle cx="${130 + k * 24}" cy="${336 - (k % 2) * 10}" r="${16 + (k % 3) * 6}" fill="#F0D8A8"/>`).join("")}</g></g>` +
+        `<rect x="10" y="80" width="380" height="310" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="dchtag" opacity="0"><rect x="90" y="8" width="220" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">7 YEARS</text></g>` +
+        `<g class="dchno" opacity="0"><rect x="70" y="236" width="260" height="74" rx="12" fill="#FFFFFF" fill-opacity=".92" stroke="#E5534B" stroke-width="9"/><text x="200" y="288" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">NOTHING</text></g>`;
+    })(),
     afhook: (() => { // hook prop (171.json): see the atocha block in template.html. From frame 1: dusk over the Florida Keys, a small salvage boat alone on the surface, and below it gold bars and coins glowing on the white sand; 16 YEARS tag from frame 1; on son_cue the boat's light goes out, it rolls, and a red HIS SON stamp lands
       const ok = typeof afDefs === "function" && typeof afBoat === "function";
       const bars = ok ? [[150, 352], [200, 360], [250, 350], [176, 336], [226, 336]].map(([x, y]) => `<g transform="translate(${x} ${y})">${afBar("gold", 46)}</g>`).join("") + [[110, 362], [292, 364], [310, 350]].map(([x, y]) => `<g transform="translate(${x} ${y})">${afDisc(12)}</g>`).join("") : "";
