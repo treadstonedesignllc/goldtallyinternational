@@ -710,3 +710,35 @@ Notes:
 - Home CLS 0.023, third run running; inside the noise band, far under 0.1.
 - Images (A14): 139 phone copies in /img/guides/800/ (120 last run), largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. Ghana guide has no hero image yet.
 - tools/speed.py with 20 pages takes about 9 minutes; run it in the background past the 2 minute shell limit.
+
+## 2026-12-31T22:14Z (build of 306 pages, main at 83b2c640; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 672 | 796 | 0.011 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 540 | 556 | 0 | 9 | 100 | p.lede |
+| /gold-market-signal/ | 616 | 648 | 0.016 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 468 | 488 | 0 | 7 | 73 | p.lede |
+| /gold-price/usd/ | 496 | 528 | 0 | 7 | 77 | p.lede |
+| /gold-price/inr/ | 488 | 520 | 0 | 7 | 73 | p.lede |
+| /gold-price/bdt/ | 476 | 524 | 0.001 | 7 | 74 | p.lede |
+| /ar/gold-price/egp/ (D127 Arabic head) | 500 | 588 | 0 | 7 | 71 | p.lede |
+| /guides/ | 560 | 560 | 0 | 7 | 78 | p.lede |
+| /guides/gold-facts-and-figures/ | 476 | 1084 | 0.001 | 8 | 106 | img |
+| /guides/what-is-916-gold/ | 484 | 1232 | 0 | 8 | 122 | img |
+| /guides/gold-price-2026/ (new, A27) | 516 | 520 | 0 | 7 | 72 | p.lede |
+| /guides/is-gold-investment-halal/ (A02 body) | 520 | 992 | 0 | 8 | 97 | img |
+| /guides/white-gold-vs-yellow-gold/ (A03 body) | 500 | 764 | 0 | 8 | 79 | img |
+| /guides/how-to-buy-gold-in-ghana/ (A02 body) | 508 | 508 | 0 | 7 | 71 | h1 |
+| /guides/how-to-buy-gold-in-sri-lanka/ | 508 | 956 | 0 | 8 | 93 | img |
+| /guides/how-to-value-inherited-gold/ | 496 | 976 | 0 | 8 | 94 | img |
+| /privacy/ (A33 section) | 476 | 504 | 0 | 7 | 67 | p |
+| /tools/ | 476 | 476 | 0 | 7 | 66 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 480 | 496 | 0 | 7 | 71 | p.lede |
+
+Notes:
+- All 20 pages within budget, no render-blocking files, no site change. 1 Jan noon queue (Gold in 2026, privacy visitor counts, halal, Ghana and white gold bodies) adds no weight beyond its templates; Gold in 2026 is 72 KB gzip with text LCP at 520 ms.
+- Home CLS 0.011 (0.023 the last three runs), LCP 796 ms; inside the noise band. /ar/gold-price/egp/ after the D127 head change: 71 KB, LCP 588 ms, CLS 0.
+- Heaviest page still /guides/what-is-916-gold/ at 122 KB gzip (120 last run), 28 KB under budget.
+- Images (A14): 145 phone copies in /img/guides/800/ (139 last run), largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. Gold in 2026 and Ghana guides have no hero image yet.
+- Real visitors (ops/data/cf/latest.json, 31 Dec 10:18Z): 5 visits, 4 desktop and 1 mobile, so lab phone numbers remain the main signal. Cloudflare beacon is blocked in the lab (third party, not counted).
