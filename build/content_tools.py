@@ -179,7 +179,7 @@ tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value 
 <p>Purity comes from the karat: 24K is calculated as pure gold, 22K as 91.67%, 21K as 87.5%, 18K as 75%, 14K as 58.5%, 10K as 41.7% and 9K as 37.5%. Weights in tola, troy ounces, pennyweight or kilos are converted to grams first.</p>
 <p>Example: 10 g of 14K gold at an example spot price of {money(SPOT)} per ounce: 10 × 0.585 × {money(g())} = {money(melt(10, 14))}.</p>
 <h2>What shops deduct, and why an offer differs from the result</h2>
-<p>The calculator gives melt value: the pure gold in the piece at the international spot price. A shop or gold buyer pays less than that, because it has to turn your item back into pure gold and sell it on. An offer is usually stated as a percentage of melt value, or as a price per gram that is already below the spot rate for that karat. Broken and unwanted jewellery sold this way is scrap gold; <a href="/guides/scrap-gold-explained/">scrap gold explained</a> shows how buyers price it.</p>
+<p>The calculator gives melt value: the pure gold in the piece at the international spot price. A shop or gold buyer pays less than that, because it has to turn your item back into pure gold and sell it on. An offer is usually stated as a percentage of melt value, or as a price per gram that is already below the spot rate for that karat. Broken and unwanted jewellery sold this way is scrap gold; <a href="/guides/scrap-gold-explained/">scrap gold explained</a> shows how buyers price it. To value a bag of mixed karats in pennyweight or grams at once, use the <a href="/tools/scrap-gold-calculator/">scrap gold calculator</a>.</p>
 <div class="tbl-wrap"><table class="tbl"><caption>Why a buyer's offer is lower than melt value</caption><thead><tr><th scope="col">What the buyer allows for</th><th scope="col">What it means for your offer</th></tr></thead><tbody>
 <tr><th scope="row">Refining</th><td>Old jewellery is melted and refined back to pure gold before it can be sold again. The buyer pays for that work and for any metal lost in it.</td></tr>
 <tr><th scope="row">Margin</th><td>The buyer's profit and running costs. This is the part that differs most from one buyer to the next.</td></tr>
@@ -548,6 +548,99 @@ tool_page("/tools/gold-price-on-a-date/", "Gold Price on a Date", "Gold Price on
            G("how-to-pay-tax-on-selling-gold-in-the-uk", "Tax on gold in the UK", "Capital gains tax and exempt coins."),
            G("how-to-pay-tax-on-selling-gold-in-the-us", "Tax on selling gold in the US", "Collectibles rate and cost basis.")],
           priority="0.8", extra=ondate_recent())
+
+# Scrap gold calculator (A54, 31 Dec 2026; tier 1 queue row 4, "how much is 14k gold worth": top 10 is ten small calculator sites)
+DWT_G = 1.55517384
+
+
+def _scrap_figs():
+    from registry import ref_has
+    if not REF:
+        return None
+    w = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    f = {"when": w, "oz": money_ref(REF["oz"], "USD", 0),
+         "d14": money_ref(ref_karat_g(14) * DWT_G), "d10": money_ref(ref_karat_g(10) * DWT_G), "d18": money_ref(ref_karat_g(18) * DWT_G),
+         "g14": money_ref(ref_karat_g(14)), "g10": money_ref(ref_karat_g(10))}
+    for c in ("GBP", "CAD", "AUD"):
+        f[c] = ref_has(c)
+    if f["GBP"]:
+        f["g9gbp"] = money_ref(ref_karat_g(9), "GBP")
+        f["g18gbp"] = money_ref(ref_karat_g(18), "GBP")
+    if f["CAD"]:
+        f["g14cad"] = money_ref(ref_karat_g(14), "CAD")
+    if f["AUD"]:
+        f["g18aud"] = money_ref(ref_karat_g(18), "AUD")
+    return f
+
+
+def scrap_lede():
+    rule = "Scrap gold is worth its weight × its purity × the price of pure gold. "
+    end = " Add each karat on its own line below, in pennyweight, grams or troy ounces, and see the whole lot in US, British, Canadian and Australian money."
+    f = _scrap_figs()
+    if not f:
+        return rule + "So 10 dwt of 14K gold holds 5.85 dwt of pure gold." + end
+    uk = f' In the UK, 1 gram of 9ct is worth {f["g9gbp"]} and 1 gram of 18ct {f["g18gbp"]}.' if f["GBP"] else ""
+    return (rule + f'At the last reported spot price of {f["oz"]} an ounce ({f["when"]}), 1 pennyweight of <a href="/gold-price/14k/">14K gold</a> is worth {f["d14"]} as metal, '
+            f'1 dwt of <a href="/gold-price/10k/">10K</a> {f["d10"]} and 1 dwt of <a href="/gold-price/18k/">18K</a> {f["d18"]}.' + uk + end)
+
+
+def scrap_desc():
+    f = _scrap_figs()
+    if not f:
+        return "Scrap gold calculator: value a mix of 9K, 10K, 14K, 18K and 22K gold by pennyweight, grams or troy ounces, in USD, GBP, CAD and AUD at the live price."
+    day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+    return (f"{day}: 14K scrap gold is worth {f['d14']} per dwt, 10K {f['d10']} per dwt as metal. "
+            "Value a mixed lot by karat in grams, dwt or ounces, in USD, GBP, CAD and AUD.")
+
+
+def scrap_faq_dwt():
+    q = "How much is 14K scrap gold worth per pennyweight?"
+    f = _scrap_figs()
+    if not f:
+        return (q, "Multiply the price of 1 gram of pure gold by 0.585 (14K) and by 1.5552 (grams in a pennyweight). The calculator shows the live figure in your currency.")
+    return (q, f"At the last reported spot price ({f['when']}), 1 dwt of 14K gold holds {f['d14']} of gold as metal, 10K {f['d10']} and 18K {f['d18']}. "
+               "A buyer pays a share of these figures. The table in the calculator shows the live price per dwt and per gram for every karat.")
+
+
+def scrap_faq_uk():
+    q = "What is 9ct scrap gold worth per gram in the UK?"
+    f = _scrap_figs()
+    if not f or not f["GBP"]:
+        return (q, "9ct gold is 37.5% gold (hallmark 375), so 1 gram holds 0.375 g of gold. Multiply by today's price of 1 gram of pure gold in pounds; the calculator does it live.")
+    return (q, f"At the last reported spot price ({f['when']}), 1 gram of 9ct gold (hallmark 375) holds {f['g9gbp']} of gold as metal and 1 gram of 18ct (750) {f['g18gbp']}. "
+               "UK buyers pay a share of this. Set the currency to GBP in the calculator for the live figure.")
+
+
+SCRAP_HOW = f'''<h2>How the calculator values scrap gold</h2>
+<p><strong>Melt value = weight in grams × purity × spot price per gram of pure gold</strong>, worked out for each line and added up.</p>
+<p>Pennyweight and troy ounces are converted to grams first: 1 pennyweight (dwt) is 1.55517384 g and 20 dwt make 1 troy ounce of 31.1034768 g. Purity comes from the karat: 24K is calculated as pure gold, 22K as 91.67%, 18K as 75%, 14K as 58.5%, 10K as 41.7% and 9K as 37.5%.</p>
+<p>Example at an example spot price of {money(SPOT)} an ounce: 5 dwt of 14K is 7.7759 g × 0.585 = 4.5489 g of pure gold, worth {money(4.5489 * g())}. Add 3 dwt of 10K (4.6655 g × 0.417 = 1.9455 g, {money(1.9455 * g())}) and the lot holds 6.4944 g of gold, worth {money(6.4944 * g())} as metal.</p>
+<h2>Sort before you weigh</h2>
+<p>Buyers test and pay by karat, so sort your pieces into piles by stamp first: 10K or 417, 14K or 585, 18K or 750, and in the UK 9ct or 375. Weigh each pile on a scale that reads to 0.01 g and enter it on its own line. Put aside anything stamped GF, GP, RGP, HGE or "gold filled": it is a thin layer of gold over base metal and has little scrap value. Take out stones, steel clasp springs and watch movements, or expect the buyer to deduct their weight. Our guides <a href="/guides/14k-gold-stamp-meaning/">what a 14K stamp means</a> and <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a> show where to look.</p>
+<h2>Why an offer is lower than melt value</h2>
+<p>A refiner, dealer, jeweller or pawnbroker has to melt and refine your gold before it can sell it, and it keeps a margin. Its offer is a percentage of melt value, or a price per gram or per dwt already below the spot figure for that karat. Move the slider to the percentage a buyer quotes, or divide a quoted price per dwt by the figure in the table for the same karat. Our guides on <a href="/guides/how-to-sell-gold-in-the-usa/">selling gold in the US</a>, <a href="/guides/how-to-sell-gold-in-the-uk/">selling gold in the UK</a> and <a href="/guides/scrap-gold-explained/">scrap gold explained</a> show how to compare buyers.</p>
+<h2>Sources</h2>
+<p>Unit factors from the US National Institute of Standards and Technology (NIST): 1 troy ounce is 31.1034768 g and 1 pennyweight is 1.55517384 g. The UK hallmark numbers are the legal standards of fineness in the Hallmarking Act 1973: 375, 585, 750, 916, 990 and 999 parts per thousand.</p>
+<ul>
+<li><a href="https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf" rel="noopener" target="_blank">NIST Office of Weights and Measures: Conversion Factors for Precious Metal Sales</a></li>
+<li><a href="https://www.nist.gov/document/2027-hb-44-appendix-c" rel="noopener" target="_blank">NIST Handbook 44 (2027), Appendix C: General Tables of Units of Measurement</a></li>
+<li><a href="https://www.legislation.gov.uk/ukpga/1973/43/schedules" rel="noopener" target="_blank">UK Hallmarking Act 1973, Schedule 2: standards of fineness</a></li>
+</ul>'''
+
+tool_page("/tools/scrap-gold-calculator/", "Scrap Gold Calculator", "Scrap Gold Calculator: Value by Karat in DWT, Grams or Ounces",
+          scrap_desc(),
+          "Scrap gold calculator: what is your mixed gold worth?", scrap_lede(),
+          art.art_value(), ui.scrap_tool(), SCRAP_HOW,
+          [scrap_faq_dwt(), scrap_faq_uk(),
+           ("How do I value a bag of mixed karat gold?", "Sort it into piles by stamp, weigh each pile, and enter each one on its own line with its karat. The calculator adds the pure gold in every line and values the total at the live price."),
+           ("What is a pennyweight?", "A unit of weight used in the US jewelry and scrap trade: 1.55517384 grams, or one twentieth of a troy ounce. To turn a price per dwt into a price per gram, divide it by 1.5552."),
+           ("Why is a buyer's offer lower than the calculator?", "The calculator gives melt value: the pure gold at spot. A buyer deducts its refining cost and margin, and may test a lower purity than the stamp. Ask each buyer for its measured weight, the purity it found and its percentage of melt, then compare."),
+           ("Does gold plated or gold filled jewelry count?", "No. Pieces stamped GP, GF, RGP or HGE have only a thin layer of gold over base metal and are worth little as scrap. Leave them out of the weights you enter.")],
+          [G("scrap-gold-explained", "Scrap gold explained", "How buyers price broken and unwanted gold."),
+           G("how-to-sell-gold-in-the-usa", "How to sell gold in the US", "Where to sell, what to ask, what gets reported."),
+           G("how-to-sell-gold-in-the-uk", "How to sell gold in the UK", "Buyers, hallmarks and what you are paid."),
+           G("10k-gold-worth", "How much is 10K gold worth?", "41.7% gold, priced per gram and per dwt.")],
+          priority="0.9")
 
 # hub (the count follows TOOLS, so it stays right when a tool is added)
 _N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))

@@ -127,6 +127,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [Gold Market Signal](https://www.goldtallyinternational.com/gold-market-signal/): Live reading of trend, rates, central banks and news, scored bearish to bullish.
 - [Live Gold Price](https://www.goldtallyinternational.com/gold-price/): Spot per ounce, gram, kilo and tola in 36 currencies, by karat, with history.
 - [Gold Value Calculator](https://www.goldtallyinternational.com/tools/gold-value-calculator/): Karat and weight in, melt value out, plus what buyers usually pay.
+- [Scrap Gold Calculator](https://www.goldtallyinternational.com/tools/scrap-gold-calculator/): A mixed lot of 9K to 22K in dwt, grams or ounces, valued in USD, GBP, CAD and AUD.
 - [Unit Converter](https://www.goldtallyinternational.com/tools/gold-unit-converter/): Grams, troy ounces, tola, pennyweight, kilos and tael.
 - [Jewellery Price Calculator](https://www.goldtallyinternational.com/tools/jewellery-price-calculator/): Gold value, making charge and tax: the real bill.
 - [Zakat Calculator](https://www.goldtallyinternational.com/tools/zakat-on-gold-calculator/): Gold or silver nisab, 2.5% due, every step of the working shown.

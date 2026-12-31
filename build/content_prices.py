@@ -2477,6 +2477,14 @@ def _k24_kilo_faq():
     return (q, a)
 
 
+def _scrap_note(k):
+    """Link to the scrap gold calculator from the karats sold as scrap in the US, UK, Canada and Australia (A54, 31 Dec)."""
+    if k not in (9, 10, 14, 18):
+        return ""
+    return (f'<p class="small mt2">Selling {k}K together with other karats? The <a href="/tools/scrap-gold-calculator/">scrap gold calculator</a> '
+            'values a mixed lot in pennyweight, grams or troy ounces, in US, British, Canadian and Australian money at once.</p>')
+
+
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     path = f"/gold-price/{k}k/"
     lede, meta, local = desc, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", ""
@@ -2539,7 +2547,7 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
 <div class="sec-head"><div><h2>{k}K gold price in every currency</h2><p>Spot-based prices before tax and making charges.</p></div><div class="stamp" data-stamp>{ref_stamp()}</div></div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">{k}K gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">Per gram</th><th scope="col">Per 10 g</th><th scope="col">Per tola</th><th scope="col">Per troy oz</th></tr></thead>
 <tbody data-karat-table="{k}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/", lambda c: [money_ref(ref_karat_g(k), c), money_ref(ref_karat_g(k) * 10, c), money_ref(ref_karat_g(k) * TOLA_G, c), money_ref(ref_karat_g(k) * OZT_G, c)])}</tbody></table></div></div></section>
-<section class="band"><div class="wrap"><div class="sec-head"><div><h2>What is your {k}K gold worth?</h2></div></div>{ui.value_tool("kp", heading=False, k=k)}</div></section>{local}
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>What is your {k}K gold worth?</h2></div></div>{ui.value_tool("kp", heading=False, k=k)}{_scrap_note(k)}</div></section>{local}
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>About {k}K gold</h2>{"".join(f"<p>{x}</p>" for x in paras)}
 <p><strong>{k}K price per gram = 24K price per gram × {GT_P[k]}</strong></p><p>Other karats: </p><div class="chipgrid">{others}</div></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>'''

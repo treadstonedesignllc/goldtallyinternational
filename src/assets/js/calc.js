@@ -66,6 +66,19 @@
     return { grams: grams, pureGrams: pure, perGram: perGram, value: pure * o.spotPerGram };
   };
 
+  // 2b. Scrap lot: several pieces of different karats and units, valued together (scrap gold calculator)
+  GT.scrapLot = function (items, spotPerGram) {
+    var t = { grams: 0, pureGrams: 0, value: 0, rows: [] };
+    (items || []).forEach(function (it) {
+      var r = GT.meltValue({ weight: it.weight, unit: it.unit || "g", karat: it.karat, spotPerGram: spotPerGram });
+      if (!(r.grams > 0)) return;
+      t.grams += r.grams; t.pureGrams += r.pureGrams; t.value += r.value;
+      t.rows.push({ karat: +it.karat, unit: it.unit || "g", weight: +it.weight, grams: r.grams, pureGrams: r.pureGrams, value: r.value });
+    });
+    t.perDwt = function (k) { return spotPerGram * GT.purity(k) * C.DWT; };
+    return t;
+  };
+
   // 4. Jewellery bill
   GT.jewelleryBill = function (o) {
     var grams = GT.toGrams(o.weight, o.unit || "g");

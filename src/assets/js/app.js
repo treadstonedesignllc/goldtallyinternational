@@ -303,6 +303,26 @@
       trim(r.pureGrams, 4) + " g × " + money(spot, cur, 2) + " per gram (24K) = <b>" + money(r.value, cur, 2) + "</b>");
   };
 
+  TOOLS.scrap = function (root) {
+    var cur = rootCur(root), spot = GT.spotPerGram(SNAP, cur), items = [];
+    $$("[data-lot]", root).forEach(function (r) {
+      var i = r.getAttribute("data-lot");
+      items.push({ weight: n(root, "w" + i), unit: val(root, "u" + i) || "g", karat: +val(root, "k" + i) || 14 });
+    });
+    var lot = GT.scrapLot(items, spot), pct = n(root, "offer") || 80;
+    out(root, "value", money(lot.value, cur, 2));
+    out(root, "grams", trim(lot.grams, 3) + " g (" + trim(GT.fromGrams(lot.grams, "dwt"), 2) + " dwt)");
+    out(root, "pure", trim(lot.pureGrams, 3) + " g");
+    out(root, "offerpct", pct + "%");
+    out(root, "offer", money(lot.value * pct / 100, cur, 2));
+    ["USD", "GBP", "CAD", "AUD"].forEach(function (c) { out(root, "lot-" + c, money(lot.pureGrams * GT.spotPerGram(SNAP, c), c, 2)); });
+    out(root, "ktcur", esc(cur));
+    [24, 22, 18, 14, 10, 9].forEach(function (k) { out(root, "kg-" + k, money(spot * GT.purity(k), cur, 2)); out(root, "kd-" + k, money(lot.perDwt(k), cur, 2)); });
+    out(root, "formula", lot.rows.length ? lot.rows.map(function (r) {
+      return trim(r.weight, 4) + " " + GT.UNITS[r.unit].short + " " + r.karat + "K = " + trim(r.grams, 4) + " g × " + (GT.purity(r.karat) * 100).toFixed(GT.purity(r.karat) === 0.9167 ? 2 : 1).replace(/\.0$/, "") + "% = " + trim(r.pureGrams, 4) + " g pure";
+    }).join("<br>") + "<br>" + trim(lot.pureGrams, 4) + " g × " + money(spot, cur, 2) + " per gram (24K) = <b>" + money(lot.value, cur, 2) + "</b>" : "Enter a weight on at least one line.");
+  };
+
   TOOLS.convert = function (root) {
     var from = val(root, "from") || "g", v = n(root, "amount"), g = GT.toGrams(v, from);
     Object.keys(GT.UNITS).forEach(function (u) { out(root, "u-" + u, trim(GT.fromGrams(g, u), u === "kg" ? 6 : 4)); });

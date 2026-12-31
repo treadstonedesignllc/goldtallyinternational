@@ -39,4 +39,8 @@ eq('close on exact date',GT.closeOnDate(hp,'2026-12-02').p,3661.57);
 const hw=GT.closeOnDate(hp,'2026-12-03');eq('close on closed day uses day before',hw.p,3661.57);console.log((hw.exact?'FAIL':'PASS')+' closed day marked not exact');if(hw.exact)fail++;
 console.log((GT.closeOnDate(hp,'2026-11-30')===null&&GT.closeOnDate(hp,'2026-12-05')===null?'PASS':'FAIL')+' dates outside history return null');if(!(GT.closeOnDate(hp,'2026-11-30')===null&&GT.closeOnDate(hp,'2026-12-05')===null))fail++;
 eq('22K per gram on a date in AED (peg)',hp[0].p/GT.CONST.OZT*GT.purity(22)*GT.PEGS.AED,390.16);
+const lot=GT.scrapLot([{weight:5,unit:'dwt',karat:14},{weight:3,unit:'dwt',karat:10},{weight:0,unit:'g',karat:18},{weight:2,unit:'g',karat:18}],g);
+eq('scrap lot grams (5 dwt + 3 dwt + 2 g)',lot.grams,14.44);eq('scrap lot pure grams',lot.pureGrams,7.99);eq('scrap lot value',lot.value,916.43);
+console.log((lot.rows.length===3?'PASS':'FAIL')+' scrap lot skips empty rows');if(lot.rows.length!==3)fail++;
+eq('14K per pennyweight',lot.perDwt(14),104.29);
 console.log(fail?fail+' FAILED':'ALL PASS');process.exit(fail?1:0);

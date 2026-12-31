@@ -371,3 +371,56 @@ def ondate_tool():
 {formula()}
 <p class="lbl mb0" data-o="src">Daily closing spot prices from <a href="https://xaus.com" rel="noopener">xaus.com</a>, in US dollars per troy ounce.</p>
 </div></form>'''
+
+
+# Scrap gold calculator (A54, 31 Dec 2026, tier 1 queue row 4): a mixed lot of karats in grams, pennyweight or
+# troy ounces, valued together, with the lot shown in US, British, Canadian and Australian money side by side.
+SCRAP_ROWS = ((5, "dwt", 14), (3, "dwt", 10), ("", "dwt", 18), ("", "g", 9), ("", "g", 22))
+SCRAP_CURS = ("USD", "GBP", "CAD", "AUD")
+SCRAP_KS = (24, 22, 18, 14, 10, 9)
+
+
+def _scrap_defaults():
+    from registry import ref_has, money_ref
+    if not _REF:
+        return None
+    spot = _REF["oz"] / _OZT
+    grams = sum(float(w) * {"g": 1, "dwt": 1.55517384, "ozt": _OZT}[u] for w, u, k in SCRAP_ROWS if w != "")
+    pure = sum(float(w) * {"g": 1, "dwt": 1.55517384, "ozt": _OZT}[u] * _PUR[k] for w, u, k in SCRAP_ROWS if w != "")
+    v = pure * spot
+    return {"value": _usd(v), "grams": f"{_trim(grams, 3)} g ({_trim(grams / 1.55517384, 2)} dwt)", "pure": f"{_trim(pure, 3)} g",
+            "offer": _usd(v * 0.8), "cur": {c: (money_ref(v, c) if ref_has(c) else "") for c in SCRAP_CURS},
+            "kt": {k: (_usd(spot * _PUR[k]), _usd(spot * _PUR[k] * 1.55517384)) for k in SCRAP_KS}}
+
+
+def scrap_tool():
+    d = _scrap_defaults() or {"cur": {}, "kt": {}}
+    units = (("dwt", "dwt"), ("g", "g"), ("ozt", "oz t"))
+    rows = ""
+    for i, (w, u, k) in enumerate(SCRAP_ROWS, 1):
+        uo = "".join(f'<option value="{v}"{" selected" if v == u else ""}>{t}</option>' for v, t in units)
+        ko = "".join(f'<option value="{x}"{" selected" if x == k else ""}>{x}K</option>' for x in SCRAP_KS)
+        rows += (f'<div class="lot-row" data-lot="{i}"><span class="lot-n" aria-hidden="true">{i}</span>'
+                 f'<input name="w{i}" type="number" inputmode="decimal" min="0" step="any" value="{w}" placeholder="0" aria-label="Piece {i} weight">'
+                 f'<select name="u{i}" aria-label="Piece {i} unit">{uo}</select><select name="k{i}" aria-label="Piece {i} karat">{ko}</select></div>')
+    curs = "".join(f'<dt>{c}</dt><dd data-o="lot-{c}">{d["cur"].get(c, "")}</dd>' for c in SCRAP_CURS)
+    kt = "".join(f'<tr><th scope="row">{k}K</th><td data-o="kg-{k}">{d["kt"].get(k, ("", ""))[0]}</td><td data-o="kd-{k}">{d["kt"].get(k, ("", ""))[1]}</td></tr>' for k in SCRAP_KS)
+    return f'''<form class="tool" data-tool="scrap" novalidate aria-label="Scrap gold calculator">
+<div class="tool-in">
+<p class="muted small">One line per karat: weigh each group of pieces, then pick its unit (dwt is pennyweight) and karat. Leave unused lines empty.</p>
+<div class="lot" role="group" aria-label="Your scrap gold">{rows}</div>
+<div class="fgrid mt2">
+<div class="field"><label for="s-c">Currency</label>{cur_select("s-c")}</div>
+<div class="field"><label for="s-o">A buyer's offer, as % of melt</label><input id="s-o" name="offer" type="range" min="50" max="100" step="1" value="80"><small>Set this to the percentage a buyer quotes. <b data-o="offerpct">80%</b> is an example, not a typical rate.</small></div>
+</div>
+<div class="tbl-wrap mt2"><table class="tbl"><caption>Scrap gold price per gram and per pennyweight by karat (<span data-o="ktcur">USD</span>, melt value)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per dwt</th></tr></thead><tbody>{kt}</tbody></table></div>
+</div>
+<div class="tool-out" aria-live="polite">
+<div><div class="lbl">Melt value of your lot</div><div class="big" data-o="value">{d.get("value", "…")}</div></div>
+<dl class="kv"><dt>Total weight</dt><dd data-o="grams">{d.get("grams", "")}</dd><dt>Pure gold content</dt><dd data-o="pure">{d.get("pure", "")}</dd>
+<dt class="tot">At <span data-o="offerpct">80%</span> of melt, you would receive</dt><dd class="tot" data-o="offer">{d.get("offer", "")}</dd></dl>
+<div><div class="lbl">The same lot in four currencies</div><dl class="kv">{curs}</dl></div>
+{formula(body="")}
+<div class="note">Melt value is the pure gold at the spot price. Buyers pay a share of it after refining cost and margin, so ask each buyer for its percentage of melt, its measured weight and the purity it found.</div>
+{STAMP}
+</div></form>'''
