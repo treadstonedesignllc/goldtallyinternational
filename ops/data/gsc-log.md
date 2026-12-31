@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-31T23:31Z (05:31 Dhaka, 1 Jan), A40 run 87
+- latest.json ok, checked_at 22:35Z (03556a2), 56 minutes before this run. Compared with run 86's 16:44Z pull (322cec5) and the previous week (history.csv).
+- 28 days: **80 clicks (+2), 64,598 impressions (+436), CTR 0.12%**, 260 pages with impressions (0), **41 with a click (0)**. Countries: Bangladesh 13, India 9, Kenya 7 (+1), UK 6, Australia 6, Turkey 5; mobile 56, desktop 20, tablet 4 (mobile 70%).
+- 7 days: **14 clicks of 18,533** (was 12 of 18,097). By day: 29 Dec 1, 30 Dec 2, 31 Dec 3 of 686 (partial, was 1 of 250). Complete-ish weeks from history.csv: 25 to 31 Dec 13 of 15,300 vs 18 to 24 Dec 18 of 28,128 vs 11 to 17 Dec 43 of 15,524.
+- **Click changes: /guides/bringing-gold-to-kenya/ 1 to 2 (27 at 3.3); /guides/bringing-gold-to-indonesia/ 2 to 3 (46 at 3.0).** No page lost a click. Indonesia is already on protected-pages.md; Kenya is not yet (A41 P2 202612311131 due today, note added).
+- No new page with impressions, no new 7-day query with 8+ impressions, no 150+ impression page moved 3+ places. Head queries flat: "gold price for today" 3,119 at 7.0, "today gold rate" 2,853 at 8.4, "gold rate today" 2,293 at 6.9. "gold price" (D110) 7 days 0 of 32 at 49.4.
+- **Arabic (D127) day 1:** unchanged from baseline (egp 2 clicks, 199 at 27.7; aed 12 at 78.7; sar 9 at 70.6); the pull has no 1 Jan data yet. Bing none.
+- Indexing: inspection.json still 10:46Z (0 of 40 unknown); A34 re-inspects 05:17Z. Sitemap last read 31 Dec 08:24Z, 301 submitted, 0 errors, 0 warnings.
+- Freeze: since e19a41a, **no title or H1 changed** (314 dist files); 29 description changes, all automatic dated prices plus the 31 Dec market report line.
+- Bing and Cloudflare feeds unchanged since 10:18Z (next 06:17 Dhaka feed).
+
 ## 2026-12-31T17:31Z (23:31 Dhaka, 31 Dec), A40 run 86
 - latest.json ok, checked_at 16:44Z (322cec5), 47 minutes before this run. Compared with run 85's 10:46Z pull (9a28ec0) and the previous week (history.csv).
 - 28 days: **78 clicks (+2), 64,162 impressions (+353), CTR 0.12%**, 260 pages with impressions (+1), **41 with a click (+2)**. Countries: Bangladesh 13, India 9, Australia 6, Kenya 6, UK 5; mobile 55, desktop 19, tablet 4 (mobile 71%).

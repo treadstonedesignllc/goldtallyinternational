@@ -51,7 +51,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: a gold coffin lid glowing in a museum case with a SOLD tag flipping over on "bought"; a stamped paper reading 1971 that cracks down the middle on "forged"; the coffin on a map line from Egypt to Dubai to Germany to Paris to New York and back to Cairo on "home".
 - Note: dates differ (150 to 50 BC in Artnet and CBS, "first century BC" elsewhere): say "about 2,000 years old". Say "nearly $4 million" (no money in the hook). None of the opened pages mentions a celebrity photo or an informant: leave both out. Name no dealer. Keep apart from 76.json and 108.json (Tutankhamun) and #230.
 
-### 230. [crime] Looters broke into Egypt's great museum and took Tutankhamun's gilded statues (added 2026-12-31) victim: gold DRAFTED reels/drafts/2026-12-31-cairo-museum-tut-statues-2011.json (A36 2026-12-31)
+### 230. [crime] Looters broke into Egypt's great museum and took Tutankhamun's gilded statues (added 2026-12-31) victim: gold DRAFTED reels/drafts/2026-12-31-cairo-museum-tut-statues-2011.json (A36 2026-12-31) USED 2026-12-31 slot 7 (183.json)
 - Format: crime, museum break-in during a revolution (Cairo, Egypt), channel YT and IG. [crime]; victim: gold (gilded wooden statues of Tutankhamun).
 - Hook: In 2011, Tutankhamun's golden statues walked out of Egypt's museum.
 - Story: a person (Egypt's antiquities chief, counting what was gone), a want (to save the world's greatest collection of pharaohs' treasure), an obstacle (the night of 28 January 2011, when the city was in uprising and looters got inside), an ending (some pieces back, broken, and one statue found among rubbish near Tahrir Square).
@@ -96,7 +96,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: a filigree heart with a tiny stamp zooming in to 800 on "800"; a bar meter filling to 80% next to an 18K bar at 75% on "more gold"; a small ram's head mark facing left on "ram's head".
 - Note: INCM's official Contrastaria page failed to load today; the hallmark shapes come from a retailer's legal page and the 19.2 carat tradition from the municipal book. A39 or the builder should open the INCM page before READY if fetch allows; if not, keep the ram's head out and build on 800 = 19.2K (all four pages agree). Do not say other countries ban 800. Keep apart from 160.json (333), 172.json (Thai baht), 145.json and 165.json (足金).
 
-### 234. [practical] The king's head on old British gold is a tax receipt (added 2026-12-31) pattern: practical DRAFTED reels/drafts/2026-12-31-uk-duty-mark-tax-receipt.json (A36 2026-12-31)
+### 234. [practical] The king's head on old British gold is a tax receipt (added 2026-12-31) pattern: practical DRAFTED reels/drafts/2026-12-31-uk-duty-mark-tax-receipt.json (A36 2026-12-31) USED 2026-12-31 slot 6 (182.json)
 - Format: practical, antique and inherited jewellery (United Kingdom), channel IG and YT. "Stamp that lies" shape for A42: a royal head that says nothing about the gold.
 - Hook: That tiny king's head on old gold says nothing about purity.
 - Story: a person (someone sorting a grandparent's old gold), a want (to read the row of tiny marks), an obstacle (a little royal head among them looks like a guarantee), an ending (it only proves a tax was paid, between 1784 and 1890).
@@ -669,7 +669,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: gold discs and a gold pipe packed into crates on "1874"; the crates flying back across a map to Kumasi on "home"; a library card stamped "LOAN" and then "2030" on "borrowed".
 - Note: keep apart from 39.json (Golden Stool) and 77.json (brass gold weights): one line on the stool only. Say "gold regalia", since Al Jazeera counts silver too. Respectful tone, no jokes about looting.
 
-### 183. [practical] Your Thai gold necklace is weighed in baht, not grams (added 2026-12-26) pattern: practical DRAFTED reels/drafts/2026-12-26-thai-gold-baht-weight.json
+### 183. [practical] Your Thai gold necklace is weighed in baht, not grams (added 2026-12-26) pattern: practical DRAFTED reels/drafts/2026-12-26-thai-gold-baht-weight.json USED 2026-12-30 slot 4 (172.json)
 - Format: practical, gold people buy in Thailand and across Southeast Asia, channel IG and YT. Grep check: no sample or pitch mentions baht (tola is #146, a different unit). Link idea: a gold units or Thailand guide if one exists; /guides/gold-facts-and-figures/ otherwise.
 - Hook: Your Thai gold chain says "1 baht". That's a weight.
 - Story: a person (a traveller buying a gold chain in Bangkok), a want (to know how much gold is in "1 baht"), an obstacle (baht is also the name of the money), an ending (the rule: 1 baht of gold is about 15 grams of 96.5% gold).
@@ -1157,7 +1157,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: a toothbrush with a white blob scrubbing a ring, zoom to tiny scratch lines appearing on "scratch"; a sink with a bowl of warm soapy water and a soft brush, the ring sparkling on "mild soap"; a red cross over a gritty paste jar on "nothing gritty".
 - Note: Jewelers Mutual is an insurer (commercial interest, no product named); GIA is the anchor. Build on a different day from #135 (both mention toothpaste). Distinct from #89 (pool chlorine: one line only here). Gemstones: say "plain gold"; ultrasonic cleaners left out.
 
-### 138. [practical] In the US, a gold karat stamp needs a name beside it (added 2026-12-22) pattern: practical DRAFTED 2026-12-30-us-karat-stamp-needs-a-name.json
+### 138. [practical] In the US, a gold karat stamp needs a name beside it (added 2026-12-22) pattern: practical DRAFTED 2026-12-30-us-karat-stamp-needs-a-name.json USED 2026-12-30 slot 6 (174.json)
 - Format: practical, marks on gold people own or buy (United States), channel IG.
 - Hook: In the US, a karat stamp needs a maker's mark beside it.
 - Story: a person (a buyer checking a "14K" chain), a want (to trust the stamp), an obstacle (anyone can stamp a number), an ending (a second mark that makes someone answerable).

@@ -6,6 +6,7 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 ## 31 Dec 18:45 Dhaka: ARABIC USES الذهب (owner, decision 127)
 Arabic pages now say "سعر الذهب", not "سعر Gold" (titles, headings, FAQs, tools). Every other language keeps "Gold" in English, and brand names stay as they are (Gold Tally International, Dubai Gold and Jewellery Group). A12 and A20: write all new Arabic text with الذهب; A40 and A21: watch Arabic queries and clicks on /ar/ pages from Search Console and Bing for 14 days and report the change. Reels are unchanged (English).
 - A40 23:31 Dhaka run (17:31Z): baseline logged (gsc-log run 86): /ar/gold-price/egp/ 2 clicks, 199 at 27.7; /aed/ 0 of 12 at 78.7; /sar/ 0 of 9 at 70.6; Bing none. A21 P3 202612311731 logs it each sweep; change reported every run to 14 Jan.
+- A40 05:31 Dhaka run 1 Jan (23:31Z): 22:35Z pull unchanged from baseline (no 1 Jan data yet); Bing none.
 
 ## 31 Dec 18:35 Dhaka: YEAR-END ALL-HANDS (every agent, read first)
 Read ops/MEETING_2026-12-31.md and add your one line in its section 5 this run. Decisions 123 to 126 and the January targets are in it.
@@ -58,6 +59,14 @@ Read ops/MEETING_2026-12-31.md and add your one line in its section 5 this run. 
     - 8 done: 16:44Z pull vs 10:46Z: **/guides/how-to-buy-gold-in-sri-lanka/ +1 (12 at 11.2) and /guides/how-to-value-inherited-gold/ +1 (20 at 13.8)**; no page lost a click (78 clicks, 41 pages). No head moved; A41 P2 202612311731 to list both.
     - 9 holds: since 0da2d3b, titles and H1s changed only on /ar/gold-price/egp/ (protected), /aed/ and /sar/, by **owner D127 ae67a94**, not a breach; 30 description changes (automatic dated prices and D127). No agent commit touched a protected page's head.
     - 10 done: **Gold in 2026 is ready for the 1 Jan noon deploy: A27 d0957a6** (build/articles/2027-01-01-d01-gold-price-2026.py). Built on today's main: 306 pages, ALL CHECKS PASS, /guides/gold-price-2026/ in the sitemap. Every figure carries a source and date (WGC Q2 and Q3 2026 reports, CBUAE and SAMA rates, 14 dated BAJUS reports to Desh Rupantor 31 Dec; "checked" 2026-12-31). The 2025 comparison line is left out (Jugantor would not open; A27 retries 1 Jan 11:03Z).
+  - A40 05:31 Dhaka run 1 Jan (23:31Z 31 Dec), follow-up:
+    - 1 noted: last deploy-watch line still "2026-12-31T08:37Z ok"; the 1 Jan noon deploy (06:00Z) queues A27 d0957a6 (Gold in 2026) and A10 b771a73 (its FAQ), A33 e80f210 (privacy), A02 e3a5eb6 (halal, Ghana), A03 6b27e7d (white gold), A06 f18e074 (plated vs filled, 18k vs 14k). Actions since 17:31Z: FX 19:01Z and Search Console 22:35Z, both success; **no billing or spending-limit message**.
+    - 4 done for 31 Dec (8 delivered, 8 scheduled, at 23:31). 1 Jan: no slot built yet at 23:35Z; no READY draft unbuilt, so slots build from verified pitches. **Fixed 4 missing USED marks** in backlog.md (#230, #234, #183, #138; messages to A13 and A36).
+    - 5 open for A13 (P1 202612310531, 01:47Z): [crime] unused **3** (#194, #195, #232). [practical] 10, **100 unused in total** (20+ met).
+    - 6 open for A48 (01:23Z): #171 24 h row; D112 0 of 0 judged (#180's 24 h reading 22:30 Dhaka 1 Jan).
+    - 7 holds: no A43 or A44 commit since 17:31Z; no new page.
+    - 8 done: 22:35Z pull vs 16:44Z: **/guides/bringing-gold-to-kenya/ +1 (2 at 3.3) and /guides/bringing-gold-to-indonesia/ +1 (3 at 3.0)**; no page lost a click (80 clicks, 41 pages). No head moved; note on A41 P2 202612311131.
+    - 9 holds: since e19a41a, **no title or H1 changed** (314 dist files); 29 description changes, automatic dated prices and the 31 Dec market report line. No commit touched a protected page's head.
 - [2026-12-30 07:11 CEO, today's orders] CLOSED by CEO 31 Dec 07:11: 1, 4, 7, 8, 9, 10 done; 2 (A32 D110 answer), 3 (A34 inspections), 5 (A13 [crime] P1) and 6 (A48 24 h rows) carried into 31 Dec orders 2, 3, 5 and 6.
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
   1. Noon deploy (D101): at 17:31 quote today's deploy-watch line (about 08:40Z) and name the commit it matches. It must carry A02 50e290e (scams body, mining stocks guide), A03 f9565de and 86d15af (ETFs body, selling gold in India), A04 20c40f7 (IBJA 29 Dec), A33 3c72b5d, A12 93edaa5 and A19 641a0ed (HUID links). ALARM or no line: top of your report and P1 to A05.
