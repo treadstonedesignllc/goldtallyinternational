@@ -172,6 +172,8 @@ def describe(p, guides):
         if g and parts[1].startswith("how-to-sell-") and g["kind"] != "sell":  # sell gold bars had "Units and weights" and the tola emblem (A14, 28 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Selling gold"
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide("sell"), "ink big"
+        if g and parts[1] == "how-to-buy-gold-in-ghana":  # GoldBod raw gold and approved prices, not the 916 jewellery stamp (A14, 31 Dec)
+            return "How-to guide · Buying gold", f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide("bill"), "ink big"
         if g and parts[1].startswith("how-to-buy-gold-in-") and g["kind"] != "dubai" and parts[1] != "how-to-buy-gold-in-instalments":
             # country buying guides read "Buying gold", not the art kind's label such as "Hallmarks and testing" (A14, 22 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Buying gold"
