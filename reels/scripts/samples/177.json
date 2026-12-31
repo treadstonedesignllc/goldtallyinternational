@@ -1,1 +1,321 @@
-{}
+{
+ "id": "sample-177",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "cinematic",
+ "title": "730 gold bars were hidden. Two turned up in a stove",
+ "lesson": "In April 1945, as the war in Europe ended, 730 Reichsbank gold bars were sent south to Bavaria. Soldiers and officials packed them two to a bag, carried them up a mountain above Mittenwald by mule and, by dawn on 28 April, buried 728 bars in two holes. On 7 June 1945 US troops using metal detectors recovered all 728. The Bank of England's account says the last two bars were found when soldiers at a military training school lit the stove in the officers' mess: the flue was blocked by a smoky canvas bag holding two gold bars. They went to the Munich Land Central Bank and, in September 1996, to the Bank of England.",
+ "surprise": "Two gold bars from the last Reichsbank shipment were found stuffed up a stove flue, and they reached the Bank of England 51 years later.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "mountain",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "730 gold bars were hidden. Two turned up in a stove.",
+   "highlight": [
+    "730",
+    "stove."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "stovebars",
+    "pos": "left",
+    "size": 560,
+    "left": 40,
+    "top": 560,
+    "bars_cue": "bars",
+    "stove_cue": "stove!"
+   },
+   "sfx": [
+    {
+     "at": "730",
+     "s": "whoosh"
+    },
+    {
+     "at": "bars",
+     "s": "coin"
+    },
+    {
+     "at": "stove!",
+     "s": "impact"
+    }
+   ],
+   "say": "730 gold bars were sent away to hide. Two turned up in a stove!"
+  },
+  {
+   "type": "story",
+   "setting": "mountain",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "stovebars",
+    "ghost": true,
+    "size": 400,
+    "left": 40,
+    "top": 170,
+    "q_cue": "lose"
+   },
+   "sticker": "April 1945",
+   "sfx": [
+    {
+     "at": "lose",
+     "s": "pop"
+    },
+    {
+     "at": "1945.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "How do you lose two gold bars? Let's go back to April 1945."
+  },
+  {
+   "type": "alpgold",
+   "mode": "send",
+   "title": "The last shipment",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "bank_cue": "central",
+   "count_cue": "730",
+   "south_cue": "south,",
+   "sfx": [
+    {
+     "at": "central",
+     "s": "whoosh"
+    },
+    {
+     "at": "730",
+     "s": "coin"
+    },
+    {
+     "at": "south,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Bavaria.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "As the war in Europe ended, Germany's central bank sent 730 gold bars south, to Bavaria."
+  },
+  {
+   "type": "alpgold",
+   "mode": "mules",
+   "title": "Up the mountain",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "bag_cue": "two",
+   "mule_cue": "mules,",
+   "place_cue": "Mittenwald.",
+   "sfx": [
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "mules,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Mittenwald.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Soldiers and officials packed them two to a bag, loaded mules, and climbed a mountain above Mittenwald."
+  },
+  {
+   "type": "alpgold",
+   "mode": "bury",
+   "title": "Two holes in the mountain",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "dawn_cue": "dawn",
+   "holes_cue": "holes.",
+   "count_cue": "728",
+   "sfx": [
+    {
+     "at": "dawn",
+     "s": "whoosh"
+    },
+    {
+     "at": "holes.",
+     "s": "impact"
+    },
+    {
+     "at": "728",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.4,
+   "say": "By dawn on 28 April, the gold was buried in two holes. But the holes held only 728 bars."
+  },
+  {
+   "type": "alpgold",
+   "mode": "detect",
+   "title": "Dug up",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "year_cue": "June",
+   "det_cue": "detectors",
+   "up_cue": "up.",
+   "sfx": [
+    {
+     "at": "June",
+     "s": "whoosh"
+    },
+    {
+     "at": "detectors",
+     "s": "pop"
+    },
+    {
+     "at": "up.",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.7,
+   "say": "In June 1945, American troops with metal detectors dug every one of them up."
+  },
+  {
+   "type": "alpgold",
+   "mode": "stove",
+   "title": "The twist: a stove",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "lit_cue": "stove",
+   "block_cue": "blocked.",
+   "bag_cue": "smoky",
+   "two_cue": "two",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "stove",
+     "s": "whoosh"
+    },
+    {
+     "at": "blocked.",
+     "s": "impact"
+    },
+    {
+     "at": "smoky",
+     "s": "pop"
+    },
+    {
+     "at": "bars!",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.6,
+   "say": "Here's the twist. Soldiers at an army school lit the stove in their mess. The flue was blocked. Inside was a smoky bag with two gold bars!"
+  },
+  {
+   "type": "alpgold",
+   "mode": "vault",
+   "title": "A long way home",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "munich_cue": "bank",
+   "year_cue": "1996,",
+   "years_cue": "fifty-one",
+   "sfx": [
+    {
+     "at": "bank",
+     "s": "pop"
+    },
+    {
+     "at": "1996,",
+     "s": "whoosh"
+    },
+    {
+     "at": "England",
+     "s": "ding"
+    },
+    {
+     "at": "fifty-one",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.5,
+   "say": "The two bars went to a bank in Munich. In 1996, they moved to the Bank of England. From a stove to a vault took fifty-one years."
+  },
+  {
+   "type": "end",
+   "line": "Two gold bars hid in a stove",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.2,
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "730 gold bars were sent away to hide. Two of them turned up in a stove.\n\nIn April 1945, as the war in Europe ended, Germany's central bank, the Reichsbank, sent 730 gold bars south to Bavaria. Soldiers and officials packed them two to a bag, loaded them onto mules and carried them up a mountain above Mittenwald. By dawn on 28 April they were buried in two holes, but the holes held only 728 bars. On 7 June 1945 American troops using metal detectors dug all 728 up.\n\nAccording to the Bank of England's account, the last two bars were found when soldiers at a military training school lit the stove in the officers' mess. The flue was blocked, and inside was a smoky canvas bag holding two gold bars. They went to a bank in Munich, and in September 1996 they were moved to the Bank of England, 51 years later.\n\nWhat would you do if you found gold in your chimney? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#truecrime",
+  "#ww2",
+  "#goldbars",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-reichsbank-stove-gold",
+ "sources": [
+  "Bank of England, The Old Lady (September 1997), released under Freedom of Information 2016 (searched, then fetched 2026-12-31): 'preparations were made for 730 bars, worth over $10m at 1945 prices, to be sent south in one delivery'; 'eight mules were each laden with three bags of gold'; 'A site high on the Steinreigal mountain overlooking Mittenwald was selected'; 'two holes large enough to accommodate the slightly depleted hoard of 728 gold bars were excavated'; 'by dawn on 28 April all the gold was back in its original geological location'; 'the other 728 bars had been recovered on 7 June 1945 by US troops using metal detectors'; soldiers and officials 'billeted at a military training school in Bavaria, decided to light the stove in the officer's mess'; 'the flue was obstructed, and a quick search revealed a well smoked canvas bag ... containing two gold bars'; 'sent on to the Munich Land Central Bank'; 'in September 1996 the Bundesbank released the bars'; 'the bars came to their current resting place in the bullion area of the Bank that same month'. https://www.bankofengland.co.uk/-/media/boe/files/freedom-of-information/2016/old%20lady%20article%20on%20nazi%20gold.pdf",
+  "Historic Mysteries, Walchensee Reichsbank gold 1945 (fetched 2026-12-31): gold 'carried by mule up a wooded mountainside'; 'by dawn on April 28 the gold was in the ground'; recovered June 1945; the two bars 'later found in the chimney of the officers' mess at Mittenwald'. https://www.historicmysteries.com/history/walchensee-reichsbank-gold-1945/40482/",
+  "Live Science, Is Nazi gold real? (fetched 2026-12-31): the two bars 'had been transferred to a Bank of England vault in 1996'. https://livescience.com/is-nazi-gold-real"
+ ],
+ "notes": "Built 2026-12-31 slot 2 from pitch 231 (A13). Builder searched, then fetched the Bank of England article, Historic Mysteries, Live Science and GunsAmerica; every voice line confirmed against the Bank of England article (primary). 'Sent away to hide' because 730 were sent south and 728 were buried. 'Army school' and 'mess' from the Bank's 'military training school' and 'officer's mess'. The Bank's article also tells a second version (bars found after the burial party came down and taken away in a briefcase); the caption says 'According to the Bank of England's account'. Left out: the Guinness 'greatest robbery' line, the 100 missing bars and currency (local accounts only), the $10m value, the lake. No swastikas, eagles, flags or insignia anywhere; the gold is the subject. New scene type alpgold (send, mules, bury, detect, stove, vault) and hook prop stovebars."
+}

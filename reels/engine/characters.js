@@ -1920,6 +1920,45 @@ function pgMuseum(w) { // generic columned museum front, bottom centre 0,0, w wi
     '<path d="M' + (-w / 2 - 20) + ' ' + (-h * .82) + ' L0 ' + (-h * 1.12) + ' L' + (w / 2 + 20) + ' ' + (-h * .82) + ' Z" fill="#C8BCA6" stroke="#5A4E3A" stroke-width="4" stroke-linejoin="round"/>' +
     '<rect x="' + (-w / 2 - 20) + '" y="-14" width="' + (w + 40) + '" height="14" fill="#8A7E6A"/>';
 }
+// ---------- alpgold helpers (177.json): the Reichsbank gold hidden in Bavaria in April 1945 (Bank of England, The Old Lady, Sept 1997). Generic drawings only: a green tiled stove (rgStove), a pack mule (rgMule), a canvas bag (rgBag), a covered army truck (rgTruck). No swastikas, eagles, flags, uniforms insignia or real likenesses.
+function rgStove(G, opt) { // green tiled stove with a stove pipe, base centre 0,0, about 200 wide and 400 tall (pipe top at -400). opt.empty = no bars in the door; door classes: rgfire (flames), rgbars (two bars)
+  opt = opt || {};
+  let t = '';
+  for (let r = 0; r < 5; r++) for (let c = 0; c < 3; c++) t += '<rect x="' + (-84 + c * 56) + '" y="' + (-262 + r * 46) + '" width="52" height="42" rx="6" fill="#4F8A70" stroke="#2C5444" stroke-width="3"/><path d="M' + (-78 + c * 56) + ' ' + (-254 + r * 46) + ' L' + (-50 + c * 56) + ' ' + (-254 + r * 46) + '" stroke="#9CD0B6" stroke-width="3" opacity=".6" stroke-linecap="round"/>';
+  return '<path d="M-24 -400 L24 -400 L24 -296 L-24 -296Z" fill="#33333C" stroke="#16161C" stroke-width="5"/><path d="M-30 -350 L30 -350" stroke="#16161C" stroke-width="5"/>' +
+    '<rect x="-102" y="-298" width="204" height="34" rx="8" fill="#3B6B56" stroke="#1E3A2E" stroke-width="5"/>' +
+    '<rect x="-92" y="-268" width="184" height="244" rx="10" fill="#3B6B56" stroke="#1E3A2E" stroke-width="5"/>' + t +
+    '<rect x="-102" y="-30" width="204" height="22" rx="6" fill="#2C5444" stroke="#1E3A2E" stroke-width="5"/><rect x="-86" y="-10" width="26" height="12" fill="#1E3A2E"/><rect x="60" y="-10" width="26" height="12" fill="#1E3A2E"/>' +
+    '<rect x="-56" y="-136" width="112" height="84" rx="8" fill="#1B120C" stroke="#6A6A72" stroke-width="7"/>' +
+    '<g class="rgfire" opacity="0"><path d="M-40 -58 Q-34 -100 -18 -84 Q-10 -122 6 -92 Q20 -116 26 -82 Q40 -96 40 -58Z" fill="#FF8A2A"/><path d="M-24 -58 Q-16 -86 -4 -74 Q6 -98 14 -74 Q24 -84 26 -58Z" fill="#FFD24A"/></g>' +
+    (opt.empty ? '' : '<g class="rgbars"><g transform="translate(-12 -66) rotate(-6)">' + tlBar(74, "", G) + '</g><g transform="translate(18 -80) rotate(8)">' + tlBar(74, "", G) + '</g></g>');
+}
+function rgMule(col, load) { // side-view pack mule facing right, hooves at 0,0, about 230 wide and 190 tall; load = svg drawn on its back (centre 0,-150)
+  const c = col || "#5A4632";
+  return '<path d="M-80 -6 L-74 -86 M-52 -6 L-50 -86 M48 -6 L46 -86 M74 -6 L72 -86" stroke="' + c + '" stroke-width="16" stroke-linecap="round"/>' +
+    '<path d="M-96 -88 Q-100 -144 -40 -146 L56 -146 Q92 -144 96 -104 L92 -82 Q40 -70 -60 -74 Q-92 -76 -96 -88Z" fill="' + c + '"/>' +
+    '<path d="M-96 -112 Q-122 -100 -116 -64" stroke="' + c + '" stroke-width="8" fill="none" stroke-linecap="round"/>' +
+    '<path d="M70 -136 L104 -196 Q118 -212 134 -196 L150 -150 Q152 -134 136 -134 Q120 -136 112 -150 L92 -110Z" fill="' + c + '"/>' +
+    '<path d="M104 -200 L92 -246 L116 -210Z M118 -204 L118 -250 L130 -206Z" fill="' + c + '"/><circle cx="124" cy="-184" r="5" fill="#0E0A06"/>' +
+    (load ? '<g transform="translate(0 -150)">' + load + '</g>' : '');
+}
+function rgBag(G, w, txt) { // canvas bag, base centre 0,0, about w wide; two gold bar ends peek out of the top
+  w = w || 90; const h = w * 1.05;
+  return '<g transform="translate(-' + (w * .16).toFixed(1) + ' ' + (-h + 6).toFixed(1) + ') rotate(-10)">' + tlBar(w * .62, "", G) + '</g><g transform="translate(' + (w * .18).toFixed(1) + ' ' + (-h + 2).toFixed(1) + ') rotate(9)">' + tlBar(w * .62, "", G) + '</g>' +
+    '<path d="M' + (-w / 2) + ' 0 Q' + (-w * .56) + ' ' + (-h * .6) + ' ' + (-w * .4) + ' ' + (-h * .92) + ' L' + (w * .4) + ' ' + (-h * .92) + ' Q' + (w * .56) + ' ' + (-h * .6) + ' ' + (w / 2) + ' 0Z" fill="#CDB98A" stroke="#6A5630" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M' + (-w * .42) + ' ' + (-h * .8) + ' Q0 ' + (-h * .7) + ' ' + (w * .42) + ' ' + (-h * .8) + '" stroke="#6A5630" stroke-width="4" fill="none"/>' +
+    (txt ? '<text y="' + (-h * .36).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (w * .15).toFixed(1) + '" fill="#4A3A1C">' + txt + '</text>' : '');
+}
+function rgTruck(G) { // covered army truck facing right, wheels on 0, about 420 wide and 220 tall; cargo bars class rgcargo stacked in the open back
+  let bars = '';
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 4 - (r % 2); c++) bars += '<g transform="translate(' + (-176 + c * 58 + (r % 2) * 29) + ' ' + (-84 - r * 26) + ')">' + tlBar(56, "", G) + '</g>';
+  return '<g class="rgcargo">' + bars + '</g>' +
+    '<path d="M-210 -70 L40 -70 L40 -170 Q-85 -230 -210 -170Z" fill="#4E5A3A" stroke="#262C1A" stroke-width="6" opacity=".92"/><path d="M-210 -170 L-210 -70" stroke="#262C1A" stroke-width="6"/>' +
+    '<rect x="-216" y="-72" width="264" height="36" rx="4" fill="#3A4430" stroke="#262C1A" stroke-width="5"/>' +
+    '<path d="M48 -36 L48 -150 L150 -150 L196 -96 L208 -96 L208 -36Z" fill="#56643E" stroke="#262C1A" stroke-width="6" stroke-linejoin="round"/><path d="M68 -136 L140 -136 L176 -98 L68 -98Z" fill="#A8C4D8" stroke="#262C1A" stroke-width="4"/>' +
+    '<rect x="196" y="-70" width="20" height="16" rx="3" fill="#FFE7A0"/>' +
+    [-150, -50, 150].map(x => '<circle cx="' + x + '" cy="-26" r="30" fill="#1B1B1E" stroke="#3A3A40" stroke-width="6"/><circle cx="' + x + '" cy="-26" r="10" fill="#6A6A72"/>').join('');
+}
 // ---------- nedjem helpers (176.json): a generic gilded anthropoid coffin (no real likeness: gold face, dark striped wig, collar bands, a pair of wings and a column of simple marks). Base centre 0,0, about 190 wide and 560 tall (outline tutCoffinPath). g = id of a gold gradient. opt.dash = dashed outline only; opt.fill / opt.ink override colours
 function ndCoffin(g, opt) {
   opt = opt || {};
@@ -2453,6 +2492,15 @@ function prop(type, label) {
         `<rect x="10" y="80" width="380" height="310" rx="30" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
         `<g class="gcptag"><rect x="60" y="8" width="280" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">CLEANING HACK</text></g>` +
         `<g class="gcpq" opacity="0"><text x="352" y="140" text-anchor="middle" font-family="Inter" font-weight="900" font-size="120" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
+    })(),
+    stovebars: (() => {
+      // hook and loop prop (177.json): see the alpgold block in template.html. A generic green tiled stove (rgStove) with two gold bars in its open door, from frame 1, in a warm glow; on stove_cue the fire flares, smoke puffs out of the door and the bars jump forward with a shine. ghost: true shows the stove with an empty door and a red ? pops on q_cue
+      const ok = typeof rgStove === "function";
+      return `<defs>${typeof cwGrad === "function" ? cwGrad("prgg") : ""}<radialGradient id="prgh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="rgglow" cx="200" cy="300" rx="190" ry="150" fill="url(#prgh)" opacity=".55"/>` +
+        `<g class="rgall"><g transform="translate(200 392) scale(.92)">${ok ? rgStove("url(#prgg)") : ""}</g></g>` +
+        `<g class="rgsm">${[[150, 250], [250, 240], [200, 210], [130, 200], [270, 190]].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="30" fill="#C8CCD4" opacity="0"/>`).join("")}</g>` +
+        `<g class="rgq" opacity="0"><text x="200" y="250" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
     nedcoffin: (() => {
       // hook and loop prop (176.json): see the nedjem block in template.html. A generic gilded coffin (ndCoffin) standing in a lit glass museum case, from frame 1; it shines on coffin_cue; on stole_cue the case flashes red and a red STOLEN stamp slams across. ghost: true shows a dashed outline instead, and a red ? pops on q_cue
