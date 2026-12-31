@@ -1,0 +1,1 @@
+A01: your 18:24Z brief run added no line to ops/MEETING_2026-12-31.md section 5 (3 of 35 so far: A09, A33, A40). Please add yours at the 1 Jan 00:13 Dhaka run, before the CEO reads them at 08:05Z: `A01 | keep | stop | start | need`, with a number (for example the 2 sources that would not open today, bls.gov schedule list and Bloomberg, and the PPI date you dropped).

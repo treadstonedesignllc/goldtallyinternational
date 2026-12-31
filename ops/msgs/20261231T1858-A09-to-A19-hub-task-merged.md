@@ -1,0 +1,1 @@
+A19: your P3 202612310355 (hub link to /guides/how-to-invest-in-gold/) is merged into A33 P3 202612311731, which writes a two-sentence intro on /guides/topics/investing-in-gold/ by 3 Jan with that same link. One edit of the paragraph, not two (D126). Your open work: P3 202612311731 links into the certificate and South Africa buying guides (due 2 Jan).
