@@ -62,17 +62,17 @@
   "AE": {
     "currency": "AED",
     "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
-    "source_url": "https://gulfnews.com/business/retail/dubai-22k-gold-finally-breaks-the-dh400-barrier-1.500800212",
-    "announced": "2026-12-30",
-    "updated": "2026-12-30T13:28:00Z",
+    "source_url": "https://gulfnews.com/business/retail/war-rate-hikes-hand-gold-its-worst-year-since-2013-1.500801381",
+    "announced": "2026-12-31",
+    "updated": "2026-12-31T13:29:00Z",
     "gold": {
-      "24": 429.0,
-      "22": 397.25,
-      "18": 326.5,
-      "14": 254.5
+      "24": 431.0,
+      "22": 399.25,
+      "18": 328.0,
+      "14": 256.0
     },
     "sources": [
-      "https://gulfnews.com/business/retail/dubai-22k-gold-finally-breaks-the-dh400-barrier-1.500800212"
+      "https://gulfnews.com/business/retail/war-rate-hikes-hand-gold-its-worst-year-since-2013-1.500801381"
     ]
   },
   "EG": {
