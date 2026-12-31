@@ -227,6 +227,11 @@ function setting(name) {
         [120, 330, 750, 960].map(x => `<rect x="${x - 26}" y="586" width="52" height="760" fill="#7A2E18"/><rect x="${x - 34}" y="586" width="68" height="22" fill="#C9A24B"/><rect x="${x - 34}" y="1326" width="68" height="22" fill="#C9A24B"/>`).join("") +
         `<circle cx="540" cy="900" r="360" fill="url(#tpl)"/>` + [[230, 1250], [850, 1250]].map(([x, y]) => `<rect x="${x - 10}" y="${y - 70}" width="20" height="70" fill="#F2E6C8"/><path d="M${x} ${y - 100} Q${x + 12} ${y - 82} ${x} ${y - 72} Q${x - 12} ${y - 82} ${x} ${y - 100}Z" fill="#FFC94A"/><circle cx="${x}" cy="${y - 84}" r="60" fill="url(#tpl)"/>`).join("")) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#3A1A0C"/><rect x="-40" y="1524" width="1160" height="22" fill="#C9A24B" opacity=".6"/>` + Array.from({ length: 8 }, (_, i) => `<rect x="${i * 140 - 20}" y="1560" width="130" height="380" fill="none" stroke="#2A1208" stroke-width="6"/>`).join(""));
+    case "egyptian": return L("far", `<defs><linearGradient id="egw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6A4A2A"/><stop offset=".55" stop-color="#9A7040"/><stop offset="1" stop-color="#5A3E22"/></linearGradient><radialGradient id="egl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC970" stop-opacity=".5"/><stop offset="1" stop-color="#FFC970" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#egw)"/>` + /* warm sandstone hall, torch-lit (183.json hook): block courses, two plain columns with torches, no paintings */
+        Array.from({ length: 14 }, (_, r) => `<path d="M0 ${360 + r * 86} L1080 ${360 + r * 86}" stroke="#4A3018" stroke-width="4" opacity=".3"/>` + Array.from({ length: 6 }, (_, c) => `<path d="M${(c * 200 + (r % 2) * 100) % 1080} ${360 + r * 86} L${(c * 200 + (r % 2) * 100) % 1080} ${446 + r * 86}" stroke="#4A3018" stroke-width="3" opacity=".22"/>`).join("")).join("") +
+        [70, 1010].map(x => `<circle cx="${x}" cy="520" r="230" fill="url(#egl)"/><rect x="${x - 50}" y="300" width="100" height="1240" fill="#B98A52" stroke="#5A3E22" stroke-width="6"/><rect x="${x - 66}" y="290" width="132" height="34" fill="#A87A44" stroke="#5A3E22" stroke-width="6"/><path d="M${x} 470 Q${x + 16} 492 ${x} 506 Q${x - 16} 492 ${x} 470Z" fill="#FFC94A"/>`).join("") +
+        `<path d="M0 1540 L1080 1540" stroke="#D2A86A" stroke-width="6" opacity=".6"/>`) +
+      L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#3A2614"/>` + Array.from({ length: 9 }, (_, i) => `<path d="M${i * 140 - 40} 1960 L${i * 140 + 60} 1544" stroke="#2A1A0C" stroke-width="5"/>`).join("") + `<rect x="-40" y="1530" width="1160" height="16" fill="#8A6236"/>`);
     case "museum": return L("far", `<defs><linearGradient id="msw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18203A"/><stop offset="1" stop-color="#0C1022"/></linearGradient><radialGradient id="msl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE7A0" stop-opacity=".45"/><stop offset="1" stop-color="#FFE7A0" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#msw)"/>` +
         `<rect x="0" y="660" width="1080" height="14" fill="#2A3456"/>` + [[170, 900, 200, 250], [540, 860, 260, 320], [910, 900, 200, 250]].map(([x, y, w, h], k) => `<circle cx="${x}" cy="${y}" r="${w}" fill="url(#msl)"/><rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" fill="#C9A24B" stroke="#7A5A1C" stroke-width="6"/><rect x="${x - w / 2 + 18}" y="${y - h / 2 + 18}" width="${w - 36}" height="${h - 36}" fill="${["#2E4A5A", "#4A3A5E", "#5A3A2E"][k]}"/><path d="M${x - w / 2 + 18} ${y + h / 2 - 60} Q${x} ${y - 20} ${x + w / 2 - 18} ${y + h / 2 - 90} L${x + w / 2 - 18} ${y + h / 2 - 18} L${x - w / 2 + 18} ${y + h / 2 - 18}Z" fill="${["#3E6A4E", "#6A5A8A", "#8A5A3A"][k]}" opacity=".8"/><circle cx="${x + w / 5}" cy="${y - h / 5}" r="${w / 10}" fill="#F0D48A" opacity=".7"/>`).join("") +
         [60, 1020].map(x => `<rect x="${x - 30}" y="300" width="60" height="1240" fill="#222C4C"/><rect x="${x - 40}" y="300" width="80" height="26" fill="#2E3A60"/>`).join("") +
@@ -2533,6 +2538,17 @@ function prop(type, label) {
         `<g class="chpq" opacity="0"><text x="200" y="230" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>` +
         `<rect x="10" y="40" width="380" height="350" rx="24" fill="none" stroke="#F0C75A" stroke-width="4" opacity=".6"/>`;
     })(),
+    tutking: (() => {
+      // hook prop (183.json): see the cairo2011 block in template.html. A generic gilded young king on a papyrus skiff (ckKing) on a sandstone plinth in a warm glow, from frame 1; it shines on shine_cue; on gone_cue it flickers out and leaves a dashed gold outline; on museum_cue a stone pill EGYPTIAN MUSEUM, CAIRO thuds in at the top
+      const ok = typeof ckKing === "function";
+      return `<defs>${ok ? cwGrad("ptkg") : ""}<radialGradient id="ptkh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="tkglow" cx="200" cy="230" rx="190" ry="190" fill="url(#ptkh)" opacity=".55"/>` +
+        `<rect x="70" y="360" width="260" height="38" rx="4" fill="#B98A52" stroke="#5A3E22" stroke-width="5"/><rect x="58" y="348" width="284" height="16" rx="3" fill="#D2A86A" stroke="#5A3E22" stroke-width="4"/>` +
+        `<g class="tkall"><g class="tksolid"><g transform="translate(200 348) scale(.84)">${ok ? ckKing("ptkg") : ""}</g></g>` +
+        `<g class="tkghost" opacity="0"><g transform="translate(200 348) scale(.84)">${ok ? ckKing("", { dash: true }) : ""}</g></g></g>` +
+        `<g class="tksp">${[[90, 120], [320, 110], [300, 260], [80, 250]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z" fill="#FFF6C8" opacity="0"/>`).join("")}</g>` +
+        `<g class="tkpill" opacity="0"><rect x="34" y="354" width="332" height="44" rx="22" fill="#E9D3A6" stroke="#5A3E22" stroke-width="4"/><text x="200" y="384" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#3A2614">EGYPTIAN MUSEUM, CAIRO</text></g>`;
+    })(),
     nedcoffin: (() => {
       // hook and loop prop (176.json): see the nedjem block in template.html. A generic gilded coffin (ndCoffin) standing in a lit glass museum case, from frame 1; it shines on coffin_cue; on stole_cue the case flashes red and a red STOLEN stamp slams across. ghost: true shows a dashed outline instead, and a red ? pops on q_cue
       const ok = typeof ndCoffin === "function";
@@ -3451,4 +3467,55 @@ function dhReceipt(k) {
     '<text y="-66" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#1B120C">RECEIPT</text>' +
     [-36, -12, 12].map(y => '<rect x="-64" y="' + y + '" width="' + (y === 12 ? 80 : 128) + '" height="10" rx="5" fill="#B8BEC8"/>').join("") +
     '<g class="dhstamp"><rect x="-74" y="34" width="148" height="58" rx="8" fill="none" stroke="#D63A32" stroke-width="7" transform="rotate(-10 0 63)"/><text y="82" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#D63A32" transform="rotate(-10 0 63)" letter-spacing="3">PAID</text></g></g>';
+}
+
+/* cairo2011 helpers (183.json): GENERIC drawings for the 2011 Cairo museum story. No real likeness, no inscriptions, no museum numbers, no mask, no coffin, two dot eyes at most.
+   ckKingParts(): a plain young king standing on a small papyrus skiff, striped headcloth, plain tall cap, kilt, one arm raised with a short harpoon. Base centre 0,0 (boat bottom), about 330 wide and 400 tall.
+   ckKing(G, o): o.dash = dashed outline only; o.top = solid below y -215, dashed above (parts missing; needs o.id for clip ids); o.cut = cut-away: brown wood inside a thick gold skin.
+   ckGoddess(G, o): a plain goddess lifting a small king above her head, base 0,0, about 200 wide and 440 tall; o.dash = dashed outline.
+   ckStone(): a plain grey limestone standing figure holding an offering table, base 0,0, about 150 x 300. */
+function ckKingParts() {
+  return {
+    boat: "M-165 -62 Q-128 -22 0 -20 Q128 -22 165 -62 Q156 -8 112 0 L-112 0 Q-156 -8 -165 -62 Z",
+    legs: "M-28 -36 L-24 -152 L-4 -152 L-8 -36 Z M8 -36 L10 -152 L30 -152 L40 -36 Z",
+    kilt: "M-36 -214 L36 -214 L48 -146 L-48 -146 Z",
+    body: "M-32 -292 L32 -292 L26 -214 L-26 -214 Z",
+    armR: "M24 -288 L60 -352 L74 -344 L40 -280 Z",
+    armL: "M-26 -286 L-74 -246 L-64 -234 L-20 -270 Z",
+    harpoon: "M128 -390 L-128 -300 L-124 -290 L132 -380 Z M128 -390 L150 -404 L140 -380 Z",
+    head: "M-24 -318 A24 26 0 1 0 24 -318 A24 26 0 1 0 -24 -318 Z",
+    cloth: "M-32 -322 Q-32 -360 0 -362 Q32 -360 32 -322 L42 -278 L24 -282 L20 -312 L-20 -312 L-24 -282 L-42 -278 Z",
+    cap: "M-20 -356 L-15 -400 L15 -400 L20 -356 Z"
+  };
+}
+function ckKing(G, o) {
+  o = o || {}; const P = ckKingParts(), order = ["harpoon", "boat", "legs", "kilt", "body", "armR", "armL", "head", "cloth", "cap"];
+  const stripes = '<path d="M-30 -340 L30 -340 M-34 -300 L-22 -300 M22 -300 L34 -300 M-38 -288 L-24 -288 M24 -288 L38 -288" stroke="#7A5210" stroke-width="4" fill="none"/>';
+  const reeds = '<path d="M-150 -46 L-110 -16 M-130 -54 L-92 -18 M150 -46 L110 -16 M130 -54 L92 -18" stroke="#7A5210" stroke-width="4" fill="none"/>';
+  const eyes = '<circle cx="-9" cy="-320" r="4" fill="#3A2408"/><circle cx="9" cy="-320" r="4" fill="#3A2408"/>';
+  const solid = () => order.map(k => '<path d="' + P[k] + '" fill="' + (k === "boat" ? "#8A5A2E" : "url(#" + G + ")") + '" stroke="' + (k === "boat" ? "#4A2E14" : "#7A5210") + '" stroke-width="5" stroke-linejoin="round"/>').join("") + reeds + stripes + eyes +
+    '<path d="M-150 -52 Q0 -14 150 -52" stroke="#F0C75A" stroke-width="6" fill="none"/>';
+  const dash = (col) => order.map(k => '<path d="' + P[k] + '" fill="none" stroke="' + (col || "#F0C75A") + '" stroke-width="6" stroke-dasharray="14 10" stroke-linejoin="round"/>').join("");
+  if (o.dash) return dash(o.col);
+  if (o.cut) return order.map(k => '<path d="' + P[k] + '" fill="none" stroke="#5E3F0A" stroke-width="34" stroke-linejoin="round"/>').join("") +
+    order.map(k => '<path d="' + P[k] + '" fill="none" stroke="#F0C75A" stroke-width="26" stroke-linejoin="round"/>').join("") +
+    order.map(k => '<path d="' + P[k] + '" fill="#8A5A32" stroke="none"/>').join("") +
+    '<path d="M-20 -280 Q-6 -250 -18 -220 M10 -276 Q22 -246 12 -222 M-14 -200 Q-2 -176 -12 -156 M-90 -44 Q0 -30 90 -44 M-16 -130 Q-12 -90 -18 -50 M20 -130 Q24 -90 30 -50" stroke="#5A3A1E" stroke-width="4" fill="none" opacity=".7"/>';
+  if (o.top) { const id = o.id || "ck"; return '<defs><clipPath id="' + id + 'b"><rect x="-300" y="-215" width="600" height="300"/></clipPath><clipPath id="' + id + 't"><rect x="-300" y="-500" width="600" height="285"/></clipPath></defs><g clip-path="url(#' + id + 'b)">' + solid() + '</g><g clip-path="url(#' + id + 't)">' + dash() + '</g>'; }
+  return solid();
+}
+function ckGoddess(G, o) {
+  o = o || {};
+  const P = ["M-40 -250 L40 -250 L62 0 L-62 0 Z", "M-34 -250 L-58 -340 L-44 -346 L-20 -262 Z M34 -250 L58 -340 L44 -346 L20 -262 Z", "M-22 -276 A22 24 0 1 0 22 -276 A22 24 0 1 0 -22 -276 Z", "M-30 -280 Q-30 -312 0 -314 Q30 -312 30 -280 L34 -236 L-34 -236 Z",
+    "M-70 -348 L70 -348 L70 -360 L-70 -360 Z", "M-14 -360 L-12 -404 L12 -404 L14 -360 Z M-20 -404 L20 -404 L16 -440 L-16 -440 Z M-26 -440 A26 22 0 0 1 26 -440 Z"];
+  if (o.dash) return P.map(d => '<path d="' + d + '" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="14 10" stroke-linejoin="round"/>').join("");
+  return P.map((d, k) => '<path d="' + d + '" fill="' + (k === 3 ? "#3A2A1A" : "url(#" + G + ")") + '" stroke="#7A5210" stroke-width="5" stroke-linejoin="round"/>').join("") +
+    '<circle cx="-8" cy="-276" r="3.5" fill="#3A2408"/><circle cx="8" cy="-276" r="3.5" fill="#3A2408"/><path d="M-40 -200 L40 -200 M-46 -140 L46 -140 M-52 -80 L52 -80" stroke="#7A5210" stroke-width="4" opacity=".6"/>';
+}
+function ckStone() {
+  const f = "#CFC8B8", st = "#6E685C";
+  return '<rect x="-70" y="-30" width="140" height="30" rx="4" fill="#B8B0A0" stroke="' + st + '" stroke-width="5"/>' +
+    '<path d="M-30 -30 L-26 -150 L26 -150 L30 -30 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/><path d="M-30 -150 L30 -150 L24 -220 L-24 -220 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/>' +
+    '<path d="M-60 -176 L60 -176 L60 -160 L-60 -160 Z" fill="#BDB5A4" stroke="' + st + '" stroke-width="5"/><path d="M-20 -242 A20 22 0 1 0 20 -242 A20 22 0 1 0 -20 -242 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/>' +
+    '<path d="M-16 -262 L-12 -300 L12 -300 L16 -262 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/><circle cx="-7" cy="-244" r="3" fill="' + st + '"/><circle cx="7" cy="-244" r="3" fill="' + st + '"/>';
 }
