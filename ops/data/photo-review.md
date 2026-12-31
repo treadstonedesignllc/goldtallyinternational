@@ -280,3 +280,16 @@ Rejected 12 (files and entries deleted, ids in image_rejects.json; tools/pexels_
 | how-to-buy-gold-in-thailand | Pixabay 947888 | green glass costume necklace | gold chain necklaces in a shop window display -> gold chain bracelet |
 | how-to-buy-krugerrands | Pixabay 4395556 | Indian 5 rupee circulation coins, wrong country, not a bullion coin | gold bullion coins stacked on dark table -> gold coin closeup |
 | sterling-silver-value | Pixabay 665711 | snowflake obsidian stone bracelet, not table silver | sterling silver spoons and tableware -> antique silver spoons |
+
+## Review 24, 2026-12-31T06:20Z
+New since review 23: 9 photos from today's "Article images" run 52913056123 (started 06:04Z, 47 minutes after its slot; commit c31ca9a), replacements for 9 of the 12 slugs rejected on 30 Dec. Contact sheet of all 9 viewed.
+Kept 6, alt rewritten from what the photo shows and alt_seen set: gold-rate-in-coimbatore-today, gold-rate-in-islamabad-today, gold-rate-in-sylhet-today, how-to-buy-gold-in-sri-lanka, how-to-buy-gold-in-thailand, sterling-silver-value. Note: Sylhet and Thailand are two near-identical bangle shots by one photographer (nuzree); kept, as neither breaks a rule.
+Rejected 3 (files and entries deleted, ids in image_rejects.json; tools/pexels_images.py now blocks sloth, vitality, personalization, personalized, engraved name, and user Good_Ideas):
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| bringing-gold-to-nepal | Pixabay 790408 | name-engraved bar necklace on a card printed with a brand name | gold necklace on dark cloth -> gold bangles closeup |
+| gold-rate-in-jaipur-today | Pixabay 2683854 | silver pendants with coloured stones on display busts, not gold | gold necklace stones -> gold choker necklace |
+| how-to-buy-gold-in-ghana | Pixabay 7139689 | 3D render of a balance with the words "sloth" and "vitality", nothing to do with the guide | gold nuggets on a weighing scale -> raw gold nuggets closeup |
+
+Still waiting for a photo from the 30 Dec rejects: how-much-gold-can-you-keep-at-home-in-india, how-to-buy-gold-bars, how-to-buy-gold-in-qatar, how-to-buy-krugerrands (no photo found today).

@@ -99,11 +99,14 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # A14 review 23 (30 Dec): steel cable bangles, feather dreamcatcher earrings, enamel horse earrings, rupee coins,
        # snowflake obsidian bracelet, wooden bangles
        "stainless", "steel", "feather", "feathers", "dreamcatcher", "horse", "horses", "enamel", "rupee", "rupees",
-       "banknote", "obsidian", "snowflake", "wooden", "lacquer"}
+       "banknote", "obsidian", "snowflake", "wooden", "lacquer",
+       # A14 review 24 (31 Dec): 3D "sloth vs vitality" balance render, engraved name bar necklace on a branded card
+       "sloth", "vitality", "personalization", "personalized", "engraved name"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "flutie8211",  # flutie8211: Global InterGold branded bar (30 Dec)
              "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
-             "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
+             "zlaťáky",  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
+             "good_ideas"}  # Good_Ideas: 3D word-on-scale concept renders (31 Dec)
 # A gold photo must also show a gold object, not just a golden colour.
 OBJECTS = {"jewelry", "jewellery", "ring", "rings", "necklace", "bracelet", "bracelets", "coin", "coins", "bar", "bars",
            "bullion", "bangle", "bangles", "chain", "earring", "earrings", "nugget", "ingot", "pendant", "wedding rings",
