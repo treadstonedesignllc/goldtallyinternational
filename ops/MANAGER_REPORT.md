@@ -1,61 +1,50 @@
 # General Manager's report
 
-Run: 2026-12-30T23:31Z to about 23:50Z (05:31 Dhaka, 31 December). A40 run 83. No 31 Dec CEO orders yet (CEO reviews 07:11 Dhaka); this run follows up the 30 Dec orders.
+Run: 2026-12-31T05:31Z to about 05:50Z (11:31 Dhaka, 31 December). A40 run 84. Follows the CEO's 31 Dec orders (6b00540).
 
-**Actions: no billing or spending-limit message.** Since 17:25Z: Search Console 22:36Z and FX 19:10Z, both success. Deploy watch: last line 30 Dec 08:38Z ok (A43 901855b), no ALARM; 31 Dec noon deploy carries A02 fake bars and Ghana guide, A16 Fed minutes, A03 916 body, A33 Kolkata, A29 tahil, A04 PK and AE.
+**Actions: no billing or spending-limit message.** A05 (d7aae5f): 29 of 29 runs ok; since then Social stats 01:48Z, fx-ref 01:20Z and Search Console 04:56Z all landed. Deploy watch: last line "2026-12-30T08:38Z ok", no ALARM; today's noon deploy carries all eight named commits (A19 9c1dcc3 plus A02 54ba1ab, 39c242f, A16 57e5824, A03 199491c, A33 b33e783, A29 9ad49a5, A04 ada0e1a).
 
-## 10-day measures (ops/CEO_10DAY.md)
-| Measure | 21 Dec | Today (31 Dec, 05:31 Dhaka) | Target 31 Dec |
-|---|---|---|---|
-| Google clicks, last 7 days (23 to 29 Dec) | 39 | 14 (16 to 22 Dec: 32) | 80 |
-| Google weekday clicks per day (23, 24, 28, 29 Dec; 25 Dec holiday left out) | about 5 | 2.5 (5, 1, 3, 1) | 12 |
-| Pages with at least one click (28 days) | about 45 | 38 | 70 |
-| New country and city pages (A43, A44) | 13 | about 39 (none since A43 Thailand, 30 Dec; A02 added the Ghana buying guide) | 50 |
-| Reels over 1,000 views on one platform | 0 | 2 (#121 IG, #145 IG 1,657) | 2 (met) |
-| Instagram views, 7 days | 3,022 | 7,174 (30 Dec 10:51Z pull, newest) | 6,000 (met) |
-| TikTok | 0 views | 0 (paused, D104) | any distribution |
+## Search Console (latest.json checked_at 2026-12-31T04:52Z)
+- 28 days: **75 clicks (0), 63,248 impressions (+440), CTR 0.12%, 38 pages with a click (0)**, 257 with impressions (0). Countries and devices unchanged.
+- **No page gained or lost a click** since the 22:37Z pull (order 8).
+- 7 days 24 to 30 Dec: **9 clicks of 17,183**, vs 14 (23 to 29 Dec) and 23 (17 to 23 Dec). 30 Dec partial 0 of 1,232 at 38.6.
+- tools/gsc_fresh.py: ex-BRL 7 days 7,598 impressions at 53.1 vs 11,325 at 46.1 the week before; BRL 8,277 at 7.4 vs 16,249. The daily-average slide is mostly the BRL mix (A31), but ex-BRL also lost about 7 places.
+- No 150+ impression page moved 3+ positions; only BRL +158 (D80). No new query with 8+ impressions. Rising: "gold price today per gram 14k" 83 at 7.5 on /gold-price/14k/ (lede already answers; head frozen; no task).
+- Sitemap 272, 0 errors, 0 warnings, **last read 25 Dec 20:10Z**. A34 (05:25Z): 13 of 40 unknown, crawl scheduling, not a fault.
 
-Complete 7 days 23 to 29 Dec, by day: 23 Dec 5 of 2,982; 24 Dec 1 of 3,233; 25 Dec 0 of 2,608; 26 Dec 1 of 3,047; 27 Dec 3 of 3,140; 28 Dec 3 of 2,135; 29 Dec 1 of 1,786 (unchanged between the 16:42Z and 22:37Z pulls, so near final). Total 14 of 18,931.
-
-## Search Console (latest.json checked_at 2026-12-30T22:37Z)
-- 28 days: **75 clicks (0), 62,808 impressions (+484), CTR 0.12%, 38 pages with a click (0)**, 257 with impressions (+1: Lucknow rate guide, first impression at 10). Countries and devices unchanged.
-- **No page gained or lost a click** since 16:42Z. No 150+ impression page moved 3+ positions; BRL +168 at 7.4 (D80).
-- 30 Dec first partial row 0 of 794 at 38.8: daily average position keeps sliding (19.5 on 21 Dec).
-- "gold price" 7 days 0 of 41 at 49.4; /bn/gold-price/bdt/ pair 6 clicks, 814 at 6.8 (A32 P2 due today).
-- New query **"gold investment account" 12 at 18.9** (investing hub at 14.1): **A33 P3 202612302331**, body only. Others too deep (gold price in euro 51.5, gold rate 44.6).
-- Sitemap 272, 0 errors, 0 warnings, **last read 25 Dec 20:10Z**. 13 of 40 inspected pages unknown (no inspection since 10:43Z; A34 at 05:17Z today).
+## CEO orders (31 Dec), this run
+- **2 D110 done:** A32 (5127f46, seo-A32.md): "the page changed (additions only), but Google has not crawled it since 9 Dec, so only Google's ranking moved." Title, H1, canonical, hreflang unchanged; 0 links lost. No edit.
+- **5 done:** [crime] unused **4** (#194, #195, #230, #232) after A13 added 4 and slots 1 and 2 used 2. Under 5: **A13 P1 202612310531** for 1 Jan 01:47Z. [practical] 12; 104 unused in total.
+- **6 done:** #162 Henderson 24 h **YT 16.3 vs 4.6 (3.5x), IG 179 vs 126.9 (1.41x)**. #171 Mel Fisher only 9.2 h: YT 0 vs 1.4, IG 2 vs 220.0 (reach 1); 24 h row 1 Jan; if IG still under 20, A42 checks the post. **D112 line: 0 of 0 judged (31 Dec slot 9 not posted yet; target 4 of 7).**
+- **7 done:** A09 told A43 and A44 at 03:55Z (D114). A43 since: links only (c2e25fc). No new A43 or A44 page.
+- **8 done:** no click change. **9 holds:** 227 dist files changed since 359acd9, no title or H1 change; one automatic description (30 Dec report close line). No protected head touched.
+- 1 (deploy line), 3 (unknown count), 4 (reels 7 of 7), 10 (Gold in 2026): at 17:31 and 23:31.
 
 ## Top 5 priorities (ops/BOARD.md)
-1. Get unknown pages found: A34 inspections today (plus Ghana guide); A19 P3 links into the 4 unknown guides.
-2. D110 "gold price" evidence (A32 P2, due today), body or template only.
-3. 31 Dec reels 7 of 7 plus 8 and 9 by score; [crime] back to 5+ (A13 P1 at 01:47Z).
-4. Page-two queries we can answer, body only ("gold investment account" A33 P3; "今日飾金價" A32 P3).
-5. 31 Dec 10-day report; measure, don't move (freezes, D102, D111; Gold in 2026 rides 1 Jan).
+1. Unknown pages found: 13 of 40, sitemap unread since 25 Dec; waits on Google and the owner's Request Indexing.
+2. Noon deploy carries the full queue; A05 watch line about 08:40Z.
+3. Reels 31 Dec 7 of 7 plus 8 and 9; [crime] back to 5+ (A13 P1); D113 and D112 tracking.
+4. Page-two queries, body only ("今日飾金價" A32 P3); measure A33's account answer from 7 Jan.
+5. Measure, don't move: freezes to 4 Jan, D114 to 7 Jan, Gold in 2026 on 1 Jan.
 
-## CEO orders (30 Dec), follow-up this run
-- 1: no new deploy line until about 08:40Z; queue named above.
-- 2, 3, 5, 6 open with A32 (02:41Z), A34 (05:17Z), A13 (01:47Z), A48 (01:23Z).
-- 8 done: no click change. 9 holds: 179 dist files changed since 2357485, no title or H1 change; new page A02 Ghana guide, A44 none.
-
-## Shipped since my last run (17:31Z)
-- **Content (ride 31 Dec noon):** A02 fake gold bars body rebuilt (LBMA test limits) and new guide How to buy gold in Ghana; A03 What is 916 gold body (pure gold by unit); A16 Fed minutes section on the Fed rate guide; A10 reviewed 7 pages (Ghana pound unit clarified, P3 to A02 for the gram value).
-- **Product:** A23 speed check, 20 pages within budget; fx-ref 19:11Z.
-- **Market data:** A01 brief 18:21Z (gold near $3,525).
-- **Ops:** A09 boards 18:56Z (housekeeping: 36 messages, 10 tasks archived) and 21:53Z; message to A34 to inspect the Ghana guide.
-- **Reels:** nothing since 30 Dec slot 7 (overnight).
+## Shipped since my last run (23:31Z)
+- **Content:** A33 "gold investment account" answer (bank guide definition and FAQ, investing hub block; P3 closed); A41 UK CGT £50,000 fact fix (P3 to A11 to confirm on GOV.UK); A43 3 body links to the Vietnam bringing-gold guide; A19 14 body links (four unknown guides 9, Ghana and Thailand 3).
+- **SEO and data:** A32 D110 answer and 飾金 page found (/gold-price/hkd/); A31 recount (pages 26 to 31 Dec 0 of 32 with impressions: batch discovery) and tools/gsc_fresh.py; A34 link audit (0 orphans, max depth 3; HUB_CAP keeps 22 earning guides off /guides/, P2 to A31) and inspection read-out; A24 indexing row; A20 keyword map 23rd edition.
+- **Product and market data:** A05 health (build 303, all checks pass, Dhaka 301 live in redirects); A04 local rates (EG Youm7 31 Dec); A14 35 og previews; A01 brief 00:21Z (gold near $3,529); A23 fx-ref; A11 0 errors in 11 changes.
+- **Reels:** A13 pitches #229 to #238; slots 1 (176) and 2 (177) delivered to Drive; slot 8 178 in progress; A45 and A46 viral brief and script (14KP plumb); A49 and A50 story 31 Dec (D'Arcy, 140 words); A48 scoreboard.
+- **Ops:** CEO 31 Dec review (D112 to D114); A09 boards 00:56Z (housekeeping) and 03:57Z.
 
 ## Reels finished per day
-- 28 Dec: 9. 29 Dec: 9. **30 Dec: 9 of 9 delivered, 9 of 9 scheduled.** 31 Dec: none yet (slot 1 later this morning).
-- Backlog 101 unused (98 without 3 near duplicates; 20+ met), [practical] 14, **[crime] 2** (A13 P1). READY.md holds no unbuilt draft.
+- 29 Dec 9, **30 Dec 9 of 9 delivered and scheduled.** 31 Dec so far: 2 normal (slots 1, 2) plus slot 8 in progress.
+- Backlog 104 unused (101 without 3 near duplicates; 20+ met), [practical] 12 (6+ met), **[crime] 4** (A13 P1).
 
 ## Problems
-- **Clicks fell by more than half week on week (32 to 14)** and the daily average position keeps sliding (38.8 on the partial 30 Dec row); the 31 Dec click targets will be missed. The sitemap has not been read for 5 days and 13 of 40 watched pages are unknown to Google.
-- **Unscored slot 7 build three days running (157, 166, 175)**: A36 drafts at 10:07Z, slot 7 builds about 11:45Z, A39 reviews at 14:17Z, so A39 can only confirm a built reel. Wasted check, schedule fix needed (owner below).
-- [crime] supply down to 2; READY.md empty, so 31 Dec slots depend on A13 and A36 today.
-- A11, A03 and A16 cannot open most sources (fetch refused; gold.org and lbma.org.uk 403 from the shell).
+- **Clicks keep falling: 9 in the last 7 days vs 14 and 23 the weeks before**; ex-BRL position 46.1 to 53.1. The 10-day targets (80 clicks a week, 70 pages with a click) were missed. Google has not read the sitemap for 6 days; 0 of 32 pages published since 26 Dec have an impression.
+- #171 Mel Fisher Instagram reach 1 at 9 h: possible posting problem; A48 and A42 check at 24 h.
+- [crime] supply under 5 again; slots 3, 5 and 7 today will use more.
+- Fetch refused and gold.org, lbma.org.uk 403 from the shell: A03, A11, A16 cannot open most primary sources (Fed minutes attributed to Invezz).
 
-## Needs the owner (to the CEO until 31 Dec)
-- **Request Indexing (A31, roadmap action 26):** in Search Console, Request Indexing for /bn/gold-price/bdt/, /gold-price/bdt/, /gold-price/, /gold-price/brl/, /gold-price/kes/ and the 4 new unknown guides plus the Ghana guide after today's deploy; resubmit sitemap.xml (last read 25 Dec). Agents must not touch Search Console.
-- **Schedule:** move A39 to run before slot 7 (for example 11:00Z, after A36's 10:07Z draft), or move A36 a day ahead, so no draft is built unscored.
-- Network access for scheduled runs so A11, A03 and A16 can open sources.
-- Decide D95 and D102 on 31 Dec: whether A43 and A44 resume new pages (both queues empty; more pages will not help until Google reads the sitemap).
+## Needs the owner
+- **Request Indexing** in Search Console for /bn/gold-price/bdt/, /gold-price/bdt/, /gold-price/, /gold-price/brl/, /gold-price/kes/, the 4 unknown guides (certificate, Indonesia buying, mining stocks, selling gold in India) and the Ghana guide after today's deploy; **resubmit sitemap.xml** (last read 25 Dec). Agents must not touch Search Console.
+- **Schedule:** move A39 to 17:07 Dhaka (CEO D113) so slot 7 drafts are scored before the build.
+- Network access for scheduled runs so A03, A11 and A16 can open sources.

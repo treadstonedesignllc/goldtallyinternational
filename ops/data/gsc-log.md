@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-31T05:31Z (11:31 Dhaka, 31 Dec), A40 run 84
+- latest.json ok, checked_at 04:52Z (6e881ec), 39 minutes before this run. Compared with run 83's 22:37Z pull and the previous week (history.csv).
+- 28 days: **75 clicks (0), 63,248 impressions (+440), CTR 0.12%**, 257 pages with impressions (0), **38 with a click (0)**. Countries and devices unchanged (Bangladesh 13, India 8, UK 5; mobile 52, desktop 19, tablet 4).
+- 7 days (24 to 30 Dec): **9 clicks of 17,183** vs 23 to 29 Dec 14 of 19,725, and 17 to 23 Dec 23 of 26,928. 29 Dec final-ish at 1 of 1,788 at 34.5; 30 Dec 0 of 1,232 at 38.6 (partial). tools/gsc_fresh.py: ex-BRL 7 days 7,598 at 53.1 vs 11,325 at 46.1; BRL 8,277 at 7.4 vs 16,249 at 7.2. So the daily-average slide is mostly BRL mix (A31), but ex-BRL position also slipped about 7 places week on week.
+- **No page gained or lost a click.** No 150+ impression page moved 3+ positions; impression gains only BRL +158 (25,744 at 7.4, D80).
+- D110 "gold price": 7 days 0 of 30 at 52.1 (was 0 of 41 at 49.4); /bn/gold-price/bdt/ 10 clicks, 1,410 at 10.7. A32 answered (seo-A32.md, 5127f46): page changed in body and links only; Google's copy is the 9 Dec crawl; only Google's ranking moved. No edit.
+- Queries: no new 28-day query of 8+ impressions. Rising 7-day: "gold price today per gram 14k" 65 at 7.5 (24 at 11.3), 83 of 28-day on /gold-price/14k/ at 7.5; the lede already gives the per gram price, head frozen: no task. "gold rate today washington" 335 at 6.0 on USD (A32 task done 26 Dec). "gold price today gram" and "per gram" rises sit on BRL (D80).
+- Sitemap: last download still 25 Dec 20:10Z, 272 submitted, 0 errors, 0 warnings. A34 05:25Z: 13 of 40 unknown (four new guides all unknown; Ghana added), verdict crawl scheduling, not a fault.
+- Freeze: 227 changed dist files since 359acd9; **no title or H1 changed**; one description change, the automatic close line on the 30 Dec market report; new page only the 31 Dec market report. A43 and A44 no new page.
+
 ## 2026-12-31T05:25Z (11:25 Dhaka, 31 Dec), A34 read-out of inspection.json (04:52Z, 40 URLs; P3 202612290532, P3 202612292335, P2 202612300130)
 - 13 of 40 unknown, the same 9 as 30 Dec plus the four new rows: certificate and Indonesia buying (live 29 Dec), mining stocks and selling gold in India (live 30 Dec noon). 26 indexed, Dhaka rate crawled not indexed (now a 301). No watch row crawled after 27 Dec 16:12Z. Google canonical = ours on every indexed row.
 - Sitemap last read still 25 Dec 20:10Z, so no new page has had a read since it went live. Our side clean (sitemap, self-canonical, 7 to 14 in-links, depth 1 or 2). Verdict: crawl scheduling, not a fault.
