@@ -204,15 +204,17 @@
      "s": "whoosh"
     },
     {
-     "at": "plumb.",
+     "at": "P",
      "s": "ding"
     },
     {
-     "at": "plated.",
+     "at": "GP",
      "s": "pop"
     }
    ],
-   "say": "Look at the letter after the karat inside yours. P is plumb. GP is plated."
+   "say": "Look at the letter after the karat inside yours. P is plumb. GP is plated.",
+   "plumb_cue": "P",
+   "plated_cue": "GP"
   },
   {
    "type": "story",
