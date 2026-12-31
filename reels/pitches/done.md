@@ -181,3 +181,4 @@
 - Portuguese gold says 800. That's more gold than 18K (181.json, delivered 2026-12-31 slot 4)
 - NO REEL 2026-12-31 slot 5: web pages could not be opened to verify pitch #230, so nothing built; 182.json number released, #230 still unused
 - That royal head on old British gold is a tax receipt (182.json, delivered 2026-12-31 slot 6)
+- IN PROGRESS 2026-12-31 slot 7: Tutankhamun gold-covered statues vanished in 2011 (Cairo museum, draft #230)
