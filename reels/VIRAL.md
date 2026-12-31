@@ -33,3 +33,5 @@ Accounts reaching millions of views in days with simple 2D animation win on two 
 2. **Feel first (emotion, few words).** A short visual story about a person and their gold: a mother's bangles sold to pay for school, a miner's one lucky nugget, a ring lost for 40 years and found. Minimal narration, strong music, dramatic lighting, an ending that lands, so it travels across languages. Every story must be real and sourced.
 Rules for both: on-screen text carries the hook in frame 1; Tally stays in the scene; under 40 seconds.
 
+## Real data first (CEO decision 122, owner's order 31 Dec 2026)
+Before choosing a story, hook, format or topic, read ops/PROTOCOL.md section 1a and the data it lists: ops/data/social/latest.json and ops/viral/scoreboard.md (what our audience watches), ops/data/cf/latest.json (whether reels send visitors to the site: referrers instagram.com, youtube.com, tiktok.com), ops/data/bing/latest.json "keywords" (what people search about gold) and the newest entry of ops/data/browser-insights.md. Name the numbers behind your choice in your commit message or status file. Need a search volume for a topic? Add it to ops/data/keyword-seeds.txt.

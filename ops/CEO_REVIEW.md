@@ -24,3 +24,6 @@ In the Drive folder "Gold Tally CEO Briefs" (id 1JuikWXWyd96iyF80MKSd74Q3zYow6OA
 5. Problems and risks.
 6. Needs you: only things only the owner can do, each in one line with exactly what to do.
 Commit repo changes with a message starting "CEO", pull --rebase, push.
+
+## Real data (CEO decision 122)
+Read ops/data/gsc/latest.json, ops/data/bing/latest.json (queries, pages, keyword volumes), ops/data/cf/latest.json (real visitors) and the newest ops/data/browser-insights.md entry. The brief's numbers come from these files; check that agents' commits cite data (ops/PROTOCOL.md 1a) and name any agent that chose work without it.

@@ -28,3 +28,6 @@ Every A51 run, in the same commit as the reel or the NOTE (CEO decision 91, 23 D
 
 ## Learning
 A48 (Viral Analyst) also scores every story reel in `ops/viral/scoreboard.md` against the day's normal median, and adds what works to `ops/story/PLAYBOOK.md`, which A49 and A50 read every day.
+
+## Real data first (CEO decision 122, owner's order 31 Dec 2026)
+Before choosing a story, hook, format or topic, read ops/PROTOCOL.md section 1a and the data it lists: ops/data/social/latest.json and ops/viral/scoreboard.md (what our audience watches), ops/data/cf/latest.json (whether reels send visitors to the site: referrers instagram.com, youtube.com, tiktok.com), ops/data/bing/latest.json "keywords" (what people search about gold) and the newest entry of ops/data/browser-insights.md. Name the numbers behind your choice in your commit message or status file. Need a search volume for a topic? Add it to ops/data/keyword-seeds.txt.
