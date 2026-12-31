@@ -84,7 +84,7 @@
 - What is the latest BAJUS gold price? The Bangladesh Jewellers Association (BAJUS) set 22K gold at Tk 198,405 per bhori (11.664 g, VAT included), 21K at Tk 189,482, 18K at Tk 162,771 and traditional gold at Tk 132,678, effective 30 December 2026, as reported by Jugantor. Source page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 
 ## Open data
-- [BAJUS gold price history](https://www.goldtallyinternational.com/guides/bajus-gold-price-history/): every BAJUS gold price change since 20 June 2026 (86 changes, last checked 30 December 2026), with 22K, 21K, 18K and traditional gold in taka per bhori (11.664 g), VAT included, and a link to the news report each row was read from.
+- [BAJUS gold price history](https://www.goldtallyinternational.com/guides/bajus-gold-price-history/): every BAJUS gold price change since 20 June 2026 (86 changes, last checked 31 December 2026), with 22K, 21K, 18K and traditional gold in taka per bhori (11.664 g), VAT included, and a link to the news report each row was read from.
 - Downloads: [JSON](https://www.goldtallyinternational.com/data/bajus-history.json) and [CSV](https://www.goldtallyinternational.com/data/bajus-history.csv), one row per change, oldest first.
 - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Suggested credit: Source: Gold Tally International, with a link to the page.
 
@@ -271,6 +271,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [How to Invest in Gold: 6 Ways Compared, Costs and Risks](https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/): How to invest in gold: bars and coins, vaulted gold, ETFs, funds, mining shares and futures, compared by what you own, what each costs and the risks.
 
 ## Articles
+- [Gold price in 2026: the year in data, USD and BAJUS](https://www.goldtallyinternational.com/guides/gold-price-2026/): Gold in 2026 in sourced figures: World Gold Council quarterly averages in US dollars, dirhams and riyals per gram, and every BAJUS 22K change in Bangladesh.
 - [Selling Gold in India: Price, Deductions and Rules](https://www.goldtallyinternational.com/guides/selling-gold-in-india/): How selling gold in India works: how buyers price old jewellery, sale versus exchange, BIS rules on unhallmarked gold, the Rs 2 lakh cash limit and tax.
 - [916 Gold Rate Today: 22K Price Per Gram and Per 8 g](https://www.goldtallyinternational.com/guides/916-gold-rate-today/): 916 gold rate today: 22K price per gram and per 8 g sovereign in INR, AED, SAR, QAR, KWD, OMR, MYR and SGD, and how far shop rates sit from the gold value.
 - [How Much Is Sterling Silver Worth? Price Per Gram](https://www.goldtallyinternational.com/guides/sterling-silver-value/): How much sterling silver is worth: 92.5% of its weight times the silver price. 925 value per gram and per ounce, a value table by weight and what 925 proves.
