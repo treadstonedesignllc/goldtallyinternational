@@ -32,9 +32,22 @@ guide("is-gold-investment-halal", "Is gold investment halal? What the Shariah st
     ["Gold funds, sukuk and ETFs fully backed by gold", "Follow the gold rulings", "Whether units represent allocated gold and trades settle on the spot"],
     ["Murabaha (cost plus profit) sale of gold", "Permitted if bought and resold on the spot", "No deferred payment for the gold itself"],
     ["Futures, forwards, options on gold", "Not permitted", "Any deferred delivery or deferred payment on both sides"],
+    ["CFDs and spread bets on gold", "Do not meet the possession rule: you never receive gold or a title to a specific bar, only a cash difference", "Clause 3/4 requires a certificate for an allocated bar on the trade date; a CFD has none"],
+    ["Leveraged and inverse gold ETFs", "Fail the rule when the exposure comes from futures or swaps rather than allocated bars", "Clause 3/2/3 forbids futures; clause 10/3 covers only funds whose entire assets are gold"],
+    ["Options on gold ETF shares", "Not permitted under AAOIFI rules", "Standard 21, clause 3/13: options contracts on shares are not permitted; Standard 57, clause 3/2/2 rules out contingent sales"],
+    ["Buying gold or gold ETF shares on margin", "Not permitted with an interest-bearing loan", "Standard 21, clause 3/5 forbids buying shares with an interest-bearing loan from a broker"],
     ["Shares in gold mining companies", "Permitted if the relevant Shariah parameters are met", "The company's own Shariah screening"],
 ], "How gold investment routes compare under AAOIFI Shari'ah Standard No. 57")}
 <p>The World Gold Council, which worked with AAOIFI on the standard, says it has supported the growth of gold investment accounts, physical gold ETFs, spot contracts and gold savings plans designed for Islamic finance. Our guide to <a href="/guides/gold-etfs-explained/">gold ETFs</a> explains how a fund holds its gold, and <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> compares the main routes on cost and risk.</p>
+
+<h2>Does buying an ETF share on an exchange meet the spot rule?</h2>
+<p><strong>This is where published views differ.</strong> Standard 57 says units of an ETF whose entire assets are gold follow the rulings for gold (clause 10/3), and for bars it accepts a certificate for an allocated bar issued on the trade date, "T+0" (clause 3/4). It does not say how long an exchange may take to settle a trade in fund units.</p>
+{tbl(["Point", "What the source says"], [
+    ["Exchange settlement in the US", "Since 28 May 2024, US securities trades, ETFs included, settle one business day after the trade (T+1), according to the SEC"],
+    ["Standard 57 for bars", "Certificate for a specific, allocated bar on the trade date (T+0)"],
+    ["Malaysia's Shariah Advisory Council, Islamic gold and silver ETFs", "Units represent allocated, segregated physical metal held by a custodian, and trading in units must be in cash and on a spot basis"],
+    ["SeekersGuidance answer by Shaykh Taha Abdul-Basser (2012)", "Buying gold ETF shares is not permissible, because the strict spot exchange of money for specific gold does not happen in practice"]], "How sources treat the spot rule for exchange-traded gold units")}
+<p>Funds that seek Shariah approval answer the question in their own documents, usually by holding allocated bars and naming the scholars who approved the structure. Screeners and scholars who reject exchange-traded gold point to the gap between the trade and the transfer of the gold. Read the fund's Shariah statement and ask a scholar which view to follow.</p>
 
 <h2>How national Shariah bodies rule on gold investment products</h2>
 <p>Some countries have their own rulings on gold investment products, and banks in those countries design their products to meet them. Malaysia has the most detailed published set.</p>
@@ -51,6 +64,9 @@ guide("is-gold-investment-halal", "Is gold investment halal? What the Shariah st
     ["Promises", "A one-sided promise (wa'd) may be used, but a price lock that works like a sale contract is prohibited", "22"],
 ], "Main points of Malaysia's Gold Investment Parameters, 96th Muzakarah, October 2011")}
 <p>Clause 10 limits the parameters to gold coins and bars and leaves jewellery out, which is why Malaysian rulings on jewellery instalments are handled separately (see the next section). Bank Negara Malaysia's Shariah Advisory Council, which rules for Islamic banks in Malaysia, discussed "Shariah Parameters on Gold and Silver Investment in Islamic Financial Products" at its 135th meeting on 28 May 2013, covering the contracting parties, the subject of the contract, offer and acceptance, and delivery. Our guide to <a href="/guides/how-to-buy-gold-in-malaysia/">buying gold in Malaysia</a> covers Kijang Emas and bank gold accounts, and the <a href="/gold-price/myr/">gold price in ringgit</a> page shows the current rate.</p>
+
+<h2>What mining share investors do with non-compliant income</h2>
+<p>AAOIFI Shari'ah Standard No. 21 on financial papers allows shares in a company with some prohibited income only within limits, including prohibited income of no more than 5% of total income and interest-bearing debt of no more than 30% of market capitalisation (clause 3/4). Whoever owns the share at the end of the company's financial period must give away the prohibited part of its earnings, a step called purification, whether or not a dividend was paid (clause 3/4/6). The amount is the company's total prohibited income divided by its number of shares, multiplied by the shares you own, and it may not be used for your own benefit, even to pay tax. Malaysia's Securities Commission screens listed companies with a 5% limit on non-compliant income and 33% limits on conventional cash and debt to total assets, so a company's status can differ between screening methods.</p>
 
 <h2>Checklist before you buy a gold product</h2>
 <p>These checks follow from AAOIFI Standard 57 and the Malaysian parameters. Ask for the answers in writing.</p>
@@ -105,4 +121,10 @@ guide("is-gold-investment-halal", "Is gold investment halal? What the Shariah st
                ("Federal Territory Mufti Office, Malaysia: Al-Kafi 1817, the ruling of purchasing gold by instalment", "https://muftiwp.gov.my/en/artikel/al-kafi-li-al-fatawi/4917-al-kafi-1817-the-ruling-of-purchasing-gold-by-instalment"),
                ("International Islamic Fiqh Academy: Resolution 84 (1/9)", "https://iifa-aifi.org/en/32503.html"),
                ("Maybank Islamic: Gold Investment Parameters (96th Muzakarah of the National Fatwa Council Committee, 13 to 15 October 2011)", "https://www.maybank.com/islamic/en/coe/fatwa/others/gold_investment_parameters.page"),
-               ("Bank Negara Malaysia: The Shariah Advisory Council 135th Meeting (28 May 2013)", "https://www.bnm.gov.my/-/sac-135th-meeting")])
+               ("Bank Negara Malaysia: The Shariah Advisory Council 135th Meeting (28 May 2013)", "https://www.bnm.gov.my/-/sac-135th-meeting"),
+               ("AAOIFI: Shari'ah Standard No. 21, Financial Paper (Shares and Bonds), copy published by the Philippine Stock Exchange", "https://documents.pse.com.ph/wp-content/uploads/sites/15/2021/04/AAOIFI-Sharia-Standard-No-21-Financial-Paper-1.pdf"),
+               ("Securities Commission Malaysia: Shariah-compliant securities screening methodology", "https://www.sc.com.my/development/icm/shariah-compliant-securities/shariah-compliant-securities-screening-methodology"),
+               ("Securities Commission Malaysia: Shariah parameters on Islamic ETFs based on gold and silver (7 October 2014)", "https://www.sc.com.my/resources/media/media-release/securities-commission-malaysia-issues-shariah-parameters-on-islamic-exchange-traded-fund-based-on-gold-and-silver"),
+               ("Maybank Islamic: Islamic exchange-traded fund based on gold and silver (Shariah Advisory Council resolution)", "https://www.maybank.com/islamic/en/coe/fatwa/islamic-capital-market/islamic_exchange.page"),
+               ("SEC Investor.gov: New T+1 settlement cycle, what investors need to know", "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin"),
+               ("SeekersGuidance: Is it permissible to buy shares of gold ETFs? (Shaykh Taha Abdul-Basser, 20 July 2012)", "https://seekersguidance.org/uncategorized/is-it-permissible-to-buy-shares-of-gold-etfs/")])

@@ -39,10 +39,19 @@ guide("how-to-buy-gold-in-ghana", "How to Buy Gold in Ghana: GoldBod Rules, Lice
 
 <h2>How GoldBod sets its price</h2>
 <p>GoldBod publishes an approved purchase price every business day, in cedis per pound. The price follows the LBMA gold price in US dollars, set twice a day in London, converted at a published exchange rate. These are GoldBod's own published figures for 30 December 2026:</p>
-{tbl(["GoldBod window, 30 Dec 2026", "LBMA price used (US$ an ounce)", "Discount", "Price per pound", "With miners' bonus"], [
-    ["10:30 AM to 2:59 PM", "3,548.30 (LBMA AM)", "0%", "GHS 9,879.00", "GHS 10,179.00"],
-    ["From 3:00 PM", "3,553.15 (LBMA PM)", "0%", "GHS 9,893.00", "GHS 10,193.00"]], "GoldBod approved purchase prices, 30 December 2026 (published figures, not a forecast)")}
-<p>The "pound" in these prices is a unit of Ghana's local gold trade, not the 453.6 g pound used for other goods: a 453.6 g pound of gold at the LBMA price above would be worth far more than GHS 9,879. Ask the buyer how many grams it counts as a pound before you compare a price per pound with a price per gram. The GHS 300 bonus is a temporary payment to licensed miners. For the dollar price of gold right now, see the <a href="/gold-price/usd/">gold price in US dollars</a>; to value a piece of jewellery by weight and karat, use the <a href="/tools/gold-value-calculator/">Gold Value Calculator</a>.</p>
+{tbl(["GoldBod window, 30 Dec 2026", "LBMA price used (US$ an ounce)", "Discount", "Price per pound", "About per gram (pound of 7.43 g)", "With miners' bonus"], [
+    ["10:30 AM to 2:59 PM", "3,548.30 (LBMA AM)", "0%", "GHS 9,879.00", "GHS 1,330", "GHS 10,179.00"],
+    ["From 3:00 PM", "3,553.15 (LBMA PM)", "0%", "GHS 9,893.00", "GHS 1,332", "GHS 10,193.00"]], "GoldBod approved purchase prices, 30 December 2026 (published figures, not a forecast; per gram column is our division by 7.43 g)")}
+<h3>How many grams is a GoldBod pound?</h3>
+<p><strong>A GoldBod pound works out to about 7.43 grams of pure gold, not the 453.6 g pound used for other goods.</strong> GoldBod does not state the weight on its price page, but it publishes every input, so the weight can be worked back. A December 2026 United Nations University policy brief on natural resources in Africa reached the same figure, about 7.43 g of pure gold, from GoldBod's posted price of 21 December.</p>
+{tbl(["Step, GoldBod price of 31 Dec 2026, 10:30 AM", "Figure"], [
+    ["LBMA AM price", "US$3,551.10 an ounce"],
+    ["Exchange rate GoldBod used", "GHS 11.92 to US$1"],
+    ["Price of one troy ounce (31.1035 g) in cedis", "GHS 42,329.11"],
+    ["Price of one gram in cedis", "GHS 1,360.91"],
+    ["GoldBod price per pound, 0% discount", "GHS 10,111.00"],
+    ["Grams in one pound (10,111.00 divided by 1,360.91)", "7.43 g"]], "Working the GoldBod pound back to grams (our calculation from GoldBod's published figures)")}
+<p>The same sum on GoldBod's price of 4 September 2026, as Modern Ghana reported it (LBMA US$4,415.40, GHS 11.262 to the dollar, GHS 11,878 a pound) also gives 7.43 g, so the unit has not changed with the price. Some private buyers may count a pound differently: ask how many grams they mean before you compare their price per pound with a price per gram. The <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists the standard units. The GHS 300 bonus is a temporary payment to licensed miners. For the dollar price of gold right now, see the <a href="/gold-price/usd/">gold price in US dollars</a>; to value a piece of jewellery by weight and karat, use the <a href="/tools/gold-value-calculator/">Gold Value Calculator</a>.</p>
 
 <h2>Gold scams linked to Ghana</h2>
 <p>Ghana is a common setting for advance fee fraud involving gold. The US Commercial Service in Accra lists the purchase, sale or payment in gold among the schemes it sees and advises extreme caution with any deal to buy, sell, trade or transport gold, noting that scammers often forge the documents. Common signs:</p>
@@ -61,6 +70,9 @@ guide("how-to-buy-gold-in-ghana", "How to Buy Gold in Ghana: GoldBod Rules, Lice
       keyfigs=[("Act 1140 assented", "2 April 2025"), ("Unlicensed trading an offence", "From 1 May 2025"), ("Licence holders", "Ghanaians only")],
       date="2026-12-30", cat="howto",
       sources=[("Ghana Gold Board (GoldBod): home page, exclusive rights and approved purchase price (30 December 2026)", "https://goldbod.gov.gh/"),
+               ("United Nations University: Africa Natural Resources Policy Brief 01, 2026 (December 2026)", "https://unu.edu/sites/default/files/2026-12/UNU_Africa_Natural_Resources_Policy_Brief_01_2026_EN.pdf"),
+               ("Ghana Gold Board (GoldBod): Notice, introduction of LBMA pricing regime (23 June 2026)", "https://goldbod.gov.gh/wp-content/uploads/2026/06/NOTICE-INTRODUCTION-OF-LBMA-PRICING-REGIME.pdf"),
+               ("Modern Ghana: Ghana GoldBod links gold price to LBMA benchmark (5 September 2026)", "https://www.modernghana.com/news/1525308/ghana-goldbod-links-gold-price-to-lbma-benchmark.html"),
                ("Ghana Gold Board (GoldBod): categories of licences (effective 23 April 2025)", "https://goldbod.gov.gh/licensing"),
                ("Ghana Gold Board (GoldBod): licence registry", "https://goldbod.gov.gh/license-registry"),
                ("US Commercial Service (trade.gov): Ghana scam and fraud alert", "https://www.trade.gov/market-intelligence/ghana-scam-and-fraud-alert"),
