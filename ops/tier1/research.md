@@ -1,1 +1,7 @@
 # Tier 1 research notes (A52)
+
+## 2026-12-31 (CEO, Bing Webmaster Tools Keyword Research and Ahrefs, owner's browser)
+- Bing 3-month impressions (30 Sep to 28 Dec 2026): gold price per gram 8.0K; gold price per gram today 7.8K; gold price today per gram 5.4K; price of gold per gram 3.2K; gold price today 2026 per gram 2.5K; 14k gold price per gram 2.9K (US 2.5K, CA 47, UK 27); 10k gold price per gram 1.2K (US 1K, CA 64); 14k 2.2K; 14k gold price 1K; 14k gold 889; 14 karat gold 780; 10k gold 473; gold per gram 1.9K; 1 gram of gold price 1.8K; how much is a gram of gold 1.2K. Google usually carries several times Bing's volume.
+- Bing suggested keywords for our site: us gold prices per ounce 854; today gold rate in international market 295; tally gold 276; today gold rate international 232.
+- Ahrefs (data as of 11 to 14 Dec): 15 tracked organic keywords; best "ibja gold rate today live" (450 a month, position 1, Mumbai page), "japan gold rate today" (350, position 6, JPY), "era gold price" (350, 6, EGP), "50 lal gold price in nepal" (350, 9, NPR). Keyword difficulty 0 on most.
+- Ahrefs backlinks: 148 referring domains, but nearly all are flagged SPAM by Ahrefs (auto-generated .xyz and .shop link farms, 0 dofollow links); real ones are pinterest.com (our pins) and voice.fi. Our true link profile is close to zero. No disavow: Google ignores such links and a disavow file is for manual actions.
