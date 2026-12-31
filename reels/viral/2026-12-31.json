@@ -1,0 +1,519 @@
+{
+ "id": "viral-2026-12-31",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "drive",
+ "title": "14KP isn't plated. The P means plumb",
+ "lesson": "On US-style karat stamps, a P or KP after the karat (14KP, 10KP) stands for plumb: the gold meets its stated karat (at least, per Brilliant Earth and Jewelry Secrets; 'exact' per Jewelers Mutual). GP in the same spot means gold plated. US law (15 USC 295) once let marked gold be up to half a karat under; from 1981 (Pub. L. 94-450, enacted 1 Oct 1976, effective five years later) the limit is three thousandths, seven with solder.",
+ "surprise": "A letter that sits where 'plated' would sit is a promise of full karat, and 10KP holds far more gold than 18K GP.",
+ "on_screen_hook": "14KP isn't plated. P means plumb.",
+ "words": 102,
+ "reveal_at_word": 76,
+ "planned_seconds": "about 34 at 3.0 words a second; 35 to 38 with holds and hits. Hold the render to 38 s.",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "14KP doesn't mean plated. That P means plumb!",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 27,
+   "usable": true,
+   "note": "Pick. Flat statement, the mark in the first two words, reversal plus an unknown word that opens the loop. Jewelers Mutual, Brilliant Earth, Jewelry Secrets all define P/KP as plumb.",
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "14KP isn't plated. P means plumb.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 27,
+   "usable": true,
+   "note": "Same claim in 6 words: used as the on-screen hook."
+  },
+  {
+   "n": 3,
+   "hook": "The P on your gold isn't plated.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "True, but 'your gold' assumes the viewer has a P mark; less clear which P."
+  },
+  {
+   "n": 4,
+   "hook": "GP means plated. KP means the opposite.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "'The opposite' is loose: KP is a purity promise, not the opposite of plating. Truth 4: not usable."
+  },
+  {
+   "n": 5,
+   "hook": "One letter on your ring flips its meaning.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 2,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "Vague; no mark on screen in second one."
+  },
+  {
+   "n": 6,
+   "hook": "KP and GP: one letter apart, opposite promises.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 25,
+   "usable": true,
+   "note": "True and visual, but two codes to decode in two seconds. Kept as beat 2."
+  },
+  {
+   "n": 7,
+   "hook": "10KP can hold more gold than 18K GP.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "True (Jewelers Mutual: 10KP is 41.7% gold; 18K GP is base metal under an 18K coat). Strong, but needs two decodes; kept as the twist."
+  },
+  {
+   "n": 8,
+   "hook": "That P after the karat is a promise.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "No mark named; weak image."
+  },
+  {
+   "n": 9,
+   "hook": "Most people think 14KP means plated.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 2,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 24,
+   "usable": false,
+   "note": "No source says most people think so (brief). Rejected."
+  },
+  {
+   "n": 10,
+   "hook": "14KP gold is purer than 14K gold.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "Overclaims: plumb means at least 14K; modern 14K may be only thousandths under. Rejected."
+  },
+  {
+   "n": 11,
+   "hook": "US law once let 14K gold be half a karat short.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 3,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "True (15 USC 295, 1976 note) but reel #94 already used it; kept as one line."
+  },
+  {
+   "n": 12,
+   "hook": "Plumb gold: the stamp that refuses to round down.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 20,
+   "usable": false,
+   "note": "Cute, unclear; 'round down' is a gloss."
+  },
+  {
+   "n": 13,
+   "hook": "Your 14KP ring is exactly 14 karat.",
+   "shock": 3,
+   "curiosity": 3,
+   "clarity": 5,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 22,
+   "usable": false,
+   "note": "'Exactly' is disputed (Brilliant Earth and Jewelry Secrets say at least). Rejected."
+  },
+  {
+   "n": 14,
+   "hook": "This tiny P means your gold is true.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "True (Jewelry Secrets: 'Plumb means TRUE'), softer shock."
+  },
+  {
+   "n": 15,
+   "hook": "Plated or plumb? Read the letter after the karat.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "A question opening; the playbook says statements win."
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "14KP doesn't mean plated. That P means plumb!",
+  "total": 27,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "14KP isn't plated. P means plumb.",
+   "highlight": [
+    "plated.",
+    "plumb."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "plated.",
+     "s": "impact"
+    },
+    {
+     "at": "plumb!",
+     "s": "impact"
+    }
+   ],
+   "say": "14KP doesn't mean plated. That P means plumb!",
+   "visual_note": "NEW VISUAL (suggest scene type 'plumbkp'): frame 1, no set-up: the inside of a gold ring band fills the left two thirds, '14KP' engraved huge; Tally points at the P. On 'plated.' a red 'PLATED?' tag swings toward the P and is knocked away; on 'plumb!' the P glows green with a hard hit. Same frame as the last story scene so the loop closes."
+  },
+  {
+   "type": "compare",
+   "title": "One letter apart",
+   "say": "Plated is GP, in the same spot. One letter apart. Opposite meanings.",
+   "sfx": [
+    {
+     "at": "GP,",
+     "s": "impact"
+    },
+    {
+     "at": "apart.",
+     "s": "pop"
+    },
+    {
+     "at": "meanings.",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "NEW VISUAL: split stamp: '14KP' (green tick) on the left band, '18K GP' (red) on the right band; the P and the GP pulse in the same position after the karat; an arrow labelled 'same spot' on 'spot'.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "P = plumb",
+   "text": "Plumb means true.",
+   "highlight": [
+    "true."
+   ],
+   "say": "Plumb means true: the gold meets its karat, or beats it.",
+   "sfx": [
+    {
+     "at": "true:",
+     "s": "ding"
+    },
+    {
+     "at": "beats",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "NEW VISUAL: a plumb line (a weight on a string) drops beside Tally and hangs dead straight on 'true'; then a gauge needle on the 14KP band settles on 14 and nudges just past it on 'beats it', label 'at least 14K'.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "number",
+   "label": "US law once allowed 14K gold to be short by up to",
+   "value": 0.5,
+   "suffix": " karat",
+   "sub": "before 1981",
+   "cue": "half",
+   "say": "Why? US law once let 14K be up to half a karat short!",
+   "sfx": [
+    {
+     "at": "law",
+     "s": "whoosh"
+    },
+    {
+     "at": "half",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A 14K block on a balance; a sliver labelled '1/2 karat' slides off on 'half', the pan lifts a little. Generic law-book icon, no seal.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "question"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "Plumb: no shortfall",
+   "text": "Today: a few thousandths",
+   "highlight": [
+    "thousandths"
+   ],
+   "say": "Plumb meant no shortfall. Today the limit is just a few thousandths.",
+   "sfx": [
+    {
+     "at": "shortfall.",
+     "s": "impact"
+    },
+    {
+     "at": "thousandths.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The sliver from the last scene shrinks to a hairline on 'thousandths'; small tag '3 to 7 parts in 1,000 since 1981' (7 only with solder).",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "compare",
+   "title": "The twist",
+   "say": "The twist: 10KP holds far more gold than 18K GP. That 18K is just the coat.",
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "10KP",
+     "s": "impact"
+    },
+    {
+     "at": "GP.",
+     "s": "impact"
+    },
+    {
+     "at": "coat.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "NEW VISUAL: two ring cross-sections side by side. Left '10KP': solid gold-alloy all through, tag '41.7% gold'. Right '18K GP': a base-metal core (grey-copper) with a hairline gold skin, tag 'base metal'; the skin pulses on 'coat'. 'not to scale'.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "confident",
+     "pose": "explain",
+     "pos": "center"
+    }
+   ],
+   "say": "Look at the letter after the karat inside yours. P is plumb. GP is plated.",
+   "sfx": [
+    {
+     "at": "inside",
+     "s": "whoosh"
+    },
+    {
+     "at": "plumb.",
+     "s": "ding"
+    },
+    {
+     "at": "plated.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Tally tilts a ring to the light and reads inside the band with a magnifier; green 'P = plumb' and red 'GP = plated' pills pop on their words."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "title": "14KP",
+   "highlight": [
+    "14KP"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "happy",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "say": "Save this for the next ring you check.",
+   "sfx": [
+    {
+     "at": "ring",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "Push back into the frame 1 band with '14KP' huge and the P glowing, so the replay lands on '14KP doesn't mean plated.'"
+  },
+  {
+   "type": "end",
+   "line": "14KP: P means plumb",
+   "cta": "Follow Tally for a new gold story every day",
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "title_options": [
+  {
+   "text": "14KP isn't plated. The P means plumb",
+   "pick": true
+  },
+  {
+   "text": "KP vs GP: one letter, opposite meanings"
+  },
+  {
+   "text": "The P after 14K means plumb, not plated"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "14KP doesn't mean plated. That P means plumb.\nPlumb means true: the gold meets the karat on the stamp, or beats it. Plated is GP, in the same spot after the karat. One letter apart, opposite meanings.\nWhy it mattered: US law once let gold marked 14K be up to half a karat short. Since 1981 the limit is three thousandths, seven with solder.\nThe twist: 10KP holds far more gold than 18K GP, where the 18K is only the coat over a base metal.\nLook at the letter after the karat inside yours. Save this for the next ring you check.\nWhat letters are after the karat inside your ring?",
+   "pick": true
+  },
+  {
+   "text": "14KP isn't plated. P means plumb.\nA P or KP after the karat means the gold meets its stated karat. GP after the karat means gold plated over a base metal.\nUS law once allowed gold marked 14K to be up to half a karat under; since 1981 it is three thousandths, seven with solder.\nSo 10KP holds far more gold than 18K GP.\nSave this for the next ring you check.\nHave you ever found a P inside a ring?"
+  },
+  {
+   "text": "One letter after the karat changes everything: P is plumb, GP is plated.\nPlumb means true: 14KP is at least 14 karat. 18K GP is a base metal under an 18 karat coat.\nSave this before you read your next stamp.\nWhich stamp is inside yours: K, KP or GP?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#goldstamp",
+    "#jewelrymarks",
+    "#14k",
+    "#goldjewelry"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#hallmark",
+    "#jewelrytips",
+    "#didyouknow"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#plumbgold",
+    "#goldplated",
+    "#jewelry",
+    "#vintagejewelry"
+   ]
+  }
+ ],
+ "caption": "14KP doesn't mean plated. That P means plumb.\nPlumb means true: the gold meets the karat on the stamp, or beats it. Plated is GP, in the same spot after the karat. One letter apart, opposite meanings.\nWhy it mattered: US law once let gold marked 14K be up to half a karat short. Since 1981 the limit is three thousandths, seven with solder.\nThe twist: 10KP holds far more gold than 18K GP, where the 18K is only the coat over a base metal.\nLook at the letter after the karat inside yours. Save this for the next ring you check.\nWhat letters are after the karat inside your ring?",
+ "hashtags": [
+  "#gold",
+  "#goldstamp",
+  "#jewelrymarks",
+  "#14k",
+  "#goldjewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-14kp-plumb",
+ "sources": [
+  "Jewelers Mutual, Gold markings and stamps (5 Sep 2023, modified 23 Sep 2025), opened 31 Dec 2026: \"A 'P' mark indicates the piece is plumb, meaning the gold purity is exact.\"; \"Example: '10KP' is exactly 41.7% gold.\"; \"'GP' stands for 'gold-plated'\" (thin layer of gold bonded to a base metal, usually copper, silver or brass); \"An '18K GP' stamp does not mean the piece is 18k gold but rather it is made of a base metal and plated with 18k gold.\" https://www.jewelersmutual.com/the-jewelry-box/gold-markings-and-stamps-jewelry",
+  "Brilliant Earth, Symbols stamped on jewelry (opened 31 Dec 2026; table row read from an extract): P / KP: plumb gold, purity at least the karat number and may be higher; GF / RGP / GEP / EP / HGE: gold-filled or gold-plated, not solid gold. https://www.brilliantearth.com/guides/symbols-stamped-on-jewelry-meaning/",
+  "Jewelry Secrets, Richard Scott, What's karat plumb? (19 Sep 2015), opened 31 Dec 2026: \"KP Means 'Karat Plumb'\"; \"Plumb means 'TRUE'.\"; \"It's at least the amount Stamped on the Item, or Greater (Never Less).\"; \"14KP is at least 14 Parts Gold or More.\" https://www.jewelry-secrets.com/Blog/whats-karat-plumb/comment-page-1/",
+  "15 U.S.C. 295, uscode.house.gov, opened 31 Dec 2026: fineness \"shall not be less by more than three one-thousandth parts\" (part without solder); whole article with solder \"seven one-thousandth parts\" (three for watchcases and flatware); 1976 note: Pub. L. 94-450 \"substituted 'three one-thousandth parts' for 'one-half of one carat'\"; effective \"five years after the date of enactment of this Act [Oct. 1, 1976]\". https://uscode.house.gov/us/usc/t15/s295/"
+ ],
+ "sources_checked": "31 Dec 2026, A46: the brief's Jewelers Mutual, Brilliant Earth and Jewelry Secrets pages and the US Code section (uscode.house.gov in place of the govinfo link) re-opened. Every spoken line confirmed: P/KP = plumb (all three jewellery sources); 'plumb means true' (Jewelry Secrets); 'meets its karat, or beats it' (Brilliant Earth 'at least ... may even be higher', Jewelry Secrets 'or Greater (Never Less)'; 'exactly' avoided because Jewelers Mutual says exact); GP = gold plated in the same position after the karat (Jewelers Mutual '18K GP'); up to half a karat short before 1981 and 'a few thousandths' today (15 USC 295 and the 1976 note: three, or seven with solder); 10KP far more gold than 18K GP (Jewelers Mutual: 10KP 41.7% gold; 18K GP a base metal plated with 18K gold). Not claimed: what most people think, when KP marks were used, that KP was created because of the law. Brilliant Earth's row came from an extract of the page, not verbatim text; the same meaning is verbatim on the other two jewellery pages.",
+ "caption_note": "The routine asks for a last caption line that is a question for comments; the playbook (A48, 31 Dec, instruction 3) asks for a save line and no comment ask. Each caption carries the save line, then one question last, as on 30 Dec. A47 may drop the question if the CEO prefers the playbook.",
+ "visual_note": "New visuals (see each scene): frame 1 ring band with '14KP' huge and the P glowing green after a red 'PLATED?' tag is knocked away; split stamp 14KP vs 18K GP 'same spot'; a plumb line hanging dead straight on 'true' and a gauge settling at or past 14; a balance losing a '1/2 karat' sliver that shrinks to a hairline; two ring cross-sections 10KP (alloy all through, 41.7% gold) vs 18K GP (base metal with a gold skin, not to scale); Tally reading inside a band with a magnifier; push back to frame 1 for the loop. The gpstamp scene (136) has a reusable cut band and slice; a new scene type 'plumbkp' with modes hook, split, plumb, balance, twist, check, loop would carry it. Generic objects only, no brand or maker's mark.",
+ "end_note": "Reveal of the twist at word 76 (10KP vs 18K GP), then the check, the save line over the frame 1 band, and the sign-off; the replay lands on '14KP doesn't mean plated.'"
+}
