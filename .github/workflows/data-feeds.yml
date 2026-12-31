@@ -1,0 +1,24 @@
+name: Data feeds
+on:
+  schedule:
+    - cron: "17 0 * * *"   # 06:17 Dhaka, before the morning review
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull Bing Webmaster and Cloudflare Web Analytics data
+        env:
+          BING_WMT_API_KEY: ${{ secrets.BING_WMT_API_KEY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python3 tools/data_feeds.py
+      - name: Save
+        run: |
+          git config user.name "data-feeds"
+          git config user.email "data-feeds@users.noreply.github.com"
+          git add ops/data/bing ops/data/cf
+          git commit -qm "Data feeds: Bing and Cloudflare $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; sleep $((5 + i * 3)); done; exit 1
