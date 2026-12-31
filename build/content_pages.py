@@ -7,6 +7,7 @@ from datetime import date
 UPDATED = "6 December 2026"
 EDITORIAL_UPDATED = "25 December 2026"  # A33: corrections log page linked
 TERMS_UPDATED = "12 December 2026"  # A35: open data licence exception
+PRIVACY_UPDATED = "31 December 2026"  # A33: Cloudflare Web Analytics paragraph (D118)
 # The tool count follows the TOOLS list (A41, 16 Dec: the page said eight while the grid shows more).
 _N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))
 
@@ -151,7 +152,7 @@ simple("/disclosures/", "Disclosures", "Gold Tally International's disclosures o
 
 simple("/privacy/", "Privacy policy", "How Gold Tally International collects, uses and protects personal information for price alerts, the newsletter and contact messages.",
        "Privacy policy", "We collect as little as we can, use it only for what you asked for, and never sell it.",
-       f'''<p class="muted small">Last updated {UPDATED}</p>
+       f'''<p class="muted small">Last updated {PRIVACY_UPDATED}</p>
 <h2>Who we are</h2>
 <p>Gold Tally International (goldtallyinternational.com) is operated by {COMPANY}, Dubai, United Arab Emirates, which is responsible for your personal information on this site. Contact: {EMAIL}.</p>
 <h2>What we collect</h2>
@@ -160,7 +161,9 @@ simple("/privacy/", "Privacy policy", "How Gold Tally International collects, us
 <li><strong>Technical data:</strong> our hosting provider records standard server logs, such as IP address, browser type and pages requested, to keep the site secure and working.</li>
 <li><strong>Your country:</strong> when you first open the site, our hosting provider works out your country from your IP address so prices can open in your currency. Only the two-letter country code reaches the page; we do not store your IP address or the country, and you can change the country at any time.</li>
 <li><strong>Your device:</strong> your currency and country choices are saved in your browser's local storage so pages open in your currency. They never leave your device.</li></ul>
-<p>We do not use advertising cookies or tracking pixels. If we add analytics, we will choose a privacy-respecting service and update this policy first.</p>
+<p>We do not use advertising cookies or tracking pixels.</p>
+<h2>Visitor counts</h2>
+<p>We use Cloudflare Web Analytics to count page views and measure how fast our pages load. It sets no cookies, stores nothing in your browser's local storage and does not track individual visitors across websites. Its script loads from static.cloudflareinsights.com, so, like the price services below, Cloudflare receives your IP address and browser details when your browser connects to it. We see only totals, such as visits per page, country and device type. Cloudflare's handling of this data is described in its <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">privacy policy</a>.</p>
 <h2>How we use it</h2>
 <p>We use your information only to send the alerts and emails you asked for, to reply to your messages, and to keep the site secure. Our legal bases are your consent (alerts and newsletter) and our legitimate interest in answering enquiries and running the site safely.</p>
 <h2>Who processes it</h2>
