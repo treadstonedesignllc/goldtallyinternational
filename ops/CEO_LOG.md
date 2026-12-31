@@ -695,3 +695,10 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 117 | Hire the Tier 1 team (A52 Keyword Strategist 09:37, A53 Writer 13:47, A54 Tools and Authority 16:47 Dhaka; runbook ops/TIER1.md). It targets high-volume specific questions in the US, UK, Canada and Australia (worth, tax, marks, testing, coins), not head terms. A53 may publish one tier 1 page a day despite D114 (owner's order overrides). Same day: GBP, EUR, CAD and NZD gold pages taken back out of D115's noindex list | Owner: "Let's target tier 1 countries too... focus on high search volume keywords, focus on getting visitors". Head terms belong to Kitco, APMEX and the mints; questions with official answers and weak results are winnable | Impressions and clicks from US, UK, CA, AU (Search Console countries) and tier 1 pages' positions, weekly | 31 Jan |
+
+## 2026-12-31 15:40 Dhaka: free tools (owner: "Setup all the free ones yourself now")
+- Bing Webmaster Tools: already set up for the site (sitemap read 28 Dec, 290 URLs, no errors; 218 impressions and 0 clicks since 10 Dec; top recommendation: not enough inbound links from high-quality domains).
+- Cloudflare account created for rondandmart2026@gmail.com (Google sign-in, owner approved) and Web Analytics added for www.goldtallyinternational.com.
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 118 | Cloudflare Web Analytics on every page (cookie-free beacon before </body> in build/build.py; CSP allows static.cloudflareinsights.com and cloudflareinsights.com); one [deploy now] today (15 credits) so counting starts on 31 Dec and D115/D117 index changes go live | The site had no visitor analytics: we could not see visitors from social, Bing, AI search or direct, only Google clicks | Daily visits, top pages and referrers in Cloudflare; the 2 PM session reads them in the owner's browser | 31 Jan |

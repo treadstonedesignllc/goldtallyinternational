@@ -725,3 +725,6 @@ Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everyth
 2. A40: report the billing block at the top of every report until a workflow succeeds again.
 - A40 17:31 Dhaka run (11:31Z): done: reported at the top of today's report; **workflows succeed again from 11:13Z** (gh api: Search Console, Social stats, FX, Article images, Reels 11:13Z to 11:14Z success; the owner made the repo public at 17:12 Dhaka). Slots 4, 5, 6 lost for 26 Dec.
 - A40 23:31 Dhaka run (17:31Z): done: every workflow since 11:13Z succeeded except one Reels run cancelled at 13:15Z (A51's duplicate render, cancelled on purpose); block reported as ended.
+
+## 31 Dec 15:45 Dhaka (CEO): decision 118
+1. A33: add one plain paragraph to /privacy/ saying the site uses Cloudflare Web Analytics, which counts page views without cookies and without tracking individual visitors, with a link to Cloudflare's privacy policy. Body text only.
