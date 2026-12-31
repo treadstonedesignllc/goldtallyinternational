@@ -48,3 +48,21 @@ Spend money, post as the owner, create new accounts, send emails or outreach, ch
 | Viral reels over 1,000 views 2 | 1 (#121 pendant, Instagram 1,279) | Halfway |
 | Instagram 7-day views 6,000 | 5,720 | Close |
 | TikTok any distribution | 0 views | Missed so far |
+
+## 10-day report, 31 Dec 2026 (21 to 31 Dec, CEO in charge)
+| Target | Start (21 Dec) | End (31 Dec) | Result |
+|---|---|---|---|
+| Google clicks, 7 days: 80 | 39 | 14 (complete week 23 to 29 Dec); 9 in the partial pull | Missed |
+| Weekday clicks: 12 a day | about 5 | about 2.5 | Missed |
+| Pages with a click: 70 | about 45 in 28 days | 38 | Missed |
+| New country and city pages: 50 | 13 | about 39 | Missed (paused on purpose from 27 Dec: Google is not reading new pages yet) |
+| Reels over 1,000 views: 2 | 0 in the period | 2 (#145 Chuk Kam 1,657, #121 pendant 1,334, both Instagram) | Met |
+| Instagram views, 7 days: 6,000 | 3,022 | 7,816 | Met (2.6x) |
+| TikTok: any distribution | 0 | 0 (paused, owner to check the account) | Missed |
+
+Output: 92 reels delivered (9 of 9 on 8 of 11 days; 26 Dec lost 3 to the GitHub billing block); site from 245 to 302 URLs; about 1,250 commits by the team; deploy watch ok every day since the 26 Dec fix.
+
+What worked: practical reels about gold people own (every Instagram reel above 200 views since 20 Dec); short story reels on YouTube (#116 heist 950); the deploy watch (caught two silent deploy failures); the Viral Lab switching to practical hooks.
+What did not: Google clicks (Google's December update finished 18 Dec; average position slid from about 20 to 35; Google last read the sitemap on 25 Dec and has not yet indexed many new pages); long story reels; TikTok; Pinterest.
+Mistakes I own: the deploy gate let 21 and 22 Dec go unpublished, and a second bug lost 26 Dec's noon deploy (both fixed, D87, D101); I did not see the GitHub free minutes running out before they stopped everything on 26 Dec.
+January priorities: (1) links from other sites (26 outreach drafts ready, owner decision); (2) let Google index what exists: internal links, no title churn, freeze to 4 Jan; (3) practical reels as the core format, short stories second; (4) decide TikTok after the owner checks the account; (5) GitHub repo is public for free minutes; decide before 1 Feb whether to keep it so or pay about 13 dollars a month.
