@@ -188,7 +188,7 @@
     "pose": "cheer"
    },
    "year_cue": "June",
-   "det_cue": "detectors",
+   "det_cue": "troops",
    "up_cue": "up.",
    "sfx": [
     {
@@ -196,7 +196,7 @@
      "s": "whoosh"
     },
     {
-     "at": "detectors",
+     "at": "troops",
      "s": "pop"
     },
     {

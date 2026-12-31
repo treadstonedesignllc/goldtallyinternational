@@ -28237,7 +28237,7 @@ function drawAlpgold(o, sc, lt) {
     o.fg.setAttribute("opacity", (fq * (.35 + .1 * Math.sin(lt * 9))).toFixed(2));
     o.smoke.forEach((c, k) => { const t = ((lt - k0 + .3) * .55 + k / 8) % 1, on = lt > k0 - .3; c.setAttribute("cx", (330 + (k % 2 ? 1 : -1) * (40 + 160 * t)).toFixed(1)); c.setAttribute("cy", (520 - 260 * t).toFixed(1)); c.setAttribute("r", (24 + 50 * t).toFixed(1)); c.setAttribute("opacity", on ? ((1 - t) * .75 * clamp((lt - k0 + .3) / .4, 0, 1)).toFixed(2) : 0); });
     pop(o.tBlock, eb(prog(lt, k0, .4)));
-    const bq = prog(lt, b0 - .2, .5); o.bag.setAttribute("opacity", bq > 0 ? 1 : 0); mcPut(o.bag, 470 * 0 + 330 + 200 * eo(bq), 60 + 520 * (bq * bq) * (1 - .0), 1, -20 * (1 - bq));
+    const bq = prog(lt, b0 - .2, .5); o.bag.setAttribute("opacity", bq > 0 ? 1 : 0); mcPut(o.bag, 330 + 200 * bq * bq * bq, 60 + 520 * bq * bq, 1, -20 * (1 - bq));
     if (bq >= 1) mcPut(o.bag, 530, 580, 1, 6 * Math.sin(Math.max(0, lt - b0) * 14) * Math.exp(-Math.max(0, lt - b0 - .3) * 3));
     const tq = eb(prog(lt, t0 - .1, .5));
     o.bars.forEach((e, k) => { e.setAttribute("opacity", clamp(tq * 2, 0, 1).toFixed(2)); mcPut(e, 530 + (k ? -30 : -90) * tq, 590 - (k ? 50 : 10) * tq, .6 + .4 * tq, (k ? 10 : -6) * tq); glowE(e, .9 * tq); });
