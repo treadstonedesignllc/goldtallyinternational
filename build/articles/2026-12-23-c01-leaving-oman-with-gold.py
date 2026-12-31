@@ -84,7 +84,7 @@ guide("leaving-oman-with-gold", "Leaving Oman With Gold: The OMR 6,000 Declarati
 <h2>Where you land: one line per country</h2>
 <p>Oman Customs only checks that you declare. What you pay depends on where you arrive:</p>
 <ul>
-<li><strong>India:</strong> 40 g of jewellery duty free for a woman and 20 g for anyone else, after more than a year abroad; bars and coins always pay duty. See <a href="/guides/bringing-gold-to-india-from-abroad/">bringing gold to India</a> (also <a href="/hi/guides/bringing-gold-to-india-from-abroad/" hreflang="hi">in Hindi</a>), and <a href="/guides/how-much-gold-can-you-keep-at-home-in-india/">how much gold you can keep at home in India</a> for the income tax search limits once it is there.</li>
+<li><strong>India:</strong> 40 g of jewellery duty free for a woman and 20 g for anyone else, after more than a year abroad; bars and coins always pay duty. See <a href="/guides/bringing-gold-to-india-from-abroad/">bringing gold to India</a> (also <a href="/hi/guides/bringing-gold-to-india-from-abroad/" hreflang="hi">in Hindi</a>), and <a href="/guides/how-much-gold-can-you-keep-at-home-in-india/">how much gold you can keep at home in India</a> for the income tax search limits once it is there; <a href="/guides/selling-gold-in-india/">selling gold in India</a> explains what a buyer deducts if you sell it later.</li>
 <li><strong>Pakistan:</strong> personal jewellery in reasonable quantity, with no gram or tola limit in the Baggage Rules. See <a href="/guides/bringing-gold-to-pakistan/">bringing gold to Pakistan</a>.</li>
 <li><strong>Bangladesh:</strong> 100 g of jewellery duty free once a year, plus one bar of up to 117 g with duty. See <a href="/guides/bringing-gold-to-bangladesh/">bringing gold to Bangladesh</a>.</li>
 <li><strong>Nepal:</strong> 25 g duty free for a man and 50 g for a woman, up to 100 g more with duty. See <a href="/guides/bringing-gold-to-nepal/">bringing gold to Nepal</a>.</li>
@@ -94,7 +94,7 @@ guide("leaving-oman-with-gold", "Leaving Oman With Gold: The OMR 6,000 Declarati
 <li><strong>Saudi Arabia:</strong> declare gold, worn jewellery included, and cash worth SAR 40,000 or more. See <a href="/guides/leaving-saudi-arabia-with-gold/">the Saudi declaration rule</a>.</li>
 <li><strong>Qatar, by road or air:</strong> declare gold, precious stones and cash worth QAR 50,000 or more on arrival. See <a href="/guides/leaving-qatar-with-gold/">the Qatar declaration rule</a>.</li>
 <li><strong>Kenya:</strong> jewellery you already own and wear pays no duty; new jewellery above the passenger allowance pays 25% import duty and 16% VAT, and gold bars are declared. See <a href="/guides/bringing-gold-to-kenya/">bringing gold to Kenya</a>.</li>
-<li><strong>Indonesia:</strong> gold bought abroad shares each passenger's USD 500 duty-free allowance, and above it pays 10% import duty plus VAT. See <a href="/guides/bringing-gold-to-indonesia/">bringing gold to Indonesia</a>.</li>
+<li><strong>Indonesia:</strong> gold bought abroad shares each passenger's USD 500 duty-free allowance, and above it pays 10% import duty plus VAT. See <a href="/guides/bringing-gold-to-indonesia/">bringing gold to Indonesia</a>; <a href="/guides/how-to-buy-gold-in-indonesia/">how to buy gold in Indonesia</a> covers bars, jewellery and the tax on each there.</li>
 </ul>
 
 <h2>Coming back into Oman</h2>
