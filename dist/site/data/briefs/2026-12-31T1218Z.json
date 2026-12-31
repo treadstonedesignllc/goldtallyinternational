@@ -2,11 +2,11 @@
   "updated": "2026-12-31T12:18:00Z",
   "price_note": "Spot gold rose 1.3% to $3,571.14 an ounce on Thursday 31 December, Bloomberg reported, recovering from its lowest level since 25 November, while Reuters said it is still set for its biggest yearly fall since 2013.",
   "fundamental": {
-    "score": -0.21,
+    "score": -0.25,
     "confidence": "Medium"
   },
   "headline": "Gold up about 1% on the last day of 2026 as oil jumps on Iran reports and copper rallies on tariffs",
-  "summary": "Spot gold rose 1.3% to $3,571.14 on 31 December, Bloomberg reported, but Reuters said it is set for its biggest yearly decline since 2013 and a fourth monthly loss. On the bearish side, the minutes of the Fed's December meeting showed almost all officials expect further rate rises, CME FedWatch shows an 85% chance of a January rise, the dollar index reached a 22-month high of 107.07 and the 10-year Treasury yield rose to about 5.13%. On the bullish side, Iran's army says seven tankers caught fire after hitting mines in the Strait of Hormuz, US President Donald Trump is weighing renewed strikes on Iran, Brent crude rose more than 4%, and a new 15% US tariff on refined copper lifted metals. Bearish weight is 7 and bullish weight 4 out of 13, a raw reading of -0.46, adjusted by 0.25 towards zero to -0.21 because a January rate rise is already largely priced in; confidence is medium because the factors are less one-sided than before. The reading is less negative than the last brief (-0.48) because the copper tariff rally and higher oil add new weight on the supportive side.",
+  "summary": "Spot gold rose 1.3% to $3,571.14 on 31 December, Bloomberg reported, but Reuters said it is set for its biggest yearly decline since 2013 and a fourth monthly loss. On the bearish side, the minutes of the Fed's December meeting showed almost all officials expect further rate rises, CME FedWatch shows an 85% chance of a January rise, the dollar index reached a 22-month high of 107.07 and the 10-year Treasury yield rose to about 5.13%. On the bullish side, Iran's army says seven tankers caught fire after hitting mines in the Strait of Hormuz, US President Donald Trump is weighing renewed strikes on Iran, Brent crude rose more than 4%, and a new 15% US tariff on refined copper lifted metals. Bearish weight is 7 and bullish weight 4 out of 12, a raw reading of -0.50, adjusted by 0.25 towards zero to -0.25 because a January rate rise is already largely priced in; confidence is medium because the factors are less one-sided than before. The reading is less negative than the last brief (-0.48) because the copper tariff rally and higher oil add new weight on the supportive side.",
   "factors": [
     {
       "name": "US interest rates",
@@ -421,7 +421,7 @@
     },
     {
       "updated": "2026-12-31T12:18:00Z",
-      "fundamental": -0.21
+      "fundamental": -0.25
     }
   ]
 }
