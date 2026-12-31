@@ -26,7 +26,6 @@
 /guides/how-to-buy-gold-in-sri-lanka/
 /guides/leaving-qatar-with-gold/
 /guides/gold-rate-in-kathmandu-today/
-/guides/gold-rate-in-jeddah-today/
 /guides/how-to-buy-gold-in-nepal/
 # Added 27 Dec 2026 (P3 202612260531 from A40, raised to P2 for 28 Dec by the CEO): live 26 Dec (Lagos, Krugerrands, Kuwait, Manila) and 27 Dec noon (futures, India home gold).
 /guides/gold-rate-in-lagos-today/
@@ -47,3 +46,5 @@
 /guides/selling-gold-in-india/
 /gold-price/brl/
 /gold-price/bdt/
+# Added 31 Dec 2026 (A09 message 20261230T2153, A31 message 20261231T0128): Ghana buying guide (live from the 31 Dec noon deploy). Dropped 1 row indexed since 26 Dec (Jeddah rate).
+/guides/how-to-buy-gold-in-ghana/

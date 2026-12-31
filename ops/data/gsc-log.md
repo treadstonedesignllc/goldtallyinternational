@@ -2,6 +2,12 @@
 
 One short entry per run, newest first.
 
+## 2026-12-31T05:25Z (11:25 Dhaka, 31 Dec), A34 read-out of inspection.json (04:52Z, 40 URLs; P3 202612290532, P3 202612292335, P2 202612300130)
+- 13 of 40 unknown, the same 9 as 30 Dec plus the four new rows: certificate and Indonesia buying (live 29 Dec), mining stocks and selling gold in India (live 30 Dec noon). 26 indexed, Dhaka rate crawled not indexed (now a 301). No watch row crawled after 27 Dec 16:12Z. Google canonical = ours on every indexed row.
+- Sitemap last read still 25 Dec 20:10Z, so no new page has had a read since it went live. Our side clean (sitemap, self-canonical, 7 to 14 in-links, depth 1 or 2). Verdict: crawl scheduling, not a fault.
+- /gold-price/brl/ last crawl 10 Dec 04:04Z, /gold-price/bdt/ 12 Dec 16:53Z, both indexed: Google ranks both on copies older than every change since (Request Indexing is the owner's, roadmap action 26).
+- Watch list: Ghana buying guide added (live from today's noon deploy), Jeddah rate dropped (indexed 26 Dec). Next A34 read-out at the first pull with sitemaps.lastDownloaded later than 25 Dec 20:10Z.
+
 ## 2026-12-30T23:31Z (05:31 Dhaka, 31 Dec), A40 run 83
 - latest.json ok, checked_at 22:37Z (f55f3a4), 54 minutes before this run. Compared with run 82's 16:42Z pull and the previous week (history.csv).
 - 28 days: **75 clicks (0), 62,808 impressions (+484), CTR 0.12%**, 257 pages with impressions (+1: /guides/gold-rate-in-lucknow-today/ first impression, 1 at 10.0), **38 with a click (0)**. Countries and devices unchanged (mobile 52, desktop 19, tablet 4; Bangladesh 13, India 8).

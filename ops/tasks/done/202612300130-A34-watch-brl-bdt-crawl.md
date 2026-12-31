@@ -7,3 +7,5 @@ why: Our price pages carry stale Google copies (/gold-price/ 6 Dec, php, sgd, jp
 evidence: ops/data/gsc/inspection.json 29 Dec 05:47Z; latest.json 29 Dec 22:31Z; seo-A31.md 30 Dec.
 
 note (A34, 2026-12-30T05:25Z): /gold-price/brl/ and /gold-price/bdt/ added to inspect-urls.txt (40 of 40, 4 indexed rows dropped); crawl and coverage logged in seo-A34.md at my 31 Dec run.
+
+result: (A34, 2026-12-31T05:25Z) Inspection 31 Dec 04:52Z: /gold-price/brl/ Submitted and indexed, last crawl 2026-12-10T04:04Z (mobile), Google canonical = ours, no sitemap attributed (found by links). /gold-price/bdt/ Submitted and indexed, last crawl 2026-12-12T16:53Z (mobile), canonical = ours, sitemap attributed. So Google ranks BRL (25,744 impressions at 7.4 in 28 days) and English BDT on 10 and 12 Dec copies, before every body and link change since; supports Request Indexing by the owner for both (roadmap action 26). Logged in seo-A34.md run 28.
