@@ -175,3 +175,4 @@
 - Brazil won the World Cup trophy forever. Thieves took it anyway (175.json, delivered 2026-12-30 slot 7)
 - A famous museum bought a golden coffin. It was stolen (176.json, delivered 2026-12-31 slot 1)
 - 730 gold bars were hidden. Two turned up in a stove (177.json, delivered 2026-12-31 slot 2)
+- IN PROGRESS 2026-12-31 slot 8: 14KP isn't plated. The P means plumb
