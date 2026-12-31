@@ -269,6 +269,7 @@ def home_page():
         ("/bn/guides/how-to-buy-gold-in-bangladesh/", "Gold কেনার নিয়ম", "BAJUS রেট, দামের ভেতরে ভ্যাট, মজুরি, রসিদ আর বিক্রিতে কত কাটে। বাংলায়।"),
         ("/bn/guides/bajus-gold-price-history/", "BAJUS দামের ইতিহাস", "জুন ২০২৬ থেকে BAJUS এর প্রতিটি দাম পরিবর্তন, তারিখ ও খবরের উৎসসহ। বাংলায়।"),
         ("/bn/guides/vori-to-gram/", "ভরি থেকে গ্রাম", "১ ভরি = ১১.৬৬৪ গ্রাম = ১৬ আনা। গ্রাম থেকে ভরি, আনা, রতির টেবিল আর খাঁটি Gold এর হিসাব। বাংলায়।"),
+        ("/bn/guides/gold-karats-explained/", "ক্যারেট ও বিশুদ্ধতা", "২২, ২১, ১৮ ক্যারেট আর সনাতন পদ্ধতি: কোনটিতে কতটা খাঁটি Gold, আর প্রতি গ্রাম খাঁটি Gold এর দাম। বাংলায়।"),
         ("/tools/gold-unit-converter/", "একক রূপান্তর", "গ্রাম, তোলা, ট্রয় আউন্স ও আরও একক। ইংরেজিতে।"),
     ]
     cards = "".join(f'<a class="tcard" href="{h}"><h3>{n}</h3><p>{d}</p><span class="go arrow">খুলুন </span></a>' for h, n, d in tools)
@@ -686,7 +687,7 @@ def buy_page():
 <h2>বিক্রির মুনাফায় কর</h2>
 <p>The Daily Star জানিয়েছে, চূড়ান্ত অর্থ আইন ২০২৬ এ Gold ও গহনা বিক্রির মুনাফায় মূলধনী লাভ কর ১৫% প্রস্তাব থেকে কমিয়ে ৫% রাখা হয়েছে। কেনার রসিদই আপনার ক্রয়মূল্যের প্রমাণ। নিজের ক্ষেত্রে কর প্রযোজ্য কিনা, তা কর উপদেষ্টা বা NBR এর কাছে জেনে নিন।</p>
 <h2>খাঁটি কিনা যাচাই</h2>
-<p>দোকান ইলেকট্রনিক বা XRF যন্ত্রে গহনা পরীক্ষা করে রিডিং দেখাতে পারে কিনা জিজ্ঞেস করুন। গহনার গায়ের ছাপ কাজের, তবে রসিদে লেখা ক্যারেটই পরে আপনার নির্ভরযোগ্য প্রমাণ। সনাতন পদ্ধতির Gold কিনলে দোকান এর বিশুদ্ধতা কত ধরছে, তাও রসিদে লিখিয়ে নিন। বিস্তারিত পড়ুন <a href="/guides/how-to-tell-if-gold-is-real/">How to tell if gold is real</a> (ইংরেজিতে)।</p>
+<p>দোকান ইলেকট্রনিক বা XRF যন্ত্রে গহনা পরীক্ষা করে রিডিং দেখাতে পারে কিনা জিজ্ঞেস করুন। গহনার গায়ের ছাপ কাজের, তবে রসিদে লেখা ক্যারেটই পরে আপনার নির্ভরযোগ্য প্রমাণ। সনাতন পদ্ধতির Gold কিনলে দোকান এর বিশুদ্ধতা কত ধরছে, তাও রসিদে লিখিয়ে নিন। কোন ক্যারেটে কতটা খাঁটি Gold থাকে, দেখুন <a href="/bn/guides/gold-karats-explained/">২২, ২১, ১৮ ক্যারেট ও সনাতন Gold</a> পাতায়। বিস্তারিত পড়ুন <a href="/guides/how-to-tell-if-gold-is-real/">How to tell if gold is real</a> (ইংরেজিতে)।</p>
 </div><div><h2 style="margin-bottom:12px">সাধারণ প্রশ্ন</h2>{faq_html(faqs)}
 <div class="prose"><h2 style="margin:28px 0 12px">আরও দেখুন</h2>
 <ul>
@@ -723,3 +724,4 @@ import content_local_ur  # noqa: E402,F401  Urdu pages (A12)
 import content_local_hi  # noqa: E402,F401  Hindi pages (A12)
 import content_local_bn_history  # noqa: E402,F401  Bangla BAJUS history (A12, 24 Dec)
 import content_local_bn_units  # noqa: E402,F401  Bangla vori to gram (A12, 25 Dec)
+import content_local_bn_karat  # noqa: E402,F401  Bangla karat guide (A12, 31 Dec)
