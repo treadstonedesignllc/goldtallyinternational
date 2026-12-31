@@ -179,3 +179,4 @@
 - A pickaxe broke a London cellar floor. Out came 500 jewels (179.json, delivered 2026-12-31 slot 3)
 - He bet his gold mine fortune on desert sand (180.json, delivered 2026-12-31 slot 9)
 - Portuguese gold says 800. That's more gold than 18K (181.json, delivered 2026-12-31 slot 4)
+- IN PROGRESS 2026-12-31 slot 5: Looters took Tutankhamun's gilded statues from Egypt's museum (182.json, pitch #230)
