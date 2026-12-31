@@ -186,7 +186,7 @@
     }
    ],
    "visual_note": "The ledger closes on 'dropped,'; the head mark fades to a dotted outline on 'vanished'; a timeline bar lights from 1784 to 1890 on '1890.'.",
-   "say": "Here's the twist. In 1890, the tax was dropped, and the head vanished with it. So a royal head dates your piece to between 1784 and 1890."
+   "say": "Here's the twist. In 1890, the tax was dropped, and the head vanished with it. So that duty head dates your piece to between 1784 and 1890."
   },
   {
    "type": "rows",
@@ -232,7 +232,7 @@
    "title": "Read the marks on old British gold",
    "rows": [
     [
-     "Royal head",
+     "Duty head",
      "tax paid, 1784 to 1890"
     ],
     [
@@ -265,11 +265,11 @@
     }
    ],
    "visual_note": "The hook locket returns so the reel ends on its object: a hand holds a magnifier over the row of marks; the head lights amber with 'tax paid' on 'paid.', the crown and number light gold with 'carat' on 'carat.'.",
-   "say": "So grab a magnifier. The head means tax paid. The number by the crown tells you the carat."
+   "say": "So grab a magnifier. The duty head means tax paid. The number by the crown tells you the carat."
   },
   {
    "type": "end",
-   "line": "Royal head = tax paid. Crown + number = carat",
+   "line": "Duty head = tax paid. Crown + number = carat",
    "cta": "Follow Tally for a new gold story every day",
    "with": {
     "who": "tally",
@@ -279,7 +279,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "That tiny king's head on old British gold is a tax receipt.\n\nIn 1784 Parliament added a new duty on gold, and with it a new hallmark: the sovereign's head, or duty mark, struck when the piece was assayed to show the tax had been paid. The head turned to face the other way in 1786. When the tax was withdrawn in 1890, the head mark disappeared with it, so a royal head among the marks dates a piece to between 1784 and 1890.\n\nThe carat is in a different mark: a crown with 18 for 18 carat (from 1798), a crown with 22 for 22 carat (from 1844).\n\nSave this for the next time you sort old family gold: take a magnifier, find the crown, read the number beside it.\n\nWhat marks are on your oldest piece? Tell me in the comments.\n\nFollow for a new gold story every day.",
+ "caption": "That tiny king's head on old British gold is a tax receipt.\n\nIn 1784 Parliament added a new duty on gold, and with it a new hallmark: the sovereign's head, or duty mark, struck when the piece was assayed to show the tax had been paid. The head turned to face the other way in 1786. When the tax was withdrawn in 1890, the head mark disappeared with it, so the duty head among the marks dates a piece to between 1784 and 1890.\n\nThe carat is in a different mark: a crown with 18 for 18 carat (from 1798), a crown with 22 for 22 carat (from 1844).\n\nSave this for the next time you sort old family gold: take a magnifier, find the crown, read the number beside it.\n\nWhat marks are on your oldest piece? Tell me in the comments.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#hallmark",
@@ -296,5 +296,5 @@
   "Pragnell, Antique gold hallmarks guide (opened 2026-12-31): 'duty marks (used from 1784 to 1890)'; 'The standard mark indicates the precise purity of the gold'. https://www.pragnell.co.uk/guides/antique-jewellery/antique-gold-hallmarks",
   "The Goldsmiths' Company, history of hallmarking (opened 2026-12-31): same wording as Assay Office London on the new duty to gold, the sovereign's head, the 1786 change and the withdrawal. https://dunstan.thegoldsmiths.co.uk/company/history/hallmarking"
  ],
- "notes": "Draft by A36, 2026-12-31 (14:07 Dhaka run, practical first per reels/DAILY.md), from backlog pitch 234 [practical], the stamp-that-lies shape A42 asked for (20261229T1217, 20261230T1215: name the mark in the first second). Direct fetch refused (permission timeout); search then fetch opened Assay Office London, Antiques Trade Gazette, The Met, Pragnell and the Goldsmiths' Company. Fact care: no opened page says the head 'says nothing about purity', so the voice says it 'isn't about the gold' and 'the gold is in a different mark' (Pragnell: the standard mark indicates the purity). 'Parliament brought back a duty on silver' = Assay Office 're-impose duty on silver'. 'Struck when the piece was tested' = Met 'at the time of assay'. Which monarch faced which way is not said (no source). The 1854 9, 12, 15 carat marks are left out: Assay Office says 9, 12 and 15, the Goldsmiths' page says 15, 13 and 9. Whether every kind of gold article paid the duty is not claimed (no source lists exemptions). Hook says 'king's head' (pitch wording, A42 shape); scene 6 and the rows say 'royal head' because Queen Victoria reigned from 1837 to the end of the duty. Keep apart from 86.json (UK under 1 gram), 163.json (Birmingham anchor). Link: /guides/gold-hallmarks-explained/. For slot 4 or 6 (D94)."
+ "notes": "Draft by A36, 2026-12-31 (14:07 Dhaka run, practical first per reels/DAILY.md), from backlog pitch 234 [practical], the stamp-that-lies shape A42 asked for (20261229T1217, 20261230T1215: name the mark in the first second). Direct fetch refused (permission timeout); search then fetch opened Assay Office London, Antiques Trade Gazette, The Met, Pragnell and the Goldsmiths' Company. Fact care: no opened page says the head 'says nothing about purity', so the voice says it 'isn't about the gold' and 'the gold is in a different mark' (Pragnell: the standard mark indicates the purity). 'Parliament brought back a duty on silver' = Assay Office 're-impose duty on silver'. 'Struck when the piece was tested' = Met 'at the time of assay'. Which monarch faced which way is not said (no source). The 1854 9, 12, 15 carat marks are left out: Assay Office says 9, 12 and 15, the Goldsmiths' page says 15, 13 and 9. Whether every kind of gold article paid the duty is not claimed (no source lists exemptions). Hook says 'king's head' (pitch wording, A42 shape); scene 6 and the rows say 'royal head' because Queen Victoria reigned from 1837 to the end of the duty. Keep apart from 86.json (UK under 1 gram), 163.json (Birmingham anchor). Link: /guides/gold-hallmarks-explained/. For slot 4 or 6 (D94). A39 2026-12-31: 'a royal head dates your piece' narrowed to 'that duty head' (scene 6, scene 8, rows, end line, caption): later commemorative marks can also show a royal head, and the opened sources date only the duty mark."
 }

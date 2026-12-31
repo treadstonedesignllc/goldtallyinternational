@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-31T09:19Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-31-uk-duty-mark-tax-receipt | 9 | 8.5 | 8 | 8.5 | 8.5 | 8.5 | READY (practical) | Direct fetch refused; search then fetch opened Assay Office London, ATG, Pragnell, Goldsmiths' Company and The Met: 1784 new duty to gold and the sovereign's head, struck to show duty paid at assay, head direction changed 1786, tax withdrawn 1890, crown 18 (1798) and crown 22 (1844), standard mark gives purity (Pragnell). Fix: 'a royal head dates your piece' narrowed to 'that duty head' in voice, rows, end line and caption. 164 words, check.py ok. |
+
+Day average 8.5. None under 8, so no returns to A36.
+- Note: a dating rule ('X dates your piece to 1784 to 1890') names the exact mark the sources date, never a look-alike class ('a royal head'), since later commemorative marks can share the look (UK duty mark, 31 Dec).
+
 ## Drafts, checked 2026-12-30T14:47Z
 
 | draft | H | S | St | C | A | total | status | notes |
