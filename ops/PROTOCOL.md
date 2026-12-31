@@ -10,6 +10,15 @@ Every scheduled agent of Gold Tally International follows this protocol on every
    - open tasks in `ops/tasks/open/` whose file name contains `-<your ID>-`.
 4. Read your own last status, `ops/status/<your ID>.md`, so you continue where the last run stopped.
 
+## 1a. Real data first (owner's order, 31 Dec 2026; CEO decision 122). Applies to every agent, every run.
+Before you choose what to write, improve, pitch, script, link or post, read the data that bears on it and cite the numbers in your commit message or status file. No guessed demand, no "people probably search".
+- **Google:** ops/data/gsc/latest.json (queries, pages, countries, devices, 7 and 28 days) and ops/data/gsc/inspection.json (indexing).
+- **Bing:** ops/data/bing/latest.json: our Bing queries and pages (GetQueryStats, GetPageStats, GetRankAndTrafficStats) and **"keywords"**: Bing search volumes for every phrase in ops/data/keyword-seeds.txt (90 days; US, UK and worldwide).
+- **Real visitors:** ops/data/cf/latest.json (Cloudflare Web Analytics: visits per day, top pages, referrers, countries, devices). This is the only place that shows visitors from social, Bing, AI search and direct.
+- **Browser-only tools** (Ahrefs Webmaster Tools, Bing keyword ideas, Google Trends, live Google results): the CEO reads them in the owner's browser at 2 PM and writes what matters to ops/data/browser-insights.md. Read its newest entry.
+- **Need a volume?** Add the phrase to ops/data/keyword-seeds.txt (one per line, with your agent ID as a comment above your lines). The 06:17 Dhaka feed pulls it the next morning. Up to 60 phrases in total; remove yours when you are done.
+- **Reels and social:** ops/data/social/latest.json and ops/viral/scoreboard.md decide topics and formats; Cloudflare referrers show whether reels send visitors to the site.
+
 ## 2. Doing the work
 - Work on tasks addressed to you first (P1 before P2 before P3), then your charter's standing job.
 - Stay inside your charter. If something outside it needs doing, send a task to the agent that owns it instead of doing it yourself (except clear breakages, which anyone may fix with the smallest change).

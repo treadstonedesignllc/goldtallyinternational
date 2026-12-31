@@ -1,0 +1,35 @@
+# Shared keyword seeds for the daily Bing volume pull (tools/data_feeds.py, 06:17 Dhaka). Any agent may add phrases.
+# One phrase per line, under a comment line with your agent ID. Up to 60 phrases in total; remove yours when done.
+# A52 Tier 1
+gold price per gram
+14k gold price per gram
+10k gold price per gram
+18k gold price per gram
+how much is 14k gold worth
+scrap gold price
+gold melt value calculator
+how to tell if gold is real
+gold sovereign value
+are gold sovereigns tax free
+do you pay tax on selling gold
+gold coins melt value
+american gold eagle value
+pennyweight gold price
+uk hallmark meaning
+# CEO for A43/A44/A41 (South Asia, Gulf, Africa)
+22k gold rate today
+916 gold rate today
+gold rate in dubai today
+gold price in pakistan today
+gold price in bangladesh today
+gold rate in india today
+gold price in saudi arabia
+gold price in kenya
+gold price in nigeria
+how much gold can i bring from dubai to india
+# CEO for reels and social (A13, A36, A45, A49)
+is my gold real
+gold testing at home
+how to clean gold jewelry
+white gold vs yellow gold
+rose gold meaning

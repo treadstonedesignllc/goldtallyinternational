@@ -37,12 +37,12 @@ def bing():
             out[name] = get(base + name + "?" + q).get("d", [])
         except Exception as e:
             out[name] = {"error": str(e)[:200]}
-    # Keyword volumes for the Tier 1 strategist (A52): seeds in ops/tier1/seeds.txt, one phrase per line.
-    seeds = pathlib.Path("ops/tier1/seeds.txt")
+    # Keyword volumes for the Tier 1 strategist (A52): seeds in ops/data/keyword-seeds.txt, one phrase per line.
+    seeds = pathlib.Path("ops/data/keyword-seeds.txt")
     kw = {}
     if seeds.exists():
         end = datetime.date.today(); start = end - datetime.timedelta(days=90)
-        for phrase in [l.strip() for l in seeds.read_text().splitlines() if l.strip() and not l.startswith("#")][:40]:
+        for phrase in [l.strip() for l in seeds.read_text().splitlines() if l.strip() and not l.startswith("#")][:60]:
             for country in ("us", "gb", ""):
                 qs = urllib.parse.urlencode({"q": phrase, "country": country, "language": "en-US",
                                              "startDate": start.isoformat(), "endDate": end.isoformat(), "apikey": key})
