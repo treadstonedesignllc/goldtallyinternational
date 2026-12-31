@@ -1,6 +1,6 @@
 To: support@bankbazaar.com
 Subject: Your Dubai to India gold page still gives the 2016 rupee caps
-Status: ready
+Status: sent 2026-12-31 by the CEO (owner approved; page re-checked 31 Dec: caps still there, "Updated On 31 Dec 2026")
 
 Hello,
 
