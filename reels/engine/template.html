@@ -24985,10 +24985,10 @@ function drawDarcy(o, sc, lt) {
     place(o.banker, dcMan({ who: "banker", arms: "down" }), 720 + 200 * bq, 690, .95, true);
     place(o.burmah, dcMan({ who: "burmah", arms: "shake", walk: bq < 1 ? lt * 9 : 0 }), 1060 - 700 * bq, 690, .95, true);
     o.burmah.setAttribute("opacity", clamp(bq * 2, 0, 1).toFixed(2));
-    o.cert.setAttribute("transform", "translate(" + (340 + 240 * sl).toFixed(1) + " 460) rotate(-6) scale(.5)");
+    o.cert.setAttribute("transform", "translate(" + (360 + 220 * sl).toFixed(1) + " 430) rotate(-6) scale(.78)");
     o.cert.setAttribute("opacity", (1 - eo(prog(lt, b0 - .5, .3))).toFixed(2));
     const ms = eo(prog(lt, m0 + .5, .2));
-    o.mstamp.setAttribute("opacity", (clamp(ms * 2, 0, 1) * (1 - eo(prog(lt, b0 - .5, .3)))).toFixed(2)); o.mstamp.setAttribute("transform", "translate(" + (340 + 240 * sl).toFixed(1) + " 460) rotate(-10) scale(" + (1.6 - .6 * ms).toFixed(2) + ")");
+    o.mstamp.setAttribute("opacity", (clamp(ms * 2, 0, 1) * (1 - eo(prog(lt, b0 - .5, .3)))).toFixed(2)); o.mstamp.setAttribute("transform", "translate(" + (360 + 220 * sl).toFixed(1) + " 440) rotate(-10) scale(" + (2.2 - .8 * ms).toFixed(2) + ")");
     o.line.setAttribute("stroke-dashoffset", (400 * (1 - eo(prog(lt, f0 - .2, 1)))).toFixed(1));
     popIn(o.tFall, eb(prog(lt, f0 - .1, .4)), 300, 170);
     popIn(o.tBur, eb(prog(lt, b0 - .1, .4)), 468, 640);
@@ -25019,15 +25019,15 @@ function drawDarcy(o, sc, lt) {
     o.drop.setAttribute("opacity", (dq > 0 && dq < 1 ? 1 : 0).toString()); o.drop.setAttribute("transform", "translate(" + (330 + 40 * dq).toFixed(1) + " " + (470 + 170 * dq * dq).toFixed(1) + ") rotate(" + (200 * dq).toFixed(0) + ")");
     const go = lt > g0 - .1, gq = eo(prog(lt, g0 - .1, .6));
     o.rig.setAttribute("transform", "translate(" + (go ? 4 * Math.sin(lt * 50) * (1 - gq * .5) : (lt > k0 ? 1.5 * Math.sin(lt * 30) : 0)).toFixed(1) + " 0)");
-    o.gush.setAttribute("opacity", gq.toFixed(2)); o.gush.innerHTML = '<g transform="translate(468 380)">' + dcGush(300 * gq + 20, lt) + '</g>';
+    o.gush.setAttribute("opacity", gq.toFixed(2)); o.gush.innerHTML = '<ellipse cx="468" cy="' + (380 - 200 * gq).toFixed(0) + '" rx="300" ry="260" fill="url(#dch' + o.n + ')" opacity="' + (.85 + .1 * Math.sin(lt * 7)).toFixed(2) + '"/><g transform="translate(468 380)">' + dcGush(300 * gq + 20, lt).replace(/fill="#1A1410"/g, 'fill="#1A1410" stroke="#C89A5A" stroke-width="2.5"') + '</g>';
     o.rain.setAttribute("opacity", (gq * .9).toFixed(2));
     o.rain.innerHTML = Array.from({ length: 26 }, (_, k) => { const u = ((lt * .9 + k / 26) % 1), x = 468 + (k % 2 ? 1 : -1) * (60 + (k * 37) % 300) * u; return '<circle cx="' + x.toFixed(1) + '" cy="' + (80 + 520 * u * u).toFixed(1) + '" r="' + (5 + k % 4) + '" fill="#14100C"/>'; }).join("");
-    o.dawn.setAttribute("opacity", (.25 + .5 * eo(prog(lt, f0, 3))).toFixed(2));
+    o.dawn.setAttribute("opacity", Math.max(.25 + .5 * eo(prog(lt, f0, 3)), gq).toFixed(2));
     o.men.innerHTML = '<g transform="translate(300 650) scale(.85)">' + dcMan({ who: "reynolds", arms: go ? "cheer" : (lt < st0 + .6 ? "paper" : "down") }) + '</g><g transform="translate(660 650) scale(.72) scale(-1 1)">' + dcMan({ who: "crew", arms: go ? "cheer" : "point" }) + '</g><g transform="translate(760 655) scale(.68) scale(-1 1)">' + dcMan({ who: "crew2", arms: go ? "up" : "down" }) + '</g>';
     popIn(o.tKeep, eb(prog(lt, k0 - .1, .4)) * (1 - eo(prog(lt, g0 - .3, .3))), 680, 170);
     popIn(o.clock, eb(prog(lt, f0 - .1, .4)), 250, 170);
     popIn(o.tFeet, eb(prog(lt, h0 - .1, .4)), 720, 300);
-    stamp(o.stamp, g0 + .05, 700, 470, -8);
+    stamp(o.stamp, g0 + .05, 720, 420, -8);
     return;
   }
   // twist
