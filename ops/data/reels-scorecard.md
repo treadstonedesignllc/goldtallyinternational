@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-31T11:40Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-31-cairo-museum-tut-statues-2011 | 8.5 | 8.5 | 8.5 | 8.5 | 8.5 | 8.5 | READY [crime] | Search then fetch opened VOA (28 Jan, about 70 damaged, 18 missing, goddess and harpoon statues), NatGeo (Hawass 'nothing was stolen', 18 items), Live Science (harpoon statue returned, part of crown and legs missing), Algemeiner AFP and Fox AP (Cairo teenager, Akhenaten by a garbage bin). Fixes: 'near Tahrir Square' cut (no opened page places the find there), 'world's greatest collection' cut. 144 words, check.py ok. |
+
+Day average 8.5. None under 8, so no returns to A36.
+- Note: a place detail in a twist line ('near Tahrir Square') needs an opened page that says it; the wire reports only said Cairo (Cairo museum, 31 Dec).
+
 ## Drafts, checked 2026-12-31T09:19Z
 
 | draft | H | S | St | C | A | total | status | notes |

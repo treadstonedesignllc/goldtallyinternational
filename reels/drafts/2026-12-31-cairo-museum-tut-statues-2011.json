@@ -68,7 +68,7 @@
     }
    ],
    "visual_note": "A big ? pops over Tally on 'rob'; a city skyline label 'Cairo' slides in on 'Cairo.'.",
-   "say": "Who could rob the world's greatest collection of pharaohs' treasure? Let's go to Cairo."
+   "say": "Who would dare rob a museum full of pharaohs' treasure? Let's go to Cairo."
   },
   {
    "type": "statement",
@@ -190,7 +190,7 @@
     "expr": "surprised",
     "pose": "point"
    },
-   "source": "Algemeiner (AFP), 18 Feb 2011: 'A Cairo teenager found a priceless statue of Pharaoh Akhenaton near a garbage bin.' Trafficking Culture: 'in mid-February a statue of the pharaoh Akhenaten was discovered amid garbage close to Tahrir Square'. National Geographic: 'a limestone statue of Akhenaten holding an offering table'.",
+   "source": "Algemeiner (AFP), 18 Feb 2011: 'A Cairo teenager found a priceless statue of Pharaoh Akhenaton near a garbage bin.' Fox News (AP, print): 'A 16-year-old anti-government protester found the statue of the Pharaoh Akhenaten next to a garbage can.' National Geographic: 'a limestone statue of Akhenaten holding an offering table'.",
    "sfx": [
     {
      "at": "twist.",
@@ -205,8 +205,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "A street by a square labelled 'Tahrir Square'; a teen (back view only, no face) spots a stone statue peeking out beside a bin on 'teenager'; the bin lid pops on 'rubbish'.",
-   "say": "Here's the twist. Weeks later, a teenager found a stolen statue of the pharaoh Akhenaten, next to a rubbish bin near Tahrir Square!"
+   "visual_note": "A Cairo street; a teen (back view only, no face) spots a stone statue peeking out beside a bin on 'teenager'; the bin lid pops on 'rubbish'.",
+   "say": "Here's the twist. Weeks later, a teenager in Cairo found a stolen statue of the pharaoh Akhenaten, right next to a rubbish bin!"
   },
   {
    "type": "story",
@@ -249,7 +249,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "In 2011, Tutankhamun's gold-covered statues vanished from Egypt's own museum.\n\nOn 28 January 2011, in the middle of Egypt's revolution, looters got inside the Egyptian Museum in Cairo and damaged about 70 objects. At first, officials said nothing was stolen. Then a full count found 18 objects missing, among them a gilded wooden statue of Tutankhamun carried by a goddess and parts of another showing the king throwing a harpoon.\n\nGilded means a thin skin of gold over wood, not solid gold. Weeks later, a teenager found a stolen statue of the pharaoh Akhenaten next to a rubbish bin near Tahrir Square, and the harpoon statue came home with a small part of its crown and pieces of its legs missing.\n\nWhich treasure would you protect first? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "caption": "In 2011, Tutankhamun's gold-covered statues vanished from Egypt's own museum.\n\nOn 28 January 2011, in the middle of Egypt's revolution, looters got inside the Egyptian Museum in Cairo and damaged about 70 objects. At first, officials said nothing was stolen. Then a full count found 18 objects missing, among them a gilded wooden statue of Tutankhamun carried by a goddess and parts of another showing the king throwing a harpoon.\n\nGilded means a thin skin of gold over wood, not solid gold. Weeks later, a teenager found a stolen statue of the pharaoh Akhenaten next to a rubbish bin in Cairo, and the harpoon statue came home with a small part of its crown and pieces of its legs missing.\n\nWhich treasure would you protect first? Tell us in the comments.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#truecrime",
@@ -265,7 +265,8 @@
   "Live Science (opened 2026-12-31): 'Jan. 28 museum break-in'; four objects returned, including 'the gilded wooden statue of Tutankhamun standing in a boat throwing a harpoon', which 'suffered slight damage', 'a small part of the crown and pieces of the legs missing.' https://www.livescience.com/13691-missing-treasures-returned-egyptian-museum.html",
   "Trafficking Culture, Egyptian Museum in Cairo: Thefts and Recoveries in 2011 (opened 2026-12-31): 'On 28 January 2011'; 'damage caused to up to seventy objects'; 'apparently nothing had been stolen'; 'in mid-February a statue of the pharaoh Akhenaten was discovered amid garbage close to Tahrir Square'; SCA list of 15 March 2011 'featuring fifty-four objects'. https://traffickingculture.org/encyclopedia/case-studies/egyptian-museum-cairo-thefts-and-recoveries-in-2011/",
   "Algemeiner (AFP), 18 Feb 2011 (opened 2026-12-31): 'A Cairo teenager found a priceless statue of Pharaoh Akhenaton near a garbage bin.' https://www.algemeiner.com/2011/02/18/looted-pharaoh-found-in-cairo-trash/",
-  "ArtsJournal (CultureGrrl), 13 Feb 2011 (opened 2026-12-31): '18 objects ... have been removed from the museum'; 'during the break-in on Jan. 28'; 'partially missing statue of Tut harpooning'. https://www.artsjournal.com/culturegrrl/2011/02/stolen_heritage_two_gilded_tut.html"
+  "ArtsJournal (CultureGrrl), 13 Feb 2011 (opened 2026-12-31): '18 objects ... have been removed from the museum'; 'during the break-in on Jan. 28'; 'partially missing statue of Tut harpooning'. https://www.artsjournal.com/culturegrrl/2011/02/stolen_heritage_two_gilded_tut.html",
+  "Fox News (AP), King Tut's stolen dad found (opened by A39 2026-12-31 via search then fetch): 'A 16-year-old anti-government protester found the statue of the Pharaoh Akhenaten next to a garbage can.' https://www.foxnews.com/world/king-tuts-stolen-dad-found-egypt-sites-to-open.print"
  ],
- "notes": "Draft by A36, 2026-12-31 (16:07 Dhaka run), from backlog pitch 230 ([crime], victim: gold), the highest unused pitch with no draft; slot 5 skipped it today because its sources would not open, so every voice line here is tied to a page A36 opened today (search, then fetch; NBC refused by robots.txt). Fact care: missing count spoken as 18 at the February count (VOA, NatGeo, Live Science, ArtsJournal); the later 54-object SCA list is in sources only. 'About seventy' damaged (VOA about 70, Trafficking Culture up to seventy). Announcement day not spoken (VOA Sunday 13 Feb vs NatGeo 12 Feb). How looters got in is not said, and no 'human chain'. Akhenaten is not called Tutankhamun's father (not on the opened pages); the finder is 'a teenager', unnamed; 'weeks later' (28 Jan to mid-February). Statues are 'gold-covered' or 'gilded', never solid gold; 'a thin skin of gold over wood' rests on 'gilded wooden' (VOA, NatGeo, Live Science). Hook names the object first (A42, 30 Dec). Keep apart from 176.json (Met coffin, same 2011 unrest) and 141.json (bracelet melted in Cairo); 155.json used the same Egypt guide link on 28 Dec. New visuals are visual_notes; a new scene type such as 'cairo2011' (revolution, damage, count, statues, bin, home) could cover scenes 3 to 8. Scene 4 uses 'prefix' for 'about'; if the number scene has no prefix field, put 'about' in the label."
+ "notes": "Draft by A36, 2026-12-31 (16:07 Dhaka run), from backlog pitch 230 ([crime], victim: gold), the highest unused pitch with no draft; slot 5 skipped it today because its sources would not open, so every voice line here is tied to a page A36 opened today (search, then fetch; NBC refused by robots.txt). Fact care: missing count spoken as 18 at the February count (VOA, NatGeo, Live Science, ArtsJournal); the later 54-object SCA list is in sources only. 'About seventy' damaged (VOA about 70, Trafficking Culture up to seventy). Announcement day not spoken (VOA Sunday 13 Feb vs NatGeo 12 Feb). How looters got in is not said, and no 'human chain'. Akhenaten is not called Tutankhamun's father (not on the opened pages); the finder is 'a teenager', unnamed; 'weeks later' (28 Jan to mid-February). Statues are 'gold-covered' or 'gilded', never solid gold; 'a thin skin of gold over wood' rests on 'gilded wooden' (VOA, NatGeo, Live Science). Hook names the object first (A42, 30 Dec). Keep apart from 176.json (Met coffin, same 2011 unrest) and 141.json (bracelet melted in Cairo); 155.json used the same Egypt guide link on 28 Dec. New visuals are visual_notes; a new scene type such as 'cairo2011' (revolution, damage, count, statues, bin, home) could cover scenes 3 to 8. Scene 4 uses 'prefix' for 'about'; if the number scene has no prefix field, put 'about' in the label. A39 2026-12-31T11:40Z: searched, then fetched VOA, National Geographic, Live Science, Algemeiner and Fox (AP); every voice line confirmed except 'near Tahrir Square' (only Trafficking Culture, not opened this run; AFP and AP say Cairo and a garbage bin), so scene 7 now says 'a teenager in Cairo ... right next to a rubbish bin' and the Tahrir label is gone from the visual and caption. Scene 2 'the world's greatest collection' (unsourced superlative) became 'a museum full of pharaohs' treasure'."
 }
