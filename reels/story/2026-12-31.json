@@ -30,9 +30,9 @@
  "lesson": "In July 1882 the Morgan brothers took up a claim at Mount Morgan in Queensland; Rockhampton solicitor William Knox D'Arcy joined Thomas Skarratt Hall and William Pattison as partners and bought the Morgans out by 1883 to 1884. Mount Morgan made D'Arcy a millionaire. In May 1901 he obtained a concession to search for oil over about 480,000 square miles of Persia. By the end of 1903 he had spent £150,000 with no result and by May 1905 £225,000; he mortgaged his Mount Morgan shares when they had fallen to £2 10s and passed the concession to Burmah Oil for shares. In early May 1908 driller George Reynolds was telegraphed to cease work and come home; he delayed, and at 4 am on 26 May 1908 oil gushed at Masjed Soleyman. The Anglo-Persian Oil Company, formed in 1909, became BP in 1954. D'Arcy died on 1 May 1917, his estate valued at £984,000.",
  "surprise": "The gold of Mount Morgan paid for the oil hunt that became BP, and the well came in only because the driller ignored a telegram telling him to stop and come home.",
  "acts": {
-  "1": "scenes 1 to 3: the hook, the Morgan brothers' hill of gold, D'Arcy buys in and becomes a millionaire",
-  "2": "scenes 4 to 8: Persia, years of dry wells, £225,000 gone, the gold shares mortgaged, the telegram 'Stop. Come home.' (turn, about 65%)",
-  "3": "scenes 9 to 11: Reynolds keeps drilling, the gusher, the twist (the well becomes BP (via the Anglo-Persian Oil Company, named in the caption)), D'Arcy dies rich, 'A hill of gold paid for an ocean of oil.', sign-off"
+  "1": "scenes 1 to 3: the hook (seven years of nothing), the Morgan brothers' hill of gold, D'Arcy buys in and becomes a millionaire",
+  "2": "scenes 4 to 7: Persia, £225,000 gone, the gold shares mortgaged, Burmah takes over, the telegram 'Stop. Come home.' (turn, about 57%)",
+  "3": "scenes 8 to 10: Reynolds stalls and keeps drilling, the gusher, the twist (the gusher becomes BP, via the Anglo-Persian Oil Company, named in the caption), D'Arcy dies rich, spoken closing line 'A hill of gold paid for an ocean of oil.', sign-off"
  },
  "scenes": [
   {
@@ -59,15 +59,15 @@
      "s": "coin"
     },
     {
-     "at": "hole",
+     "at": "sand.",
      "s": "impact"
     },
     {
-     "at": "desert.",
+     "at": "nothing.",
      "s": "whoosh"
     }
    ],
-   "say": "A lawyer bets his gold mine fortune on one hole in the desert.",
+   "say": "A lawyer gambles a gold mine fortune on desert sand. For seven years, he finds nothing.",
    "visual_note": "A lone wooden drilling derrick stands in a bare, sun-baked desert valley. In the foreground a stack of gold bars sits on a balance scale, tipping toward the derrick. Tally at the right, wide eyed, pointing at the derrick."
   },
   {
@@ -113,7 +113,7 @@
    ],
    "sfx": [
     {
-     "at": "D'Arcy,",
+     "at": "D'Arcy",
      "s": "whoosh"
     },
     {
@@ -121,7 +121,7 @@
      "s": "ding"
     }
    ],
-   "say": "A local lawyer, William Knox D'Arcy, buys in. He's soon a millionaire.",
+   "say": "Lawyer William Knox D'Arcy buys in, and becomes a millionaire.",
    "visual_note": "William Knox D'Arcy, a stout, well dressed Victorian solicitor with a moustache (shown, never voiced), signs papers in a small Rockhampton office; then a share certificate with a price ticking upward glows behind him. Tally cheers on the desk."
   },
   {
@@ -150,33 +150,8 @@
      "s": "ding"
     }
    ],
-   "say": "1901. He wants more. He wins the right to drill for oil across most of Persia.",
-   "visual_note": "An old map of Persia unrolls across a London desk; a gold pen draws a vast border around most of it. D'Arcy leans over the map with a hungry smile. Tally points at the empty desert on the map."
-  },
-  {
-   "type": "story",
-   "act": 2,
-   "setting": "desert",
-   "characters": [
-    {
-     "who": "tally",
-     "pos": "right",
-     "expr": "worried",
-     "pose": "shrug"
-    }
-   ],
-   "sfx": [
-    {
-     "at": "drill.",
-     "s": "whoosh"
-    },
-    {
-     "at": "Nothing.",
-     "s": "impact"
-    }
-   ],
-   "say": "His crews drill. Year after year. Nothing.",
-   "visual_note": "Sweating workers haul pipe up a creaking derrick in blinding heat; the drill bit comes up dry and dusty. A pile of gold coins on a table beside the rig shrinks with each beat. Tally shrugs, worried."
+   "say": "1901. He wants more. He wins the oil rights to most of Persia.",
+   "visual_note": "An old map of Persia unrolls across a London desk; a gold pen draws a vast border around most of it. D'Arcy leans over the map with a hungry smile. Tally points at the empty desert on the map. Then his crews sweat at a creaking derrick in blinding heat; the bit comes up dry."
   },
   {
    "type": "number",
@@ -231,7 +206,7 @@
      "s": "pop"
     }
    ],
-   "say": "He mortgages his crashing gold shares. A company called Burmah Oil takes over the hunt.",
+   "say": "He mortgages his falling gold shares. Burmah Oil takes over the hunt.",
    "visual_note": "In a London bank office D'Arcy slides his Mount Morgan gold share certificates across to a stern banker; the share price on the wall has fallen hard. Then men from Burmah Oil shake his hand. Tally wrings its gloves at the edge of the desk."
   },
   {
@@ -261,7 +236,7 @@
      "s": "impact"
     }
    ],
-   "say": "May 1908. The money's gone. A telegram orders the driller, George Reynolds: Stop. Come home.",
+   "say": "May 1908. Burmah's money runs out too. A telegram reaches driller George Reynolds. Stop. Come home.",
    "hold": 0.8,
    "visual_note": "At a desert camp at dusk, George Reynolds, a tough, sunburnt driller in a dusty shirt (shown, never voiced), reads a telegram by lamplight. The words STOP and COME HOME stand out. Tally spins round to the camera, shocked."
   },
@@ -283,7 +258,7 @@
      "s": "whoosh"
     },
     {
-     "at": "four",
+     "at": "Four",
      "s": "pop"
     },
     {
@@ -295,7 +270,7 @@
      "s": "ding"
     }
    ],
-   "say": "Reynolds keeps drilling. Four in the morning, May twenty-sixth. Oil gushes fifty feet high.",
+   "say": "Reynolds stalls. He keeps drilling. Four in the morning, May twenty-sixth. Oil gushes fifty feet high.",
    "visual_note": "Pre-dawn dark at Masjed Soleyman. Reynolds stands by the rig as a black fountain of oil bursts fifty feet above the derrick, raining down on the cheering crew. Tally cheers, splashed with oil."
   },
   {
@@ -326,12 +301,16 @@
      "s": "impact"
     },
     {
-     "at": "1917,",
+     "at": "rich.",
      "s": "ding"
+    },
+    {
+     "at": "ocean",
+     "s": "coin"
     }
    ],
-   "say": "Here's the twist. That well becomes the oil giant BP. D'Arcy dies in 1917, rich.",
-   "hold": 1.0,
+   "say": "Here's the twist. That gusher becomes the oil giant BP. D'Arcy dies rich. A hill of gold paid for an ocean of oil.",
+   "hold": 1.2,
    "visual_note": "The gushing derrick morphs into a modern refinery skyline; under it, a gold bar from Mount Morgan glows like a foundation stone. An old D'Arcy sits in a grand English hall, content. Tally points at the gold bar."
   },
   {
@@ -358,10 +337,10 @@
    "visual_note": "End card, Tally waves."
   }
  ],
- "caption": "A lawyer bet his gold mine fortune on one hole in the desert.\n\nIn July 1882 the Morgan brothers took up a claim on a hill of gold in Queensland: Mount Morgan. Rockhampton solicitor William Knox D'Arcy bought in with two partners, and when the mine's shares peaked he was a millionaire. In 1901 he won a concession to search for oil over 480,000 square miles of Persia. His crews drilled for years. By the end of 1903 he had spent £150,000 with nothing found; by May 1905 he had used £225,000 and could spend no more. He mortgaged his Mount Morgan shares after they had fallen to £2 10s, and Burmah Oil took over the search. In early May 1908, with money running out, a telegram ordered the driller, George Reynolds, to stop work, dismantle and come home. Reynolds kept going. At 4 am on 26 May 1908 a fifty-foot gusher of oil shot up at Masjed Soleyman. In 1909 it became the Anglo-Persian Oil Company, which became BP in 1954. D'Arcy died in 1917; his estate was £984,000.\n\nWould you have kept drilling, or come home?\n\nFollow for a new gold story every day.",
+ "caption": "A lawyer gambled a gold mine fortune on desert sand, and for seven years found nothing.\n\nIn July 1882 the Morgan brothers took up a claim on a hill of gold in Queensland: Mount Morgan. Rockhampton solicitor William Knox D'Arcy bought in with two partners, and when the mine's shares peaked he was a millionaire. In 1901 he won a concession to search for oil over 480,000 square miles of Persia. His crews drilled for years. By the end of 1903 he had spent £150,000 with nothing found; by May 1905 he had used £225,000 and could spend no more. He mortgaged his Mount Morgan shares after they had fallen to £2 10s, and Burmah Oil took over the search. In early May 1908, with money running out, a telegram ordered the driller, George Reynolds, to stop work, dismantle and come home. Reynolds kept going. At 4 am on 26 May 1908 a fifty-foot gusher of oil shot up at Masjed Soleyman. In 1909 it became the Anglo-Persian Oil Company, which became BP in 1954. D'Arcy died in 1917; his estate was £984,000.\n\nWould you have kept drilling, or come home?\n\nFollow for a new gold story every day.",
  "caption_options": [
   {
-   "text": "A lawyer bet his gold mine fortune on one hole in the desert.\n\nIn July 1882 the Morgan brothers took up a claim on a hill of gold in Queensland: Mount Morgan. Rockhampton solicitor William Knox D'Arcy bought in with two partners, and when the mine's shares peaked he was a millionaire. In 1901 he won a concession to search for oil over 480,000 square miles of Persia. His crews drilled for years. By the end of 1903 he had spent £150,000 with nothing found; by May 1905 he had used £225,000 and could spend no more. He mortgaged his Mount Morgan shares after they had fallen to £2 10s, and Burmah Oil took over the search. In early May 1908, with money running out, a telegram ordered the driller, George Reynolds, to stop work, dismantle and come home. Reynolds kept going. At 4 am on 26 May 1908 a fifty-foot gusher of oil shot up at Masjed Soleyman. In 1909 it became the Anglo-Persian Oil Company, which became BP in 1954. D'Arcy died in 1917; his estate was £984,000.\n\nWould you have kept drilling, or come home?\n\nFollow for a new gold story every day.",
+   "text": "A lawyer gambled a gold mine fortune on desert sand, and for seven years found nothing.\n\nIn July 1882 the Morgan brothers took up a claim on a hill of gold in Queensland: Mount Morgan. Rockhampton solicitor William Knox D'Arcy bought in with two partners, and when the mine's shares peaked he was a millionaire. In 1901 he won a concession to search for oil over 480,000 square miles of Persia. His crews drilled for years. By the end of 1903 he had spent £150,000 with nothing found; by May 1905 he had used £225,000 and could spend no more. He mortgaged his Mount Morgan shares after they had fallen to £2 10s, and Burmah Oil took over the search. In early May 1908, with money running out, a telegram ordered the driller, George Reynolds, to stop work, dismantle and come home. Reynolds kept going. At 4 am on 26 May 1908 a fifty-foot gusher of oil shot up at Masjed Soleyman. In 1909 it became the Anglo-Persian Oil Company, which became BP in 1954. D'Arcy died in 1917; his estate was £984,000.\n\nWould you have kept drilling, or come home?\n\nFollow for a new gold story every day.",
    "pick": true
   },
   {
@@ -426,8 +405,8 @@
   "Wikipedia, Masjed Soleyman (https://en.wikipedia.org/wiki/Masjed_Soleyman): 'At 4:00 am on 26 May 1908, commercial quantities of oil were struck at the Masjed Soleyman site and a fifty-foot gusher of petroleum shot up the no. 1 drilling rig'",
   "Wikipedia, Mount Morgan Mine (https://en.wikipedia.org/wiki/Mount_Morgan_Mine): mining 1882 to 1981; Mount Morgan wealth funded Persian oil exploration; the Anglo-Persian Oil Company became The British Petroleum Company (BP) in 1954"
  ],
- "notes": "A49 31 Dec 2026. Playbook 31 Dec: one named person (D'Arcy) whose one bet with a gold fortune won it all; frame 1 states the bet and its cause in 7 words, no money figure and no death; money figures land mid-story (scenes 5 and 6) as the stakes. Turn (the stop telegram) at about 65%; 141 words for the playbook's 120 to 140. Sources disagree on what the Morgans were paid (£93,000 vs about £100,000) and on mine output (225 t vs 262 t), so neither is spoken. 'Persia' is the period name. Dramatised: the dry drill bit and shrinking coin pile are visual storytelling only. Story not in done.md (no D'Arcy, Mount Morgan or BP reel).",
- "words": 141,
- "planned_seconds": 55,
- "twist_at_word": 91
+ "notes": "A49 31 Dec 2026. Playbook 31 Dec: one named person (D'Arcy) whose one bet with a gold fortune won it all; frame 1 states the bet and its cause in 7 words, no money figure and no death; money figures land mid-story (scenes 5 and 6) as the stakes. Turn (the stop telegram) at about 65%; 141 words for the playbook's 120 to 140. Sources disagree on what the Morgans were paid (£93,000 vs about £100,000) and on mine output (225 t vs 262 t), so neither is spoken. 'Persia' is the period name. Dramatised: the dry drill bit and shrinking coin pile are visual storytelling only. Story not in done.md (no D'Arcy, Mount Morgan or BP reel). A50 31 Dec: hook rewritten, scene 5 cut, (no 'one hole': several wells were drilled), closing line now spoken, see ops/story/notes-2026-12-31.md.",
+ "words": 140,
+ "planned_seconds": 54,
+ "twist_at_word": 78
 }
