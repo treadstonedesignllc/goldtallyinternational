@@ -1,1 +1,312 @@
-{}
+{
+ "id": "sample-182",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "slot": 6,
+ "music": "curious",
+ "title": "That royal head on old British gold is a tax receipt",
+ "lesson": "In 1784 Parliament re-imposed a duty on silver and introduced a new duty on gold, which needed a new hallmark: the sovereign's head, or duty mark (Assay Office London). It was struck to certify that the duty had been paid at the time of assay (The Met; Antiques Trade Gazette). The direction the head faced changed in 1786. The tax on gold and silver plate was withdrawn in 1890 and the sovereign's head mark disappeared with it (Assay Office London), so the duty was collected between 1784 and 1890 (Antiques Trade Gazette, Pragnell). The gold standard is shown by a different mark: a crown and 18 for 18 carat from 1798, a crown and 22 for 22 carat from 1844 (Assay Office London); 'the standard mark indicates the precise purity of the gold' (Pragnell). Rule: on old British gold, the duty head means tax paid; the number by the crown gives the carat.",
+ "surprise": "The little royal head among old British hallmarks is no sign of purity at all: it is a tax receipt, struck from 1784 until the duty ended in 1890.",
+ "on_screen_hook": "This royal head isn't about the gold",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "dutylocket",
+    "pos": "left",
+    "size": 600,
+    "head_cue": "head",
+    "receipt_cue": "receipt"
+   },
+   "title": "This royal head isn't about the gold",
+   "highlight": [
+    "royal head"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "head",
+     "s": "impact"
+    },
+    {
+     "at": "gold.",
+     "s": "whoosh"
+    },
+    {
+     "at": "receipt!",
+     "s": "ding"
+    }
+   ],
+   "say": "This tiny royal head on old British gold isn't about the gold. It's a tax receipt!"
+  },
+  {
+   "type": "dutyhead",
+   "mode": "ask",
+   "title": "What is it really saying?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "promise_cue": "promise",
+   "q_cue": "saying",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "promise.",
+     "s": "pop"
+    },
+    {
+     "at": "saying?",
+     "s": "whoosh"
+    }
+   ],
+   "say": "A royal head looks like a promise. So what is it really saying?"
+  },
+  {
+   "type": "dutyhead",
+   "mode": "law",
+   "title": "Britain, 1784: a new tax on gold",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "year_cue": "1784",
+   "parl_cue": "Parliament",
+   "gold_cue": "gold",
+   "head_cue": "head",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "1784,",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    },
+    {
+     "at": "head,",
+     "s": "impact"
+    },
+    {
+     "at": "mark.",
+     "s": "ding"
+    }
+   ],
+   "say": "In 1784, Parliament brought back a duty on silver and added a new one on gold. That needed a new hallmark: the sovereign's head, the duty mark."
+  },
+  {
+   "type": "dutyhead",
+   "mode": "paid",
+   "title": "Struck at the test: tax paid",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "test_cue": "tested",
+   "paid_cue": "paid",
+   "metal_cue": "metal",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "tested,",
+     "s": "pop"
+    },
+    {
+     "at": "paid.",
+     "s": "impact"
+    },
+    {
+     "at": "metal!",
+     "s": "ding"
+    }
+   ],
+   "say": "It was struck when the piece was tested, to show the tax had been paid. A receipt, stamped into the metal!"
+  },
+  {
+   "type": "dutyhead",
+   "mode": "turn",
+   "title": "1786: the head turns around",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "year_cue": "1786",
+   "way_cue": "way",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "1786,",
+     "s": "whoosh"
+    },
+    {
+     "at": "turned",
+     "s": "riser"
+    },
+    {
+     "at": "way.",
+     "s": "pop"
+    }
+   ],
+   "say": "And in 1786, the head turned around to face the other way."
+  },
+  {
+   "type": "dutyhead",
+   "mode": "gone",
+   "title": "1890: tax gone. Head gone",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "year_cue": "1890",
+   "drop_cue": "dropped",
+   "van_cue": "vanished",
+   "tl_cue": "between",
+   "date_cue": "dates",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "dropped,",
+     "s": "impact"
+    },
+    {
+     "at": "vanished",
+     "s": "whoosh"
+    },
+    {
+     "at": "dates",
+     "s": "pop"
+    },
+    {
+     "at": "between",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. In 1890, the tax was dropped, and the head vanished with it. So that duty head dates your piece to between 1784 and 1890."
+  },
+  {
+   "type": "dutyhead",
+   "mode": "carat",
+   "title": "Where the carat really is",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "point"
+   },
+   "crown_cue": "different",
+   "a_cue": "18",
+   "b_cue": "22",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "different",
+     "s": "whoosh"
+    },
+    {
+     "at": "18",
+     "s": "ding"
+    },
+    {
+     "at": "22,",
+     "s": "ding"
+    }
+   ],
+   "say": "The gold is in a different mark. A crown with 18 means 18 carat, from 1798. A crown with 22, from 1844."
+  },
+  {
+   "type": "dutyhead",
+   "mode": "read",
+   "title": "Read the marks on old British gold",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "mag_cue": "magnifier",
+   "paid_cue": "paid",
+   "carat_cue": "carat",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "magnifier.",
+     "s": "whoosh"
+    },
+    {
+     "at": "paid.",
+     "s": "ding"
+    },
+    {
+     "at": "carat.",
+     "s": "impact"
+    }
+   ],
+   "say": "So grab a magnifier. The duty head means tax paid. The number by the crown tells you the carat."
+  },
+  {
+   "type": "end",
+   "line": "Duty head = tax paid. Crown + number = carat",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ]
+  }
+ ],
+ "caption": "That tiny royal head on old British gold is a tax receipt.\n\nIn 1784 Parliament added a new duty on gold, and with it a new hallmark: the sovereign's head, or duty mark, struck when the piece was assayed to show the tax had been paid. The head turned to face the other way in 1786. When the tax was withdrawn in 1890, the head mark disappeared with it, so the duty head among the marks dates a piece to between 1784 and 1890.\n\nThe carat is in a different mark: a crown with 18 for 18 carat (from 1798), a crown with 22 for 22 carat (from 1844).\n\nSave this for the next time you sort old family gold: take a magnifier, find the crown, read the number beside it.\n\nWhat marks are on your oldest piece? Tell me in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#hallmark",
+  "#antiquejewellery",
+  "#goldjewelry",
+  "#vintagejewelry",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-uk-duty-mark",
+ "sources": [
+  "Assay Office London, History of hallmarking (opened by A36 2026-12-31 via search then fetch): 1784, Parliament would re-impose duty on silver and 'introduce a new duty to gold. This necessitated a new hallmark, the sovereign's head or ‘duty mark’.'; 'The direction the head faced changed from left to right in 1786.'; 1890: 'The tax on gold and silver plate was at last withdrawn, and with it the sovereign's head mark disappeared.'; 1798: '18 carat gold was reintroduced as an additional standard and given the marks of a crown and the figure 18.'; 1844: '22 carat gold was finally recognised with marks featuring a crown and the number 22'. https://www.assayofficelondon.co.uk/about-us/history-of-hallmarking",
+  "Antiques Trade Gazette, Hallmarks guide (opened 2026-12-31): duty mark, 'a tax on precious metals collected between 1784 and 1890'; 'the mark was struck to show that it had been paid'. https://antiquestradegazette.com/guides/information-guides/hallmarks",
+  "The Metropolitan Museum of Art, Nineteenth-Century English Silver (opened 2026-12-31): duty mark 'struck to certify that the maker had paid the duty or tax at the time of assay'; 'The tax was eliminated in 1890.' (essay about silver). https://www.metmuseum.org/en/essays/nineteenth-century-english-silver",
+  "Pragnell, Antique gold hallmarks guide (opened 2026-12-31): 'duty marks (used from 1784 to 1890)'; 'The standard mark indicates the precise purity of the gold'. https://www.pragnell.co.uk/guides/antique-jewellery/antique-gold-hallmarks",
+  "The Goldsmiths' Company, history of hallmarking (opened 2026-12-31): same wording as Assay Office London on the new duty to gold, the sovereign's head, the 1786 change and the withdrawal. https://dunstan.thegoldsmiths.co.uk/company/history/hallmarking",
+  "Builder check 2026-12-31 slot 6: searched, then fetched Assay Office London, Antiques Trade Gazette, The Met, Pragnell and the Goldsmiths' Company; every voice line confirmed. Hook 'king's head' became 'royal head' (the duty mark ran into Queen Victoria's reign, 1837 to 1890)."
+ ],
+ "notes": "Built from reels/drafts/2026-12-31-uk-duty-mark-tax-receipt.json (A39 8.5/10, practical) for slot 6. New hook prop dutylocket and new scene type dutyhead (ask, law, paid, turn, gone, carat, read). Generic marks only: no likeness of any monarch, no town mark, no date letter."
+}

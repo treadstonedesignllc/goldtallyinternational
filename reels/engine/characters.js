@@ -3165,6 +3165,21 @@ function prop(type, label) {
         `<rect class="h8flash" x="0" y="40" width="400" height="360" fill="#FFFFFF" opacity="0"/></g>` +
         `<g class="h8more" opacity="0"><rect x="94" y="4" width="302" height="60" rx="30" fill="#2EAD5B" stroke="#FFFFFF" stroke-width="5"/><text x="245" y="43" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#FFFFFF">MORE GOLD THAN 18K</text></g>`;
     })(),
+    dutylocket: (() => {
+      // hook and loop prop (182.json): a plain oval gold locket with a row of three tiny generic marks (crown, 18, a head in an oval), and a magnifier whose lens shows the head mark big, from frame 1; the lens glows and thumps on head_cue; on receipt_cue a flash and a RECEIPT slip stamped PAID pops out of the lens; no town mark, no date letter, no likeness of any monarch
+      const G = "url(#pdlg)";
+      return `<defs><linearGradient id="pdlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pdlh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="pdll"><circle cx="0" cy="0" r="84"/></clipPath></defs>` +
+        `<ellipse class="dlglow" cx="210" cy="210" rx="200" ry="190" fill="url(#pdlh)" opacity=".55"/>` +
+        `<g class="dlall"><g transform="translate(140 230)">${typeof dhLocket === "function" ? dhLocket(G, .74) : ""}</g>` +
+        `<rect x="88" y="282" width="112" height="40" rx="10" fill="#7A5210" opacity=".45"/>` +
+        `<g transform="translate(106 302)">${typeof dhCrownPunch === "function" ? dhCrownPunch(G, .3) : ""}</g><g transform="translate(144 302)">${typeof dhNumPunch === "function" ? dhNumPunch(G, "18", .3) : ""}</g><g transform="translate(182 302)">${typeof dhMark === "function" ? dhMark(G, .3) : ""}</g>` +
+        `<path d="M196 288 L236 236" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 7" opacity=".85"/>` +
+        `<g class="dllens" transform="translate(290 150)"><circle r="104" fill="#1B2A4A" opacity=".35"/><circle r="84" fill="#F7E3A6"/><g clip-path="url(#pdll)"><rect x="-90" y="-90" width="180" height="180" fill="url(#pdlg)" opacity=".55"/><g transform="translate(0 2)">${typeof dhMark === "function" ? dhMark(G, 1.3) : ""}</g></g>` +
+        `<circle r="88" fill="none" stroke="#2A2E36" stroke-width="16"/><circle r="88" fill="none" stroke="#8A929C" stroke-width="8"/><path d="M-58 -50 A76 76 0 0 1 -20 -78" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/>` +
+        `<path d="M62 62 L104 104" stroke="#2A2E36" stroke-width="30" stroke-linecap="round"/><path d="M66 66 L104 104" stroke="#6E4A22" stroke-width="20" stroke-linecap="round"/></g>` +
+        `<rect class="dlflash" x="0" y="20" width="400" height="380" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="dlrcpt" opacity="0">${typeof dhReceipt === "function" ? dhReceipt(.62) : ""}</g>`;
+    })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
@@ -3395,4 +3410,45 @@ function ptTag(G, txt, w, h) {
   return '<ellipse cx="0" cy="' + (h * .06).toFixed(1) + '" rx="' + (w / 2 + 4) + '" ry="' + (h / 2 + 2) + '" fill="#5E3F0A"/><ellipse rx="' + (w / 2) + '" ry="' + (h / 2) + '" fill="' + G + '" stroke="#7A5210" stroke-width="' + Math.max(3, h * .05).toFixed(1) + '"/>' +
     '<path d="M' + (-w * .32).toFixed(1) + ' ' + (-h * .3).toFixed(1) + ' Q0 ' + (-h * .44).toFixed(1) + ' ' + (w * .32).toFixed(1) + ' ' + (-h * .3).toFixed(1) + '" stroke="#FFFFFF" stroke-width="' + (h * .05).toFixed(1) + '" fill="none" stroke-linecap="round" opacity=".55"/>' +
     '<text class="pttxt" x="0" y="' + (h * .22).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (h * .62).toFixed(1) + '" fill="#5E3F0A" stroke="#FFE7A0" stroke-width="' + (h * .015).toFixed(1) + '" letter-spacing="2">' + txt + '</text>';
+}
+
+/* dutyhead helpers (182.json): GENERIC old British gold marks for the duty mark story. dhProfile: a plain head in profile (no crown, no likeness of any monarch), facing left at 0,0, about 64 x 84. dhMark(G, k, fx): that profile raised in gold in a dark oval punch, fx = 1 faces left, -1 faces right. dhCrownPunch(G, k): a plain five-point crown in a dark shaped punch. dhNumPunch(G, num, k): a number in a dark rectangular punch. dhLocket(G, k): a plain oval gold locket on a bail, centred at 0,0, about 240 x 300 at k = 1. dhReceipt(k): a white receipt slip with a red PAID stamp (class dhstamp). No town mark, no date letter, no maker's mark. */
+function dhProfile() {
+  return "M8 -42 C-8 -44 -22 -32 -23 -17 L-30 -4 L-22 0 L-24 7 L-20 10 L-22 16 C-19 23 -11 23 -6 25 L-9 42 L19 42 C14 31 17 22 23 14 C31 3 31 -22 23 -33 C19 -39 14 -42 8 -42 Z";
+}
+function dhMark(G, k, fx) {
+  k = k || 1; fx = fx == null ? 1 : fx;
+  return '<g transform="scale(' + k + ')"><ellipse rx="47" ry="58" fill="#5E3F0A"/><ellipse rx="43" ry="54" fill="#22170A" stroke="#FFE7A0" stroke-width="3"/>' +
+    '<g class="dhface" transform="scale(' + fx + ' 1)"><path d="' + dhProfile() + '" fill="' + G + '" stroke="#5E3F0A" stroke-width="3" stroke-linejoin="round"/>' +
+    '<path d="M19 -30 C27 -20 27 -2 20 10" stroke="#FFFBEA" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/><circle cx="-12" cy="-16" r="2.6" fill="#5E3F0A"/>' +
+    '<path d="M22 6 L34 16 L27 19 Z" fill="' + G + '" stroke="#5E3F0A" stroke-width="2.5" stroke-linejoin="round"/></g></g>';
+}
+function dhCrownPath() { return "M-30 18 L-34 -16 L-17 0 L0 -24 L17 0 L34 -16 L30 18 Z"; }
+function dhCrownPunch(G, k) {
+  k = k || 1;
+  return '<g transform="scale(' + k + ')"><path d="M-50 -46 L50 -46 L50 30 Q50 52 0 56 Q-50 52 -50 30 Z" fill="#5E3F0A"/><path d="M-45 -41 L45 -41 L45 28 Q45 47 0 51 Q-45 47 -45 28 Z" fill="#22170A" stroke="#FFE7A0" stroke-width="3"/>' +
+    '<path d="' + dhCrownPath() + '" fill="' + G + '" stroke="#5E3F0A" stroke-width="3" stroke-linejoin="round"/><rect x="-31" y="16" width="62" height="12" rx="3" fill="' + G + '" stroke="#5E3F0A" stroke-width="3"/>' +
+    [-34, 0, 34].map(x => '<circle cx="' + x + '" cy="' + (x ? -20 : -28) + '" r="5" fill="' + G + '" stroke="#5E3F0A" stroke-width="2.5"/>').join("") + '</g>';
+}
+function dhNumPunch(G, num, k) {
+  k = k || 1;
+  return '<g transform="scale(' + k + ')"><rect x="-50" y="-46" width="100" height="102" rx="14" fill="#5E3F0A"/><rect x="-45" y="-41" width="90" height="92" rx="11" fill="#22170A" stroke="#FFE7A0" stroke-width="3"/>' +
+    '<text y="26" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="' + G + '" stroke="#5E3F0A" stroke-width="2.5">' + num + '</text></g>';
+}
+function dhLocket(G, k) {
+  k = k || 1;
+  return '<g transform="scale(' + k + ')"><circle cx="0" cy="-168" r="20" fill="none" stroke="#5E3F0A" stroke-width="16"/><circle cx="0" cy="-168" r="20" fill="none" stroke="' + G + '" stroke-width="9"/>' +
+    '<rect x="-16" y="-156" width="32" height="20" rx="6" fill="' + G + '" stroke="#5E3F0A" stroke-width="5"/>' +
+    '<ellipse cx="6" cy="8" rx="122" ry="152" fill="#5E3F0A"/><ellipse rx="120" ry="150" fill="' + G + '" stroke="#7A5210" stroke-width="7"/>' +
+    '<ellipse rx="92" ry="120" fill="none" stroke="#B07D22" stroke-width="6"/><ellipse rx="82" ry="110" fill="none" stroke="#FFE9A8" stroke-width="3" opacity=".7"/>' +
+    '<path d="M-84 -76 Q-70 -128 -18 -138" stroke="#FFFBEA" stroke-width="12" fill="none" stroke-linecap="round" opacity=".7"/>' +
+    '<path d="M-40 -20 Q0 -60 40 -20 Q0 20 -40 -20 Z" fill="none" stroke="#B07D22" stroke-width="5"/><circle cx="0" cy="-20" r="9" fill="#B07D22"/></g>';
+}
+function dhReceipt(k) {
+  k = k || 1;
+  return '<g transform="scale(' + k + ')"><rect x="-84" y="-102" width="180" height="222" rx="6" fill="#0F1A30" opacity=".5"/>' +
+    '<rect x="-90" y="-110" width="180" height="222" rx="6" fill="#FBF7EE" stroke="#1B120C" stroke-width="5"/>' +
+    '<text y="-66" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#1B120C">RECEIPT</text>' +
+    [-36, -12, 12].map(y => '<rect x="-64" y="' + y + '" width="' + (y === 12 ? 80 : 128) + '" height="10" rx="5" fill="#B8BEC8"/>').join("") +
+    '<g class="dhstamp"><rect x="-74" y="34" width="148" height="58" rx="8" fill="none" stroke="#D63A32" stroke-width="7" transform="rotate(-10 0 63)"/><text y="82" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#D63A32" transform="rotate(-10 0 63)" letter-spacing="3">PAID</text></g></g>';
 }
