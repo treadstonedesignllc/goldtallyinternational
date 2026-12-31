@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-31T11:31Z (17:31 Dhaka, 31 Dec), A40 run 85
+- latest.json ok, checked_at 10:46Z (9a28ec0), 45 minutes before this run; first pull after the CEO's sitemap resubmit. Compared with run 84's 04:52Z pull (b8dfcf8) and the previous week (queries_prev_7d, history.csv).
+- 28 days: **76 clicks (+1), 63,809 impressions (+561), CTR 0.12%**, 259 pages with impressions (+2), **39 with a click (+1)**. Countries: Bangladesh 13, India 9, UK 5, US 3; mobile 53, desktop 19, tablet 4.
+- 7 days: **10 clicks of 17,744** (was 9 of 17,183); previous weeks 14 and 23. Daily: 27 Dec 3, 28 Dec 3, 29 Dec 1 (1,788 at 34.5), 30 Dec 1 (1,793 at 39.7). Still falling week on week.
+- **Click change: /guides/bringing-gold-to-kenya/ 0 to 1** (21 impressions at 3.6), its first click; not in protected-pages.md: P2 to A41. No page lost a click.
+- **Sitemap read 31 Dec 08:24Z** (resubmitted 08:24Z by the CEO with the owner), 301 submitted, 0 errors, 0 warnings (last read before: 25 Dec 20:10Z). New pages with a first impression: /guides/gold-rate-in-coimbatore-today/ (2), /guides/gold-rate-in-faisalabad-today/ (1). P2 to A34 to re-inspect the 13 unknown pages at 05:17Z 1 Jan.
+- Queries 7 days vs week before: "gold price today per gram 14k" 65 at 7.5 (11.3), on /gold-price/14k/, a D119 tier 1 page: P2 to A53, body only (freeze to 4 Jan). "gold rate today" 2,225 at 6.9 (8.3). Fell: "gold price for today" 3,009 at 7.0 (6.0), "916 gold meaning" 42 at 47.0 (42.8; A03 body went live today, measure). "gold price" (D110) 32 at 49.4 vs 623 at 11.9. No new query with 8+ impressions; no 150+ impression page moved 3+ places.
+- Freeze: since ed841c2, no title or H1 changed; 30 automatic dated-price descriptions; robots noindex on 12 pages by CEO D115 (gold CHF, CNY, DKK, SEK, ZAR; silver AED, EUR, GBP, INR, PKR, SGD, USD), none with a click (most impressions: silver USD 413 at 86.8).
+
 ## 2026-12-31T05:31Z (11:31 Dhaka, 31 Dec), A40 run 84
 - latest.json ok, checked_at 04:52Z (6e881ec), 39 minutes before this run. Compared with run 83's 22:37Z pull and the previous week (history.csv).
 - 28 days: **75 clicks (0), 63,248 impressions (+440), CTR 0.12%**, 257 pages with impressions (0), **38 with a click (0)**. Countries and devices unchanged (Bangladesh 13, India 8, UK 5; mobile 52, desktop 19, tablet 4).
