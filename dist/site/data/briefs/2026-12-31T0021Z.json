@@ -1,0 +1,394 @@
+{
+  "updated": "2026-12-31T00:21:00Z",
+  "price_note": "Spot gold was $3,529.12 an ounce in early Asian trading on Thursday 31 December, up 0.1%, Bloomberg reported, after it fell to a more than one-month low below $3,550 following the Fed minutes on Wednesday 30 December, FXStreet reported.",
+  "fundamental": {
+    "score": -0.58,
+    "confidence": "High"
+  },
+  "headline": "Gold near $3,529 after Fed minutes show almost all officials see further rate rises",
+  "summary": "Spot gold was $3,529.12 an ounce in early Asian trading on 31 December, Bloomberg reported, after falling to a more than one-month low below $3,550 on Wednesday when the minutes of the Fed's December meeting were released, FXStreet reported. Reuters said almost all participants saw further rate increases as likely appropriate and a couple were ready to move in steps larger than a quarter point if inflation did not make convincing progress towards 2%; the CME FedWatch tool showed nearly 85% odds of a January rise. The dollar index rose to 106.92 and the 10-year Treasury yield to 5.07%, while Gulf shipping attacks and China's central bank buying remain supportive. Bearish weight is 8 and bullish weight 3 out of 12, a raw reading of -0.83, adjusted by 0.25 towards zero to -0.58 because a January rate rise is already largely priced in; confidence is high because the factors clearly agree. The reading is less negative than the last brief because central bank buying and the fall in oil prices are now listed, which widens the total weight.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The minutes of the Fed's 8 to 9 December meeting, released on 30 December, showed almost all participants saw further rate increases as likely appropriate, and a couple were ready to move in larger steps if inflation did not make convincing progress towards 2%, Reuters reported. The CME FedWatch tool showed nearly 85% odds of a quarter point rise in January and about 63.4% for another in March, FXStreet reported. Higher rates raise the cost of holding gold, which pays no interest.",
+      "source": {
+        "title": "Reuters (WTVB): Dollar holds gains after Fed meeting minutes",
+        "url": "https://wtvbam.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The dollar index rose 0.13% to 106.92 on 30 December and the dollar was at a 22-month high against the euro, Reuters reported. Bloomberg said the US currency is on track for its best year since 2024. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
+      "source": {
+        "title": "Reuters (WTVB): Dollar holds gains after Fed meeting minutes",
+        "url": "https://wtvbam.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
+      }
+    },
+    {
+      "name": "US Treasury yields above 5%",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The 10-year Treasury yield rose 1 basis point to 5.07% after the minutes, Bloomberg reported. Higher yields on bonds usually weigh on gold.",
+      "source": {
+        "title": "Bloomberg (Swissinfo): Asian stocks set to drop after hawkish Fed minutes",
+        "url": "https://swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes:-markets-wrap/92616744"
+      }
+    },
+    {
+      "name": "Attacks on Gulf shipping",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "There have been at least 16 maritime incidents in the Middle East in December, International Business Times reported from UKMTO data, including tankers hit by unknown projectiles in the Strait of Hormuz on 28 December and near Al Faw, Iraq, on 29 December. UKMTO said Iran's mine claims had not been confirmed and US Central Command said the main routes are cleared of mines. Risk to energy supplies usually supports demand for safe assets.",
+      "source": {
+        "title": "International Business Times: Maritime incidents in the Middle East keep mounting in December",
+        "url": "https://www.ibtimes.com/ukmto-reports-middle-east-shipping-incidents-december-3811392"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "China's central bank added roughly 20 tonnes of gold in November, its 25th straight month of buying, lifting its net additions this year to 149 tonnes and its holdings to 2,455 tonnes, the World Gold Council's Krishan Gopaul told Kitco. Steady official buying adds to demand for gold.",
+      "source": {
+        "title": "Kitco: China extends gold-buying streak to 25 months",
+        "url": "https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
+      }
+    },
+    {
+      "name": "Oil prices",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Brent crude fell more than 2.5% to around $87 a barrel on 30 December, Bloomberg reported. Lower oil prices can ease inflation pressure and the case for rate rises, but they also suggest markets see less immediate risk to Gulf supplies.",
+      "source": {
+        "title": "Bloomberg (Swissinfo): Asian stocks set to drop after hawkish Fed minutes",
+        "url": "https://swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes:-markets-wrap/92616744"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-30",
+      "title": "Gold falls to a more than one-month low below $3,550 after the Fed minutes, heading for its biggest annual fall since 2013",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-falls-to-more-than-one-month-low-below-3-550-on-hawkish-fed-minutes-202612302315",
+      "impact": "bearish",
+      "why": "FedWatch showed nearly 85% odds of a January rate rise and about 63.4% for March; higher rates usually weigh on gold."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Fed minutes show all officials backed the December rate rise; US stocks fall 0.8% and the 10-year yield rises to 5.07%",
+      "source": "Bloomberg (Swissinfo)",
+      "url": "https://swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes:-markets-wrap/92616744",
+      "impact": "bearish",
+      "why": "Higher yields and a stronger dollar raise the cost of holding gold."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "The dollar index holds gains at 106.92 as the minutes show almost all Fed officials see further rate rises",
+      "source": "Reuters (WTVB)",
+      "url": "https://wtvbam.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/",
+      "impact": "bearish",
+      "why": "A stronger dollar makes gold more expensive for buyers using other currencies."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "At least 16 maritime incidents in the Middle East in December as a US and Iran deal stays out of reach",
+      "source": "International Business Times",
+      "url": "https://www.ibtimes.com/ukmto-reports-middle-east-shipping-incidents-december-3811392",
+      "impact": "bullish",
+      "why": "Continued attacks on shipping keep energy supply risk high, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Iran's Revolutionary Guards navy says two tankers caught fire in the Strait of Hormuz; UKMTO reports a tanker struck at Saudi Arabia's Jizan refinery",
+      "source": "The Express Tribune (Anadolu)",
+      "url": "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz",
+      "impact": "bullish",
+      "why": "Attacks near Gulf energy sites add to geopolitical risk."
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Gold is down 17% this year while the S&P 500 and Nasdaq are each up 8%",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Business/gold-prices-plunged-17-year/story?id=139232405",
+      "impact": "bearish",
+      "why": "Analysts quoted said higher rates raise the opportunity cost of holding gold, which pays no interest."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "US Employment Situation report for December",
+      "country": "US",
+      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "when": "2027-01-13T13:30:00Z",
+      "event": "US Consumer Price Index for December",
+      "country": "US",
+      "why": "Inflation figures shape expectations for further Fed rate rises, which affect yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    }
+  ],
+  "watch": [
+    "The odds of a Fed rate rise in January (nearly 85% on FedWatch) and in March (about 63.4%).",
+    "The dollar index near 107 and the US 10-year Treasury yield above 5%.",
+    "Further tanker incidents in the Gulf and the Strait of Hormuz, and UKMTO reports on them.",
+    "Thin trading at the turn of the year, when small orders can move prices more than usual.",
+    "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January and December inflation on 13 January."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T00:26:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T06:25:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-28T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T18:15:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T00:25:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T06:22:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T12:20:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-29T18:25:00Z",
+      "fundamental": -0.66
+    },
+    {
+      "updated": "2026-12-30T00:22:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2026-12-30T06:15:00Z",
+      "fundamental": -0.75
+    },
+    {
+      "updated": "2026-12-30T12:15:00Z",
+      "fundamental": -0.92
+    },
+    {
+      "updated": "2026-12-30T18:20:00Z",
+      "fundamental": -0.66
+    },
+    {
+      "updated": "2026-12-31T00:21:00Z",
+      "fundamental": -0.58
+    }
+  ]
+}

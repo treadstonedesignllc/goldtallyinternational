@@ -1,156 +1,155 @@
 {
-  "updated": "2026-12-30T18:20:00Z",
-  "price_note": "Spot gold was about $3,525 an ounce at 17:33 GMT on Wednesday 30 December, down 0.45% on the day, FXStreet reported, after Reuters had it at $3,553.71 early in the Asian session.",
+  "updated": "2026-12-31T00:21:00Z",
+  "price_note": "Spot gold was $3,529.12 an ounce in early Asian trading on Thursday 31 December, up 0.1%, Bloomberg reported, after it fell to a more than one-month low below $3,550 following the Fed minutes on Wednesday 30 December, FXStreet reported.",
   "fundamental": {
-    "score": -0.66,
+    "score": -0.58,
     "confidence": "High"
   },
-  "headline": "Gold near $3,525, down about 17% this year, with the dollar index above 107 before the Fed minutes",
-  "summary": "Spot gold was about $3,525 an ounce at 17:33 GMT on 30 December, down 0.45% on the day, FXStreet reported, and Reuters said it is down more than 17% this year and over 36% from January's record of $5,594.82. The dollar index rose above 107, the 10-year Treasury yield was 5.0785% early in the session and the CME FedWatch tool showed an 82% chance of a January rate rise before the minutes of the Fed's December meeting at 19:00 GMT today. Iran's navy said four tankers hit mines near the Strait of Hormuz overnight, and Iran warned South Korea over its expanded naval mission in the area. Bearish weight is 8 and bullish weight 3 out of 11, a raw reading of -0.91, adjusted by 0.25 towards zero to -0.66 because a January rate rise is already largely priced in; confidence is high because the factors clearly agree. The reading is less negative than the last brief because November's gold ETF outflow and the US strikes on Cuba are no longer listed, and the Gulf now carries two bullish factors.",
+  "headline": "Gold near $3,529 after Fed minutes show almost all officials see further rate rises",
+  "summary": "Spot gold was $3,529.12 an ounce in early Asian trading on 31 December, Bloomberg reported, after falling to a more than one-month low below $3,550 on Wednesday when the minutes of the Fed's December meeting were released, FXStreet reported. Reuters said almost all participants saw further rate increases as likely appropriate and a couple were ready to move in steps larger than a quarter point if inflation did not make convincing progress towards 2%; the CME FedWatch tool showed nearly 85% odds of a January rise. The dollar index rose to 106.92 and the 10-year Treasury yield to 5.07%, while Gulf shipping attacks and China's central bank buying remain supportive. Bearish weight is 8 and bullish weight 3 out of 12, a raw reading of -0.83, adjusted by 0.25 towards zero to -0.58 because a January rate rise is already largely priced in; confidence is high because the factors clearly agree. The reading is less negative than the last brief because central bank buying and the fall in oil prices are now listed, which widens the total weight.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The CME FedWatch tool showed an 82% chance of a quarter point Fed rate rise at the 27 January meeting, FXStreet reported at 17:33 GMT on 30 December, after 84% earlier in the day according to Reuters. The Fed raised its rate to 4.00% to 4.25% this month and signalled more increases next year. Higher rates raise the cost of holding gold, which pays no interest.",
+      "detail": "The minutes of the Fed's 8 to 9 December meeting, released on 30 December, showed almost all participants saw further rate increases as likely appropriate, and a couple were ready to move in larger steps if inflation did not make convincing progress towards 2%, Reuters reported. The CME FedWatch tool showed nearly 85% odds of a quarter point rise in January and about 63.4% for another in March, FXStreet reported. Higher rates raise the cost of holding gold, which pays no interest.",
       "source": {
-        "title": "FXStreet: Gold Price faces 17% annual loss as Fed minutes come into focus",
-        "url": "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733"
+        "title": "Reuters (WTVB): Dollar holds gains after Fed meeting minutes",
+        "url": "https://wtvbam.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The US dollar index rose above 107 on 30 December, FXStreet reported, and IG put it close to a 22-month high. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
+      "detail": "The dollar index rose 0.13% to 106.92 on 30 December and the dollar was at a 22-month high against the euro, Reuters reported. Bloomberg said the US currency is on track for its best year since 2024. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
       "source": {
-        "title": "FXStreet: Gold Price faces 17% annual loss as Fed minutes come into focus",
-        "url": "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733"
+        "title": "Reuters (WTVB): Dollar holds gains after Fed meeting minutes",
+        "url": "https://wtvbam.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
       }
     },
     {
       "name": "US Treasury yields above 5%",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The 10-year Treasury yield was 5.0785% and the 2-year yield 4.8703% early on 30 December, IG reported from CNBC data. Higher yields on bonds usually weigh on gold.",
+      "detail": "The 10-year Treasury yield rose 1 basis point to 5.07% after the minutes, Bloomberg reported. Higher yields on bonds usually weigh on gold.",
       "source": {
-        "title": "IG: US 10-Year Treasury Yield Above 5% Ahead of Fed Minutes",
-        "url": "https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230"
+        "title": "Bloomberg (Swissinfo): Asian stocks set to drop after hawkish Fed minutes",
+        "url": "https://swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes:-markets-wrap/92616744"
       }
     },
     {
-      "name": "Tanker attacks in the Strait of Hormuz",
+      "name": "Attacks on Gulf shipping",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's navy said four tankers hit mines and caught fire near the Strait of Hormuz from late 29 December into 30 December, Iran's Revolutionary Guards claimed two more, and UKMTO reported a tanker struck by an unknown projectile, The Defense Post reported. Washington rejects the mine claims. Risk to energy supplies usually supports demand for safe assets.",
+      "detail": "There have been at least 16 maritime incidents in the Middle East in December, International Business Times reported from UKMTO data, including tankers hit by unknown projectiles in the Strait of Hormuz on 28 December and near Al Faw, Iraq, on 29 December. UKMTO said Iran's mine claims had not been confirmed and US Central Command said the main routes are cleared of mines. Risk to energy supplies usually supports demand for safe assets.",
       "source": {
-        "title": "The Defense Post: Iran's Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
-        "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+        "title": "International Business Times: Maritime incidents in the Middle East keep mounting in December",
+        "url": "https://www.ibtimes.com/ukmto-reports-middle-east-shipping-incidents-december-3811392"
       }
     },
     {
-      "name": "Iran and South Korea's naval mission",
+      "name": "Central bank gold buying",
       "direction": "bullish",
       "weight": 1,
-      "detail": "South Korea's parliament voted on 29 December to extend its naval unit's area of operations towards waters near Hormuz, and Iran's foreign ministry said Seoul will face consequences, Al Jazeera reported. The US blockade of Iranian ports continues. More navies near the strait add to geopolitical risk.",
+      "detail": "China's central bank added roughly 20 tonnes of gold in November, its 25th straight month of buying, lifting its net additions this year to 149 tonnes and its holdings to 2,455 tonnes, the World Gold Council's Krishan Gopaul told Kitco. Steady official buying adds to demand for gold.",
       "source": {
-        "title": "Al Jazeera: Why Iran has warned South Korea over naval operations near Hormuz",
-        "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+        "title": "Kitco: China extends gold-buying streak to 25 months",
+        "url": "https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
+      }
+    },
+    {
+      "name": "Oil prices",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Brent crude fell more than 2.5% to around $87 a barrel on 30 December, Bloomberg reported. Lower oil prices can ease inflation pressure and the case for rate rises, but they also suggest markets see less immediate risk to Gulf supplies.",
+      "source": {
+        "title": "Bloomberg (Swissinfo): Asian stocks set to drop after hawkish Fed minutes",
+        "url": "https://swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes:-markets-wrap/92616744"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-30",
-      "title": "Gold slips to about $3,525 and heads for a loss of nearly 17% in 2026 as the dollar index rises above 107",
+      "title": "Gold falls to a more than one-month low below $3,550 after the Fed minutes, heading for its biggest annual fall since 2013",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733",
+      "url": "https://www.fxstreet.com/news/gold-falls-to-more-than-one-month-low-below-3-550-on-hawkish-fed-minutes-202612302315",
       "impact": "bearish",
-      "why": "FedWatch showed an 82% chance of a January rate rise; a stronger dollar and higher rates usually weigh on gold."
+      "why": "FedWatch showed nearly 85% odds of a January rate rise and about 63.4% for March; higher rates usually weigh on gold."
     },
     {
       "date": "2026-12-30",
-      "title": "US stocks and Treasuries are mixed before the Fed minutes, with markets closed on Friday for New Year's Day",
-      "source": "AP (CP24)",
-      "url": "https://www.cp24.com/news/money/2026/12/30/us-stocks-and-treasurys-mixed-ahead-of-the-release-of-fed-minutes/",
-      "impact": "neutral",
-      "why": "Quiet year-end trading can leave prices more sensitive to surprises in the minutes."
-    },
-    {
-      "date": "2026-12-30",
-      "title": "The 10-year Treasury yield stays above 5% at 5.0785% before the Fed minutes",
-      "source": "IG",
-      "url": "https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230",
+      "title": "Fed minutes show all officials backed the December rate rise; US stocks fall 0.8% and the 10-year yield rises to 5.07%",
+      "source": "Bloomberg (Swissinfo)",
+      "url": "https://swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes:-markets-wrap/92616744",
       "impact": "bearish",
-      "why": "High yields raise the cost of holding gold, which pays no interest."
+      "why": "Higher yields and a stronger dollar raise the cost of holding gold."
     },
     {
       "date": "2026-12-30",
-      "title": "Iran's navy says four tankers hit mines near Hormuz; the Revolutionary Guards claim two more and UKMTO reports a projectile strike",
-      "source": "The Defense Post",
-      "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
+      "title": "The dollar index holds gains at 106.92 as the minutes show almost all Fed officials see further rate rises",
+      "source": "Reuters (WTVB)",
+      "url": "https://wtvbam.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/",
+      "impact": "bearish",
+      "why": "A stronger dollar makes gold more expensive for buyers using other currencies."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "At least 16 maritime incidents in the Middle East in December as a US and Iran deal stays out of reach",
+      "source": "International Business Times",
+      "url": "https://www.ibtimes.com/ukmto-reports-middle-east-shipping-incidents-december-3811392",
       "impact": "bullish",
-      "why": "Attacks on Gulf shipping raise the risk to energy supplies, which usually supports demand for safe assets."
+      "why": "Continued attacks on shipping keep energy supply risk high, which usually supports demand for safe assets."
     },
     {
       "date": "2026-12-30",
-      "title": "Iran warns South Korea of consequences after Seoul extends its naval mission towards Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
+      "title": "Iran's Revolutionary Guards navy says two tankers caught fire in the Strait of Hormuz; UKMTO reports a tanker struck at Saudi Arabia's Jizan refinery",
+      "source": "The Express Tribune (Anadolu)",
+      "url": "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz",
       "impact": "bullish",
-      "why": "Wider naval involvement near the strait adds to geopolitical risk."
+      "why": "Attacks near Gulf energy sites add to geopolitical risk."
     },
     {
-      "date": "2026-12-30",
-      "title": "Gold hovers near its lowest since 25 November, down more than 17% this year, before the Fed minutes",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes",
+      "date": "2026-12-29",
+      "title": "Gold is down 17% this year while the S&P 500 and Nasdaq are each up 8%",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Business/gold-prices-plunged-17-year/story?id=139232405",
       "impact": "bearish",
-      "why": "Reuters said gold is on track for its biggest annual fall since 2013, with FedWatch at 84% for a January rate rise."
+      "why": "Analysts quoted said higher rates raise the opportunity cost of holding gold, which pays no interest."
     }
   ],
   "calendar": [
-    {
-      "when": "2026-12-30T19:00:00Z",
-      "event": "Minutes of the Federal Reserve's December meeting",
-      "country": "US",
-      "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
-      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
     {
       "when": "2027-01-05T15:00:00Z",
       "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
       "country": "US",
       "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
-      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      "source": "https://www.bls.gov/schedule/2027/01_sched.htm"
     },
     {
       "when": "2027-01-08T13:30:00Z",
       "event": "US Employment Situation report for December",
       "country": "US",
       "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
-      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      "source": "https://www.bls.gov/schedule/news_release/empSit.htm"
     },
     {
       "when": "2027-01-13T13:30:00Z",
       "event": "US Consumer Price Index for December",
       "country": "US",
       "why": "Inflation figures shape expectations for further Fed rate rises, which affect yields and the dollar.",
-      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
     }
   ],
   "watch": [
-    "The minutes of the Fed's December meeting at 19:00 GMT today, and whether the odds of a January rate rise (82% on FedWatch) change.",
-    "The dollar index above 107 and the US 10-year Treasury yield above 5%.",
-    "Further tanker incidents in and near the Strait of Hormuz, and Iran's response to South Korea's naval mission.",
-    "Thin trading around New Year's Day, with US markets closed on Friday 1 January.",
+    "The odds of a Fed rate rise in January (nearly 85% on FedWatch) and in March (about 63.4%).",
+    "The dollar index near 107 and the US 10-year Treasury yield above 5%.",
+    "Further tanker incidents in the Gulf and the Strait of Hormuz, and UKMTO reports on them.",
+    "Thin trading at the turn of the year, when small orders can move prices more than usual.",
     "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January and December inflation on 13 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-16T00:22:00Z",
-      "fundamental": -0.33
-    },
     {
       "updated": "2026-12-16T06:20:00Z",
       "fundamental": -0.33
@@ -386,6 +385,10 @@
     {
       "updated": "2026-12-30T18:20:00Z",
       "fundamental": -0.66
+    },
+    {
+      "updated": "2026-12-31T00:21:00Z",
+      "fundamental": -0.58
     }
   ]
 }
