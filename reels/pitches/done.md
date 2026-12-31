@@ -178,4 +178,4 @@
 - 14KP isn't plated. The P means plumb (178.json, delivered 2026-12-31 slot 8)
 - A pickaxe broke a London cellar floor. Out came 500 jewels (179.json, delivered 2026-12-31 slot 3)
 - He bet his gold mine fortune on desert sand (180.json, delivered 2026-12-31 slot 9)
-- IN PROGRESS 2026-12-31 slot 4: Your Portuguese gold says 800. That's 19.2 karat
+- Portuguese gold says 800. That's more gold than 18K (181.json, delivered 2026-12-31 slot 4)

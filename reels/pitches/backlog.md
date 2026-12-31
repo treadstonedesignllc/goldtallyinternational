@@ -84,7 +84,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: street lamps blinking out one by one on "darkness"; an axe striking a glass case with a burst of sparkles on "axe"; a velvet tray with two empty outlines, a bow and an epaulette, on "still missing".
 - Note: 21 pieces stolen and 31 recovered are both right (pieces of sets were counted separately): say "most of the jewels came back". Do not name the family or the men; say "five men were convicted". No minutes count (no opened page gives it). Gold is part of the settings, not the star: Tally says "diamonds set in silver and gold". Keep apart from 134.json (Louvre crown) and 146.json (Swedish crowns).
 
-### 233. [practical] Your Portuguese gold says 800. That's 19.2 karat (added 2026-12-31) pattern: practical IN PROGRESS 2026-12-31 slot 4 (181.json)
+### 233. [practical] Your Portuguese gold says 800. That's 19.2 karat (added 2026-12-31) pattern: practical USED 2026-12-31 slot 4 (181.json; built from the pitch, sources re-opened by the builder; INCM page failed, ram's head left out)
 - Format: practical, a local mark (Portugal), channel IG and YT. "Stamp that lies" shape for A42: a number that looks low is richer than 18K.
 - Hook: Portuguese gold stamped 800 holds more gold than 18 karat.
 - Story: a person (a traveller who buys a filigree heart in Porto), a want (to know if "800" means real gold), an obstacle (the number looks lower than the 18K or 750 they know), an ending (800 thousandths is 19.2 karat, struck by the state's assay office).
