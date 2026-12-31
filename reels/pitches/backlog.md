@@ -62,7 +62,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: a gold statue of a young king with a harpoon raised, its top half fading out on "missing"; a museum floor with a counter rolling to 18 on "18"; a rubbish heap with a stone statue peeking out on "garbage".
 - Note: counts differ (Museums Association listed 8 early, VOA and National Geographic 18, a later list 54): say "18 objects were reported missing". Do not say how looters got in (no opened page says) and do not say "human chain" (not on the opened pages). The statues are gilded wood: say "gilded" or "covered in gold", never "solid gold". Keep apart from #229 (same 2011 unrest, different object) and 141.json (bracelet melted in Cairo).
 
-### 231. [crime] Nazi Germany's last gold was buried on a mountain. Two bars hid in a stove (added 2026-12-31) victim: gold
+### 231. [crime] Nazi Germany's last gold was buried on a mountain. Two bars hid in a stove (added 2026-12-31) victim: gold USED 2026-12-31 slot 2 (177.json)
 - Format: crime and mystery, end of the Second World War (Bavaria, Germany), channel YT. [crime]; victim: gold (Reichsbank gold bars).
 - Hook: 730 gold bars were buried. Two turned up in a stove.
 - Story: a person (the officers and troops who hid the Reichsbank's gold in April 1945), a want (to keep it from the advancing Allies), an obstacle (US troops with metal detectors), an ending (728 bars dug up, two missing, then found decades later).
