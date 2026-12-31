@@ -1,0 +1,271 @@
+{
+ "id": "draft-2026-12-31-cairo-museum-tut-statues-2011",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "cinematic",
+ "title": "Tutankhamun's gold-covered statues vanished in 2011",
+ "lesson": "On 28 January 2011, during Egypt's revolution, looters got inside the Egyptian Museum in Cairo and damaged about 70 objects. At first the antiquities chief said nothing was stolen; an inventory in February found 18 objects missing, among them a gilded wooden statue of Tutankhamun carried by a goddess and parts of a gilded wooden statue of Tutankhamun harpooning. In mid-February a teenager found a stolen statue of Akhenaten near a rubbish bin close to Tahrir Square, and the harpooning statue was returned with slight damage, a small part of the crown and pieces of the legs missing.",
+ "surprise": "Tutankhamun's 'golden' statues are wood under a thin skin of gold, and one stolen pharaoh turned up beside a rubbish bin.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "title": "Tutankhamun's gold-covered statues vanished in 2011.",
+   "highlight": [
+    "gold-covered",
+    "vanished"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Tutankhamun's",
+     "s": "coin"
+    },
+    {
+     "at": "vanished",
+     "s": "whoosh"
+    },
+    {
+     "at": "museum!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook prop (new): a generic gilded statue of a young pharaoh on a plinth (no real museum logo), visible from frame 1; on 'vanished' it fades to a dotted gold outline; on 'museum!' a museum facade label 'Egyptian Museum, Cairo' thuds in behind.",
+   "say": "In 2011, Tutankhamun's gold-covered statues vanished from Egypt's own museum!"
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "rob",
+     "s": "pop"
+    },
+    {
+     "at": "Cairo.",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "A big ? pops over Tally on 'rob'; a city skyline label 'Cairo' slides in on 'Cairo.'.",
+   "say": "Who could rob the world's greatest collection of pharaohs' treasure? Let's go to Cairo."
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 1",
+   "text": "28 January 2011",
+   "highlight": [
+    "2011"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "source": "VOA, 13 Feb 2011: 'looters who entered the museum on January 28'. Trafficking Culture: 'On 28 January 2011'. Live Science: 'Jan. 28 museum break-in'; objects 'missing from the Egyptian Museum since the January Revolution'.",
+   "sfx": [
+    {
+     "at": "revolution.",
+     "s": "riser"
+    },
+    {
+     "at": "looters",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Calendar card flips to 28 JAN 2011 on 'January'; crowd silhouettes and flags fill the skyline on 'revolution.'; dark shadow figures (no faces) slip through the museum door on 'looters'.",
+   "say": "Egypt was in the middle of a revolution. On the twenty-eighth of January, looters got inside the Egyptian Museum."
+  },
+  {
+   "type": "number",
+   "label": "Objects damaged",
+   "value": 70,
+   "prefix": "about ",
+   "sub": "At first: 'nothing was stolen'",
+   "cue": "seventy",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "source": "VOA: 'had damaged about 70 objects'. Trafficking Culture: 'damage caused to up to seventy objects' and 'apparently nothing had been stolen'. National Geographic: Hawass had earlier said 'nothing was stolen.'",
+   "sfx": [
+    {
+     "at": "seventy",
+     "s": "impact"
+    },
+    {
+     "at": "nothing",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Counter rolls to about 70 on 'seventy' over cracked display cases; a stamp 'NOTHING STOLEN?' lands on 'nothing', drawn with a question mark.",
+   "say": "They damaged about seventy objects. And at first, Egypt's antiquities chief said nothing was stolen."
+  },
+  {
+   "type": "number",
+   "label": "Objects reported missing",
+   "value": 18,
+   "sub": "after a full count, February 2011",
+   "cue": "eighteen",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "source": "VOA, 13 Feb 2011: an inventory 'found that 18 objects were missing'. National Geographic, 15 Feb 2011: 'In all, 18 items were reported missing.' Live Science: '18 items, including some belonging to King Tutankhamen, were missing.' Later lists differ (54 on the SCA list of 15 Mar 2011, Trafficking Culture), so the voice says 18 at that count.",
+   "sfx": [
+    {
+     "at": "count.",
+     "s": "pop"
+    },
+    {
+     "at": "eighteen",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A clipboard checklist scrolls on 'count.'; the counter slams to 18 on 'eighteen' with the NOTHING STOLEN? stamp from scene 4 cracking away.",
+   "say": "Then came the full count. Eighteen objects were missing!"
+  },
+  {
+   "type": "statement",
+   "kicker": "Clue 2",
+   "text": "Two gilded Tutankhamun statues",
+   "highlight": [
+    "gilded"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "source": "VOA: 'a gilded wooden statue of King Tutankhamun being carried by a goddess'; 'Parts of another gilded wooden statue of Tutankhamun also were missing.' National Geographic: 'a gilded wood statue of King Tut harpooning'. Live Science: 'the gilded wooden statue of Tutankhamun standing in a boat throwing a harpoon'.",
+   "sfx": [
+    {
+     "at": "goddess,",
+     "s": "pop"
+    },
+    {
+     "at": "harpoon.",
+     "s": "whoosh"
+    },
+    {
+     "at": "wood.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Two generic gilded statue outlines: a goddess holding up a small king on 'goddess,'; a king on a little boat throwing a harpoon on 'harpoon.' (its top half dotted, missing). On 'wood.' a cut-away shows a thin gold skin over brown wood, labels 'Gold leaf' and 'Wood'.",
+   "say": "Gone: Tutankhamun carried by a goddess, and parts of the king throwing a harpoon. Not solid gold, by the way. A thin skin of gold over wood."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Found by a rubbish bin",
+   "highlight": [
+    "rubbish"
+   ],
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "source": "Algemeiner (AFP), 18 Feb 2011: 'A Cairo teenager found a priceless statue of Pharaoh Akhenaton near a garbage bin.' Trafficking Culture: 'in mid-February a statue of the pharaoh Akhenaten was discovered amid garbage close to Tahrir Square'. National Geographic: 'a limestone statue of Akhenaten holding an offering table'.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "teenager",
+     "s": "pop"
+    },
+    {
+     "at": "rubbish",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A street by a square labelled 'Tahrir Square'; a teen (back view only, no face) spots a stone statue peeking out beside a bin on 'teenager'; the bin lid pops on 'rubbish'.",
+   "say": "Here's the twist. Weeks later, a teenager found a stolen statue of the pharaoh Akhenaten, next to a rubbish bin near Tahrir Square!"
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "source": "Live Science: four missing objects returned, among them 'the gilded wooden statue of Tutankhamun standing in a boat throwing a harpoon', which 'suffered slight damage', with 'a small part of the crown and pieces of the legs missing.'",
+   "sfx": [
+    {
+     "at": "home",
+     "s": "coin"
+    },
+    {
+     "at": "crown",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "The harpoon king statue slides back onto its plinth on 'home' with a RETURNED tag; small gaps glow on its crown on 'crown' and on its legs on 'legs'.",
+   "say": "The harpoon king came home too, missing bits of his crown and legs. He survived. Just not in one piece."
+  },
+  {
+   "type": "end",
+   "line": "Tutankhamun's gold came home, a little broken",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In 2011, Tutankhamun's gold-covered statues vanished from Egypt's own museum.\n\nOn 28 January 2011, in the middle of Egypt's revolution, looters got inside the Egyptian Museum in Cairo and damaged about 70 objects. At first, officials said nothing was stolen. Then a full count found 18 objects missing, among them a gilded wooden statue of Tutankhamun carried by a goddess and parts of another showing the king throwing a harpoon.\n\nGilded means a thin skin of gold over wood, not solid gold. Weeks later, a teenager found a stolen statue of the pharaoh Akhenaten next to a rubbish bin near Tahrir Square, and the harpoon statue came home with a small part of its crown and pieces of its legs missing.\n\nWhich treasure would you protect first? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#tutankhamun",
+  "#ancientegypt",
+  "#history",
+  "#museum"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-egypt/?utm_source=instagram&utm_medium=social&utm_campaign=tally-cairo-museum-tut-statues",
+ "sources": [
+  "VOA, 13 Feb 2011 (opened by A36 2026-12-31 via search then fetch): 'looters who entered the museum on January 28 had damaged about 70 objects'; an inventory 'found that 18 objects were missing'; 'a gilded wooden statue of King Tutankhamun being carried by a goddess'; 'Parts of another gilded wooden statue of Tutankhamun also were missing.' https://www.voanews.com/amp/minister-18-artifacts-stolen-from-egyptian-museum-116108614/134971.html",
+  "National Geographic, 15 Feb 2011 (opened 2026-12-31): 'In all, 18 items were reported missing'; 'a gilded wood statue of King Tut being carried by a goddess'; 'a gilded wood statue of King Tut harpooning'; Hawass had earlier said 'nothing was stolen.' https://www.nationalgeographic.com/history/article/110214-egypt-antiquities-missing-vin-video",
+  "Live Science (opened 2026-12-31): 'Jan. 28 museum break-in'; four objects returned, including 'the gilded wooden statue of Tutankhamun standing in a boat throwing a harpoon', which 'suffered slight damage', 'a small part of the crown and pieces of the legs missing.' https://www.livescience.com/13691-missing-treasures-returned-egyptian-museum.html",
+  "Trafficking Culture, Egyptian Museum in Cairo: Thefts and Recoveries in 2011 (opened 2026-12-31): 'On 28 January 2011'; 'damage caused to up to seventy objects'; 'apparently nothing had been stolen'; 'in mid-February a statue of the pharaoh Akhenaten was discovered amid garbage close to Tahrir Square'; SCA list of 15 March 2011 'featuring fifty-four objects'. https://traffickingculture.org/encyclopedia/case-studies/egyptian-museum-cairo-thefts-and-recoveries-in-2011/",
+  "Algemeiner (AFP), 18 Feb 2011 (opened 2026-12-31): 'A Cairo teenager found a priceless statue of Pharaoh Akhenaton near a garbage bin.' https://www.algemeiner.com/2011/02/18/looted-pharaoh-found-in-cairo-trash/",
+  "ArtsJournal (CultureGrrl), 13 Feb 2011 (opened 2026-12-31): '18 objects ... have been removed from the museum'; 'during the break-in on Jan. 28'; 'partially missing statue of Tut harpooning'. https://www.artsjournal.com/culturegrrl/2011/02/stolen_heritage_two_gilded_tut.html"
+ ],
+ "notes": "Draft by A36, 2026-12-31 (16:07 Dhaka run), from backlog pitch 230 ([crime], victim: gold), the highest unused pitch with no draft; slot 5 skipped it today because its sources would not open, so every voice line here is tied to a page A36 opened today (search, then fetch; NBC refused by robots.txt). Fact care: missing count spoken as 18 at the February count (VOA, NatGeo, Live Science, ArtsJournal); the later 54-object SCA list is in sources only. 'About seventy' damaged (VOA about 70, Trafficking Culture up to seventy). Announcement day not spoken (VOA Sunday 13 Feb vs NatGeo 12 Feb). How looters got in is not said, and no 'human chain'. Akhenaten is not called Tutankhamun's father (not on the opened pages); the finder is 'a teenager', unnamed; 'weeks later' (28 Jan to mid-February). Statues are 'gold-covered' or 'gilded', never solid gold; 'a thin skin of gold over wood' rests on 'gilded wooden' (VOA, NatGeo, Live Science). Hook names the object first (A42, 30 Dec). Keep apart from 176.json (Met coffin, same 2011 unrest) and 141.json (bracelet melted in Cairo); 155.json used the same Egypt guide link on 28 Dec. New visuals are visual_notes; a new scene type such as 'cairo2011' (revolution, damage, count, statues, bin, home) could cover scenes 3 to 8. Scene 4 uses 'prefix' for 'about'; if the number scene has no prefix field, put 'about' in the label."
+}
