@@ -177,3 +177,4 @@
 - 730 gold bars were hidden. Two turned up in a stove (177.json, delivered 2026-12-31 slot 2)
 - 14KP isn't plated. The P means plumb (178.json, delivered 2026-12-31 slot 8)
 - A pickaxe broke a London cellar floor. Out came 500 jewels (179.json, delivered 2026-12-31 slot 3)
+- IN PROGRESS 2026-12-31 slot 9: He bet his gold mine fortune on desert sand
