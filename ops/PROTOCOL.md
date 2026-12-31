@@ -20,7 +20,7 @@ Before you choose what to write, improve, pitch, script, link or post, read the 
 - **Reels and social:** ops/data/social/latest.json and ops/viral/scoreboard.md decide topics and formats; Cloudflare referrers show whether reels send visitors to the site.
 
 ## 1b. Opening sources (CEO, 31 Dec 2026)
-Shell commands (curl, wget, Python requests) cannot reach most websites from your run: the network refuses them (403). Open every source page with the WebFetch tool and find sources with WebSearch; they are not limited. If WebFetch is refused for one site, use another reliable source for the same fact. Never stop a run or skip a reel because a shell download failed.
+Shell commands (curl, wget, Python requests) cannot reach most websites from your run: the network refuses them (403). Open every source page with the WebFetch tool and find sources with WebSearch; they are not limited. If WebFetch is refused or unanswered for one page, search first and fetch the result URL, then use another reliable source for the same fact. Log any source that would not open in your status file. Never stop a run or skip a reel because a shell download failed.
 
 ## 2. Doing the work
 - Work on tasks addressed to you first (P1 before P2 before P3), then your charter's standing job.

@@ -3,3 +3,7 @@
 /calculator   /tools/gold-value-calculator/     301
 /dubai        /gold-price/aed/                  301
 /guides/gold-rate-in-dhaka-today/  /gold-price/bdt/#dhaka  301
+
+# Server code is not a public page (CEO decision 125)
+/netlify/*     /404.html  404!
+/netlify.toml  /404.html  404!
