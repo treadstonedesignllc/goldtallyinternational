@@ -1,25 +1,25 @@
 {
- "run_utc": "2026-12-30T10:48Z",
+ "run_utc": "2026-12-31T01:44Z",
  "channels": {
   "instagram": {
    "id": "cmxkai45n14acmx07d27gx30a",
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 6222.0,
-     "last": 675.0,
+     "sum": 6787.0,
+     "last": 565.0,
      "change_pct": 5,
-     "days": 6
+     "days": 7
     },
     "Likes": {
-     "sum": 49.0,
-     "last": 49.0,
+     "sum": 51.0,
+     "last": 51.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 7174.0,
-     "last": 7174.0,
+     "sum": 7816.0,
+     "last": 7816.0,
      "change_pct": 5,
      "days": 1
     },
@@ -30,14 +30,14 @@
      "days": 1
     },
     "Shares": {
-     "sum": 3.0,
-     "last": 3.0,
+     "sum": 4.0,
+     "last": 4.0,
      "change_pct": 5,
      "days": 1
     },
     "Saves": {
-     "sum": 6.0,
-     "last": 6.0,
+     "sum": 8.0,
+     "last": 8.0,
      "change_pct": 5,
      "days": 1
     },
@@ -48,8 +48,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 56.0,
-     "last": 56.0,
+     "sum": 61.0,
+     "last": 61.0,
      "change_pct": 5,
      "days": 1
     },
@@ -60,28 +60,28 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 64.0,
-     "last": 64.0,
+     "sum": 69.0,
+     "last": 69.0,
      "change_pct": 5,
      "days": 1
     }
    },
    "last_30_days": {
     "Reach": {
-     "sum": 12820.0,
-     "last": 675.0,
+     "sum": 13385.0,
+     "last": 565.0,
      "change_pct": 5,
-     "days": 29
+     "days": 30
     },
     "Likes": {
-     "sum": 81.0,
-     "last": 81.0,
+     "sum": 83.0,
+     "last": 83.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 14491.0,
-     "last": 14491.0,
+     "sum": 15133.0,
+     "last": 15133.0,
      "change_pct": 5,
      "days": 1
     },
@@ -92,14 +92,14 @@
      "days": 1
     },
     "Shares": {
-     "sum": 6.0,
-     "last": 6.0,
+     "sum": 7.0,
+     "last": 7.0,
      "change_pct": 5,
      "days": 1
     },
     "Saves": {
-     "sum": 12.0,
-     "last": 12.0,
+     "sum": 14.0,
+     "last": 14.0,
      "change_pct": 5,
      "days": 1
     },
@@ -110,8 +110,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 106.0,
-     "last": 106.0,
+     "sum": 111.0,
+     "last": 111.0,
      "change_pct": 5,
      "days": 1
     },
@@ -122,8 +122,8 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 115.0,
-     "last": 115.0,
+     "sum": 120.0,
+     "last": 120.0,
      "change_pct": 5,
      "days": 1
     }
@@ -137,31 +137,31 @@
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Impressions": {
-     "sum": 23.0,
+     "sum": 18.0,
      "last": 2.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Pin Clicks": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Engagement": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Saves": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     }
    },
    "last_30_days": {
@@ -306,20 +306,20 @@
    "name": "Gold Tally International",
    "last_7_days": {
     "Estimated Minutes Watched": {
-     "sum": 191.0,
-     "last": 33.0,
+     "sum": 196.0,
+     "last": 24.0,
      "change_pct": null,
      "days": 5
     },
     "Average View Duration": {
-     "sum": 94.0,
-     "last": 25.0,
+     "sum": 98.0,
+     "last": 22.0,
      "change_pct": null,
      "days": 5
     },
     "Average View Percentage": {
-     "sum": 203.35,
-     "last": 55.16,
+     "sum": 212.97,
+     "last": 50.0,
      "change_pct": null,
      "days": 5
     },
@@ -336,7 +336,7 @@
      "days": 5
     },
     "Likes": {
-     "sum": 8.0,
+     "sum": 7.0,
      "last": 0.0,
      "change_pct": null,
      "days": 5
@@ -344,20 +344,20 @@
    },
    "last_30_days": {
     "Estimated Minutes Watched": {
-     "sum": 540.0,
-     "last": 33.0,
+     "sum": 562.0,
+     "last": 24.0,
      "change_pct": null,
      "days": 28
     },
     "Average View Duration": {
-     "sum": 317.0,
-     "last": 25.0,
+     "sum": 339.0,
+     "last": 22.0,
      "change_pct": null,
      "days": 28
     },
     "Average View Percentage": {
-     "sum": 666.11,
-     "last": 55.16,
+     "sum": 716.11,
+     "last": 50.0,
      "change_pct": null,
      "days": 28
     },
@@ -6164,8 +6164,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 41.0,
-      "last": 41.0,
+      "sum": 42.0,
+      "last": 42.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7398,8 +7398,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 8.0,
-      "last": 8.0,
+      "sum": 9.0,
+      "last": 9.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7858,8 +7858,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 20.0,
-      "last": 20.0,
+      "sum": 22.0,
+      "last": 22.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8503,8 +8503,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 45.0,
-      "last": 45.0,
+      "sum": 48.0,
+      "last": 48.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8886,8 +8886,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 23.0,
-      "last": 23.0,
+      "sum": 24.0,
+      "last": 24.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9002,8 +9002,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 24.0,
-      "last": 24.0,
+      "sum": 27.0,
+      "last": 27.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9028,14 +9028,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 122.0,
-      "last": 122.0,
+      "sum": 123.0,
+      "last": 123.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 111.0,
-      "last": 111.0,
+      "sum": 112.0,
+      "last": 112.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9082,8 +9082,8 @@
       "days": 1
      },
      "Skip Rate": {
-      "sum": 41.4,
-      "last": 41.4,
+      "sum": 42.0,
+      "last": 42.0,
       "change_pct": 0,
       "days": 1
      }
@@ -9592,8 +9592,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 7.0,
+      "last": 7.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9796,8 +9796,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 9.0,
-      "last": 9.0,
+      "sum": 10.0,
+      "last": 10.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9854,8 +9854,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 25.0,
-      "last": 25.0,
+      "sum": 26.0,
+      "last": 26.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9912,8 +9912,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 27.0,
-      "last": 27.0,
+      "sum": 30.0,
+      "last": 30.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10058,8 +10058,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 53.0,
-      "last": 53.0,
+      "sum": 58.0,
+      "last": 58.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10502,8 +10502,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10822,8 +10822,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 36.0,
-      "last": 36.0,
+      "sum": 38.0,
+      "last": 38.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10968,8 +10968,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 96.0,
-      "last": 96.0,
+      "sum": 98.0,
+      "last": 98.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11266,8 +11266,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 128.0,
-      "last": 128.0,
+      "sum": 135.0,
+      "last": 135.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11558,8 +11558,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 57.0,
-      "last": 57.0,
+      "sum": 62.0,
+      "last": 62.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11706,8 +11706,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 13.0,
-      "last": 13.0,
+      "sum": 14.0,
+      "last": 14.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11884,8 +11884,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 42.0,
-      "last": 42.0,
+      "sum": 45.0,
+      "last": 45.0,
       "change_pct": 0,
       "days": 1
      },
@@ -11978,8 +11978,8 @@
    "stats": {
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 10.0,
-      "last": 10.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
@@ -12098,8 +12098,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 52.0,
-      "last": 52.0,
+      "sum": 53.0,
+      "last": 53.0,
       "change_pct": 0,
       "days": 1
      },
@@ -12658,8 +12658,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 102.0,
-      "last": 102.0,
+      "sum": 107.0,
+      "last": 107.0,
       "change_pct": 0,
       "days": 1
      },
@@ -12804,8 +12804,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 28.0,
-      "last": 28.0,
+      "sum": 30.0,
+      "last": 30.0,
       "change_pct": 0,
       "days": 1
      },
@@ -13124,8 +13124,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 24.0,
-      "last": 24.0,
+      "sum": 26.0,
+      "last": 26.0,
       "change_pct": 0,
       "days": 1
      },
@@ -13568,8 +13568,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 103.0,
-      "last": 103.0,
+      "sum": 104.0,
+      "last": 104.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14231,8 +14231,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14471,8 +14471,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 7.0,
-      "last": 7.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14591,8 +14591,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14649,8 +14649,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 3.0,
+      "last": 3.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14707,8 +14707,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14765,8 +14765,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 2.0,
+      "last": 2.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14791,14 +14791,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 165.0,
-      "last": 165.0,
+      "sum": 170.0,
+      "last": 170.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 157.0,
-      "last": 157.0,
+      "sum": 161.0,
+      "last": 161.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14839,14 +14839,14 @@
       "days": 1
      },
      "Minutes Watched": {
-      "sum": 26.0,
-      "last": 26.0,
+      "sum": 28.0,
+      "last": 28.0,
       "change_pct": 0,
       "days": 1
      },
      "Skip Rate": {
-      "sum": 36.3,
-      "last": 36.3,
+      "sum": 35.4,
+      "last": 35.4,
       "change_pct": 0,
       "days": 1
      }
@@ -14944,26 +14944,26 @@
     "cmxk91c3z13f1mx07edexhf2x": {},
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 230.0,
-      "last": 230.0,
+      "sum": 338.0,
+      "last": 338.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 195.0,
-      "last": 195.0,
+      "sum": 286.0,
+      "last": 286.0,
       "change_pct": 0,
       "days": 1
      },
      "Saves": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 2.0,
+      "last": 2.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 2.0,
+      "last": 2.0,
       "change_pct": 0,
       "days": 1
      },
@@ -14980,26 +14980,26 @@
       "days": 1
      },
      "Interactions": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
      "Average Seconds Watched": {
-      "sum": 20.0,
-      "last": 20.0,
+      "sum": 21.0,
+      "last": 21.0,
       "change_pct": 0,
       "days": 1
      },
      "Minutes Watched": {
-      "sum": 67.0,
-      "last": 67.0,
+      "sum": 107.0,
+      "last": 107.0,
       "change_pct": 0,
       "days": 1
      },
      "Skip Rate": {
-      "sum": 45.4,
-      "last": 45.4,
+      "sum": 46.2,
+      "last": 46.2,
       "change_pct": 0,
       "days": 1
      }
@@ -15038,8 +15038,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
@@ -15064,14 +15064,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 217.0,
-      "last": 217.0,
+      "sum": 223.0,
+      "last": 223.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 186.0,
-      "last": 186.0,
+      "sum": 197.0,
+      "last": 197.0,
       "change_pct": 0,
       "days": 1
      },
@@ -15106,20 +15106,20 @@
       "days": 1
      },
      "Average Seconds Watched": {
-      "sum": 14.0,
-      "last": 14.0,
+      "sum": 13.0,
+      "last": 13.0,
       "change_pct": 0,
       "days": 1
      },
      "Minutes Watched": {
-      "sum": 42.0,
-      "last": 42.0,
+      "sum": 43.0,
+      "last": 43.0,
       "change_pct": 0,
       "days": 1
      },
      "Skip Rate": {
-      "sum": 33.2,
-      "last": 33.2,
+      "sum": 35.2,
+      "last": 35.2,
       "change_pct": 0,
       "days": 1
      }
@@ -15158,8 +15158,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
@@ -15278,8 +15278,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 14.0,
-      "last": 14.0,
+      "sum": 20.0,
+      "last": 20.0,
       "change_pct": 0,
       "days": 1
      },
@@ -15360,6 +15360,515 @@
      "Skip Rate": {
       "sum": 32.9,
       "last": 32.9,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "167": {
+   "title": "A thief cut through two doors for 6 kg of museum gold",
+   "posted_dhaka": "2026-12-30 21:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "168": {
+   "title": "British Museum treasures were offered online for 40 pounds",
+   "posted_dhaka": "2026-12-31 00:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "170": {
+   "title": "The fake gold seahorse weighed more than the real one",
+   "posted_dhaka": "2026-12-31 03:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "172": {
+   "title": "Your Thai gold chain says 1 baht. That's a weight",
+   "posted_dhaka": "2026-12-31 06:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 117.0,
+      "last": 117.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 109.0,
+      "last": 109.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 18.0,
+      "last": 18.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 39.1,
+      "last": 39.1,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "169": {
+   "title": "Reed family's doorstop was gold. They sold it",
+   "posted_dhaka": "2026-12-30 19:45",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {},
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 148.0,
+      "last": 148.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 126.0,
+      "last": 126.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 12.0,
+      "last": 12.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 24.0,
+      "last": 24.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 33.1,
+      "last": 33.1,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "171": {
+   "title": "Mel Fisher hunted gold 16 years. It cost him his son",
+   "posted_dhaka": "2026-12-30 22:30",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Interactions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Average Seconds Watched": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Minutes Watched": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Skip Rate": {
+      "sum": 50.0,
+      "last": 50.0,
       "change_pct": 0,
       "days": 1
      }
@@ -15899,218 +16408,43 @@
    "title": "Gold rate today in Turkey (Türkiye): gram altın and çeyrek in lira",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-23 15:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/how-to-calculate-gold-value-at-home/|c": {
    "title": "How to Calculate Gold Value at Home: Weight × Purity × Price",
    "board": "selling-gold",
    "posted_dhaka": "2026-12-23 19:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/is-gold-investment-halal/|c": {
    "title": "Is gold investment halal? What the Shariah standard says",
    "board": "gold-basics",
    "posted_dhaka": "2026-12-23 23:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/bringing-gold-to-pakistan/|b": {
    "title": "How Much Gold Can I Bring to Pakistan? Airport Rules 2026",
    "board": "gold-buying-guide",
    "posted_dhaka": "2026-12-24 07:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/how-to-buy-gold-coins/|a": {
    "title": "How to buy gold coins: bullion coins compared",
    "board": "gold-coins-and-bars",
    "posted_dhaka": "2026-12-24 11:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/how-much-is-a-14k-gold-chain-worth/|b": {
    "title": "14K Gold Chain Price per Gram: How Much Is It Worth?",
    "board": "gold-jewellery-guide",
    "posted_dhaka": "2026-12-24 15:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/gold-price/inr/|a": {
    "title": "Gold rate in India today: 22K (916) and 24K per gram and 10 grams",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-24 19:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/how-to-sell-gold-safely/|c": {
    "title": "How to sell gold safely and get a fair price",
@@ -16767,49 +17101,342 @@
    "title": "Capital Gains Tax on Gold in India: 12.5% After 24 Months",
    "board": "selling-gold",
    "posted_dhaka": "2026-12-29 07:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/tools/zakat-on-gold-calculator/|a": {
    "title": "Zakat on gold calculator: nisab today and the 2.5% due",
    "board": "gold-calculators",
    "posted_dhaka": "2026-12-29 11:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/|c": {
    "title": "How to Invest in Gold: 6 Ways Compared, Costs and Risks",
    "board": "gold-basics",
    "posted_dhaka": "2026-12-29 15:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/zakat-on-silver/|b": {
    "title": "Zakat on silver: 595 g nisab, 2.5% and examples",
    "board": "zakat-on-gold",
    "posted_dhaka": "2026-12-29 19:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/|c": {
    "title": "Gold Weight Units in Grams: Tola, Tael, Baht, Mithqal",
    "board": "gold-facts",
    "posted_dhaka": "2026-12-29 23:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/|a": {
    "title": "How to Buy Gold in Nigeria: Where to Buy, Tests, Scams",
    "board": "gold-buying-guide",
    "posted_dhaka": "2026-12-30 07:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-buy-1-kg-gold-bar/|b": {
    "title": "1 kg Gold Bar: Size in cm, Price Today and How to Buy",
    "board": "gold-coins-and-bars",
    "posted_dhaka": "2026-12-30 11:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/14k-gold-stamp-meaning/|b": {
    "title": "14K Stamp Meaning: What 14K, 14KT and 585 Mean on Gold",
    "board": "gold-jewellery-guide",
    "posted_dhaka": "2026-12-30 15:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
+  },
+  "https://www.goldtallyinternational.com/gold-price/aud/|b": {
+   "title": "Gold spot price in Australia today: per ounce and gram (24K, 18ct, 9ct) in AUD",
+   "board": "gold-price-today",
+   "posted_dhaka": "2026-12-30 19:30",
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
+  },
+  "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/|b": {
+   "title": "Do You Pay Tax on Gold in the UK? Capital Gains Tax Rules",
+   "board": "selling-gold",
+   "posted_dhaka": "2026-12-30 23:30",
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
+  },
+  "https://www.goldtallyinternational.com/tools/gold-unit-converter/|c": {
+   "title": "Gold unit converter: grams, troy ounces, tola, vori, pavan and tael",
+   "board": "gold-calculators",
+   "posted_dhaka": "2026-12-31 07:30",
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   }
  }
 }
