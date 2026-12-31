@@ -2502,6 +2502,22 @@ function prop(type, label) {
         `<g class="rgsm">${[[150, 250], [250, 240], [200, 210], [130, 200], [270, 190]].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="30" fill="#C8CCD4" opacity="0"/>`).join("")}</g>` +
         `<g class="rgq" opacity="0"><text x="200" y="250" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
+    cellarhoard: (() => {
+      // hook and loop prop (179.json): see the cheapside block in template.html. A cut-away London cellar: a cracked stone floor with gold jewellery glowing under it and a pickaxe raised, from frame 1; on hit_cue the pickaxe strikes and the floor shakes; on burst_cue the slab splits and the jewels (chJewels) burst up in a glow with sparkles. ghost: true shows the broken floor over an empty dark hole, and a red ? pops on q_cue
+      const ok = typeof chJewels === "function";
+      return `<defs>${typeof cwGrad === "function" ? cwGrad("pchg") : ""}<radialGradient id="pchh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<rect x="10" y="40" width="380" height="350" rx="24" fill="#3A2A20"/>` + [0, 1, 2, 3].map(r => [0, 1, 2, 3].map(c => `<rect x="${20 + c * 92 - (r % 2) * 46}" y="${50 + r * 50}" width="86" height="44" rx="4" fill="#5A3A2A" opacity=".55"/>`).join("")).join("") +
+        `<rect x="10" y="250" width="380" height="140" fill="#1A120A"/>` +
+        `<ellipse class="chpglow" cx="200" cy="290" rx="190" ry="110" fill="url(#pchh)" opacity=".5"/>` +
+        `<g class="chpjw"><g transform="translate(200 300) scale(.62)">${ok ? chJewels("pchg") : ""}</g></g>` +
+        `<g class="chpslabL"><path d="M10 240 L196 240 L180 270 L204 300 L10 300 Z" fill="#6E5A48" stroke="#2A1E14" stroke-width="5" stroke-linejoin="round"/></g>` +
+        `<g class="chpslabR"><path d="M390 240 L196 240 L180 270 L204 300 L390 300 Z" fill="#6E5A48" stroke="#2A1E14" stroke-width="5" stroke-linejoin="round"/></g>` +
+        `<path class="chpcrack" d="M196 240 L180 270 L204 300" stroke="#FFD24A" stroke-width="5" fill="none" opacity=".8"/>` +
+        `<g class="chppick" transform="translate(320 330) rotate(-50) scale(.6)"><g>${typeof chPick === "function" ? chPick() : ""}</g></g>` +
+        `<g class="chpsp">${[[90, 150], [310, 140], [200, 90], [60, 220], [340, 220]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -18 L4 -4 L18 0 L4 4 L0 18 L-4 4 L-18 0 L-4 -4Z" fill="#FFF6C8" opacity="0"/>`).join("")}</g>` +
+        `<g class="chpq" opacity="0"><text x="200" y="230" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>` +
+        `<rect x="10" y="40" width="380" height="350" rx="24" fill="none" stroke="#F0C75A" stroke-width="4" opacity=".6"/>`;
+    })(),
     nedcoffin: (() => {
       // hook and loop prop (176.json): see the nedjem block in template.html. A generic gilded coffin (ndCoffin) standing in a lit glass museum case, from frame 1; it shines on coffin_cue; on stole_cue the case flashes red and a red STOLEN stamp slams across. ghost: true shows a dashed outline instead, and a red ? pops on q_cue
       const ok = typeof ndCoffin === "function";

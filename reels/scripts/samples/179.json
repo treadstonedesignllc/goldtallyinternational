@@ -1,1 +1,320 @@
-{}
+{
+ "id": "sample-179",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "A pickaxe broke a London cellar floor. Out came 500 jewels",
+ "lesson": "In June 1912 workmen demolishing an old building in Cheapside, the hub of London's goldsmiths' trade, broke through a cellar floor and found the Cheapside Hoard: about 500 pieces of jewellery and gems, including a watch set in a large Colombian emerald. They took the finds to George Fabian Lawrence, the dealer nicknamed Stony Jack, who paid in cash or pints of beer and offered everything to the London Museum. A small seal stone with the badge of William Howard, made Viscount Stafford in 1640, dates the burial to between 1640 and the Great Fire of 1666. It was probably a goldsmith jeweller's stock, and whoever buried it never came back for it.",
+ "surprise": "London's greatest jewellery treasure was carried off by workmen in handkerchiefs and sacks and swapped for cash and beer, and one tiny seal stone told experts when it was buried.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "city",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "A pickaxe broke a London cellar floor. Out came 500 jewels.",
+   "highlight": [
+    "pickaxe",
+    "500",
+    "jewels."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "cellarhoard",
+    "pos": "left",
+    "size": 560,
+    "left": 40,
+    "top": 560,
+    "hit_cue": "pickaxe",
+    "burst_cue": "jewels!"
+   },
+   "sfx": [
+    {
+     "at": "pickaxe",
+     "s": "impact"
+    },
+    {
+     "at": "floor,",
+     "s": "whoosh"
+    },
+    {
+     "at": "jewels!",
+     "s": "coin"
+    }
+   ],
+   "say": "A pickaxe broke through a London cellar floor, and out spilled about five hundred jewels!"
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "cellarhoard",
+    "ghost": true,
+    "size": 320,
+    "left": 50,
+    "top": 215,
+    "q_cue": "who"
+   },
+   "sticker": "London",
+   "sfx": [
+    {
+     "at": "who",
+     "s": "pop"
+    },
+    {
+     "at": "back?",
+     "s": "whoosh"
+    }
+   ],
+   "say": "So who buried them there? And why did nobody ever come back?"
+  },
+  {
+   "type": "cheapside",
+   "mode": "street",
+   "title": "London, 1912",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "year_cue": "1912.",
+   "street_cue": "Cheapside,",
+   "trade_cue": "goldsmith",
+   "sfx": [
+    {
+     "at": "1912.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Cheapside,",
+     "s": "pop"
+    },
+    {
+     "at": "goldsmith",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "June 1912. Workmen were knocking down an old building on Cheapside, once the heart of London's goldsmith trade."
+  },
+  {
+   "type": "cheapside",
+   "mode": "spill",
+   "title": "Under the cellar floor",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "pick_cue": "pickaxe",
+   "mud_cue": "mud,",
+   "count_cue": "five",
+   "sfx": [
+    {
+     "at": "pickaxe",
+     "s": "impact"
+    },
+    {
+     "at": "mud,",
+     "s": "whoosh"
+    },
+    {
+     "at": "five",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.3,
+   "say": "A pickaxe cracked the cellar floor. In the mud, gold rings, brooches and gems. About five hundred pieces!"
+  },
+  {
+   "type": "cheapside",
+   "mode": "jack",
+   "title": "Swapped for cash and beer",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sack_cue": "handkerchiefs",
+   "jack_cue": "Stony",
+   "cash_cue": "cash",
+   "beer_cue": "beer!",
+   "sfx": [
+    {
+     "at": "handkerchiefs",
+     "s": "whoosh"
+    },
+    {
+     "at": "Stony",
+     "s": "pop"
+    },
+    {
+     "at": "cash",
+     "s": "coin"
+    },
+    {
+     "at": "beer!",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "They brought them in handkerchiefs and sacks to a dealer called Stony Jack, who paid in cash or pints of beer!"
+  },
+  {
+   "type": "cheapside",
+   "mode": "emerald",
+   "title": "The star piece",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "museum_cue": "Museum.",
+   "watch_cue": "watch,",
+   "emerald_cue": "emerald",
+   "place_cue": "Colombia.",
+   "sfx": [
+    {
+     "at": "Museum.",
+     "s": "pop"
+    },
+    {
+     "at": "watch,",
+     "s": "whoosh"
+    },
+    {
+     "at": "emerald",
+     "s": "ding"
+    },
+    {
+     "at": "Colombia.",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.3,
+   "say": "He offered it all to the London Museum. The star piece? A watch, set inside a giant emerald from Colombia."
+  },
+  {
+   "type": "cheapside",
+   "mode": "seal",
+   "title": "The twist: a tiny clue",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "stone_cue": "stone",
+   "badge_cue": "badge",
+   "year_cue": "1640.",
+   "fire_cue": "Fire",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "stone",
+     "s": "pop"
+    },
+    {
+     "at": "1640.",
+     "s": "impact"
+    },
+    {
+     "at": "Fire",
+     "s": "whoosh"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. A tiny red stone carries the badge of a lord who got his title in 1640. So it was buried between 1640 and the Great Fire of 1666!"
+  },
+  {
+   "type": "cheapside",
+   "mode": "mystery",
+   "title": "Never came back",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "stock_cue": "goldsmith's",
+   "hide_cue": "hidden",
+   "never_cue": "never",
+   "sfx": [
+    {
+     "at": "goldsmith's",
+     "s": "pop"
+    },
+    {
+     "at": "hidden",
+     "s": "whoosh"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.5,
+   "say": "It was probably a goldsmith's stock, hidden in troubled times. And whoever buried it never came back for it."
+  },
+  {
+   "type": "end",
+   "line": "500 jewels, hidden under a London floor",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.2,
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A pickaxe broke through a London cellar floor, and out came about 500 jewels.\n\nIn June 1912 workmen were knocking down an old building on Cheapside, once the heart of London's goldsmith trade. Under the cellar floor they found the Cheapside Hoard: gold rings, brooches and gems, about 500 pieces in all. They took the finds in handkerchiefs and sacks to a dealer nicknamed Stony Jack, who paid workmen in cash or pints of beer, and he offered everything to the London Museum. The star piece is a watch set inside a giant emerald from Colombia.\n\nThe clue to its age is a tiny red seal stone carved with the badge of a lord who received his title in 1640. So the hoard was buried between 1640 and the Great Fire of London in 1666. It was probably a goldsmith's stock, and whoever hid it never came back.\n\nWho do you think buried it? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#london",
+  "#treasure",
+  "#jewellery",
+  "#museum"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/?utm_source=instagram&utm_medium=social&utm_campaign=tally-cheapside-hoard",
+ "sources": [
+  "London Museum, 'Jaw-dropping jewellery lost for centuries' (fetched 2026-12-31 after a search): 'as workmen demolished a timber-framed building in Cheapside, near St Paul's Cathedral in central London in June 1912'; 'breaking up the cellar floor'; 'There are around 500 items in the hoard'; 'an exquisite gold watch set in a massive emerald'; 'a jewellery dealer nicknamed Stony Jack'; 'He bought everything and offered the items to London Museum.'; 'It was also the hub of the goldsmiths' trade.'; 'the hoard was the stock of a goldsmith jeweller'; 'whoever buried the hoard never got a chance to come back for it.' https://www.londonmuseum.org.uk/collections/london-stories/cheapside-hoard/",
+  "GIA, Gems & Gemology, Fall 2013, 'The Museum of London's Extraordinary Cheapside Hoard' (fetched 2026-12-31): 'The discovery on June 18, 1912'; 'a workman's pickaxe struck through the floor of an old tenement house in Cheapside'; 'almost 500 pieces'; 'An antiquities trader and pawnbroker named George Fabian Lawrence'; 'would pay them in cash or pints of beer for interesting finds'; 'a pocket watch set in a massive polished hexagonal emerald crystal from Colombia'; 'In 1640, William Howard received the title of Viscount Stafford'; 'narrowing the concealment date between 1640 and the time of the Great Fire of London in 1666'; 'the owner of the hoard never reclaimed it.' https://www.gia.edu/gems-gemology/fa13-cheapside-hoard-weldon",
+  "Smithsonian Magazine, Mike Dash, 'The Commoner Who Salvaged a King's Ransom' (fetched 2026-12-31): finds 'brought there wrapped in handkerchiefs or sacks by navvies'; 'a priceless 500-piece collection of gemstones, broaches and rings'. https://www.smithsonianmag.com/history/the-commoner-who-salvaged-a-kings-ransom-153162/",
+  "Wikipedia, 'Cheapside Hoard' (fetched 2026-12-31): 'discovered in 1912 by workmen using a pickaxe to excavate in a cellar'; 'A small red intaglio stone seal bears the arms of William Howard, 1st Viscount Stafford, dating the burial of the hoard between his ennoblement in November 1640' and 'the Great Fire of London in September 1666'. https://en.wikipedia.org/wiki/Cheapside_Hoard"
+ ],
+ "notes": "Built 2026-12-31 slot 3 from pitch 235 (A13). Builder searched, then fetched London Museum, GIA, Smithsonian, Wikipedia and Mike Dash's blog; every voice line confirmed. 'About five hundred' (Wikipedia says more than 400). 'A lord who got his title in 1640' (Viscount Stafford; GIA and Wikipedia). 'Probably a goldsmith's stock' (London Museum). Not called a theft; the 'toyshop' quote is left out (one recollection only). New scene type cheapside (street, spill, jack, emerald, seal, mystery) and hook prop cellarhoard; generic drawings, people are faceless silhouettes, no museum logo, the seal badge is a plain knot shape, not real arms."
+}
