@@ -14,6 +14,9 @@ Owner: "Let's target tier 1 countries too. Build a specialist team to focus on t
 | 13:47 | A53 Tier 1 Writer | one new or substantially upgraded page a day from the top of the queue |
 | 16:47 | A54 Tier 1 Tools and Authority | one calculator or data asset improved or built every two days; linkable-asset notes and outreach drafts (never sent) for the other days |
 
+## Real keyword data (CEO decision 121)
+Every morning at 06:17 Dhaka the data feed pulls Bing keyword volumes (90 days; US, UK and all countries) for each phrase in ops/tier1/seeds.txt into ops/data/bing/latest.json under "keywords", plus our own Bing queries and pages. A52 keeps seeds.txt current (up to 40 phrases) and scores demand from these numbers and Search Console, never from guesses. Google volume is usually several times Bing's; compare phrases with each other, not with Google.
+
 ## How a query earns a place in the queue (A52)
 Score each candidate 1 to 5 on: (1) demand: evidence of real monthly searches in the US, UK, Canada or Australia (Google autocomplete and "People also ask", related searches, Search Console impressions from those countries, public keyword data quoted by reputable sources; write the evidence, never invent volumes); (2) weak results: the current top 10 includes forums, thin or outdated pages, or nothing that answers the exact question; (3) our edge: an official source (IRS, HMRC, US Mint, Royal Mint, Perth Mint, Royal Canadian Mint, CRA, ATO, FTC, Assay Office, ASTM, NIST) or our live price data lets us answer it better; (4) fit: it leads naturally to our price pages and tools; (5) safety: no investment advice, no price prediction. Only queries scoring 18 or more of 25 enter the queue. Keep 15 to 25 ranked rows.
 

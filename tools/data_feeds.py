@@ -37,6 +37,22 @@ def bing():
             out[name] = get(base + name + "?" + q).get("d", [])
         except Exception as e:
             out[name] = {"error": str(e)[:200]}
+    # Keyword volumes for the Tier 1 strategist (A52): seeds in ops/tier1/seeds.txt, one phrase per line.
+    seeds = pathlib.Path("ops/tier1/seeds.txt")
+    kw = {}
+    if seeds.exists():
+        end = datetime.date.today(); start = end - datetime.timedelta(days=90)
+        for phrase in [l.strip() for l in seeds.read_text().splitlines() if l.strip() and not l.startswith("#")][:40]:
+            for country in ("us", "gb", ""):
+                qs = urllib.parse.urlencode({"q": phrase, "country": country, "language": "en-US",
+                                             "startDate": start.isoformat(), "endDate": end.isoformat(), "apikey": key})
+                try:
+                    rows = get(base + "GetRelatedKeywords?" + qs).get("d", []) or []
+                    kw.setdefault(phrase, {})[country or "all"] = [
+                        {"query": r.get("Query"), "impressions": r.get("Impressions"), "broad": r.get("BroadImpressions")} for r in rows[:25]]
+                except Exception as e:
+                    kw.setdefault(phrase, {})[country or "all"] = {"error": str(e)[:160]}
+    out["keywords"] = kw
     write("bing", out)
 
 
