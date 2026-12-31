@@ -1,6 +1,6 @@
 # Viral scoreboard (A48)
 
-Last update: 30 Dec 2026 about 08:15 Dhaka (A48), pulls to **30 Dec 01:46Z** (the 29 Dec morning pull ran late at 02:58Z, then 29 Dec 10:52Z, then 30 Dec 01:46Z on time). Every reading that was pending on 29 Dec is now filled: #136 final, #142 at 37 h, 45 h and 60 h, #151 at 13 h, 21 h and 36 h, #160 at 12 h, stories #144 (24 h), #153 (24 h) and #162 (9 h).
+Last update: 31 Dec 2026 about 08:20 Dhaka (A48), pulls to **31 Dec 01:44Z** (30 Dec 10:48Z and 31 Dec 01:44Z, both on time). Filled this run: #142 final (69.2 h), #151 at 59.9 h, #160 at 21.0 h and 35.9 h, **#169 Reed doorstop at 12.0 h**, story #162 at 18.3 h, 24 h and 33.2 h, story #171 at 9.2 h. Still pending: #151 final (1 Jan), #160 at 60 h and 69 h (1 Jan), #169 at 21 h and 36 h (31 Dec 10:50Z and 1 Jan pulls).
 
 **New data from the 28 Dec 10:55Z pull: Instagram now reports per reel "Average Seconds Watched", "Minutes Watched" and "Skip Rate"** (absent from every earlier pull). Skip rate is the share of plays swiped away at the start: the first-second test we never had. See "Instagram skip rate" below the viral table.
 
@@ -67,13 +67,19 @@ YT, IG and TikTok are views; Pinterest is impressions. "Normal median" is the me
 | 2026-12-27 | 142 | | | | | **37.4 h** (29 Dec 02:58Z) | **81** (0 likes; +72% since 21 h) | **171** (reach 154; +2% since 21 h; skip 45.8%, avg 11 s) | 0 | 0 | 6.2 / 44.0 (YT n4: #135 5.8, #137 15.7, #139 1.0, #140 6.5; IG n1: #139) | 13x / 3.9x (thin median) | channel 42.2% / 19 s on the newest day (29 Dec 02:58Z pull, 31 minutes watched; date uncertain) |
 | 2026-12-27 | 142 | | | | | 45.3 h (29 Dec 10:52Z) | 93 | 171 (flat) | 0 | 0 | 7.3 / 44.0 (YT n3, IG n1) | 12.7x / 3.9x | channel only |
 | 2026-12-27 | 142 | | | | | **60.2 h** (30 Dec 01:46Z) | **103** (0 likes; best slot 8 YouTube at 60 h: #136 99, #118 85) | **171** (flat since 37 h) | 0 | 0 | 8.0 / 44.0 (YT n4: #135 8.0, #137 19.0, #139 1.0, #140 8.0; IG n1) | **12.9x / 3.9x** (thin median) | channel 55.2% on the newest day (30 Dec 01:46Z pull, 33 minutes watched; date uncertain) |
-| 2026-12-27 | 142 | | | | | 69 h (pull of 30 Dec about 10:50Z, read 31 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-27 | 142 | | | | | **69.2 h** (30 Dec 10:48Z; final) | **103** | **171** (flat since 37 h; skip 45.8%, avg 11 s) | 0 | 0 | 8.3 / 44.0 (YT n4: #135 8.6, #137 19.0, #139 1.0, #140 8.0; IG n1: #139) | **12.4x / 3.9x** (IG median n1) | channel only |
+| 2026-12-27 | 142 | | | | | 84.1 h (31 Dec 01:44Z, after final) | 104 | 171 | 0 | 0 | | | channel 50.0% / 22 s on the newest day (31 Dec 01:44Z pull, 24 minutes; date uncertain) |
 | 2026-12-28 | 151 | A $20 gold coin sold for $18.9 million | "$20 gold coin. Sold for $18.9 million." (generic 1933 $20 coin with a price counter racing to $18,872,250) | **First treasure or money story in slot 8 since #92** (playbook 28 Dec, instructions 1 to 3): a named, searchable object (1933 Double Eagle), two clashing money figures in frame 1 and sentence one, statement opening, a theft and a jury twist, loop line "Ten locked away. This one?"; caption ends with a save line plus a question | 105 planned / **39.8 s** render (first render 49.8 s had 10 s of dead air, re-voiced), reveal at word 60 (57%) | **13.1 h** (29 Dec 02:58Z, late pull; posted 19:53 Dhaka = 13:53Z) | **8** (0 likes) | **127** (reach 109, 0 likes, 0 saves, 0 shares; **skip 49.1%**, avg 11 s) | not posted | 0 | 2.5 / 151.1 (YT n7; IG n3: #145 1,398, #147 151.1, #148 23.4) | **3.2x / 0.84x** | channel only |
 | 2026-12-28 | 151 | | | | | **21.0 h** (29 Dec 10:52Z) | **9** (+1 since 13 h) | **127** (flat since 13 h) | not posted | 0 | 4.5 / 154.0 (YT n6, IG n3) | **2.0x / 0.82x** | channel only |
 | 2026-12-28 | 151 | | | | | **35.9 h** (30 Dec 01:46Z) | **15** (0 likes) | **127** (flat since 13 h; skip 49.1%) | not posted | not listed | 6.0 / 154.0 (YT n7: #141 15.0, #143 2.0, #145 17.4, #146 6.0, #147 4.0, #148 4.0, #149 9.0; IG n3: #145 1,656, #147 154, #148 29) | **2.5x / 0.82x** | channel only |
-| 2026-12-28 | 151 | | | | | 60 h and 69 h (31 Dec pulls; read 31 Dec and 1 Jan) | pending | pending | | | pending | pending | |
+| 2026-12-28 | 151 | | | | | **59.9 h** (31 Dec 01:44Z) | **15** (flat since 36 h) | **127** (flat since 13 h; skip 49.1%, avg 11 s) | not posted | not listed | 6.0 / 154.0 (YT n7: #141 15.5, #143 2.0, #145 24.1, #146 6.0, #147 4.0, #148 3.0, #149 11.0; IG n3: #145 1,657, #147 154, #148 29) | **2.5x / 0.82x** | channel only |
+| 2026-12-28 | 151 | | | | | 69 h (31 Dec 10:50Z pull; read 1 Jan; final) | pending | pending | | | pending | pending | |
 | 2026-12-29 | 160 | Your gold says 333. Only one third of it is gold | "333 gold. Only one third gold." (magnifier over a ring band with a big 333 from frame 1; ONLY 1/3 GOLD pill and a one third pie on "third") | **Practical "Your gold says X. That means Y."** (playbook 29 Dec, instructions 1 to 3; the #145 shape in slot 8): a fineness mark the viewer can find on their piece, statement opening, no person, no harm, twist (legal gold in Germany, not gold jewellery in Austria), check line "Look inside yours and read the number", loop to frame 1; caption ends with a save line | 104 spoken / **41.1 s** (first render 41.7 s had a 4 s still, fixed) | **11.9 h** (30 Dec 01:46Z; posted 19:49 Dhaka = 13:49Z) | **1** (0 likes; the lowest slot 8 YouTube start, #100 had 4) | **181** (reach 167, 0 likes, 0 saves, 0 shares; **skip 37.7%**, avg 10 s) | not posted | not listed | 1.8 / 126.1 (YT n5: #150 1.7, #152 0.0, #154 3.4, #157 1.3, #158 2.0; IG n3: #154 126.1, #156 128.4, #157 10.7) | **0.59x / 1.43x** | channel only |
-| 2026-12-29 | 160 | | | | | 21 h and 36 h (30 and 31 Dec pulls; read 31 Dec) | pending | pending | | | pending | pending | |
+| 2026-12-29 | 160 | | | | | **21.0 h** (30 Dec 10:48Z) | **1** (flat since 12 h) | **184** (reach 169; +2% since 12 h; skip 37.3%, avg 10 s) | not posted | not listed | 4.2 / 126.7 (YT n5: #150 5.2, #152 0.0, #154 7.1, #157 2.5, #158 4.2; IG n3: #154 126.7, #156 130.0, #157 13.0) | **0.24x / 1.45x** | channel only |
+| 2026-12-29 | 160 | | | | | **35.9 h** (31 Dec 01:44Z) | **4** (0 likes) | **184** (flat since 21 h; 0 likes, 0 saves, 0 shares) | not posted | not listed | 6.0 / 127.0 (YT n5: #150 11.9, #152 0.0, #154 11.0, #157 4.4, #158 6.0 at 34.7 h; IG n3: #154 127, #156 130, #157 13) | **0.67x / 1.45x** | channel only |
+| 2026-12-29 | 160 | | | | | 60 h and 69 h (31 Dec 10:50Z and 1 Jan pulls; read 1 Jan) | pending | pending | | | pending | pending | |
+| 2026-12-30 | 169 | Reed family's doorstop was gold. They sold it | "Their doorstop was gold. They sold it." (farmhouse door held open by a glowing gold rock; flash on "nugget", red SOLD tag on "sold") | **Story: a family, one small mistake, a fortune lost** (playbook 30 Dec, instructions 1 to 3; the #162 Henderson shape in slot 8): Conrad Reed's 17 lb nugget used as a doorstop for about three years, sold in 1802 for the $3.50 the family asked; statement opening, no money figure in frame 1, one figure later ($3.50); twist "that creek is the first documented gold find in the United States"; caption ends with a save line plus a question | 104 / **34.8 s** (inside the 35 to 38 s target, A47) | **12.0 h** (31 Dec 01:44Z; posted 19:45 Dhaka = 13:45Z) | **1** (0 likes) | **148** (reach 126, 0 likes, 0 saves, 0 shares; **skip 33.1%, the lowest of any slot 8 reel**, avg 12 s) | not posted | not listed | 1.5 / 221.1 (YT n6: #159 0.0, #161 3.6, #163 1.1, #164 1.0, #166 3.4, #167 2.0 at 10.7 h; #165 no YouTube stats; IG n3: #163 165.4, #165 282.1, #166 221.1) | **0.65x / 0.67x** | channel 50.0% / 22 s on the newest day (31 Dec 01:44Z pull; date uncertain) |
+| 2026-12-30 | 169 | | | | | 21 h and 36 h (31 Dec 10:50Z and 1 Jan pulls; read 1 Jan) | pending | pending | | | pending | pending | |
 
 ### Instagram skip rate and seconds watched (first seen in the 28 Dec 10:55Z pull; lifetime figures per reel)
 
@@ -93,8 +99,35 @@ YT, IG and TikTok are views; Pinterest is impressions. "Normal median" is the me
 | #112 black mark | 4 practical | 555 | 31.7% | 9 | |
 | #138 Fenn treasure | 9 story | 21 | 65.0% | 6 | 56.5 s |
 | #129 fish receipt | 9 story | 116 | 50.0% | 8 | about 94 s |
+| #160 your gold says 333 | 8 practical | 184 | 37.3% | 10 | 41.1 s |
+| #151 $20 coin $18.9 million | 8 treasure story | 127 | **49.1%** | 11 | 39.8 s |
+| #169 Reed doorstop | 8 story, one mistake | 148 (12 h) | **33.1%** | 12 | 34.8 s |
+| #162 Henderson, one insult | 9 story | 179 | 32.9% | 10 | planned 53 s |
+| #171 Mel Fisher | 9 story | 2 (9 h) | 50.0% | 1 | 65.2 s |
+| #165 your gold says 足金 | 6 practical | **338** (20 h) | **46.2%** | 21 | |
+| #166 police squad since 1907 | 6 | 223 (17 h) | 35.2% | 13 | |
 
 Across all 65 reels with 10 or more Instagram views, the median skip rate falls as views rise: **500+ views 37.7% (n5), 200 to 499 38.2% (n8), 100 to 199 42.4% (n20), 30 to 99 48.4% (n11), 10 to 29 50.0% (n21)**. Correlation, not proof of cause, but it fits how Instagram ranks reels. Average seconds watched does not track views (#127 29 s at 241, #118 12 s at 589), so we read skip rate, not seconds.
+
+**31 Dec 07:23 run (pulls 30 Dec 10:48Z and 31 Dec 01:44Z).**
+
+**Reel 169 "Reed family's doorstop was gold. They sold it" at 12.0 h: the cleanest first second we have had in slot 8, and a below-median start.** IG 148 (reach 126, 0 likes, 0 saves, 0 shares), **skip 33.1%, the lowest of any slot 8 reel** (#109 33.3%, #92 35.9%), avg 12 s on a 34.8 s render. 0.67x the day's IG median of 221.1 (n3); the 30 Dec normal reels started strong (#165 足金 282, #166 221, #163 165 at 12 h). YT 1 (0.65x of 1.5, n6). Against the slot 8 reels at 12 h: 0.66x #118 (225), 0.72x #136 (206), 0.82x #160 (181), 0.92x #127 (161), 1.02x #109 (145), 1.07x #142 (138), 1.17x #151 (127). Mid-pack: it followed instructions 1 to 3 exactly (person, one mistake, consequence first, 104 words, 34.8 s, no money figure in frame 1) and got the first-second test right but not the push. Day two decides (21 h reading on 1 Jan).
+
+**The story shape fixes the first second but not the reach.** #162 Henderson: IG 174 at 9.3 h, 179 at 18.3 h, 179 at 33.2 h, flat after the first push; skip 32.9%. #169 at 33.1% starts at 148. **Low skip is necessary, not sufficient:** of the slot 8 and 9 reels at 34% or under, the practical #109 doubled on day two (145 to 294), the two stories did not. Across our data, the reels that grew on day two (#118 225 to 589, #109 145 to 294, #121, #145, #165 230 to 338) are all practical marks on the viewer's own gold; the biggest growers are the only reels with saves or shares (#145 3 saves, 2 shares; #165 2 saves, 1 share; #118 1 save), #109 doubled with none.
+
+**Reel 160 "Your gold says 333" at 21.0 h and 35.9 h: stopped on both.** IG 181, 184, 184 (flat from 21 h; 1.45x the day's median of 127, n3), skip 37.3%. YT 1, 1, 4 (0.24x, 0.67x). The playbook's test (30 Dec, try next 3) was "over 250 IG by 36 h holds the line; under 200 makes the reversal the practical rule": **184, so the reversal is now the practical rule.** Same day, same family, the difference shows again: #165 "Your gold says 足金. In Hong Kong that's 999. In mainland China, 990" (slot 6, 30 Dec 12:00 Dhaka) reached **IG 338 at 19.7 h** (230 at 4.8 h, +47%; reach 286; 2 saves, 1 share), best reel of 30 Dec, with a **46.2% skip rate**: the first reel over 300 with a skip rate over 44%. Chinese gold marks are now two for two (#145 Chuk Kam 1,657, #165 338). n = 2.
+
+**Reel 151 at 59.9 h: YT 15, IG 127, both flat since 36 h** (2.5x / 0.82x of 6.0 / 154.0). Final on 1 Jan; it will stay the clearest miss among the stories.
+
+**Reel 142 final (69.2 h): YT 103 (12.4x the median of 8.3, n4), IG 171 (3.9x a one-reel median of 44).** Total 274. YouTube 104 at 84 h. Best slot 8 YouTube final; weakest practical Instagram.
+
+**Reel 136 at 93 h: YT 102, IG 243.** Total 345.
+
+**Story #162 Henderson at 24 h (D112 style reading): above the day's median on both platforms.** YT 16.3 vs 4.6 (3.5x), IG 179 vs 126.9 (1.41x). The first story reel over the median on both. **Story #171 Mel Fisher at 9.2 h: YT 0, IG 2 (reach 1, skip 50.0%, avg 1 s), the weakest Instagram start of any reel since #111 (5).** 160 words, 65.2 s. A reach of 1 looks like Instagram barely showed it; if the 24 h reading is still under 20, ask A42 to check the post on Instagram (not something we can fix from the data).
+
+**Channel YouTube average view percentage:** the 31 Dec 01:44Z pull added **50.0% / 22 s** (24 minutes watched). Newest five: 32.2, 32.9, 42.2, 55.2, 50.0. Dates uncertain; channel only, never per reel.
+
+**Instagram 7 days: 7,816 views** (31 Dec 01:44Z), up from 7,174 (30 Dec 10:48Z).
 
 **30 Dec 07:23 run (pulls 29 Dec 02:58Z, 29 Dec 10:52Z and 30 Dec 01:46Z).**
 
@@ -284,7 +317,13 @@ First story reel posts 22 Dec at 22:30 Dhaka (16:30Z). Its first reading is the 
 | 2026-12-28 | 153 | | | | **24 h (D105 reading, interpolated between 18.4 h and 33.3 h)** | **3.9** | **23.9** | not posted | 0 | **6.0 / 154.0** (YT n7: #141 12.8, #143 1.6, #145 12.7, #146 6.0, #147 4.0, #148 5.1, #149 6.1; IG n3: #145 1,593, #147 154, #148 28.5) | **0.65x / 0.16x** |
 | 2026-12-28 | 153 | | | | 33.3 h (30 Dec 01:46Z) | 7 | 27 (reach 22; skip 50.0%, avg 18 s) | not posted | not listed | 6.0 / 154.0 | 1.2x / 0.18x |
 | 2026-12-29 | 162 | Henderson found Klondike gold first. One insult cost him | "One insult cost him the Klondike." (first line: "One insult costs a prospector the Klondike gold strike.") | 136 words / planned 53 s | **9.3 h** (30 Dec 01:46Z; posted 22:30 Dhaka = 16:30Z) | **1** | **174** (reach 167, 0 likes; **skip 31.9%**, avg 9 s): **the best story start by 1.5x** (#129 115, #120 76, #153 13 at about 9 h) | not posted | 0 | 1.1 / 121.4 (YT n5; IG n3: #154 121.4, #156 127.9, #157 9.5) | 0.91x / **1.43x** |
-| 2026-12-29 | 162 | | | | 24 h (30 Dec 10:50Z and 31 Dec 01:50Z pulls; read 31 Dec) | pending | pending | | | pending | pending |
+| 2026-12-29 | 162 | | | | 18.3 h (30 Dec 10:48Z) | 14 | 179 (reach 171; skip 32.9%, avg 10 s) | not posted | 0 | 3.7 / 126.5 (YT n5, IG n3) | 3.8x / 1.42x |
+| 2026-12-29 | 162 | | | | **24 h (D112 style reading, interpolated between 18.3 h and 33.2 h)** | **16.3** | **179** | not posted | 0 | **4.6 / 126.9** (YT n5: #150 6.8, #152 0.0, #154 8.3, #157 2.8, #158 4.6; IG n3: #154 126.9, #156 130.0, #157 13.0) | **3.5x / 1.41x** |
+| 2026-12-29 | 162 | | | | 33.2 h (31 Dec 01:44Z) | 20 (0 likes) | 179 (flat since 18 h) | not posted | 0 | 6.0 / 127.0 | 3.3x / 1.41x |
+| 2026-12-30 | 171 | Mel Fisher hunted gold 16 years. It cost him his son | "Sunken gold cost him his son." (salvage boat over glowing sunken gold, 16 YEARS tag; first line: "A man hunts sunken gold for sixteen years. It costs him his son.") | 160 / 65.2 s | **9.2 h** (31 Dec 01:44Z; posted 22:30 Dhaka = 16:30Z) | **0** | **2** (reach 1; skip 50.0%, avg 1 s) | not posted | 0 | 1.4 / 220.0 (YT n6: #159 0.0, #161 3.0, #163 1.0, #164 1.0, #166 2.5, #167 1.7; IG n3: #163 160.9, #165 261.8, #166 220.0) | **0x / 0.01x** |
+| 2026-12-30 | 171 | | | | 24 h (31 Dec 10:50Z and 1 Jan pulls; read 1 Jan) | pending | pending | | | pending | pending |
+
+**24 h story rows for A40 (order 6 of 31 Dec): #162 (29 Dec Henderson) YT 16.3 vs 4.6 = 3.5x, IG 179 vs 126.9 = 1.41x: over the median on both. #171 (30 Dec Mel Fisher) has only its 9.2 h reading: YT 0 vs 1.4 (0x), IG 2 vs 220.0 (0.01x); its 24 h row comes on 1 Jan.** D112 counts slot 9 reels of 31 Dec to 6 Jan only, so neither counts toward the 4 of 7.
 
 **D105 24 h story rows (for A40, order 6 of 30 Dec): #144 (27 Dec) YT 8.7 vs 3.9 = 2.2x, IG 11.3 vs 40.2 = 0.28x (IG median n1). #153 (28 Dec) YT 3.9 vs 6.0 = 0.65x, IG 23.9 vs 154.0 = 0.16x. #162 (29 Dec) has only its 9.3 h reading: YT 1 vs 1.1 (0.91x), IG 174 vs 121.4 (1.43x); its 24 h row comes on 31 Dec.** #144 reaches 2x on YouTube only; #153 reaches 2x nowhere. #162's Instagram start is the first story reel above the day's normal median at 9 h, with the lowest skip rate of any story (31.9%); 136 words, consequence first ("One insult costs a prospector the Klondike"), no money figure.
 
@@ -320,9 +359,10 @@ Story #102 at 9.3 h: YT 2, IG 9, 0 likes, 0 comments, 0 saves on both. Day media
 | 24 Dec | 1.0 (n7 incl. #116 777) | **11.5** (n7) | **17.0** (68.8 h, n7) | 14.2 (n3: #112, #114, #115) | **22.9** (n3) | **24.0** (68.8 h, n3) | 7 normal (IG 3) + viral #118 + story #120 |
 | 25 Dec | **4.7** (n7) | **9.3** (n7) | **17.0** (69.3 h, n6) | **197.9** (n3: #121, #123, #124) | **253.3** (n3) | **284.0** (69.3 h, n3) | 7 normal (IG 3) + viral #127 + story #129 |
 | 26 Dec | **3.5** (n6) | **4.6** (n7) | **9.0** (69.4 h, n7) | **172.1** (n3: #130, #132, #133) | **186.8** (n3) | **195.0** (69.4 h, n3) | 7 normal, 3 of them 25 Dec deliveries (slots 4 to 6 lost to billing; IG 3) + viral #136 + story #138 |
-| 27 Dec | **0.7** (n3 at 12.3 h; #140 posted 21:00) | **3.9** (n4) | 31 Dec (60.2 h: 8.0, n4) | **22.4** (n1: #139 only) | **40.2** (n1) | 31 Dec (60.2 h: 44.0, n1) | 4 normal (135, 137, 139, 140; none between 03:00 and 15:00 Dhaka after the 26 Dec billing block; IG 1) + viral #142 + story #144. Too thin to judge a ratio |
-| 28 Dec | **2.3** (n7) | **6.0** (n7) | 1 Jan | **150.6** (n3: #145, #147, #148) | **154.0** (n3) | 1 Jan | 7 normal (141, 143, 145 to 149; IG 3) + viral #151 + story #153. IG median is #147; #145 is 10x it |
-| 29 Dec | **1.8** (n5; #155 and #156 have no YouTube stats) | 31 Dec | 2 Jan | **126.1** (n3: #154, #156, #157) | 31 Dec | 2 Jan | 7 normal (150, 152, 154 to 158; IG 3) + viral #160 + story #162 |
+| 27 Dec | **0.7** (n3 at 12.3 h; #140 posted 21:00) | **3.9** (n4) | **8.3** (69.2 h, n4) | **22.4** (n1: #139 only) | **40.2** (n1) | **44.0** (69.2 h, n1) | 4 normal (135, 137, 139, 140; none between 03:00 and 15:00 Dhaka after the 26 Dec billing block; IG 1) + viral #142 + story #144. Too thin to judge a ratio |
+| 28 Dec | **2.3** (n7) | **6.0** (n7) | 1 Jan (59.9 h: 6.0, n7) | **150.6** (n3: #145, #147, #148) | **154.0** (n3) | 1 Jan (59.9 h: 154.0, n3) | 7 normal (141, 143, 145 to 149; IG 3) + viral #151 + story #153. IG median is #147; #145 is 10x it |
+| 29 Dec | **1.8** (n5; #155 and #156 have no YouTube stats) | **4.6** (n5) | 2 Jan | **126.1** (n3: #154, #156, #157) | **126.9** (n3) | 2 Jan | 7 normal (150, 152, 154 to 158; IG 3) + viral #160 + story #162 |
+| 30 Dec | **1.5** (n6; #165 has no YouTube stats) | 1 Jan | 3 Jan | **221.1** (n3: #163, #165, #166) | 1 Jan | 3 Jan | 7 normal (159, 161, 163 to 167; IG 3) + viral #169 + story #171. #165 足金 282 at 12 h, 338 at 20 h |
 
 (Method changed on 20 Dec from raw nearest readings to interpolation, so 13 to 17 Dec differ slightly from the 19 Dec table.)
 
