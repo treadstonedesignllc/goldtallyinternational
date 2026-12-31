@@ -1013,5 +1013,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-physical-gold/|c": {
+  "when_dhaka": "2027-01-01 07:30",
+  "board": "gold-coins-and-bars",
+  "title": "How to Buy Physical Gold: 7 Steps, Premiums and Checks",
+  "postiz": [
+   {
+    "postId": "cmybsxcie05vkpm06r54jvcz2",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/|c": {
+  "when_dhaka": "2027-01-01 11:30",
+  "board": "gold-jewellery-guide",
+  "title": "Gold plated vs gold filled vs vermeil: how long each lasts and what it is worth",
+  "postiz": [
+   {
+    "postId": "cmybsxeup05ioob07x535h3wa",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-rate-in-kolkata-today/|c": {
+  "when_dhaka": "2027-01-01 15:30",
+  "board": "gold-price-today",
+  "title": "Gold Rate in Kolkata Today: 22K, 24K per Gram and 10 Grams",
+  "postiz": [
+   {
+    "postId": "cmybsxh6105ipob073mtewp6t",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/sterling-silver-value/|b": {
+  "when_dhaka": "2027-01-01 19:30",
+  "board": "selling-gold",
+  "title": "How Much Is Sterling Silver Worth? Price Per Gram",
+  "postiz": [
+   {
+    "postId": "cmybsxji605iqob07xrhl9wjw",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/tools/scrap-gold-calculator/|a": {
+  "when_dhaka": "2027-01-01 23:30",
+  "board": "gold-calculators",
+  "title": "Scrap gold calculator: what is your mixed gold worth?",
+  "postiz": [
+   {
+    "postId": "cmybsxlrq05irob077uitvusm",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
