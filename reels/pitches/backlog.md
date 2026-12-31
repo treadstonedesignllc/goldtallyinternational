@@ -108,7 +108,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: a magnifier sliding over a row of tiny marks and stopping on a little royal head on "king's head"; a receipt stamped PAID popping out of the mark on "tax"; a calendar 1784 to 1890 with the head fading out at 1890 on "disappeared".
 - Note: the Met essay speaks of silver; the Assay Office page confirms the duty and the head on gold too: lead with the Assay Office. Do not name which monarch faced which way (no opened page says). Keep apart from 86.json (UK under 1 gram), 163.json (Birmingham anchor) and #121/#136 marks; it is the only reel about the duty mark.
 
-### 235. A pickaxe hit a London cellar and found 500 jewels (added 2026-12-31)
+### 235. A pickaxe hit a London cellar and found 500 jewels (added 2026-12-31) USED 2026-12-31 slot 3 (179.json)
 - Format: famous find, history (London, UK), channel YT and IG.
 - Hook: Workmen found 500 jewels and sold them for cash and beer.
 - Story: a person (George Fabian Lawrence, a pawnbroker the navvies called "Stony Jack"), a want (to save London's buried past from being sold off), an obstacle (the finders had no idea what they held, and brought it to him in handkerchiefs and sacks), an ending (the Cheapside Hoard went to the London Museum).
