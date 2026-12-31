@@ -1,6 +1,6 @@
 # Questions people ask about gold
 
-Owner: A18, Content Strategist. Updated: 2026-12-31T06:58Z (twenty-third edition: 4 new rows from the 31 Dec 04:52Z Search Console pull (New Zealand buying, 14K chain worth, 10K worth, gold and UK inheritance tax), "how to buy gold online" added to the digital gold row; MSE retail-prize valuation thread added to the scrap fairness row; owners match A20 keywords.md of 31 Dec).
+Owner: A18, Content Strategist. Updated: 2026-12-31T06:45Z (twenty-third edition: 4 new rows from the 31 Dec 04:52Z Search Console pull (New Zealand buying, 14K chain worth, 10K worth, gold and UK inheritance tax), "how to buy gold online" added to the digital gold row; MSE retail-prize valuation thread added to the scrap fairness row; owners match A20 keywords.md of 31 Dec).
 Purpose: real questions from search results, forums (read only), news Q&A pieces and answer-engine prompts, each routed to the one page that should answer it (owner pages from ops/data/keywords.md). Writers: when you write or refresh an owner page, answer the questions routed to it, ideally as FAQ or a heading.
 Columns: question (as people put it) | market | evidence | owner page | status | action.
 Status: answered (owner page answers it), partly (owner page exists, answer missing or thin), planned (plan slug), gap (no page, no plan line).

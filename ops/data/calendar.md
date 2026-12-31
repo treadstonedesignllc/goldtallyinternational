@@ -1,6 +1,6 @@
 # 30-day content calendar
 
-Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-31T06:58Z.
+Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-31T06:45Z.
 Window: 31 December 2026 to 30 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
 
 | Date | Event | What people ask | Page and deadline |
