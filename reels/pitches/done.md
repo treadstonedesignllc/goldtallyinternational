@@ -180,3 +180,4 @@
 - He bet his gold mine fortune on desert sand (180.json, delivered 2026-12-31 slot 9)
 - Portuguese gold says 800. That's more gold than 18K (181.json, delivered 2026-12-31 slot 4)
 - NO REEL 2026-12-31 slot 5: web pages could not be opened to verify pitch #230, so nothing built; 182.json number released, #230 still unused
+- IN PROGRESS 2026-12-31 slot 6: UK duty mark head is a tax receipt (182.json)
