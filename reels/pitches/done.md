@@ -176,4 +176,4 @@
 - A famous museum bought a golden coffin. It was stolen (176.json, delivered 2026-12-31 slot 1)
 - 730 gold bars were hidden. Two turned up in a stove (177.json, delivered 2026-12-31 slot 2)
 - 14KP isn't plated. The P means plumb (178.json, delivered 2026-12-31 slot 8)
-- IN PROGRESS 2026-12-31 slot 3: Workmen found 500 jewels and sold them for beer (Cheapside Hoard, pitch 235)
+- A pickaxe broke a London cellar floor. Out came 500 jewels (179.json, delivered 2026-12-31 slot 3)
