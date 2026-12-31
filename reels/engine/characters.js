@@ -3155,6 +3155,16 @@ function prop(type, label) {
         `<g class="ukall"><g transform="translate(200 50)">${typeof bhChain === "function" ? bhChain(300, 170, "url(#pukg)", 1.25) : ""}</g>` +
         `<g transform="translate(200 232)"><path d="M0 -12 L0 26" stroke="#7A5210" stroke-width="7"/><g class="ukplate" transform="translate(0 84)">${typeof usPlate === "function" ? usPlate(300, 116, "url(#pukg)", "14K", false, { hole: false }) : ""}</g></g></g>`;
     })(),
+    heart800: (() => {
+      // hook and loop prop (181.json): a generic openwork gold heart pendant with an oval tag stamped 800 from frame 1; the tag glows and thumps on stamp_cue; on more_cue a flash, a shake and a MORE GOLD THAN 18K pill; lit: the pill from frame 1, pulse on look_cue
+      return `<defs><linearGradient id="pt8g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pt8h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="h8glow" cx="200" cy="220" rx="200" ry="185" fill="url(#pt8h)" opacity=".6"/>` +
+        `<g class="h8all"><g transform="translate(200 192)">${typeof ptHeartSvg === "function" ? ptHeartSvg("url(#pt8g)", .86) : ""}</g>` +
+        `<path d="M200 292 L200 312" stroke="#7A5210" stroke-width="7"/><circle cx="200" cy="300" r="11" fill="none" stroke="#7A5210" stroke-width="6"/>` +
+        `<g class="h8tag" transform="translate(200 350)"><ellipse class="h8tglow" rx="118" ry="62" fill="#FFE27A" opacity="0"/>${typeof ptTag === "function" ? ptTag("url(#pt8g)", "800", 176, 84) : ""}</g>` +
+        `<rect class="h8flash" x="0" y="40" width="400" height="360" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="h8more" opacity="0"><rect x="94" y="4" width="302" height="60" rx="30" fill="#2EAD5B" stroke="#FFFFFF" stroke-width="5"/><text x="245" y="43" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#FFFFFF">MORE GOLD THAN 18K</text></g>`;
+    })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
@@ -3365,4 +3375,24 @@ function jrCup(fill, stroke, sw, opt) {
     '<path d="' + jrCupPath() + '" fill="' + f + '" stroke="' + stroke + '" stroke-width="' + sw + '" stroke-linejoin="round"' + dash + '/>' +
     '<ellipse cx="0" cy="-318" rx="118" ry="20" fill="' + (opt.dash ? 'none' : '#7A5210') + '" stroke="' + stroke + '" stroke-width="' + sw + '"' + dash + '/>' +
     (opt.dash ? '' : '<path d="M-86 -292 Q-80 -244 -44 -222" stroke="#FFFBEA" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/><rect x="-22" y="-176" width="44" height="12" rx="6" fill="' + stroke + '" opacity=".5"/>');
+}
+
+/* pt800 helpers (181.json): a GENERIC openwork gold heart pendant drawn as a thick gold outline with spiral scrolls inside, and an oval tag stamped with a fineness number. Not a copy of any maker's piece or of any official hallmark: no ram's head, no maker's mark. ptHeartSvg(G, k): heart centred at 0,0, lobes top about -140k, tip +120k. ptTag(G, txt, w, h): oval tag centred at 0,0 */
+function ptSpiral(cx, cy, R, turns, dir) { let d = ""; for (let i = 0; i <= 44; i++) { const u = i / 44, a = dir * u * turns * 2 * Math.PI, r = R * (.12 + .88 * u); d += (i ? "L" : "M") + (cx + r * Math.cos(a)).toFixed(1) + " " + (cy + r * Math.sin(a)).toFixed(1) + " "; } return d; }
+function ptHeartPath(k) { const p = (x, y) => (x * k).toFixed(1) + " " + (y * k).toFixed(1); return "M" + p(0, 120) + " C" + p(-40, 84) + " " + p(-152, 22) + " " + p(-152, -50) + " C" + p(-152, -112) + " " + p(-102, -142) + " " + p(-62, -142) + " C" + p(-30, -142) + " " + p(-10, -122) + " " + p(0, -96) + " C" + p(10, -122) + " " + p(30, -142) + " " + p(62, -142) + " C" + p(102, -142) + " " + p(152, -112) + " " + p(152, -50) + " C" + p(152, 22) + " " + p(40, 84) + " " + p(0, 120) + " Z"; }
+function ptHeartSvg(G, k) {
+  k = k || 1;
+  const sp = [[-84, -66, 30, 1.6, 1], [84, -66, 30, 1.6, -1], [-48, 4, 26, 1.5, -1], [48, 4, 26, 1.5, 1], [0, 58, 20, 1.4, 1], [-112, -14, 16, 1.2, 1], [112, -14, 16, 1.2, -1], [0, -54, 16, 1.2, -1]];
+  const spd = sp.map(a => ptSpiral(a[0] * k, a[1] * k, a[2] * k, a[3], a[4])).join(" ");
+  const beads = Array.from({ length: 22 }, (_, i) => { const u = i / 22, a = u * 2 * Math.PI; const x = 16 * Math.pow(Math.sin(a), 3), y = -(13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a)); return '<circle cx="' + (x * 6.1 * k).toFixed(1) + '" cy="' + ((y * 6.1 - 14) * k).toFixed(1) + '" r="' + (4.2 * k).toFixed(1) + '" fill="' + G + '" stroke="#5E3F0A" stroke-width="' + (1.6 * k).toFixed(1) + '"/>'; }).join("");
+  return '<path d="' + ptHeartPath(k) + '" fill="#2A1C0A" fill-opacity=".55"/>' +
+    '<path d="' + spd + '" fill="none" stroke="#5E3F0A" stroke-width="' + (9 * k).toFixed(1) + '" stroke-linecap="round"/><path d="' + spd + '" fill="none" stroke="' + G + '" stroke-width="' + (5 * k).toFixed(1) + '" stroke-linecap="round"/>' + beads +
+    '<path d="' + ptHeartPath(k) + '" fill="none" stroke="#5E3F0A" stroke-width="' + (28 * k).toFixed(1) + '" stroke-linejoin="round"/><path d="' + ptHeartPath(k) + '" fill="none" stroke="' + G + '" stroke-width="' + (18 * k).toFixed(1) + '" stroke-linejoin="round"/>' +
+    '<path d="M' + (-128 * k).toFixed(1) + ' ' + (-74 * k).toFixed(1) + ' Q' + (-124 * k).toFixed(1) + ' ' + (-128 * k).toFixed(1) + ' ' + (-66 * k).toFixed(1) + ' ' + (-132 * k).toFixed(1) + '" stroke="#FFFBEA" stroke-width="' + (7 * k).toFixed(1) + '" fill="none" stroke-linecap="round" opacity=".75"/>' +
+    '<circle cx="0" cy="' + (-104 * k).toFixed(1) + '" r="' + (13 * k).toFixed(1) + '" fill="none" stroke="#5E3F0A" stroke-width="' + (12 * k).toFixed(1) + '"/><circle cx="0" cy="' + (-104 * k).toFixed(1) + '" r="' + (13 * k).toFixed(1) + '" fill="none" stroke="' + G + '" stroke-width="' + (7 * k).toFixed(1) + '"/>';
+}
+function ptTag(G, txt, w, h) {
+  return '<ellipse cx="0" cy="' + (h * .06).toFixed(1) + '" rx="' + (w / 2 + 4) + '" ry="' + (h / 2 + 2) + '" fill="#5E3F0A"/><ellipse rx="' + (w / 2) + '" ry="' + (h / 2) + '" fill="' + G + '" stroke="#7A5210" stroke-width="' + Math.max(3, h * .05).toFixed(1) + '"/>' +
+    '<path d="M' + (-w * .32).toFixed(1) + ' ' + (-h * .3).toFixed(1) + ' Q0 ' + (-h * .44).toFixed(1) + ' ' + (w * .32).toFixed(1) + ' ' + (-h * .3).toFixed(1) + '" stroke="#FFFFFF" stroke-width="' + (h * .05).toFixed(1) + '" fill="none" stroke-linecap="round" opacity=".55"/>' +
+    '<text class="pttxt" x="0" y="' + (h * .22).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (h * .62).toFixed(1) + '" fill="#5E3F0A" stroke="#FFE7A0" stroke-width="' + (h * .015).toFixed(1) + '" letter-spacing="2">' + txt + '</text>';
 }

@@ -1,1 +1,317 @@
-{}
+{
+ "id": "sample-181",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "slot": 4,
+ "music": "upbeat",
+ "title": "Portuguese gold says 800. That's more gold than 18K",
+ "lesson": "A fineness mark counts gold in parts per 1,000: 800 means 800 parts in 1,000 are pure gold, which is 19.2 karat (800 / 1,000 x 24). 18 karat is 750, so an 800 piece holds 50 more parts of gold in every 1,000. 800 gold is often called Portuguese gold; traditional gold jewellery from Viana do Castelo is made in 19.2 carat gold. In Portugal, on gold pieces over 0.5 grams, the state assay office tests the metal and applies the mark.",
+ "surprise": "A number that looks nothing like 18K means more gold than 18K, and in Portugal the state, not the maker, tests and marks it.",
+ "on_screen_hook": "800 gold. More gold than 18K.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "heart800",
+    "pos": "left",
+    "size": 600,
+    "stamp_cue": "800.",
+    "more_cue": "more"
+   },
+   "title": "800 gold. More gold than 18K.",
+   "highlight": [
+    "800",
+    "18K."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "800.",
+     "s": "impact"
+    },
+    {
+     "at": "more",
+     "s": "impact"
+    },
+    {
+     "at": "18",
+     "s": "ding"
+    }
+   ],
+   "say": "This Portuguese gold says 800. It holds more gold than 18 karat!"
+  },
+  {
+   "type": "pt800",
+   "mode": "ask",
+   "title": "Karats or what?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "k_cue": "18",
+   "rich_cue": "rich.",
+   "n_cue": "800?",
+   "hold": 0.6,
+   "sfx": [
+    {
+     "at": "18",
+     "s": "pop"
+    },
+    {
+     "at": "rich.",
+     "s": "ding"
+    },
+    {
+     "at": "800?",
+     "s": "impact"
+    }
+   ],
+   "say": "We usually talk about karats, and 18 karat sounds rich. So what is 800?"
+  },
+  {
+   "type": "pt800",
+   "mode": "parts",
+   "title": "Parts in every 1,000",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "thou_cue": "1,000.",
+   "n_cue": "800",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "1,000.",
+     "s": "whoosh"
+    },
+    {
+     "at": "800",
+     "s": "riser"
+    },
+    {
+     "at": "pure",
+     "s": "impact"
+    }
+   ],
+   "say": "It isn't karats. It counts parts in every 1,000. And 800 parts are pure gold."
+  },
+  {
+   "type": "pt800",
+   "mode": "karat",
+   "title": "In karats",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "k_cue": "19.2",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "Turn",
+     "s": "riser"
+    },
+    {
+     "at": "19.2",
+     "s": "impact"
+    }
+   ],
+   "say": "Turn that into karats, and it's 19.2 karat."
+  },
+  {
+   "type": "pt800",
+   "mode": "versus",
+   "title": "18K vs 800",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "a_cue": "750",
+   "b_cue": "800",
+   "more_cue": "50",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "750",
+     "s": "pop"
+    },
+    {
+     "at": "800",
+     "s": "pop"
+    },
+    {
+     "at": "50",
+     "s": "impact"
+    }
+   ],
+   "say": "18 karat is only 750 parts. So 800 holds 50 more."
+  },
+  {
+   "type": "pt800",
+   "mode": "viana",
+   "title": "Portugal's own gold",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain",
+    "emote": "sparkle"
+   },
+   "pg_cue": "Portuguese",
+   "v_cue": "Viana",
+   "k_cue": "19.2",
+   "hold": 0.2,
+   "sfx": [
+    {
+     "at": "Portuguese",
+     "s": "ding"
+    },
+    {
+     "at": "Viana",
+     "s": "whoosh"
+    },
+    {
+     "at": "19.2",
+     "s": "impact"
+    }
+   ],
+   "say": "It's often called Portuguese gold. Traditional jewellery from Viana do Castelo is made in exactly this 19.2 karat gold."
+  },
+  {
+   "type": "pt800",
+   "mode": "state",
+   "title": "The twist",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain",
+    "emote": "exclaim"
+   },
+   "half_cue": "half",
+   "office_cue": "assay",
+   "test_cue": "tests",
+   "strike_cue": "strikes",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "half",
+     "s": "pop"
+    },
+    {
+     "at": "assay",
+     "s": "whoosh"
+    },
+    {
+     "at": "tests",
+     "s": "ding"
+    },
+    {
+     "at": "strikes",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist: in Portugal, on pieces over half a gram, the state assay office tests the metal, then strikes the mark."
+  },
+  {
+   "type": "pt800",
+   "mode": "check",
+   "title": "Read yours",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "per_cue": "1,000.",
+   "a_cue": "800",
+   "b_cue": "750",
+   "c_cue": "375",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "1,000.",
+     "s": "whoosh"
+    },
+    {
+     "at": "800",
+     "s": "pop"
+    },
+    {
+     "at": "750",
+     "s": "pop"
+    },
+    {
+     "at": "375",
+     "s": "ding"
+    },
+    {
+     "at": "yours.",
+     "s": "ding"
+    }
+   ],
+   "say": "So read the number as parts per 1,000. 800 is 19.2 karat. 750 is 18. 375 is 9. Now check yours."
+  },
+  {
+   "type": "end",
+   "line": "800 = 19.2K, more gold than 18K",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This Portuguese gold says 800. It holds more gold than 18 karat.\nA fineness number counts parts in every 1,000: 800 means 800 parts in 1,000 are pure gold. In karats, that's 19.2 karat (800 / 1,000 x 24). 18 karat is 750, so 800 holds 50 more parts of gold in every 1,000.\n800 gold is often called Portuguese gold, and traditional gold jewellery from Viana do Castelo is made in 19.2 karat gold.\nThe twist: in Portugal, on gold pieces over half a gram, the state assay office tests the metal and then applies the mark.\nRule to keep: read the number as parts per 1,000. 800 is 19.2K, 750 is 18K, 375 is 9K. What number is on yours?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#portuguesegold",
+  "#goldjewellery",
+  "#hallmark",
+  "#karat",
+  "#filigree"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-portuguese-800",
+ "sources": [
+  "Filigrana Portuguesa, Legal information (opened 31 Dec 2026): \"19.2K gold (800): Portuguese gold\"; \"The numbers tell you how much precious metal there is in every 1,000 parts\"; the Assay Office hallmark is \"applied by the Portuguese State after testing the metal\"; \"gold pieces up to 0.5 grams do not need an Assay Office hallmark: they carry only the maker's mark.\" https://www.filigranaportuguesa.pt/en/pages/legal-information",
+  "Camara Municipal de Viana do Castelo, Traditional Portuguese gold jewellery in Viana do Castelo (opened 31 Dec 2026): \"The collection of adornments making up traditional gold jewellery is produced in 19.2 carat gold.\" https://www.cm-viana-castelo.pt/wp-content/uploads/2022/12/traditional_portuguese_gold_jewellery_in_viana_do_castelo.pdf",
+  "NADIR, Certification and Warranty (opened 31 Dec 2026): the marks \"are applied to all pieces by the Portuguese Assay Office\"; the Assay Office mark \"is only mandatory on ... gold pieces that weigh more than 0.5 grams\"; \"9k Gold (375) or 19.2K Gold (800)\". https://nadir.pt/en/pages/certificacao-e-garantia",
+  "Leitao & Irmao (opened 31 Dec 2026): \"800 thousandths / 19.2k\", \"certified by the INCM National Assay Office\". https://www.leitao-irmao.com/en/?p=7452",
+  "Hallmarking Convention, country profile Portugal (opened 31 Dec 2026, last updated 2019): control system \"Compulsory\"; assay offices in Lisbon and Porto under INCM; gold standards listed include 800 and 750. https://hallmarkingconvention.org/en/country-profile/portugal",
+  "Arithmetic: 800 / 1,000 x 24 = 19.2 karat; 750 / 1,000 x 24 = 18 karat; 375 / 1,000 x 24 = 9 karat; 800 - 750 = 50 parts per 1,000."
+ ],
+ "sources_checked": "31 Dec 2026, slot 4 builder: searched, then fetched Filigrana Portuguesa, the Viana do Castelo municipal book, NADIR, Leitao & Irmao and the Hallmarking Convention profile. Every spoken line confirmed. INCM's own Contrastaria page failed to load, so the ram's head symbols (one retailer page only) are left out of voice and screen, as the pitch note asks; the mark is drawn as a plain 800 oval, never an official symbol.",
+ "from": "reels/pitches/backlog.md #233 (A13, 31 Dec 2026)"
+}
