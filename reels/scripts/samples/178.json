@@ -15,7 +15,7 @@
    "setting": "shop",
    "camera": "punch",
    "instant": true,
-   "hold": 0.2,
+   "hold": 0.6,
    "prop": {
     "type": "kpring",
     "pos": "left",
