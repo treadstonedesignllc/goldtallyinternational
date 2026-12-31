@@ -96,7 +96,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: a filigree heart with a tiny stamp zooming in to 800 on "800"; a bar meter filling to 80% next to an 18K bar at 75% on "more gold"; a small ram's head mark facing left on "ram's head".
 - Note: INCM's official Contrastaria page failed to load today; the hallmark shapes come from a retailer's legal page and the 19.2 carat tradition from the municipal book. A39 or the builder should open the INCM page before READY if fetch allows; if not, keep the ram's head out and build on 800 = 19.2K (all four pages agree). Do not say other countries ban 800. Keep apart from 160.json (333), 172.json (Thai baht), 145.json and 165.json (足金).
 
-### 234. [practical] The king's head on old British gold is a tax receipt (added 2026-12-31) pattern: practical
+### 234. [practical] The king's head on old British gold is a tax receipt (added 2026-12-31) pattern: practical DRAFTED reels/drafts/2026-12-31-uk-duty-mark-tax-receipt.json (A36 2026-12-31)
 - Format: practical, antique and inherited jewellery (United Kingdom), channel IG and YT. "Stamp that lies" shape for A42: a royal head that says nothing about the gold.
 - Hook: That tiny king's head on old gold says nothing about purity.
 - Story: a person (someone sorting a grandparent's old gold), a want (to read the row of tiny marks), an obstacle (a little royal head among them looks like a guarantee), an ending (it only proves a tax was paid, between 1784 and 1890).
