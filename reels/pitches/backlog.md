@@ -51,7 +51,7 @@ Added 2026-12-31 by A13: pitches 229 to 238, every source opened today (web fetc
 - Visuals: a gold coffin lid glowing in a museum case with a SOLD tag flipping over on "bought"; a stamped paper reading 1971 that cracks down the middle on "forged"; the coffin on a map line from Egypt to Dubai to Germany to Paris to New York and back to Cairo on "home".
 - Note: dates differ (150 to 50 BC in Artnet and CBS, "first century BC" elsewhere): say "about 2,000 years old". Say "nearly $4 million" (no money in the hook). None of the opened pages mentions a celebrity photo or an informant: leave both out. Name no dealer. Keep apart from 76.json and 108.json (Tutankhamun) and #230.
 
-### 230. [crime] Looters broke into Egypt's great museum and took Tutankhamun's gilded statues (added 2026-12-31) victim: gold IN PROGRESS 2026-12-31 slot 5 (182.json)
+### 230. [crime] Looters broke into Egypt's great museum and took Tutankhamun's gilded statues (added 2026-12-31) victim: gold
 - Format: crime, museum break-in during a revolution (Cairo, Egypt), channel YT and IG. [crime]; victim: gold (gilded wooden statues of Tutankhamun).
 - Hook: In 2011, Tutankhamun's golden statues walked out of Egypt's museum.
 - Story: a person (Egypt's antiquities chief, counting what was gone), a want (to save the world's greatest collection of pharaohs' treasure), an obstacle (the night of 28 January 2011, when the city was in uprising and looters got inside), an ending (some pieces back, broken, and one statue found among rubbish near Tahrir Square).
