@@ -236,3 +236,9 @@ Runbook: reels/STORY.md. Playbook: ops/story/PLAYBOOK.md.
 | A49 | Story Writer | Story Studio | daily 08:47 |
 | A50 | Story Editor | Story Studio | daily 10:37 |
 | A51 | Story Producer | Story Studio | daily 12:47 |
+
+## Tier 1 team (hired 31 Dec 2026, CEO decision 117; owner's order: target USA, UK and other tier 1 countries)
+Runbook: ops/TIER1.md. Queue: ops/tier1/queue.md.
+| A52 | Tier 1 Keyword Strategist | Tier 1 | daily 09:37 |
+| A53 | Tier 1 Writer | Tier 1 | daily 13:47 |
+| A54 | Tier 1 Tools and Authority | Tier 1 | daily 16:47 |

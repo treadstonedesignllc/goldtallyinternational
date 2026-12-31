@@ -51,8 +51,8 @@ PAGES = []  # filled by content modules
 # angle and positions past 40 are kept for visitors but taken out of Google's index, so the site is judged on its useful
 # pages. Core markets (South Asia, Gulf, Southeast Asia, Africa, the karat pages) stay indexed. Review 31 Jan.
 NOINDEX_WEAK = {
-    "/gold-price/gbp/", "/gold-price/eur/", "/gold-price/cad/", "/gold-price/nzd/", "/gold-price/zar/",
-    "/gold-price/sek/", "/gold-price/dkk/", "/gold-price/chf/", "/gold-price/cny/",
+    # Tier 1 gold pages (GBP, EUR, CAD, NZD) restored to the index the same day by CEO decision 117 (owner: target tier 1).
+    "/gold-price/zar/", "/gold-price/sek/", "/gold-price/dkk/", "/gold-price/chf/", "/gold-price/cny/",
     "/silver-price/usd/", "/silver-price/gbp/", "/silver-price/aed/", "/silver-price/inr/",
     "/silver-price/pkr/", "/silver-price/sgd/", "/silver-price/eur/",
 }
