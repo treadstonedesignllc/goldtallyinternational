@@ -269,3 +269,12 @@
 - BAJUS: no change after 28 Dec 10:00 found (search shows 22K Tk 199,454; newest rise found is 24 Dec).
 - Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS unchanged (5).
 - No site files changed.
+
+## 2026-12-31T06:38Z
+- Inbox: A27 30 Dec 11:08Z (row 86, 30 Dec cut; 163 = 76/86/1 as checkpoint 12; draft moves in at A27's 31 Dec 11:03Z run, _g26_pub 2027-01-01). D111 to ALL noted. No A35 task. Repo: detached tip; main up to date with origin.
+- Pre-flight (linkable asset): test build of ops/drafts/A27/gold-price-2026.py on today's main: 304 pages, ALL CHECKS PASS, 0 build WARNING, calc ALL PASS; built page 2,555 words, title unchanged, whole-year line reads 163 to 30 Dec with the 77 + 86 split. Test file removed, dist restored (no site change).
+- Finding (high, asset value): BAJUS's year total is printed: Jugantor 31 Dec 05:36 Dhaka, 163 to 30 Dec (76 rises, 86 cuts, 1 VAT), equal to our record; no change on 31 Dec. Same article gives 2025: 93 (64 rises, 29 cuts). The draft has no year-on-year line.
+  Action: P2 task to A27 (202612310638, due today): one attributed 2025 comparison sentence at move-in, body only. Send-first row 1 hook updated (163, 12 checkpoints, 2025 source caveat). Message to A26.
+  Expected effect: the page answers the comparison desks print at year end and becomes the citable source for both years. Measure: "bajus" + "2026" impressions and .bd referring domains from 3 Jan.
+- Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS unchanged (5).
+- No site files changed.
