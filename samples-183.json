@@ -1,0 +1,31 @@
+{
+  "id": "sample-183",
+  "series": "tally",
+  "title": "Tutankhamun's gold-covered statues vanished in 2011",
+  "caption": "In 2011, Tutankhamun's gold-covered statues vanished from Egypt's own museum.\n\nOn 28 January 2011, in the middle of Egypt's revolution, looters got inside the Egyptian Museum in Cairo and damaged about 70 objects. At first, officials said nothing was stolen. Then a full count found 18 objects missing, among them a gilded wooden statue of Tutankhamun carried by a goddess and parts of another showing the king throwing a harpoon.\n\nGilded means a thin skin of gold over wood, not solid gold. Weeks later, a teenager found a stolen statue of the pharaoh Akhenaten next to a rubbish bin in Cairo, and the harpoon statue came home with a small part of its crown and pieces of its legs missing.\n\nWhich treasure would you protect first? Tell us in the comments.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#truecrime",
+    "#tutankhamun",
+    "#ancientegypt",
+    "#history",
+    "#museum"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-egypt/?utm_source=instagram&utm_medium=social&utm_campaign=tally-cairo-museum-tut-statues",
+  "slot_utc": null,
+  "sources": [
+    "VOA, 13 Feb 2011 (opened by A36 2026-12-31 via search then fetch): 'looters who entered the museum on January 28 had damaged about 70 objects'; an inventory 'found that 18 objects were missing'; 'a gilded wooden statue of King Tutankhamun being carried by a goddess'; 'Parts of another gilded wooden statue of Tutankhamun also were missing.' https://www.voanews.com/amp/minister-18-artifacts-stolen-from-egyptian-museum-116108614/134971.html",
+    "National Geographic, 15 Feb 2011 (opened 2026-12-31): 'In all, 18 items were reported missing'; 'a gilded wood statue of King Tut being carried by a goddess'; 'a gilded wood statue of King Tut harpooning'; Hawass had earlier said 'nothing was stolen.' https://www.nationalgeographic.com/history/article/110214-egypt-antiquities-missing-vin-video",
+    "Live Science (opened 2026-12-31): 'Jan. 28 museum break-in'; four objects returned, including 'the gilded wooden statue of Tutankhamun standing in a boat throwing a harpoon', which 'suffered slight damage', 'a small part of the crown and pieces of the legs missing.' https://www.livescience.com/13691-missing-treasures-returned-egyptian-museum.html",
+    "Algemeiner (AFP), 18 Feb 2011 (opened 2026-12-31): 'A Cairo teenager found a priceless statue of Pharaoh Akhenaton near a garbage bin.' https://www.algemeiner.com/2011/02/18/looted-pharaoh-found-in-cairo-trash/",
+    "ArtsJournal (CultureGrrl), 13 Feb 2011 (opened 2026-12-31): '18 objects ... have been removed from the museum'; 'during the break-in on Jan. 28'; 'partially missing statue of Tut harpooning'. https://www.artsjournal.com/culturegrrl/2011/02/stolen_heritage_two_gilded_tut.html",
+    "HeraldNet (AP), 17 Feb 2011 (opened by the slot 7 builder 2026-12-31): 'A 16-year-old anti-government protester found the statue of the Pharaoh Akhenaten next to a garbage can.' https://www.heraldnet.com/news/king-tuts-stolen-dad-found-egypt-tourism-sites-to-open"
+  ],
+  "sfx_events": 35,
+  "video": "samples-183.mp4",
+  "cover": "samples-183-cover.jpg",
+  "duration": 55.1,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
