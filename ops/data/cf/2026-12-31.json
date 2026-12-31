@@ -1,4 +1,53 @@
 {
- "status": "not_connected",
- "checked_at": "2026-12-31T09:47Z"
+ "status": "ok",
+ "checked_at": "2026-12-31T09:56Z",
+ "range": [
+  "2026-12-24",
+  "2026-12-31"
+ ],
+ "by_day": [
+  {
+   "key": "2026-12-31",
+   "pageviews": 3,
+   "visits": 3
+  }
+ ],
+ "top_pages": [
+  {
+   "key": "/gold-price/cad/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "/tools/gold-unit-converter/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "/",
+   "pageviews": 1,
+   "visits": 1
+  }
+ ],
+ "referrers": [
+  {
+   "key": "",
+   "pageviews": 3,
+   "visits": 3
+  }
+ ],
+ "countries": [
+  {
+   "key": "US",
+   "pageviews": 3,
+   "visits": 3
+  }
+ ],
+ "devices": [
+  {
+   "key": "desktop",
+   "pageviews": 3,
+   "visits": 3
+  }
+ ]
 }
