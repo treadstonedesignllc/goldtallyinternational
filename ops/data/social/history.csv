@@ -1053,3 +1053,32 @@ run_utc,channel,metric,last_day,sum_7_days
 2026-12-31T01:44Z,youtube,Subscribers Gained,0.0,1.0
 2026-12-31T01:44Z,youtube,Subscribers Lost,0.0,0.0
 2026-12-31T01:44Z,youtube,Likes,0.0,7.0
+2026-12-31T10:50Z,instagram,Reach,741.0,6046.0
+2026-12-31T10:50Z,instagram,Likes,45.0,45.0
+2026-12-31T10:50Z,instagram,Views,6974.0,6974.0
+2026-12-31T10:50Z,instagram,Comments,0.0,0.0
+2026-12-31T10:50Z,instagram,Shares,4.0,4.0
+2026-12-31T10:50Z,instagram,Saves,9.0,9.0
+2026-12-31T10:50Z,instagram,Replies,0.0,0.0
+2026-12-31T10:50Z,instagram,Accounts Engaged,57.0,57.0
+2026-12-31T10:50Z,instagram,Reposts,1.0,1.0
+2026-12-31T10:50Z,instagram,Interactions,64.0,64.0
+2026-12-31T10:50Z,pinterest,Pin click rate,0.0,0.0
+2026-12-31T10:50Z,pinterest,Impressions,0.0,18.0
+2026-12-31T10:50Z,pinterest,Pin Clicks,0.0,0.0
+2026-12-31T10:50Z,pinterest,Engagement,0.0,0.0
+2026-12-31T10:50Z,pinterest,Saves,0.0,0.0
+2026-12-31T10:50Z,tiktok,Followers,0.0,0.0
+2026-12-31T10:50Z,tiktok,Following,0.0,0.0
+2026-12-31T10:50Z,tiktok,Total Likes,0.0,0.0
+2026-12-31T10:50Z,tiktok,Videos,57.0,57.0
+2026-12-31T10:50Z,tiktok,Views,0.0,0.0
+2026-12-31T10:50Z,tiktok,Recent Likes,0.0,0.0
+2026-12-31T10:50Z,tiktok,Recent Comments,0.0,0.0
+2026-12-31T10:50Z,tiktok,Recent Shares,0.0,0.0
+2026-12-31T10:50Z,youtube,Estimated Minutes Watched,24.0,196.0
+2026-12-31T10:50Z,youtube,Average View Duration,22.0,98.0
+2026-12-31T10:50Z,youtube,Average View Percentage,50.0,212.97
+2026-12-31T10:50Z,youtube,Subscribers Gained,0.0,1.0
+2026-12-31T10:50Z,youtube,Subscribers Lost,0.0,0.0
+2026-12-31T10:50Z,youtube,Likes,0.0,7.0
