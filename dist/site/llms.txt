@@ -119,8 +119,8 @@ Each line repeats the first statement of the live price page: the gold value at 
 
 ## Silver prices today (spot-based, dated)
 Each line repeats the first statement of the live silver page: the value of pure silver at the last reported spot price, before dealer premiums and tax. Figures here change with each build.
-- Silver price today: at the last reported price (31 Dec 2026), spot silver was $42.00 per troy ounce, $1.35 per gram and $1,350 per kilo of pure silver. Live page: https://www.goldtallyinternational.com/silver-price/
-- Silver price today in the Philippines: at the last reported price (31 Dec 2026), silver was PHP 86.85 per gram of pure silver, PHP 80.33 per gram of 925 silver and PHP 2,701.26 per troy ounce. Live page: https://www.goldtallyinternational.com/silver-price/php/
+- Silver price today: at the last reported price (31 Dec 2026), spot silver was $42.39 per troy ounce, $1.36 per gram and $1,363 per kilo of pure silver. Live page: https://www.goldtallyinternational.com/silver-price/
+- Silver price today in the Philippines: at the last reported price (31 Dec 2026), silver was PHP 87.66 per gram of pure silver, PHP 81.09 per gram of 925 silver and PHP 2,726.67 per troy ounce. Live page: https://www.goldtallyinternational.com/silver-price/php/
 
 ## Flagship tools and calculators
 - [My Gold Vault](https://www.goldtallyinternational.com/my-gold/): Add your gold in vori, tola or grams and see every piece and your total valued live.
@@ -184,7 +184,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [9ct Gold Price per Gram Today: 9K (375) in GBP, AUD, USD](https://www.goldtallyinternational.com/gold-price/9k/): 9ct gold price today: live 9K (375) price per gram, 10 grams and ounce in pounds, Australian dollars and 36 currencies, with a worked 9ct chain example.
 
 ## Live silver prices
-- [Silver Price Today: Silver Rate Per Ounce, Gram and Kilo](https://www.goldtallyinternational.com/silver-price/): 31 Dec: spot silver $42.00 an ounce, $1.35 a gram, $1,350 a kilo. Silver rate today in 36 currencies, 999 and 925 per gram, with source and time.
+- [Silver Price Today: Silver Rate Per Ounce, Gram and Kilo](https://www.goldtallyinternational.com/silver-price/): 31 Dec: spot silver $42.39 an ounce, $1.36 a gram, $1,363 a kilo. Silver rate today in 36 currencies, 999 and 925 per gram, with source and time.
 - [Silver Price Today in the Philippines: Per Gram, PHP](https://www.goldtallyinternational.com/silver-price/php/): Silver price today in Philippine pesos per gram, ounce and kilo, for 999 and 925 silver, with the date and source of every figure.
 
 ## How-to guides
