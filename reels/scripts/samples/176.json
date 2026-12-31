@@ -1,1 +1,330 @@
-{}
+{
+ "id": "sample-176",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "drive",
+ "title": "A famous museum bought a golden coffin. It was stolen",
+ "lesson": "The gilded coffin of Nedjemankh, a high-ranking priest of the ram-headed god Heryshef, made between about 150 and 50 BC, was stolen from the Minya region of Egypt in October 2011, moved through the UAE, restored in Germany and sold in France. The Metropolitan Museum of Art bought it in July 2017 for nearly $4 million; its papers included a forged 1971 Egyptian export licence. The Manhattan District Attorney's office seized it from its display in February 2019 and it was handed back to Egypt in September 2019.",
+ "surprise": "One of the world's most famous museums paid nearly $4 million for a gold-covered coffin, and the paper that made it look legal was forged.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "A famous museum bought a golden coffin. It was stolen.",
+   "highlight": [
+    "golden",
+    "stolen."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "nedcoffin",
+    "pos": "left",
+    "size": 560,
+    "left": 40,
+    "top": 560,
+    "coffin_cue": "coffin.",
+    "stole_cue": "stolen!"
+   },
+   "sfx": [
+    {
+     "at": "museums",
+     "s": "whoosh"
+    },
+    {
+     "at": "coffin.",
+     "s": "coin"
+    },
+    {
+     "at": "stolen!",
+     "s": "impact"
+    }
+   ],
+   "say": "One of the world's most famous museums bought a golden coffin. It was stolen!"
+  },
+  {
+   "type": "story",
+   "setting": "desert",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "nedcoffin",
+    "ghost": true,
+    "size": 320,
+    "left": 50,
+    "top": 215,
+    "q_cue": "how"
+   },
+   "sticker": "Egypt",
+   "sfx": [
+    {
+     "at": "how",
+     "s": "pop"
+    },
+    {
+     "at": "Egypt.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "So how does a stolen coffin end up on show in New York? Let's go back to Egypt."
+  },
+  {
+   "type": "nedjem",
+   "mode": "priest",
+   "title": "Made for a priest",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "priest_cue": "priest",
+   "age_cue": "two",
+   "gold_cue": "gold.",
+   "sfx": [
+    {
+     "at": "priest",
+     "s": "whoosh"
+    },
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "gold.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "It was made for a priest named Nedjemankh, about two thousand years ago. Its outside is covered in gold."
+  },
+  {
+   "type": "nedjem",
+   "mode": "loot",
+   "title": "October 2011",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "year_cue": "2011,",
+   "loot_cue": "looters",
+   "place_cue": "Minya",
+   "gone_cue": "vanished.",
+   "sfx": [
+    {
+     "at": "2011,",
+     "s": "whoosh"
+    },
+    {
+     "at": "looters",
+     "s": "impact"
+    },
+    {
+     "at": "Minya",
+     "s": "pop"
+    },
+    {
+     "at": "vanished.",
+     "s": "whoosh"
+    }
+   ],
+   "hold": 0.3,
+   "say": "In October 2011, during Egypt's revolution, looters took it from the Minya region. Then it vanished."
+  },
+  {
+   "type": "nedjem",
+   "mode": "route",
+   "title": "Smuggled across the world",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "dubai_cue": "Dubai,",
+   "germany_cue": "Germany",
+   "paris_cue": "Paris.",
+   "sfx": [
+    {
+     "at": "smuggled",
+     "s": "whoosh"
+    },
+    {
+     "at": "Dubai,",
+     "s": "pop"
+    },
+    {
+     "at": "Germany",
+     "s": "pop"
+    },
+    {
+     "at": "Paris.",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.3,
+   "say": "It was smuggled through Dubai, to Germany for repairs, then sold by a dealer in Paris."
+  },
+  {
+   "type": "nedjem",
+   "mode": "bought",
+   "title": "Bought by the Met",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "year_cue": "2017,",
+   "price_cue": "four",
+   "show_cue": "show.",
+   "sfx": [
+    {
+     "at": "2017,",
+     "s": "whoosh"
+    },
+    {
+     "at": "four",
+     "s": "coin"
+    },
+    {
+     "at": "show.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "In July 2017, New York's Metropolitan Museum bought it for nearly four million dollars, and put it on show."
+  },
+  {
+   "type": "nedjem",
+   "mode": "forged",
+   "title": "The twist: fake papers",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "paper_cue": "papers",
+   "legal_cue": "legally",
+   "year_cue": "1971.",
+   "forged_cue": "forged!",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "papers",
+     "s": "whoosh"
+    },
+    {
+     "at": "1971.",
+     "s": "pop"
+    },
+    {
+     "at": "forged!",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.4,
+   "say": "Here's the twist. Its papers said it left Egypt legally in 1971. That export licence was forged!"
+  },
+  {
+   "type": "nedjem",
+   "mode": "seized",
+   "title": "Seized from the gallery",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "year_cue": "2019,",
+   "seized_cue": "seized",
+   "display_cue": "display.",
+   "sept_cue": "September,",
+   "home_cue": "Egypt.",
+   "sfx": [
+    {
+     "at": "2019,",
+     "s": "whoosh"
+    },
+    {
+     "at": "seized",
+     "s": "impact"
+    },
+    {
+     "at": "display.",
+     "s": "pop"
+    },
+    {
+     "at": "September,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Egypt.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.5,
+   "say": "In February 2019, prosecutors seized it, right from its display. That September, it was handed back to Egypt."
+  },
+  {
+   "type": "end",
+   "line": "Fake papers fooled a famous museum",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.2,
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A world-famous museum bought a golden coffin. It turned out to be stolen.\n\nThe coffin was made about 2,000 years ago for Nedjemankh, a high-ranking Egyptian priest, and its outside is covered in gold. In October 2011, during the Egyptian revolution, it was stolen from the Minya region. It was moved through Dubai, restored in Germany and sold by a dealer in Paris.\n\nIn July 2017 the Metropolitan Museum of Art in New York bought it for nearly $4 million and put it on show. But its paperwork included a forged 1971 Egyptian export licence. In February 2019 the Manhattan District Attorney's office seized it from its display, and in September 2019 it was handed back to Egypt.\n\nWould you have spotted the fake paper? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#ancientegypt",
+  "#history",
+  "#museum",
+  "#archaeology"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-declare-gold-at-customs/?utm_source=instagram&utm_medium=social&utm_campaign=tally-met-gold-coffin",
+ "sources": [
+  "The Metropolitan Museum of Art, press release 15 Feb 2019 (fetched 2026-12-31 after a search): 'the gilded Coffin of Nedjemankh'; 'a high-ranking priest of the ram-headed god Heryshef of Herakleopolis'; 'The Coffin's exterior is sheathed in gold'; purchased 'in July 2017'; 'a forged 1971 Egyptian export license for the coffin'; the exhibition 'Nedjemankh and His Gilded Coffin, which opened in July 2018'. https://www.metmuseum.org/press-releases/metropolitan-museum-of-art-returns-coffin-to-egypt-2019-news",
+  "CBS New York, 25 Sep 2019 (fetched 2026-12-31): 'It dates back to between 150 BC to 50 BC'; 'stolen from the Minya region of Egypt in the aftermath of the Egyptian Revolution in October 2011'; 'transported through the United Arab Emirates to Germany, where it was restored, and to France, where it was sold'; 'In February, the Manhattan district attorney's office executed a search warrant and seized the artifact from a display at the Met'; 'was given back to Egypt on Wednesday'. https://www.cbsnews.com/newyork/news/new-york-returns-mummy-priests-golden-coffin-to-egyptian-authorities",
+  "Artnet News, 26 Sep 2019 (fetched 2026-12-31): bought 'for nearly $4 million'; 'stolen from the Minya region of Egypt at the end of the revolution in October 2011'; held in 'a warehouse in Dubai', then Germany for restoration, then sold by a dealer in France; 'seized the object from the museum in February'; 'a repatriation ceremony in downtown Manhattan'. https://news.artnet.com/art-world/new-york-returns-ancient-4m-mummy-1661824",
+  "U.S. Immigration and Customs Enforcement (HSI), news release, Sep 2019 (fetched 2026-12-31): made 'between approximately 150 and 50 B.C.E.'; route through the UAE, Germany and France; warrant executed at the Metropolitan Museum of Art 'where it was on display'; returned to Egypt's foreign minister. https://ice.gov/news/releases/ancient-gold-coffin-repatriated-egypt-new-york-ceremony",
+  "Archaeology magazine, 19 Feb 2019 (fetched 2026-12-31): 'gilded coffin'; Egypt showed 'the dealer's export license had been forged'. https://archaeology.org/news/2019/02/19/190219-egypt-repatriated-coffin/"
+ ],
+ "notes": "Built 2026-12-31 slot 1 from pitch 229 (A13). Builder searched, then fetched the Met press release, CBS New York, Artnet, ICE and Archaeology; every voice line confirmed. Age said as 'about two thousand years ago' (150 to 50 BC). 'Handed back to Egypt' (the September 2019 handover was in Manhattan), not 'shown in Cairo'. No dealer named, no Met Gala or celebrity angle (not in the opened pages). New scene type nedjem (priest, loot, route, bought, forged, seized) and hook prop nedcoffin; the coffin is generic (ndCoffin), people are faceless silhouettes, no museum logo."
+}

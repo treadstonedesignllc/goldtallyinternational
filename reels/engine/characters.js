@@ -1920,6 +1920,36 @@ function pgMuseum(w) { // generic columned museum front, bottom centre 0,0, w wi
     '<path d="M' + (-w / 2 - 20) + ' ' + (-h * .82) + ' L0 ' + (-h * 1.12) + ' L' + (w / 2 + 20) + ' ' + (-h * .82) + ' Z" fill="#C8BCA6" stroke="#5A4E3A" stroke-width="4" stroke-linejoin="round"/>' +
     '<rect x="' + (-w / 2 - 20) + '" y="-14" width="' + (w + 40) + '" height="14" fill="#8A7E6A"/>';
 }
+// ---------- nedjem helpers (176.json): a generic gilded anthropoid coffin (no real likeness: gold face, dark striped wig, collar bands, a pair of wings and a column of simple marks). Base centre 0,0, about 190 wide and 560 tall (outline tutCoffinPath). g = id of a gold gradient. opt.dash = dashed outline only; opt.fill / opt.ink override colours
+function ndCoffin(g, opt) {
+  opt = opt || {};
+  const P = tutCoffinPath();
+  if (opt.dash) return '<path d="' + P + '" fill="none" stroke="' + (opt.ink || "#F0C75A") + '" stroke-width="7" stroke-dasharray="20 14" stroke-linejoin="round"/>';
+  const F = opt.fill || "url(#" + g + ")", INK = opt.ink || "#7A5210", W = "#1E2A55", T = "#3FA9A0", R = "#C8502E", B = "#2A4A9A";
+  let wig = "";
+  for (let k = 0; k < 7; k++) { const y = -456 + k * 12; wig += '<path d="M-86 ' + y + ' L-50 ' + (y + 2) + ' M50 ' + (y + 2) + ' L86 ' + y + '" stroke="#F0C75A" stroke-width="4" opacity=".75"/>'; }
+  let col = "";
+  for (let k = 0; k < 6; k++) { const y = -246 + k * 30; col += ['<circle cx="0" cy="' + (y + 10) + '" r="7" fill="none" stroke="' + INK + '" stroke-width="3"/>', '<path d="M-8 ' + (y + 4) + ' L8 ' + (y + 4) + ' M-8 ' + (y + 14) + ' L8 ' + (y + 14) + '" stroke="' + INK + '" stroke-width="3"/>', '<path d="M-8 ' + (y + 16) + ' Q0 ' + y + ' 8 ' + (y + 16) + '" stroke="' + INK + '" stroke-width="3" fill="none"/>'][k % 3]; }
+  let wing = "";
+  for (let k = 0; k < 4; k++) wing += '<path d="M' + (-10 - k * 18) + ' ' + (-292 + k * 2) + ' L' + (-16 - k * 18) + ' ' + (-270 + k * 3) + ' M' + (10 + k * 18) + ' ' + (-292 + k * 2) + ' L' + (16 + k * 18) + ' ' + (-270 + k * 3) + '" stroke="' + (k % 2 ? T : B) + '" stroke-width="6"/>';
+  return '<path d="' + P + '" fill="' + F + '" stroke="' + INK + '" stroke-width="6" stroke-linejoin="round"/>' +
+    '<path d="M-82 -470 Q-88 -548 0 -552 Q88 -548 82 -470 L90 -384 L54 -384 L50 -440 L-50 -440 L-54 -384 L-90 -384Z" fill="' + W + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' + wig +
+    '<ellipse cx="0" cy="-468" rx="44" ry="54" fill="#FFE7A0" stroke="' + INK + '" stroke-width="5"/>' +
+    '<path d="M-34 -482 Q-20 -492 -6 -482 Q-20 -474 -34 -482Z M6 -482 Q20 -492 34 -482 Q20 -474 6 -482Z" fill="#FFFFFF" stroke="#1B120C" stroke-width="3"/><circle cx="-20" cy="-482" r="5" fill="#1B120C"/><circle cx="20" cy="-482" r="5" fill="#1B120C"/>' +
+    '<path d="M-36 -498 Q-20 -506 -4 -498 M4 -498 Q20 -506 36 -498" stroke="#1B120C" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M0 -476 L-5 -456 L5 -456" stroke="' + INK + '" stroke-width="3" fill="none"/><path d="M-12 -440 Q0 -434 12 -440" stroke="#B0582A" stroke-width="4" fill="none" stroke-linecap="round"/>' +
+    [0, 1, 2].map(k => '<path d="M' + (-88 + k * 3) + ' ' + (-378 + k * 13) + ' Q0 ' + (-316 + k * 13) + ' ' + (88 - k * 3) + ' ' + (-378 + k * 13) + '" stroke="' + [T, R, B][k] + '" stroke-width="11" fill="none"/>').join("") +
+    '<path d="M0 -296 Q-50 -320 -90 -290 L-86 -262 Q-46 -284 0 -270 Q46 -284 86 -262 L90 -290 Q50 -320 0 -296Z" fill="' + F + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/>' + wing +
+    '<rect x="-16" y="-252" width="32" height="186" rx="4" fill="#FFF0B8" stroke="' + INK + '" stroke-width="4"/>' + col +
+    '<path d="M-90 -200 L-22 -200 M22 -200 L90 -200 M-88 -140 L-22 -140 M22 -140 L88 -140" stroke="' + INK + '" stroke-width="4" opacity=".8"/>' +
+    '<path d="M-70 -60 L70 -60" stroke="' + INK + '" stroke-width="5"/><path d="M-30 -536 Q-10 -556 30 -546 M-70 -250 Q-80 -170 -70 -90" stroke="#FFF6D2" stroke-width="6" fill="none" opacity=".6" stroke-linecap="round"/>';
+}
+// wooden shipping crate, bottom centre 0,0, w wide, h tall, with a dashed coffin outline stencilled on the front
+function ndCrate(w, h) {
+  return '<rect x="' + (-w / 2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" rx="6" fill="#B07A44" stroke="#4A2A12" stroke-width="6"/>' +
+    '<path d="M' + (-w / 2) + ' ' + (-h) + ' L' + (w / 2) + ' 0 M' + (w / 2) + ' ' + (-h) + ' L' + (-w / 2) + ' 0" stroke="#7A4E24" stroke-width="8" opacity=".7"/>' +
+    '<rect x="' + (-w / 2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" rx="6" fill="none" stroke="#4A2A12" stroke-width="6"/>' +
+    '<path d="M' + (-w / 2 + 6) + ' ' + (-h / 2) + ' L' + (w / 2 - 6) + ' ' + (-h / 2) + '" stroke="#4A2A12" stroke-width="5"/>';
+}
 // ---------- goldsquad helpers (166.json): a generic gold squad badge (no crown, no state emblem, no real insignia), a gold nugget, a bicycle and a mine headframe
 // gold nugget, centre 0,0, about 80 wide; g = id of a gold gradient
 function gsNugget(g) {
@@ -2423,6 +2453,18 @@ function prop(type, label) {
         `<rect x="10" y="80" width="380" height="310" rx="30" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
         `<g class="gcptag"><rect x="60" y="8" width="280" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">CLEANING HACK</text></g>` +
         `<g class="gcpq" opacity="0"><text x="352" y="140" text-anchor="middle" font-family="Inter" font-weight="900" font-size="120" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
+    })(),
+    nedcoffin: (() => {
+      // hook and loop prop (176.json): see the nedjem block in template.html. A generic gilded coffin (ndCoffin) standing in a lit glass museum case, from frame 1; it shines on coffin_cue; on stole_cue the case flashes red and a red STOLEN stamp slams across. ghost: true shows a dashed outline instead, and a red ? pops on q_cue
+      const ok = typeof ndCoffin === "function";
+      return `<defs>${ok ? cwGrad("pndg") : ""}<radialGradient id="pndh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="ndglow" cx="200" cy="210" rx="190" ry="200" fill="url(#pndh)" opacity=".55"/>` +
+        `<rect x="96" y="376" width="208" height="20" rx="4" fill="#2A2E3E" stroke="#5A6078" stroke-width="4"/>` +
+        `<g class="ndall"><g class="ndsolid"><g transform="translate(200 376) scale(.6)">${ok ? ndCoffin("pndg") : ""}</g></g>` +
+        `<g class="ndghost" opacity="0"><g transform="translate(200 376) scale(.6)">${ok ? ndCoffin("", { dash: true }) : ""}</g></g></g>` +
+        `<rect class="ndcase" x="112" y="24" width="176" height="352" fill="#CFE8F8" fill-opacity=".12" stroke="#E4F4FF" stroke-width="7"/><path d="M130 50 L180 140 M250 40 L276 90" stroke="#FFFFFF" stroke-width="6" opacity=".4" stroke-linecap="round"/>` +
+        `<g class="ndstamp" opacity="0"><g transform="translate(200 230) rotate(-10)"><rect x="-150" y="-44" width="300" height="88" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="10"/><text y="20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="58" fill="#E5534B">STOLEN</text></g></g>` +
+        `<g class="ndq" opacity="0"><text x="200" y="250" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
     rimetcup: (() => {
       // hook and loop prop (175.json): see the rimet block in template.html. A generic gold cup (jrCup) on a square green plinth with three stars, from frame 1, in a warm glow; on keep_cue a gold KEPT FOR GOOD ribbon wraps the plinth; on stole_cue the cup flickers out and leaves a dashed gold outline with a red ?. ghost: true starts as the outline (no ribbon); the ? bobs and pops on q_cue
