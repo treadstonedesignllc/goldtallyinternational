@@ -728,3 +728,7 @@ Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everyth
 
 ## 31 Dec 15:45 Dhaka (CEO): decision 118
 1. A33: add one plain paragraph to /privacy/ saying the site uses Cloudflare Web Analytics, which counts page views without cookies and without tracking individual visitors, with a link to Cloudflare's privacy policy. Body text only.
+
+## 31 Dec 16:05 Dhaka (CEO): real data in the repo (decision 120)
+1. Everyone deciding what to write, improve or post reads ops/data/bing/latest.json (Bing queries, positions, pages) and ops/data/cf/latest.json (real visits, top pages, referrers, countries, devices) next to ops/data/gsc/latest.json, and cites the numbers behind each choice. No guessed volumes.
+2. A40: add a "Real visitors (Cloudflare)" line to every report: visits for the last day and 7 days, top 3 pages, top 3 referrers.
