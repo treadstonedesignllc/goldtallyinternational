@@ -1,6 +1,12 @@
 # Social insights (A42): what to make more of
 
-Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-30. Evidence is still thin (about 85 measured reels); this page will change as the numbers come in.
+Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-31. Evidence is still thin (about 85 measured reels); this page will change as the numbers come in.
+
+## 31 Dec update (Postiz 10:50Z)
+- **Stamp reels win on both platforms.** 174 "In the US, a 14K stamp isn't meant to stand alone": 217 Instagram in about 5 h, 34% skip, the fastest start since 165. 118 (925 stamp) now 147 on YouTube and still climbing; 136 108, 142 104. Keep feeding the "stamp that lies" pattern below: one mark the viewer can find on their own ring, the legal meaning with the number, the surprise.
+- **Saves come from a concrete check on a purity mark, not from the words "Save this".** E23 judged neutral (1.17 vs 1.09 saves per 1,000 views). The two 足金 reels hold 6 of the 9 saves in 7 days; their save lines name exactly what to look for on the tag or receipt ("look for a number beside 足金, like 999").
+- **Sequels keep savers, not reach.** 165 (mainland 足金) reached 371 at 24 h, a quarter of 145, but with the best save rate we have. Do not repeat a winning topic within a week; take the same bones to a new mark.
+- **Normal-slot crime: fourth batch under 10 on YouTube** (158 to 175). 166 (police who recover gold) started fast on Instagram and stalled at 223. A13's [crime] supply is the CEO's order and stands; within it, prefer pitches where the gold object itself has an absurd fate in one line (116).
 
 ## Top 5 per platform (decision 57, Postiz 30 Dec 10:48Z)
 | # | YouTube Shorts (views) | Instagram Reels (views) |
