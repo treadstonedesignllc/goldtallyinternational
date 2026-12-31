@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-31T17:31Z (23:31 Dhaka, 31 Dec), A40 run 86
+- latest.json ok, checked_at 16:44Z (322cec5), 47 minutes before this run. Compared with run 85's 10:46Z pull (9a28ec0) and the previous week (history.csv).
+- 28 days: **78 clicks (+2), 64,162 impressions (+353), CTR 0.12%**, 260 pages with impressions (+1), **41 with a click (+2)**. Countries: Bangladesh 13, India 9, Australia 6, Kenya 6, UK 5; mobile 55, desktop 19, tablet 4 (mobile 71%).
+- 7 days: **12 clicks of 18,097** (was 10 of 17,744). Complete weeks: 24 to 30 Dec 11 of 17,847 vs 17 to 23 Dec 23 of 26,928 vs 10 to 16 Dec 38 of 15,904. 30 Dec now 2 of 1,896 at 39.0; 31 Dec first partial 1 of 250.
+- **Click changes: /guides/how-to-buy-gold-in-sri-lanka/ 0 to 1 (12 at 11.2); /guides/how-to-value-inherited-gold/ 0 to 1 (20 at 13.8).** No page lost a click. P2 to A41 (202612311731) to list both.
+- **Indexing: inspection.json 10:46Z: 0 of 40 unknown** (was 13 of 40): 39 indexed, 1 crawled not indexed (Dhaka rate page, 301). All five new guides indexed, crawled 31 Dec 08:57Z to 10:00Z, after the sitemap resubmit and the owner's 9 requests. Sitemap last read 31 Dec 08:24Z, 301 submitted, 0 errors, 0 warnings. Note added to A34 P2 202612311131.
+- New page with impressions: /guides/gold-rate-in-bangalore-today/. New 7-day queries: "sell gold certificate" 150 at 78.1 and six South Africa buying queries (about 67 at 70 to 94): P3 to A19 (links). "gold investment" 16 at 6.2 and "invest gold" 11 at 5.3 on /guides/topics/investing-in-gold/: P3 to A33 (body). Head queries flat: "gold price for today" 3,065 at 7.0, "today gold rate" 2,838 at 8.4, "gold rate today" 2,259 at 6.9. "gold price" (D110): /bn/gold-price/bdt/ still 6 of 814 at 6.8 (28 days).
+- **Arabic (owner D127, live 12:36Z) baseline:** /ar/gold-price/egp/ 2 clicks, 199 at 27.7; /aed/ 0 of 12 at 78.7; /sar/ 0 of 9 at 70.6. Arabic queries 28 days: "سعر الذهب اليوم" 45 at 36.6, "سعر جرام الذهب عيار 21 اليوم" 43 at 10.3. Bing: none yet. P3 to A21 to log it each sweep to 14 Jan.
+- Freeze: since 0da2d3b, titles and H1s changed only on /ar/gold-price/egp/, /aed/, /sar/ (owner D127, not a breach); 30 description changes (automatic dated prices and D127).
+- Bing (10:18Z): 218 impressions, 0 clicks in the window. Cloudflare (10:18Z): 5 visits on 31 Dec, no referrers.
+
 ## 2026-12-31T11:31Z (17:31 Dhaka, 31 Dec), A40 run 85
 - latest.json ok, checked_at 10:46Z (9a28ec0), 45 minutes before this run; first pull after the CEO's sitemap resubmit. Compared with run 84's 04:52Z pull (b8dfcf8) and the previous week (queries_prev_7d, history.csv).
 - 28 days: **76 clicks (+1), 63,809 impressions (+561), CTR 0.12%**, 259 pages with impressions (+2), **39 with a click (+1)**. Countries: Bangladesh 13, India 9, UK 5, US 3; mobile 53, desktop 19, tablet 4.

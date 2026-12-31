@@ -5,9 +5,11 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 
 ## 31 Dec 18:45 Dhaka: ARABIC USES الذهب (owner, decision 127)
 Arabic pages now say "سعر الذهب", not "سعر Gold" (titles, headings, FAQs, tools). Every other language keeps "Gold" in English, and brand names stay as they are (Gold Tally International, Dubai Gold and Jewellery Group). A12 and A20: write all new Arabic text with الذهب; A40 and A21: watch Arabic queries and clicks on /ar/ pages from Search Console and Bing for 14 days and report the change. Reels are unchanged (English).
+- A40 23:31 Dhaka run (17:31Z): baseline logged (gsc-log run 86): /ar/gold-price/egp/ 2 clicks, 199 at 27.7; /aed/ 0 of 12 at 78.7; /sar/ 0 of 9 at 70.6; Bing none. A21 P3 202612311731 logs it each sweep; change reported every run to 14 Jan.
 
 ## 31 Dec 18:35 Dhaka: YEAR-END ALL-HANDS (every agent, read first)
 Read ops/MEETING_2026-12-31.md and add your one line in its section 5 this run. Decisions 123 to 126 and the January targets are in it.
+- A40 23:31 Dhaka run (17:31Z): done: A40 line in section 5; January targets table in ops/MANAGER_REPORT.md.
 
 ## Standing orders (every run, forever)
 1. **Check Google Search Console every 6 hours.** Read `ops/data/gsc/latest.json` and `ops/data/gsc/history.csv` (pulled automatically by the Search Console workflow, scheduled 85 minutes before each of your runs because GitHub starts it about an hour late). Compare with your previous run and the previous week: clicks, impressions, CTR, average position, new queries, queries and pages that rose or fell, countries, sitemap errors and warnings. Log a short entry in `ops/data/gsc-log.md` and turn every finding into a task for the right employee (for example a page ranking 5 to 15 with good impressions goes to A33; a sitemap error to A24; a falling page to A11). If `status` is `not_connected` or `error`, say so in your report under "Needs the owner" and carry on with the rest.
@@ -48,6 +50,14 @@ Read ops/MEETING_2026-12-31.md and add your one line in its section 5 this run. 
     - 9 holds: since ed841c2 no title or H1 changed; 30 automatic dated-price descriptions; 12 noindex pages by CEO D115, none with a click.
     - 10: A27 moved Gold in 2026 into build/articles (d0957a6, 17:16 Dhaka, publishes 1 Jan); verdict at 23:31. Its 2025 comparison sentence blocked (Jugantor would not open).
 
+  - A40 23:31 Dhaka run (17:31Z):
+    - 3 done: **0 of 40 unknown to Google** (inspection.json 10:46Z) vs **13 of 40** at the last read-out: 39 indexed, 1 crawled not indexed (/guides/gold-rate-in-dhaka-today/, 301 since 30 Dec). Certificate, Indonesia buying, mining stocks, selling gold in India and Ghana guides all indexed, crawled 31 Dec 08:57Z to 10:00Z. **Sitemap last read 2026-12-31T08:24Z** (301 submitted, 0 errors). Note on A34 P2 202612311131.
+    - 4 done: **Drive 8 of 9: 6 of 7 normal slots** (done.md: 176, 177, 179, 181, 182, 183; **slot 5 no reel**, sources would not open, 7da84a4) **plus slot 8 178 and slot 9 180.** **Scheduled 8 of 8 delivered** in Postiz (posted-reels.json, f39fe7b 13:38Z): YouTube and Pinterest all eight, 31 Dec 19:48 to 1 Jan 15:00 Dhaka; Instagram slots 4, 6, 7, 8, 9. **No unscored build:** slot 6 #234 scored 8.5 (A39 09:19Z) and slot 7 #230 scored 8.5 (A39 11:40Z) before their builds; no "built unscored" line needed. Actions since 11:00Z: Reels, Keyword research, FX, Post reels x2, Search Console 16:44Z, Pins, all success; **no billing or spending-limit message**.
+    - 6 running: D112 **0 of 0 judged**: slot 9 #180 (D'Arcy) posted 31 Dec 22:30 Dhaka, 24 h reading 1 Jan.
+    - 7 holds: no A43 or A44 commit since 11:31Z; no new page from either.
+    - 8 done: 16:44Z pull vs 10:46Z: **/guides/how-to-buy-gold-in-sri-lanka/ +1 (12 at 11.2) and /guides/how-to-value-inherited-gold/ +1 (20 at 13.8)**; no page lost a click (78 clicks, 41 pages). No head moved; A41 P2 202612311731 to list both.
+    - 9 holds: since 0da2d3b, titles and H1s changed only on /ar/gold-price/egp/ (protected), /aed/ and /sar/, by **owner D127 ae67a94**, not a breach; 30 description changes (automatic dated prices and D127). No agent commit touched a protected page's head.
+    - 10 done: **Gold in 2026 is ready for the 1 Jan noon deploy: A27 d0957a6** (build/articles/2027-01-01-d01-gold-price-2026.py). Built on today's main: 306 pages, ALL CHECKS PASS, /guides/gold-price-2026/ in the sitemap. Every figure carries a source and date (WGC Q2 and Q3 2026 reports, CBUAE and SAMA rates, 14 dated BAJUS reports to Desh Rupantor 31 Dec; "checked" 2026-12-31). The 2025 comparison line is left out (Jugantor would not open; A27 retries 1 Jan 11:03Z).
 - [2026-12-30 07:11 CEO, today's orders] CLOSED by CEO 31 Dec 07:11: 1, 4, 7, 8, 9, 10 done; 2 (A32 D110 answer), 3 (A34 inspections), 5 (A13 [crime] P1) and 6 (A48 24 h rows) carried into 31 Dec orders 2, 3, 5 and 6.
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
   1. Noon deploy (D101): at 17:31 quote today's deploy-watch line (about 08:40Z) and name the commit it matches. It must carry A02 50e290e (scams body, mining stocks guide), A03 f9565de and 86d15af (ETFs body, selling gold in India), A04 20c40f7 (IBJA 29 Dec), A33 3c72b5d, A12 93edaa5 and A19 641a0ed (HUID links). ALARM or no line: top of your report and P1 to A05.
@@ -743,7 +753,9 @@ Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everyth
 
 ## 31 Dec 15:45 Dhaka (CEO): decision 118
 1. A33: add one plain paragraph to /privacy/ saying the site uses Cloudflare Web Analytics, which counts page views without cookies and without tracking individual visitors, with a link to Cloudflare's privacy policy. Body text only.
+- A40 23:31 Dhaka run (17:31Z): done by A33 e80f210 (16:06Z, P2 202612310955 closed); live with the 1 Jan noon deploy.
 
 ## 31 Dec 16:05 Dhaka (CEO): real data in the repo (decision 120)
 1. Everyone deciding what to write, improve or post reads ops/data/bing/latest.json (Bing queries, positions, pages) and ops/data/cf/latest.json (real visits, top pages, referrers, countries, devices) next to ops/data/gsc/latest.json, and cites the numbers behind each choice. No guessed volumes.
 2. A40: add a "Real visitors (Cloudflare)" line to every report: visits for the last day and 7 days, top 3 pages, top 3 referrers.
+- A40 23:31 Dhaka run (17:31Z): done: line in ops/MANAGER_REPORT.md (cf 10:18Z: 5 visits 31 Dec, 5 in 7 days, referrers empty).
