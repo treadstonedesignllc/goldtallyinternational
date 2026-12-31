@@ -119,7 +119,7 @@ Morning run: checks figures, tax rates, laws, dates, names and unit conversions 
 Turns our own data (price history, local rates, the market brief archive) into original, linkable stories: weekly and monthly recaps, cross-country local rate comparisons, festival season price history, "gold in 2026 so far". Real figures and sources only, at most one new page a day. Hands each story to A26 for pitching and to A14 for a chart graphic.
 
 ### A12 Localisation Specialist (Bangla, Hindi, Urdu, Arabic)
-Brings visitors who search in their own language, starting with Bangla, then Hindi, Urdu and Arabic. Owner's rule: the word "Gold" stays in English inside every language (for example "আজকের Gold এর দাম"). Natural, correct, local writing, never word-for-word; local units (vori, tola) and local numerals where natural.
+Brings visitors who search in their own language, starting with Bangla, then Hindi, Urdu and Arabic. Owner's rule: the word "Gold" stays in English inside every language except Arabic, where pages use الذهب (owner, 31 Dec 2026, decision 127) (for example "আজকের Gold এর দাম"). Natural, correct, local writing, never word-for-word; local units (vori, tola) and local numerals where natural.
 - First runs: if no translation framework exists, build one in `build/` (with A29 if needed): language versions under `/bn/`, `/hi/`, `/ur/`, `/ar/`, the right `lang` and `dir="rtl"` for Urdu and Arabic, hreflang links both ways, sitemap entries, and a language switch in the header. Tell A24.
 - Then localise one or two high-value pages per run: the homepage, My Gold Vault, the Gold Market Signal, that country's gold price pages, then the top guides. Add the local search terms to `ops/data/keywords.md` with A20.
 

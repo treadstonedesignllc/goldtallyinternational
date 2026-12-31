@@ -46,7 +46,7 @@ _in = [("हार", "22K", "2 tola", melt(2 * 11.6638, 22, "INR")), ("कंग
 SLIDES = [
     ("en", "ltr", "My Gold Vault", "Your gold is worth", f"${sum(x[3] for x in _en):,.0f}", [(a, b, c, f"${d:,.0f}") for a, b, c, d in _en], "United States · US dollars"),
     ("bn", "ltr", "আমার Gold ভল্ট", "আপনার Gold-এর মোট মূল্য", "৳" + ind(sum(x[3] for x in _bd)).translate(BN), [(a, b, c, "৳" + ind(d).translate(BN)) for a, b, c, d in _bd], "Bangladesh · BAJUS shop rate"),
-    ("ar", "rtl", "خزنة Gold الخاصة بي", "قيمة Gold الخاص بك", "AED " + f"{sum(x[3] for x in _ae):,.0f}", [(a, b, c, f"AED {d:,.0f}") for a, b, c, d in _ae], "UAE · dirhams"),
+    ("ar", "rtl", "خزنة الذهب الخاصة بي", "قيمة الذهب الخاص بك", "AED " + f"{sum(x[3] for x in _ae):,.0f}", [(a, b, c, f"AED {d:,.0f}") for a, b, c, d in _ae], "UAE · dirhams"),
     ("hi", "ltr", "मेरा Gold खज़ाना", "आपके Gold की कुल कीमत", "₹" + ind(sum(x[3] for x in _in)), [(a, b, c, "₹" + ind(d)) for a, b, c, d in _in], "India · tola"),
 ]
 ICONS = ["◆", "◎", "▣", "○"]

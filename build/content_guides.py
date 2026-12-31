@@ -153,11 +153,11 @@ LOCAL_PRICE = {
     "ur": ("Urdu", "/ur/gold-price/pkr/", "پاکستان میں Gold کا ریٹ", "gold rate per tola and gram in Pakistan, in Urdu",
            ["bringing-gold-to-pakistan", "gold-rate-in-faisalabad-today", "gold-rate-in-islamabad-today", "gold-rate-in-karachi-today", "gold-rate-in-lahore-today", "gold-rate-in-peshawar-today", "how-to-buy-gold-in-pakistan",
             "zakat-deduction-from-bank-accounts-in-pakistan"]),
-    "ar": ("Arabic", "/ar/gold-price/aed/", "سعر Gold في دبي", "gold price per gram in the UAE, in Arabic",
+    "ar": ("Arabic", "/ar/gold-price/aed/", "سعر الذهب في دبي", "gold price per gram in the UAE, in Arabic",
            ["dubai-gold-customs-allowance", "gold-rate-in-abu-dhabi-today", "gold-rate-in-sharjah-today", "how-to-buy-gold-in-dubai",
             "is-gold-cheaper-in-dubai"]),
-    "ar-eg": ("Arabic", "/ar/gold-price/egp/", "سعر Gold في مصر", "gold price per gram in Egypt, in Arabic", ["how-to-buy-gold-in-egypt"]),
-    "ar-sa": ("Arabic", "/ar/gold-price/sar/", "سعر Gold في السعودية", "gold price per gram in Saudi Arabia, in Arabic",
+    "ar-eg": ("Arabic", "/ar/gold-price/egp/", "سعر الذهب في مصر", "gold price per gram in Egypt, in Arabic", ["how-to-buy-gold-in-egypt"]),
+    "ar-sa": ("Arabic", "/ar/gold-price/sar/", "سعر الذهب في السعودية", "gold price per gram in Saudi Arabia, in Arabic",
               ["gold-rate-in-riyadh-today", "gold-rate-in-jeddah-today", "how-to-buy-gold-in-saudi-arabia", "leaving-saudi-arabia-with-gold"]),
 }
 

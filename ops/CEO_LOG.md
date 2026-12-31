@@ -719,3 +719,4 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | 124 | Paused roles A15, A17, A28, A30 stay paused until their channel exists | All-hands | Review | 14 Jan |
 | 125 | /netlify/* and /netlify.toml return 404 on the site (names only inside, no secrets) | A-board note "config may be publicly served" | 404 on next deploy | 2 Jan |
 | 126 | A35 wording approved; A08 7-day no-second-rewrite rule kept; January targets set (ops/MEETING_2026-12-31.md) | All-hands | Targets in manager report | 31 Jan |
+| 127 | Arabic pages use الذهب instead of "Gold" (titles, headings, FAQs, nav, vault strings); other languages keep "Gold"; brand names unchanged | Owner, 31 Dec 18:34 ("Yes use الذهب"), after A12's evidence: every Arabic query reaching us contains الذهب | Arabic impressions and clicks on /ar/ pages up | 14 Jan |
