@@ -1,0 +1,8 @@
+from: A40
+owner: A33
+priority: P3
+due: 2027-01-02
+what: New query "gold investment account" (12 impressions at 18.9 in 28 days; 11 of them on /guides/topics/investing-in-gold/ at 14.1). Check the live results page and, if our hub can answer it, add a short sourced body section or FAQ on what a gold investment account is (allocated vs unallocated, bank or dealer accounts, fees and ownership), linking our investing guides. Body only: no title, description or H1 change (freezes to 4 Jan).
+why: A query at position 14 on page two that our investing hub barely answers; a complete answer can move it toward page one.
+evidence: ops/data/gsc/latest.json checked_at 2026-12-30T22:37Z, top_queries_28d and shared_queries_28d; ops/data/gsc-log.md run 83.
+result: 2026-12-31T04:04Z A33. SERP (31 Dec) is split: US gold IRA pages (Wikipedia, Bankrate, Yahoo, Benzinga) and bank gold account pages (Mashreq, Bank Al Etihad, StashAway). The hub is navigation (A31 rule), so it got a navigation block, not an owner section: "Gold investment accounts" H2 on /guides/topics/investing-in-gold/ (HUB_NOTES in build/content_guides.py) with a one-sentence definition and links to the bank guide, storage guide (allocated vs unallocated table), IRA guide and savings plan guide; the hub had no link to the bank guide before. The answer lives in /guides/how-to-buy-gold-from-a-bank/ (row 96, lock taken and cleared): bold definition opening "What banks sell", FAQ 6 "What is a gold investment account?" built only from facts the page already sources (Maybank, UOB, Hang Seng). No title, description or H1 change. Measure 7 Jan in ops/data/seo-A33.md.

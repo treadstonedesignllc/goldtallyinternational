@@ -450,3 +450,13 @@ Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogr
 - Build 301 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 31 Dec noon deploy.
 
 Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi, India, Kolkata 6 Jan.
+
+## 2026-12-31T04:04Z (forty-fifth run)
+- Inbox: A31 01:28Z decision (India page owns "carry gold to India" incl. from Dubai; 6 Jan body-only pass if head forms still at 57 to 82). P3 202612302331 (A40, "gold investment account", due 2 Jan) done this run. P3 making charges stays 5 Jan.
+- Data (latest.json 30 Dec 22:37Z): "gold investment account" 12 at 18.9 (28 d), 10 at 14.8 (7 d); 11 on /guides/topics/investing-in-gold/ at 14.1, 1 on the pillar at 72. /guides/how-to-buy-gold-from-a-bank/ 186 at 44.6, 0 clicks, no row for the query.
+- SERP (31 Dec): split intent. US gold IRA (Wikipedia, Bankrate, Yahoo Finance, Benzinga, AOL lists) and bank gold accounts (Mashreq, Bank Al Etihad, StashAway Singapore). Our bank guide already holds the best sourced account content (UOB, Maybank, Emirates NBD, Is Bankasi, Hang Seng terms) but was not linked from the investing hub, and had no one-sentence definition.
+- Action: hub kept as navigation (A31 rule): HUB_NOTES block "Gold investment accounts" (definition, links to bank, storage, IRA, savings plan guides). Bank guide (row 96, lock taken and cleared): bold definition opens "What banks sell"; FAQ 6 "What is a gold investment account?" from facts already sourced on the page. updated 31 Dec. No new outside fact; no head change on either page.
+- Expected effect: the hub hands the query to a page that answers it, and the definition plus FAQ give a snippet-ready answer for the bank account form; the IRA form is routed to the IRA guide. Measure 7 Jan (query rows on hub, bank guide, IRA guide).
+- Build 303 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 1 Jan noon deploy if pushed after the 31 Dec watch line, else 31 Dec.
+
+Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi, India, Kolkata 6 Jan; gold investment account 7 Jan.

@@ -1377,6 +1377,28 @@ HUBS = {
 }
 
 
+# A33 2026-12-31: a short orientation block for a query that lands on a hub but is answered in guides of other clusters.
+# Navigation only: one definition the linked guides already source, then links. The pillar stays the owner of the topic.
+HUB_NOTES = {
+    "investing": ("Gold investment accounts",
+                  "A gold investment account is a balance of gold recorded in grams or troy ounces, bought and sold at the provider's own prices "
+                  "without collecting metal. Banks, dealers and vault operators offer them on different terms: some balances are backed by "
+                  "allocated bars in your name, some are only a claim on the provider, and some pay out only in cash.",
+                  [("/guides/how-to-buy-gold-from-a-bank/", "Bank gold accounts in Singapore, Malaysia, the UAE, Turkey and Hong Kong: minimums, fees, buy back and deposit insurance"),
+                   ("/guides/how-to-store-gold-safely/", "Allocated, segregated and unallocated vault holdings compared"),
+                   ("/guides/how-to-hold-gold-in-an-ira/", "Gold in a US individual retirement account (IRA)"),
+                   ("/guides/how-to-start-a-gold-savings-plan/", "Buying gold in small amounts every month")]),
+}
+
+
+def _hub_note(key):
+    if key not in HUB_NOTES:
+        return ""
+    h, p, links = HUB_NOTES[key]
+    lis = "".join(f'<li><a href="{u}">{t}</a></li>' for u, t in links)
+    return f'<div class="sec-head mt2"><div><h2>{h}</h2></div></div><p>{p}</p><ul>{lis}</ul>'
+
+
 def _cluster_items(key):
     return [x for x in _AZ if topic_of(x["slug"])[0] == key]
 
@@ -1457,7 +1479,7 @@ def _hub_pages():
         body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
 <p class="muted small">{len(items)} guides, newest first, each with a calculator that does the maths at today's price.</p></div>
 <div class="art">{art.art_karat()}</div></div></section>
-<section class="band"><div class="wrap">{start}{secs}</div></section>
+<section class="band"><div class="wrap">{start}{secs}{_hub_note(t[0])}</div></section>
 <section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Other topics</h2></div></div><div class="chipgrid">{others}</div></div></section>'''
         page(hub[0], title, desc, body,
              schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": DOMAIN + hub[0], "description": desc,
