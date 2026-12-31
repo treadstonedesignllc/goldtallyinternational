@@ -99,7 +99,7 @@ guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Wort
             ("What percentage of spot do scrap gold buyers pay?", "It varies by buyer and lot size. JCK reported in September 2026 that one adviser told jewellers to pay the public 50% to 70% of gold content. Ask each buyer for their percentage in writing."),
             ("Is broken gold worth less than whole gold?", "As scrap, no. Buyers pay on weight and purity, so a broken 18K chain is worth the same per gram of gold as an unbroken one."),
             ("Can I mix different karats when selling scrap gold?", "You can bring them together, but ask for each karat to be weighed and priced separately so higher karats are not paid at a lower rate.")],
-      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/22k/", "22K gold price"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
+      tools=[("/tools/scrap-gold-calculator/", "Scrap Gold Calculator"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/22k/", "22K gold price"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery share of old scrap", "over 90%"), ("Recycling Q3 2026", "314.5 t"), ("Change on a year earlier", "minus 8%")],
       date="2026-12-11", updated="2026-12-26",
       sources=[("LBMA: Spotlight on Gold Recycling, chapter 2, profile of recycling", "https://www.lbma.org.uk/publications/spotlight-on-gold-recycling/chapter-2-profile-of-recycling"),
