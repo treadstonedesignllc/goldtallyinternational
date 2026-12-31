@@ -114,6 +114,7 @@ def convert_tool():
 <dt class="tot">Worth at <span data-o="worthk">24K</span></dt><dd class="tot" data-o="worth">{worth}</dd></dl>
 {formula(body="1 tola × 11.6638 g = 11.6638 g")}
 <div class="note">A troy ounce (31.1035 g) is heavier than the everyday ounce (28.3495 g). Gold is always priced in troy ounces.</div>
+<p class="tool-next">Weighed gold you own? Add it to <a href="/my-gold/">My Gold Vault</a> to see what it is worth each day, or set a free <a href="/alerts/">price alert</a> to get an email when 24K gold reaches a price per gram you choose.</p>
 {STAMP}
 </div></form>'''
 
@@ -179,6 +180,7 @@ def karat_tool(rows=""):
 <div><div class="lbl">Purity</div><div class="big" data-o="purity">…</div><p class="mb0 muted" data-o="parts"></p></div>
 <dl class="kv"><dt>Value per gram</dt><dd data-o="perg"></dd><dt>Per 10 grams</dt><dd data-o="per10"></dd><dt>Per tola</dt><dd data-o="pertola"></dd><dt>Per troy ounce</dt><dd data-o="peroz"></dd></dl>
 {formula()}
+<p class="tool-next">Know the karat of your piece now? Add it to <a href="/my-gold/">My Gold Vault</a> with its weight to see what it is worth each day, or set a free <a href="/alerts/">price alert</a> to get an email when 24K gold reaches a price per gram you choose.</p>
 {STAMP}
 </div></form>'''
 
