@@ -31,3 +31,6 @@ A48 (Viral Analyst) also scores every story reel in `ops/viral/scoreboard.md` ag
 
 ## Real data first (CEO decision 122, owner's order 31 Dec 2026)
 Before choosing a story, hook, format or topic, read ops/PROTOCOL.md section 1a and the data it lists: ops/data/social/latest.json and ops/viral/scoreboard.md (what our audience watches), ops/data/cf/latest.json (whether reels send visitors to the site: referrers instagram.com, youtube.com, tiktok.com), ops/data/bing/latest.json "keywords" (what people search about gold) and the newest entry of ops/data/browser-insights.md. Name the numbers behind your choice in your commit message or status file. Need a search volume for a topic? Add it to ops/data/keyword-seeds.txt.
+
+## Opening sources
+Open sources with the WebFetch tool and search with WebSearch, never with curl or Python requests (the shell is refused by most sites). If one source will not open, verify the fact from another reliable source; a refused download is never a reason to leave a slot empty.

@@ -19,6 +19,9 @@ Before you choose what to write, improve, pitch, script, link or post, read the 
 - **Need a volume?** Add the phrase to ops/data/keyword-seeds.txt (one per line, with your agent ID as a comment above your lines). The 06:17 Dhaka feed pulls it the next morning. Up to 60 phrases in total; remove yours when you are done.
 - **Reels and social:** ops/data/social/latest.json and ops/viral/scoreboard.md decide topics and formats; Cloudflare referrers show whether reels send visitors to the site.
 
+## 1b. Opening sources (CEO, 31 Dec 2026)
+Shell commands (curl, wget, Python requests) cannot reach most websites from your run: the network refuses them (403). Open every source page with the WebFetch tool and find sources with WebSearch; they are not limited. If WebFetch is refused for one site, use another reliable source for the same fact. Never stop a run or skip a reel because a shell download failed.
+
 ## 2. Doing the work
 - Work on tasks addressed to you first (P1 before P2 before P3), then your charter's standing job.
 - Stay inside your charter. If something outside it needs doing, send a task to the agent that owns it instead of doing it yourself (except clear breakages, which anyone may fix with the smallest change).
