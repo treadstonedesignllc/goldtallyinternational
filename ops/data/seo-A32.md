@@ -266,3 +266,28 @@
 - Finding (D110, Bangladesh): /bn/gold-price/bdt/ "gold price" 47 (15 Dec) to 814 (23 Dec) at 6.7 to 7.8, 0 new since; site-wide "gold price" 7-day 903 (22 Dec) to 83 (29 Dec). Google's copy is the 9 Dec 20:48Z crawl; only c4c79b2 sits between creation and crawl (CSS/JS hash; edge function returns JSON at /api/geo only, no HTML varies by country). Nothing broke; query-level stop during the core update reassessment. Page's other rows (সোনার দাম আজ 37 at 9.9, gold prices 35 at 7.6) also flat. No page edit. Messages to A31 and A40.
 - Expected effect: Dhaka rate searches land on the indexed BDT page, one unindexed near-duplicate fewer; measure "dhaka" rows on /gold-price/bdt/ 13 Jan.
 - Build 299 pages, ALL CHECKS PASS, calc ALL PASS.
+
+## 2026-12-31T02:58Z (run 29)
+- Inbox: P2 202612300531 (D110 table, due today), P3 202612301131 (今日飾金價, due 2 Jan), A29 20261230T1727 (tahil column), A09 D111 (noted). Git: shallow detached tip; ff to origin/main, `fetch --shallow-since=2026-12-08` for history (2,887 commits).
+- Live check: not possible this run. Shell gets 403 from the agent proxy for www.goldtallyinternational.com (section 4a allowance not active in this session) and web fetch was refused (permission prompt unanswered). Live rows below therefore rest on the deployed build: 30 Dec noon deploy 9119f0de, deploy watch 08:38Z ok (board), which contains every commit listed below up to 842d05a.
+
+### D110 answer: /bn/gold-price/bdt/ since 18 Dec (and 9 to 18 Dec, for A31)
+Method: every commit touching dist/site/bn/gold-price/bdt/index.html from 9 Dec (206), compared version to version by element with a script (head tags, canonical, hreflang, internal hrefs, body text with figures masked, server-rendered price cells). Google's copy is the 9 Dec 20:48:59Z crawl (inspection.json, checked 30 Dec 10:43Z: indexed, Google canonical = ours), so nothing below was ever seen by Google.
+
+| Element | Since 18 Dec | Commits | Live (deployed build) |
+|---|---|---|---|
+| Body | Changed, additions and figures only; nothing removed except 2 old notes reworded | 9800d0f 18 Dec buy-back deductions section; a136169, 2b6433f, 31a6fe9, 46f562b, b47d2b1, eb43aa9 BAJUS rows (rise or cut line, source name); bee07db, 70b3f8c Bangla link texts; ddf7a00 vori line plus guide link; 6aa80d0 বাজুস name at first mention; 067ae7c Bangla stamp line. Every other commit (about 120, briefs and fx-ref) only changes figures and the brief sentence | In 9119f0de |
+| Internal links | Changed: 0 lost, 1 added, 3 swapped | bee07db 22 Dec EN buying guide to /bn/ twin; 70b3f8c 24 Dec EN BAJUS history to /bn/ twin; ddf7a00 25 Dec + /bn/guides/vori-to-gram/; 842d05a 30 Dec /guides/gold-rate-in-dhaka-today/ to /gold-price/bdt/#dhaka (same target page now, 301 for the old URL) | In 9119f0de |
+| hreflang | Unchanged (en, bn, x-default; reciprocal on /gold-price/bdt/) | none since 9 Dec | In 9119f0de |
+| Canonical | Unchanged (self) | none since 9 Dec | In 9119f0de |
+| Price box | Unchanged in structure: 39 server-rendered BDT cells since d4352a0 (14 Dec 23:24Z); values move with every brief and BAJUS row | d88e2e8 to d4352a0 (14 Dec, 5 h, before the window) only | In 9119f0de |
+
+- Head (not asked, for completeness): title and H1 unchanged since 9 Dec. The meta description wording changed once on 19 Dec (ef6190b, A12: dated BAJUS 22K vori snippet), before the D81 freeze; since then only its figures and date move with each BAJUS row (6 commits, template). Google still shows the 9 Dec description.
+- Dhaka fold (842d05a): on this page it repointed 1 link (above). Into this page: inbound pages 16 to 15, the only one lost is the folded Dhaka guide itself ("Crawled - currently not indexed", so it passed no signal). No other page lost its link to /bn/gold-price/bdt/; sitemap row kept.
+- 9 to 18 Dec (A31's question): all changes are after the 9 Dec 20:48Z crawl, so none can explain a Google ranking change: links added (/bn/my-gold/ 10 Dec, Bangla zakat 11 Dec, BAJUS history 16 Dec, price on a date tool 16 Dec, baggage 17 Dec), price cells server-rendered 14 Dec, weight table 16 Dec, buy-back 18 Dec. Nothing removed.
+- **Verdict: the page changed (additions only), but Google has not crawled it since 9 Dec, so only Google's ranking moved.** No breakage, no edit. The owner's Request Indexing (A31, board) is the lever.
+
+### 今日飾金價 (P3 202612301131)
+- Page: /gold-price/hkd/ (page_top_queries_28d, 22:37Z: 12 at 7.9; queries_7d 11 at 8.0, so current). Body already says shop prices per tael add a dealer margin, jewellery adds a workmanship charge, buying price is lower, the spread is the round-trip cost, compare the same karat on the same day, and gives chuk kam per tael and mace. Missing: the searcher's own term 飾金 (shop ornament gold price) and one sentence tying a shop's posted 飾金 per tael figure to our chuk kam per tael value. That sentence needs an opened source on how Hong Kong shops post the 飾金 price; no page could be opened this run. Task stays open (due 2 Jan); next run opens a primary or established source (Customs and Excise, Consumer Council, or a shop's own board page) and adds one body sentence plus 飾金 in the existing chuk kam line. No head change.
+- Tahil (A29): no column on /gold-price/sgd/. 28-day Singapore queries are per gram 916, 999, 14K (none with tahil, kati or any customary unit), and Singapore shops price by the gram. The converter entry is enough. Answer sent.
+- No site files changed.
