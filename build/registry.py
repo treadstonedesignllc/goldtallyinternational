@@ -47,10 +47,21 @@ def org_node():
 PAGES = []  # filled by content modules
 
 
+# CEO decision 115 (31 Dec 2026, owner: "do everything"): template price pages for markets where we have no clicks, no local
+# angle and positions past 40 are kept for visitors but taken out of Google's index, so the site is judged on its useful
+# pages. Core markets (South Asia, Gulf, Southeast Asia, Africa, the karat pages) stay indexed. Review 31 Jan.
+NOINDEX_WEAK = {
+    "/gold-price/gbp/", "/gold-price/eur/", "/gold-price/cad/", "/gold-price/nzd/", "/gold-price/zar/",
+    "/gold-price/sek/", "/gold-price/dkk/", "/gold-price/chf/", "/gold-price/cny/",
+    "/silver-price/usd/", "/silver-price/gbp/", "/silver-price/aed/", "/silver-price/inr/",
+    "/silver-price/pkr/", "/silver-price/sgd/", "/silver-price/eur/",
+}
+
+
 def page(path, title, desc, body, schema=None, crumbs=None, nav=None, og_type="website", noindex=False, priority="0.7", lang="en", alt_of=None):
     """lang and alt_of (A12): a language version of the English page at alt_of. See build/locales.py."""
     PAGES.append(dict(path=path, title=title, desc=desc, body=body, schema=schema or [], crumbs=crumbs, nav=nav,
-                      og_type=og_type, noindex=noindex, priority=priority, lang=lang))
+                      og_type=og_type, noindex=noindex or path in NOINDEX_WEAK, priority=priority, lang=lang))
     if alt_of:
         import locales
         locales.register(alt_of, lang, path)
