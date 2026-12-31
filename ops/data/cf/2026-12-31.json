@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-31T10:01Z",
+ "checked_at": "2026-12-31T10:18Z",
  "range": [
   "2026-12-24",
   "2026-12-31"
@@ -8,8 +8,8 @@
  "by_day": [
   {
    "key": "2026-12-31",
-   "pageviews": 3,
-   "visits": 3
+   "pageviews": 5,
+   "visits": 5
   }
  ],
  "top_pages": [
@@ -24,6 +24,16 @@
    "visits": 1
   },
   {
+   "key": "/guides/how-to-buy-gold-in-saudi-arabia/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "/gold-price/brl/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
    "key": "/",
    "pageviews": 1,
    "visits": 1
@@ -32,8 +42,8 @@
  "referrers": [
   {
    "key": "",
-   "pageviews": 3,
-   "visits": 3
+   "pageviews": 5,
+   "visits": 5
   }
  ],
  "countries": [
@@ -41,13 +51,28 @@
    "key": "US",
    "pageviews": 3,
    "visits": 3
+  },
+  {
+   "key": "SG",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "SA",
+   "pageviews": 1,
+   "visits": 1
   }
  ],
  "devices": [
   {
    "key": "desktop",
-   "pageviews": 3,
-   "visits": 3
+   "pageviews": 4,
+   "visits": 4
+  },
+  {
+   "key": "mobile",
+   "pageviews": 1,
+   "visits": 1
   }
  ]
 }
