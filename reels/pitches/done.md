@@ -174,4 +174,4 @@
 - In the US, a 14K stamp isn't meant to stand alone (174.json, delivered 2026-12-30 slot 6)
 - Brazil won the World Cup trophy forever. Thieves took it anyway (175.json, delivered 2026-12-30 slot 7)
 - A famous museum bought a golden coffin. It was stolen (176.json, delivered 2026-12-31 slot 1)
-- IN PROGRESS 2026-12-31 slot 2: 730 gold bars were buried. Two turned up in a stove (pitch 231)
+- 730 gold bars were hidden. Two turned up in a stove (177.json, delivered 2026-12-31 slot 2)
