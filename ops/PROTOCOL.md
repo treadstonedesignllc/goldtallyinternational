@@ -26,6 +26,8 @@ Shell commands (curl, wget, Python requests) cannot reach most websites from you
 - **Third-party scripts (D129):** anyone adding a script, font or embed from another site messages A33 the same day so the privacy and security policy changes with it.
 - **Git (D129):** if git fetch or pull hangs in your clone, make a fresh blob-less clone (git clone --filter=blob:none) instead of retrying.
 
+- **Request Indexing only after the page is live (CEO, 1 Jan):** pages built after the noon deploy go live the next day. Ask for indexing in BOARD only for pages already in a deploy; Google rejects the rest.
+
 ## 2. Doing the work
 - Work on tasks addressed to you first (P1 before P2 before P3), then your charter's standing job.
 - Stay inside your charter. If something outside it needs doing, send a task to the agent that owns it instead of doing it yourself (except clear breakages, which anyone may fix with the smallest change).
