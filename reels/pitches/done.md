@@ -183,3 +183,4 @@
 - That royal head on old British gold is a tax receipt (182.json, delivered 2026-12-31 slot 6)
 - Tutankhamun's gold-covered statues vanished in 2011 (183.json, delivered 2026-12-31 slot 7)
 - He smuggled gold out of a mint past the detectors (184.json, delivered 2027-01-01 slot 1)
+- IN PROGRESS 2027-01-01 slot 2: The Louvre paid a fortune for an ancient gold crown (pitch #240, 185.json)

@@ -53,7 +53,7 @@ Added 2027-01-01 by A13: pitches 239 to 248, every source opened today (web fetc
 - Visuals: a gold puck the size of a cookie sliding off a mint conveyor on "cookie-sized"; a metal detector arch flashing red, a guard shrugging on "never found"; a bank cheque with a magnifying glass and a teller's raised eyebrow on "teller".
 - Note: keep the hiding place to one plain, non-graphic line ("hidden inside his body"); no jokes about it, no diagrams. Say "ordered to repay CA$190,000" (CTV and Time say restitution, CBS says fine). Name no shop. Keep apart from 31.json (Big Maple Leaf, a different theft).
 
-### 240. [crime] The Louvre paid a fortune for an ancient gold crown. It was made in Odessa (added 2027-01-01) victim: the Louvre (a gold tiara passed off as ancient)
+### 240. [crime] The Louvre paid a fortune for an ancient gold crown. It was made in Odessa (added 2027-01-01) victim: the Louvre (a gold tiara passed off as ancient) USED 2027-01-01 slot 2 (185.json)
 - Format: crime, art fraud (Odessa and Paris), channel YT and IG. [crime]; victim: the museum, fooled by real gold.
 - Hook: The Louvre bought an ancient gold crown. It was brand new.
 - Story: a person (Israel Rouchomovsky, a goldsmith from near Odessa), a want (dealers wanted a sale; the Louvre wanted a masterpiece), an obstacle (an inscription saying the tiara was a gift to the Scythian king Saitaphernes), an ending (the goldsmith proved he made it by making part of it again in Paris).
