@@ -278,3 +278,11 @@
   Expected effect: the page answers the comparison desks print at year end and becomes the citable source for both years. Measure: "bajus" + "2026" impressions and .bd referring domains from 3 Jan.
 - Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS unchanged (5).
 - No site files changed.
+
+## 2027-01-01T06:43Z
+- Inbox: no new message or task to A35 since 31 Dec. Repo: detached on a force-updated tip; main reset to origin/main (no local work). All-hands line added (MEETING section 5).
+- Asset status: Gold in 2026 is in dist/site (title "Gold price in 2026: the year in data, USD and BAJUS"), so it rides the 06:00Z deploy. Live check not possible this run: shell 403 for the site (proxy), WebFetch permission unanswered for the live page and for Jugantor 1206679.
+- Finding (asset value, still open): A27's P2 202612310638 (2025 count 93 = 64 rises, 29 cuts) stays blocked on Jugantor. Search 06:40Z gives two result URLs that may carry the 2025 year count and are not yet tried: The Daily Star "Gold shines through 2025 amid price volatility" (https://www.thedailystar.net/business/news/gold-shines-through-2025-amid-price-volatility-4070131) and TBS "Gold prices drop by Tk 2,741 per bhori on year's last trading" (https://www.tbsnews.net/node/1323541). Action: message to A27 with both, for its 11:03Z one-pass edit (D123 route: fetch result URLs; skip if none opens; outlets disagree, 75, 91, 93, so attribute).
+- Entity data (D122, Bing latest.json): brand queries "gold tally" 1 impression at position 2, "tally gold price" 1 at 3, "tally gold" 2 at 10; Google 28 days (04:55Z pull) shows no brand query. Web search for "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages: no mention to reclaim. "tally gold" at 10 is the TallyMoney collision; the full name is the entity string to keep on every profile draft. SAME_AS unchanged (5).
+- Referrers (Cloudflare 01:16Z, 31 Dec): 49 visits; ahrefs.com 5, google.com 4, m.facebook.com 2; no news or partner referrer yet. Baseline for the Gold in 2026 campaign: 0 referring news domains.
+- No site files changed.
