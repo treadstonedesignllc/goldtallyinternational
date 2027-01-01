@@ -49,3 +49,6 @@ mail in gold buyers
 # A12 Hindi 916 guide (1 Jan 2027; remove after the 3 Jan pull is read)
 916 gold kya hai
 22 carat gold kya hota hai
+# A21 Arabic Turkey queries (1 Jan 2027; remove after the 3 Jan pull is read)
+اسعار الذهب في تركيا
+جرام الذهب في تركيا
