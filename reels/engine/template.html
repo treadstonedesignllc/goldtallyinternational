@@ -14812,7 +14812,7 @@ function buildK875(el, sc) {
     cl.appendChild(o.flash);
     o.tPro = lakePill(s, 468, 70, 300, "#FFFFFF", "#1B120C", sc.promise_label || "no less gold than the number", 34);
     o.tK = lakePill(s, 620, Y(750) + 6, 240, "#2EAD5B", "#FFFFFF", sc.k_label || "= 18 KARAT", 40);
-    o.tYou = lakePill(s, 760, Y(875) + 64, 200, "#F0C75A", "#1B120C", sc.you_label || "your 21 karat", 30);
+    o.tYou = lakePill(s, 760, Y(875) - 62, 200, "#F0C75A", "#1B120C", sc.you_label || "your 21 karat", 30);
     return o;
   }
   // check
@@ -14899,7 +14899,7 @@ function drawK875(o, sc, lt) {
     o.rungs.forEach((e, k) => place(e, eb(prog(lt, .05 + .1 * k, .3)), 300, e._y, k === 2 ? H(m0, .4) : 0));
     o.line.setAttribute("opacity", eo(prog(lt, .4, .3)).toFixed(2));
     place(o.ban, eb(prog(lt, .35, .35)), 560, o.Y(875) - 4 + 4 * Math.sin(lt * 2), 0);
-    popIn(o.tYou, eb(prog(lt, .5, .35)), 760, o.Y(875) + 64);
+    popIn(o.tYou, eb(prog(lt, .5, .35)), 760, o.Y(875) - 62);
     popIn(o.tPro, eb(prog(lt, p0 - .05, .35)), 468, 70);
     place(o.x, eb(prog(lt, h0 - .05, .3)), 300, o.Y(916), 0, .2);
     const aq = eo(prog(lt, m0 - .35, .35)); o.arr.style.opacity = aq; o.arr.setAttribute("transform", "translate(420 " + (o.Y(875) + 20) + ") scale(1 " + Math.max(.01, aq).toFixed(3) + ")");
