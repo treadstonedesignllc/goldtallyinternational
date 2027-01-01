@@ -293,6 +293,7 @@ date,url,verdict,coverageState,indexingState,googleCanonical,lastCrawlTime
 2027-01-01,/ar/gold-price/egp/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/ar/gold-price/egp/,2026-12-13T18:21:04Z
 2027-01-01,/ar/gold-price/sar/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/ar/gold-price/sar/,2026-12-25T20:39:21Z
 2027-01-01,/bn/gold-price/bdt/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/bn/gold-price/bdt/,2026-12-31T08:19:54Z
+2027-01-01,/bn/guides/gold-karats-explained/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2027-01-01,/gold-price/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/gold-price/,2026-12-06T22:38:54Z
 2027-01-01,/gold-price/bdt/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/gold-price/bdt/,2026-12-31T08:25:40Z
 2027-01-01,/gold-price/brl/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/gold-price/brl/,2026-12-10T04:04:39Z
@@ -303,6 +304,7 @@ date,url,verdict,coverageState,indexingState,googleCanonical,lastCrawlTime
 2027-01-01,/guides/916-gold-rate-today/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/916-gold-rate-today/,2026-12-31T08:24:00Z
 2027-01-01,/guides/bringing-gold-to-nepal/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/bringing-gold-to-nepal/,2026-12-26T05:47:51Z
 2027-01-01,/guides/bringing-gold-to-sri-lanka/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/bringing-gold-to-sri-lanka/,2026-12-26T11:29:53Z
+2027-01-01,/guides/gold-price-2026/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2027-01-01,/guides/gold-rate-in-bangalore-today/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/gold-rate-in-bangalore-today/,2026-12-26T00:29:04Z
 2027-01-01,/guides/gold-rate-in-colombo-today/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/gold-rate-in-colombo-today/,2026-12-26T00:30:44Z
 2027-01-01,/guides/gold-rate-in-dhaka-today/,NEUTRAL,Crawled - currently not indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/gold-rate-in-dhaka-today/,2026-12-09T00:02:18Z
@@ -316,15 +318,21 @@ date,url,verdict,coverageState,indexingState,googleCanonical,lastCrawlTime
 2027-01-01,/guides/how-to-buy-gold-in-kenya/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kenya/,2026-12-31T11:28:57Z
 2027-01-01,/guides/how-to-buy-gold-in-kuwait/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kuwait/,2026-12-31T11:19:13Z
 2027-01-01,/guides/how-to-buy-gold-in-nepal/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nepal/,2026-12-26T00:29:27Z
+2027-01-01,/guides/how-to-buy-gold-in-oman/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-oman/,2026-12-31T11:35:06Z
 2027-01-01,/guides/how-to-buy-gold-in-qatar/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-qatar/,2026-12-26T00:46:46Z
 2027-01-01,/guides/how-to-buy-gold-in-sri-lanka/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-sri-lanka/,2026-12-25T20:15:30Z
+2027-01-01,/guides/how-to-buy-gold-in-thailand/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-thailand/,2026-12-31T11:32:19Z
 2027-01-01,/guides/how-to-buy-krugerrands/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-buy-krugerrands/,2026-12-31T11:25:53Z
 2027-01-01,/guides/how-to-sell-a-gold-certificate/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-sell-a-gold-certificate/,2026-12-31T11:35:50Z
 2027-01-01,/guides/how-to-understand-gold-futures/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-understand-gold-futures/,2026-12-31T11:24:36Z
 2027-01-01,/guides/how-to-understand-gold-mining-stocks/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/how-to-understand-gold-mining-stocks/,2026-12-31T11:27:09Z
 2027-01-01,/guides/leaving-qatar-with-gold/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/leaving-qatar-with-gold/,2026-12-26T00:36:11Z
 2027-01-01,/guides/selling-gold-in-india/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/selling-gold-in-india/,2026-12-31T12:06:59Z
+2027-01-01,/guides/sterling-silver-value/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/sterling-silver-value/,2026-12-31T11:27:34Z
 2027-01-01,/hi/gold-price/inr/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/hi/gold-price/inr/,2026-12-16T21:24:21Z
 2027-01-01,/hi/guides/check-bis-hallmark-huid/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/hi/guides/check-bis-hallmark-huid/,2026-12-31T11:42:47Z
 2027-01-01,/hi/guides/how-to-buy-gold-in-india/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/hi/guides/how-to-buy-gold-in-india/,2026-12-31T11:20:39Z
+2027-01-01,/hi/guides/how-to-pay-tax-on-selling-gold-in-india/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/hi/guides/how-to-pay-tax-on-selling-gold-in-india/,2026-12-31T11:29:16Z
+2027-01-01,/hi/guides/selling-gold-in-india/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/hi/guides/selling-gold-in-india/,2026-12-31T11:35:20Z
+2027-01-01,/tools/scrap-gold-calculator/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2027-01-01,/ur/gold-price/pkr/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/ur/gold-price/pkr/,2026-12-22T01:48:00Z
