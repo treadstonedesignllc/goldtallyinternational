@@ -35,7 +35,7 @@ def _scrap_dated(kind="p"):
                '(<a href="/gold-price/gbp/">gold price in pounds</a>).')
     return (f'<p>{at}, the gold in 1 gram of scrap was worth {usd}, before any buyer\'s deduction.{gbp} '
             f'The mixed lot in the example below would hold {money_ref(_pure_tot * gr, "USD")} of gold at that price. '
-            'Prices move every day: the <a href="/gold-price/usd/">gold price in US dollars</a> page shows the live figure.</p>')
+            'Prices move every day: the <a href="/gold-price/usd/#per-gram">gold price per gram by karat in US dollars</a> shows the live figure, per gram and per pennyweight.</p>')
 
 
 guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Worth?", "Scrap gold price",

@@ -77,6 +77,8 @@ CUR_PAGES = [
       ("Why do dealers charge more than the spot price?", "Spot is a wholesale price for large bars. Coins and small bars cost more to make, ship and insure, and dealers add their margin. The gap is the premium over spot; our <a href='/guides/gold-premium-over-spot/'>premium guide</a> shows how to calculate it."),
       ("How is gold taxed when you sell it in the US?", "The IRS treats physical gold as a collectible. According to IRS Topic 409, net capital gains from selling collectibles such as coins are taxed at a maximum 28% rate when held more than one year; gains on gold held one year or less are taxed as ordinary income. Confirm your own case with a tax adviser."),
       ("What is 14K gold worth per gram in USD?", "14K gold is 58.5% pure, so one gram is worth 58.5% of the 24K price per gram. The board above shows the figure."),
+      ("How much is a pennyweight of 14K gold worth?", "One pennyweight is 1.55517 g, so a pennyweight of 14K gold is worth the 24K price per gram × 0.585 × 1.55517. The <a href='#per-gram'>karat table</a> on this page shows it per gram, pennyweight and ounce at the last reported price."),
+      ("Why is my 14K gold stamped 585?", "585 is the international fineness mark for 14K, meaning 585 parts of gold in 1,000. Fourteen parts in 24 is 58.33%, and under 15 U.S.C. 295 a gold article may fall only three thousandths below the fineness its mark indicates (seven when a whole article is assayed with its solder), so 585 gold comfortably meets a 14K mark."),
       ("How much do pawn shops pay for gold per gram?", "There is no fixed rate. Pawn shops, jewelers and gold buyers each set their own offer below the gold value at spot, and a pawn loan is a loan against the item, not a sale. Work out the gold value per gram from the board above, then compare each offer as a share of it."),
       ("Why is the gold price at a shop near me different from the spot price?", "Spot is the wholesale price of pure gold. A shop selling coins or jewelry adds a premium, making charges and any state sales tax, and a shop buying gold pays below spot to cover testing, refining and its margin. Ask for the price per gram and the karat, and compare it with the live figure on this page.")]),
     ("gbp", "GBP", "British pounds", "Gold Price Today UK: Per Gram and Ounce, 24ct to 9ct (GBP)", "Gold price today in the UK: 24ct, 22ct, 18ct and 9ct per gram in pounds",
@@ -618,6 +620,53 @@ def _try_shops():
             '<li><strong>Check that the seller is a registered jeweller</strong>; for testing at home see <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a>.</li></ul>')
 
 
+def _usd_per_gram():
+    """Gold price per gram by karat in US units, a worked example and common mistakes (A53, 1 Jan 2027, tier 1 queue row 1:
+    "gold price per gram", Bing US 2,820 in 90 days; GSC /gold-price/usd/ 2,324 impressions at 16.5). Uses the dated reference
+    price when it is fresh, otherwise the labelled example figure."""
+    import figs
+    from registry import PURITY
+    if REF:
+        oz = REF["oz"]
+        when = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        basis = f"the last reported spot price of ${oz:,.2f} per troy ounce ({when})"
+        cap = f"at spot ${oz:,.2f} per troy ounce, {when}"
+    else:
+        oz = figs.SPOT
+        basis = f"an example spot price of ${oz:,.2f} per troy ounce"
+        cap = f"example spot ${oz:,.2f} per troy ounce"
+    gram = oz / OZT_G
+    marks = [(24, "999 or 9999", "24/24"), (22, "916", "22/24"), (18, "750", "18/24"), (14, "585", "14/24"), (10, "417", "10/24")]
+    rows = "".join(f'<tr><th scope="row">{k}K</th><td>{m}</td><td>{PURITY[k] * 100:.1f}%</td><td>${gram * PURITY[k]:,.2f}</td>'
+                   f'<td>${gram * PURITY[k] * DWT_G:,.2f}</td><td>${oz * PURITY[k]:,.2f}</td></tr>' for k, m, _ in marks)
+    w = 7.0
+    fine = w * PURITY[14]
+    val = fine * gram
+    dwt = w / DWT_G
+    return (f'<h2 id="per-gram">Gold price per gram by karat in US dollars</h2>'
+            f'<p><strong>One gram of pure (24K) gold is worth the spot price per troy ounce divided by 31.1034768. For any other karat, multiply that figure by the karat\'s gold content: 0.585 for 14K, 0.417 for 10K.</strong> '
+            f'At {basis}, that gives the figures below. The board at the top of the page updates them live.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram, pennyweight and troy ounce by karat ({cap})</caption>'
+            f'<thead><tr><th scope="col">Karat</th><th scope="col">Stamp</th><th scope="col">Gold content</th><th scope="col">Per gram</th><th scope="col">Per pennyweight</th><th scope="col">Per troy ounce of the alloy</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p>These are gold values at spot, before any dealer premium, buyer margin, making charge or sales tax. The units are fixed by the National Institute of Standards and Technology: one troy ounce is 31.103 476 8 g, one pennyweight (dwt) is 1.555 173 84 g, and there are 20 pennyweights in a troy ounce (<a href="https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf" rel="noopener" target="_blank">NIST precious metals conversion chart</a>, checked 1 January 2027). Every karat, purity and unit we use is listed in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>'
+            f'<h3>Why 14K is 58.5% and not 58.33%</h3>'
+            f'<p>Fourteen parts in 24 is 58.33%, but most 14K jewelry is stamped 585, the international fineness mark, and is made to that standard or just above it. US federal law allows only a small shortfall against the mark: under the National Gold and Silver Stamping Act, the gold in an article "shall not be less by more than three one-thousandth parts than the fineness indicated by the mark", or seven parts when a whole article other than a watchcase or flatware is assayed with its solder (<a href="https://www.law.cornell.edu/uscode/15/295.html" rel="noopener" target="_blank">15 U.S.C. 295</a>). The Federal Trade Commission\'s Jewelry Guides say an alloy below 24 karats should not be called gold unless the karat fineness "immediately precedes the word \'Gold\'" (<a href="https://www.law.cornell.edu/cfr/text/16/23.3" rel="noopener" target="_blank">16 CFR 23.3</a>). The difference between 583 and 585 is about 0.3% of the value, far smaller than any buyer\'s margin.</p>'
+            f'<h3>Worked example: a 7 gram 14K chain</h3>'
+            f'<ol><li><strong>Weigh it in grams.</strong> The chain weighs {w:.1f} g, which is {w:.1f} ÷ 1.55517 = {dwt:.2f} dwt.</li>'
+            f'<li><strong>Find the pure gold.</strong> {w:.1f} g × 0.585 = {fine:.3f} g of pure gold.</li>'
+            f'<li><strong>Price the gold.</strong> ${oz:,.2f} ÷ 31.1034768 = ${gram:,.2f} per gram of pure gold, so {fine:.3f} × ${gram:,.2f} = <strong>${val:,.2f}</strong>.</li>'
+            f'<li><strong>Check it another way.</strong> {dwt:.2f} dwt × ${gram * PURITY[14] * DWT_G:,.2f} per dwt of 14K gives ${dwt * gram * PURITY[14] * DWT_G:,.2f}, the same figure to within rounding.</li>'
+            f'<li><strong>Judge an offer as a share of it.</strong> An offer of ${val * 0.7:,.0f} is {val * 0.7 / val * 100:.0f}% of the gold value. See <a href="#local-dealers">what local dealers pay</a>, or value a mixed lot with the <a href="/tools/scrap-gold-calculator/">scrap gold calculator</a>.</li></ol>'
+            f'<p>The offer in the last step is an example to show the arithmetic, not a typical rate. For chains of other weights, <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K gold chain is worth</a> gives melt values from 5 to 50 g, and the <a href="/gold-price/14k/">14K</a> and <a href="/gold-price/10k/">10K</a> price pages carry the same figures in 36 currencies.</p>'
+            f'<h3>Common mistakes with the price per gram</h3>'
+            f'<ul><li><strong>Dividing by 28.35.</strong> That is the everyday (avoirdupois) ounce. Gold is priced per troy ounce of 31.1035 g, so dividing by 28.35 overstates the price per gram by about 9.7%.</li>'
+            f'<li><strong>Comparing a pennyweight price with a gram price.</strong> A pennyweight is 1.555 g, so ${gram * PURITY[14] * DWT_G:,.0f} per dwt of 14K is the same as ${gram * PURITY[14]:,.0f} per gram. Convert before you compare two quotes.</li>'
+            f'<li><strong>Using the 24K price for jewelry.</strong> A 10K ring holds 41.7% gold, so its gold is worth well under half the 24K price per gram.</li>'
+            f'<li><strong>Treating spot as the price you pay or receive.</strong> Spot is the wholesale price of pure gold. Dealers sell coins and bars above it and buy below it.</li>'
+            f'<li><strong>Weighing stones and pendants with the gold.</strong> Only the gold counts. Weigh a pendant of another karat separately, and ask for stones to be removed or deducted.</li>'
+            f'<li><strong>Relying on an old article.</strong> Gold moves every trading day, so a per gram figure written months ago can be far from today\'s price. Check the time on the board above.</li></ul>')
+
+
 _US_COINS = [("American Eagle (gold)", "22 karat: 91.67% gold, 3% silver, copper", "1 oz, 1/2 oz, 1/4 oz, 1/10 oz", "$50, $25, $10, $5"),
              ("American Buffalo (gold)", "24 karat: 99.99% gold", "1 oz", "$50")]
 
@@ -631,7 +680,7 @@ def _usd_block():
              ("1 COMEX contract (100 oz)", "× 100", ex * 100)]
     urows = "".join(f'<tr><th scope="row">{u}</th><td>{f}</td><td>${v:,.2f}</td></tr>' for u, f, v in units)
     crows = "".join(f'<tr><th scope="row">{n}</th><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for n, a, b, c in _US_COINS)
-    return (f'<h2>Gold price per ounce in other units</h2>'
+    return (_usd_per_gram() + f'<h2>Gold price per ounce in other units</h2>'
             f'<p>Example figure only: the table uses a spot price of ${ex:,.2f} per troy ounce to show the arithmetic. Apply the same factor to today\'s price on the board above, or use the <a href="/tools/gold-unit-converter/">gold unit converter</a>.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>Converting the price of a troy ounce of pure gold (example spot ${ex:,.2f})</caption><thead><tr><th scope="col">Unit</th><th scope="col">From the ounce price</th><th scope="col">Example value</th></tr></thead><tbody>{urows}</tbody></table></div>'
             f'<h2>US Mint gold bullion coins</h2>'
@@ -2170,7 +2219,7 @@ def _k14_units():
             + ('<th scope="col">Euros</th>' if eur else "") + f'</tr></thead><tbody>{tr}</tbody></table></div>'
             f'<p>Example figure only: a 10 g 14K chain holds 10 × 0.585 = 5.85 g of pure gold, worth {money_ref(ex)} at that price. A buyer\'s offer is a share of this figure, so divide the offer by it to see the percentage you are being paid. '
             f'Weigh the piece in grams, read the 585 or 14K stamp, and compare offers with <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K gold chain is worth</a>. '
-            f'If you are choosing between karats, <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> compares price and wear, and the <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
+            f'If you are choosing between karats, <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> compares price and wear, and the <a href="/gold-price/usd/#per-gram">gold price per gram by karat in US dollars</a> sets 14K beside 24K, 22K, 18K and 10K.</p>')
 
 
 def _k10_lede():
