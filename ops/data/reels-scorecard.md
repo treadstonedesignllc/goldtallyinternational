@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2027-01-01T09:20Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2027-01-01-gold-of-tolosa-vanished | 8 | 8.5 | 8.5 | 8 | 8.5 | 8.3 | READY [crime] | Direct fetch of all 4 cited pages unanswered (permission); search then fetch opened Wikipedia Gold of Tolosa, History of War, Brewminate and classicalwisdom.com. Fixes: 'many Romans suspected' (no source counts), 'pulled from' lakes to 'found in' (History of War), 'cursed' to 'ill-gotten riches' (Wikipedia's meaning). 158 words, check.py ok. |
+
+Day average 8.3. None under 8, so no returns to A36.
+- Note: 'many' or 'most' people believing something needs a source that says so; otherwise use the passive ('was suspected').
+
 ## Drafts, checked 2026-12-31T11:40Z
 
 | draft | H | S | St | C | A | total | status | notes |

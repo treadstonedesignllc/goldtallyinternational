@@ -13,14 +13,31 @@
    "setting": "mountain",
    "camera": "punch",
    "title": "A Roman general's gold vanished on the road.",
-   "highlight": ["gold", "vanished"],
+   "highlight": [
+    "gold",
+    "vanished"
+   ],
    "characters": [
-    {"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
    ],
    "sfx": [
-    {"at": "gold", "s": "coin"},
-    {"at": "vanished", "s": "whoosh"},
-    {"at": "curse", "s": "impact"}
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "vanished",
+     "s": "whoosh"
+    },
+    {
+     "at": "curse",
+     "s": "impact"
+    }
    ],
    "visual_note": "Hook prop (new): a Roman ox wagon piled with gold bars on a dusty road in front of the hills, visible from frame 1; on 'vanished' the bars fade out and the empty wagon's cover flaps; on 'curse' a cracked stone tablet thuds in behind Tally.",
    "say": "A Roman general's gold vanished on a road, and became a curse with its own saying!"
@@ -29,12 +46,26 @@
    "type": "story",
    "setting": "city",
    "characters": [
-    {"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
    ],
-   "bubble": {"who": "tally"},
+   "bubble": {
+    "who": "tally"
+   },
    "sfx": [
-    {"at": "Where", "s": "pop"},
-    {"at": "Gaul.", "s": "whoosh"}
+    {
+     "at": "Where",
+     "s": "pop"
+    },
+    {
+     "at": "Gaul.",
+     "s": "whoosh"
+    }
    ],
    "visual_note": "A big ? pops over Tally on 'Where'; an old-style map of southern France slides in over the city backdrop on 'Gaul.' with the label 'Gaul (today: France)'.",
    "say": "Where did it go, and who took it? Let's go back to ancient Gaul."
@@ -43,12 +74,24 @@
    "type": "statement",
    "kicker": "Clue 1",
    "text": "Tolosa, today's Toulouse",
-   "highlight": ["Toulouse"],
-   "with": {"who": "tally", "expr": "excited", "pose": "explain"},
+   "highlight": [
+    "Toulouse"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "excited",
+    "pose": "explain"
+   },
    "source": "Wikipedia, Gold of Tolosa: 'under the command of the consul Quintus Servilius Caepio, was dispatched to Gallia Transalpina to restore order in 106 BC'; 'the Volcae town of Tolosa, modern-day Toulouse'. historyofwar.org: Orosius called him a proconsul, which would place the siege in 105 BC, so the voice gives no capture year.",
    "sfx": [
-    {"at": "consul", "s": "pop"},
-    {"at": "Toulouse", "s": "impact"}
+    {
+     "at": "consul",
+     "s": "pop"
+    },
+    {
+     "at": "Toulouse",
+     "s": "impact"
+    }
    ],
    "visual_note": "A laurel-crowned Roman consul figure (generic, no real portrait) appears on 'consul'; a pin drops on the map at Tolosa on 'Toulouse' with the label 'TOLOSA = TOULOUSE'.",
    "say": "Over two thousand years ago, a Roman consul named Caepio captured the town of Tolosa. Today it's Toulouse, in France."
@@ -59,26 +102,51 @@
    "value": 15000,
    "sub": "one ancient writer's figure",
    "cue": "fifteen",
-   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
    "source": "Wikipedia, Gold of Tolosa: Strabo, citing Poseidonius, 'some fifteen thousand talents of gold and silver bullion'. historyofwar.org: Poseidonius said 'much of it found in sacred lakes'. Other figures (Orosius 100,000 lb of gold; 50,000 bars) left out: sources differ.",
    "sfx": [
-    {"at": "fifteen", "s": "impact"},
-    {"at": "lakes!", "s": "ding"}
+    {
+     "at": "fifteen",
+     "s": "impact"
+    },
+    {
+     "at": "lakes!",
+     "s": "ding"
+    }
    ],
    "visual_note": "Counter rolls to 15,000 on 'fifteen'; on 'lakes!' gold bars are lifted dripping out of a calm lake by a rope.",
-   "say": "Ancient writers say its treasure was enormous. One put it at fifteen thousand talents of gold and silver, much of it pulled from sacred lakes!"
+   "say": "Ancient writers say its treasure was enormous. One put it at fifteen thousand talents of gold and silver, much of it found in sacred lakes!"
   },
   {
    "type": "statement",
    "kicker": "Clue 2",
    "text": "Sent to Massilia. Never arrived.",
-   "highlight": ["Never"],
-   "with": {"who": "tally", "expr": "worried", "pose": "point"},
+   "highlight": [
+    "Never"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
    "source": "Wikipedia, Gold of Tolosa: Caepio 'had sent the treasure under guard to Massilia'; the guards 'were slain, with the treasure itself never found again'. historyofwar.org: 'under guard to Massilia, but it never arrived'. Massilia is the ancient name of Marseille.",
    "sfx": [
-    {"at": "Marseille.", "s": "whoosh"},
-    {"at": "killed,", "s": "impact"},
-    {"at": "never", "s": "ding"}
+    {
+     "at": "Marseille.",
+     "s": "whoosh"
+    },
+    {
+     "at": "killed,",
+     "s": "impact"
+    },
+    {
+     "at": "never",
+     "s": "ding"
+    }
    ],
    "visual_note": "A dotted route draws from Toulouse to Marseille on 'Marseille.' with the wagon rolling along it; on 'killed,' the guards' shields (no bodies, no blood) drop to the road; on 'never' the wagon stands empty, cover blowing.",
    "say": "Caepio sent the gold under guard to Massilia, today's Marseille. The guards were killed, and the treasure was never found."
@@ -87,27 +155,51 @@
    "type": "statement",
    "kicker": "Clue 3",
    "text": "Suspect: Caepio himself",
-   "highlight": ["Caepio"],
-   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
-   "source": "Wikipedia, Gold of Tolosa: 'Caepio was suspected of having stolen the gold in its entirety.' Classical Wisdom (22 Mar 2024): marauders 'believed to have been hired by Caepio himself'. Wikipedia, Caepio: tried for the theft and acquitted, so the voice says only 'suspected'.",
+   "highlight": [
+    "Caepio"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "source": "Wikipedia, Gold of Tolosa: 'Caepio was suspected of having stolen the gold in its entirety.' Classical Wisdom (22 Mar 2024): marauders 'believed to have been hired by Caepio himself'. Wikipedia, Caepio: tried for the theft and acquitted, so the voice says only 'suspected'. A39 1 Jan: 'many Romans' cut (no opened source counts who suspected him; Brewminate: tried for the gold and acquitted by a jury with many senators).",
    "sfx": [
-    {"at": "suspected", "s": "pop"},
-    {"at": "himself.", "s": "impact"}
+    {
+     "at": "suspected",
+     "s": "pop"
+    },
+    {
+     "at": "himself.",
+     "s": "impact"
+    }
    ],
    "visual_note": "A SUSPECT card with the generic consul figure slides in on 'suspected', a question mark stamped on it (not a verdict) on 'himself.'.",
-   "say": "And many Romans suspected the man behind it was Caepio himself."
+   "say": "And the man suspected of taking it was Caepio himself."
   },
   {
    "type": "statement",
    "kicker": "The twist",
    "text": "Arausio, 105 BC",
-   "highlight": ["105 BC"],
+   "highlight": [
+    "105 BC"
+   ],
    "riser": true,
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "source": "Wikipedia, Gold of Tolosa: Arausio, 'the greatest Roman disaster since Cannae'; Caepio 'unwilling to cooperate with his superior'. historyofwar.org: 'defeat at Arausio (6 October 105 BC)'. Death tolls left out: sources differ.",
    "sfx": [
-    {"at": "twist.", "s": "riser"},
-    {"at": "crushed", "s": "impact"}
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "crushed",
+     "s": "impact"
+    }
    ],
    "visual_note": "Broken Roman standards and shields scatter across a field on 'crushed' (no bodies); label 'ARAUSIO, 105 BC'.",
    "say": "Here's the twist. The gold did him no good. In 105 BC, his army was crushed at Arausio, one of Rome's worst defeats ever."
@@ -116,34 +208,63 @@
    "type": "story",
    "setting": "temple",
    "characters": [
-    {"who": "tally", "pos": "center", "expr": "confident", "pose": "point", "emote": "idea"}
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
    ],
-   "bubble": {"who": "tally"},
+   "bubble": {
+    "who": "tally"
+   },
    "source": "Wikipedia, Gold of Tolosa: 'fined 15,000 talents, had his property confiscated ... He died in exile in Smyrna'; the saying 'Aurum habet Tolosanum', 'He has got the gold of Tolosa', meaning 'His ill-gotten wealth will do him no good.' Classical Wisdom: fined '15,000 talents of gold', exile at Smyrna. Wikipedia, Caepio: the fine 'was never collected', so the voice says 'fined', not 'paid'.",
    "sfx": [
-    {"at": "fined", "s": "coin"},
-    {"at": "exile.", "s": "whoosh"},
-    {"at": "Tolosa.", "s": "ding"}
+    {
+     "at": "fined",
+     "s": "coin"
+    },
+    {
+     "at": "exile.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Tolosa.",
+     "s": "ding"
+    }
    ],
    "visual_note": "A FINED 15,000 stamp lands on 'fined'; a small boat sails off toward a label 'EXILE: SMYRNA' on 'exile.'; on 'Tolosa.' Latin letters AURUM TOLOSANUM carve into a stone tablet, English underneath: 'He has the gold of Tolosa'.",
-   "say": "He was fined fifteen thousand talents and died in exile. Romans even said of cursed riches: he has the gold of Tolosa."
+   "say": "He was fined fifteen thousand talents and died in exile. Romans even said of ill-gotten riches: he has the gold of Tolosa."
   },
   {
    "type": "end",
    "line": "The gold of Tolosa was never found",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "A Roman general's gold vanished on the road, and it became a curse with its own saying.\n\nIn 106 BC the Roman consul Quintus Servilius Caepio was sent to Gaul and captured Tolosa, today's Toulouse. One ancient writer put its treasure at about 15,000 talents of gold and silver, much of it taken from sacred lakes. Caepio sent it under guard to Massilia, today's Marseille. The guards were killed and the treasure was never found, and many Romans suspected Caepio himself. In 105 BC his army was crushed at Arausio. He was fined 15,000 talents and died in exile in Smyrna. Romans said of ill-gotten wealth: \"He has the gold of Tolosa.\"\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#truecrime", "#ancientrome", "#history", "#toulouse", "#treasure"],
+ "caption": "A Roman general's gold vanished on the road, and it became a curse with its own saying.\n\nIn 106 BC the Roman consul Quintus Servilius Caepio was sent to Gaul and captured Tolosa, today's Toulouse. One ancient writer put its treasure at about 15,000 talents of gold and silver, much of it found in sacred lakes. Caepio sent it under guard to Massilia, today's Marseille. The guards were killed and the treasure was never found, and Caepio himself was suspected. In 105 BC his army was crushed at Arausio. He was fined 15,000 talents and died in exile in Smyrna. Romans said of ill-gotten wealth: \"He has the gold of Tolosa.\"\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#ancientrome",
+  "#history",
+  "#toulouse",
+  "#treasure"
+ ],
  "link": "https://www.goldtallyinternational.com/gold-price/eur/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-of-tolosa",
  "sources": [
   "Wikipedia, Gold of Tolosa (opened by A36 2027-01-01 via web fetch): consul Caepio 'dispatched to Gallia Transalpina ... in 106 BC'; 'Tolosa, modern-day Toulouse'; Strabo citing Poseidonius 'some fifteen thousand talents of gold and silver bullion'; treasure 'sent ... under guard to Massilia'; guards 'were slain, with the treasure itself never found again'; 'Caepio was suspected'; Arausio 'the greatest Roman disaster since Cannae'; 'fined 15,000 talents ... He died in exile in Smyrna'; 'Aurum habet Tolosanum'. https://en.wikipedia.org/wiki/Gold_of_Tolosa",
   "Wikipedia, Quintus Servilius Caepio (consul 106 BC) (opened 2027-01-01): marauders 'rumoured to have been hired by Caepio himself'; tried and acquitted; fine 'was never collected'; exile in Smyrna the most accepted version. https://en.wikipedia.org/wiki/Quintus_Servilius_Caepio_(consul_106_BC)",
   "History of War, Siege of Tolosa, 106 BC (opened 2027-01-01): 'under guard to Massilia, but it never arrived'; Poseidonius: 'much of it found in sacred lakes'; 'defeat at Arausio (6 October 105 BC)'. https://www.historyofwar.org/articles/siege_tolosa.html",
-  "Classical Wisdom, Rome's Worst General?, 22 Mar 2024 (opened 2027-01-01): marauders 'believed to have been hired by Caepio himself'; fined '15,000 talents of gold'; exile at Smyrna. https://classicalwisdom.substack.com/p/romes-worst-general?open=false"
+  "Classical Wisdom, Rome's Worst General?, 22 Mar 2024 (opened 2027-01-01): marauders 'believed to have been hired by Caepio himself'; fined '15,000 talents of gold'; exile at Smyrna. https://classicalwisdom.substack.com/p/romes-worst-general?open=false",
+  "Brewminate, Quintus Caepio, disgraced Roman general (opened by A39 2027-01-01 via search then fetch): 'captured the town of Tolosa, ancient Toulouse'; tried for the theft and 'acquitted'; Arausio 'one of the worst defeats in the history of ancient Rome'; 'nominally fined 15,000 talents'; fine 'was never collected'; exile in Smyrna. https://brewminate.com/quintus-caepio-disgraced-roman-general-at-the-battle-of-arausio-105-bce/"
  ],
- "notes": "Draft by A36, 2027-01-01 (14:07 Dhaka run), from backlog pitch 242 ([crime], victim: gold), the highest unused pitch with no draft (239, 240, 241 and 244 were built today). Data: social-insights says normal-slot crime stays under 20 YouTube views unless the gold has an absurd fate in one line (116 Saliera 777 YouTube views); this pitch's fate line is the treasure vanishing on the road and becoming a Roman saying for cursed wealth. Fact care: capture year not spoken (106 BC vs 105 BC per Orosius); only Strabo's 15,000 talents used, labelled one writer's figure; bar counts, Delphi origin and Arausio death tolls left out (sources differ); 'suspected', never 'stole' (he was acquitted); 'fined', not 'paid' (the fine was never collected per Wikipedia, Caepio); guards' deaths shown with dropped shields only, family-safe. All four source pages opened today by web fetch."
+ "notes": "Draft by A36, 2027-01-01 (14:07 Dhaka run), from backlog pitch 242 ([crime], victim: gold), the highest unused pitch with no draft (239, 240, 241 and 244 were built today). Data: social-insights says normal-slot crime stays under 20 YouTube views unless the gold has an absurd fate in one line (116 Saliera 777 YouTube views); this pitch's fate line is the treasure vanishing on the road and becoming a Roman saying for cursed wealth. Fact care: capture year not spoken (106 BC vs 105 BC per Orosius); only Strabo's 15,000 talents used, labelled one writer's figure; bar counts, Delphi origin and Arausio death tolls left out (sources differ); 'suspected', never 'stole' (he was acquitted); 'fined', not 'paid' (the fine was never collected per Wikipedia, Caepio); guards' deaths shown with dropped shields only, family-safe. All four source pages opened today by web fetch. A39 2027-01-01: direct fetch unanswered; search then fetch opened Wikipedia Gold of Tolosa, History of War, Brewminate and Classical Wisdom (classicalwisdom.com); every voice line confirmed after three fixes: 'many Romans suspected' became 'the man suspected of taking it was Caepio himself', 'pulled from sacred lakes' became 'found in sacred lakes' (History of War), 'cursed riches' became 'ill-gotten riches' (Wikipedia's meaning of the proverb). Brewminate and Classical Wisdom say only the silver reached Rome and the gold was stolen by marauders; Wikipedia and History of War give the Massilia route; the voice follows Wikipedia and History of War."
 }
