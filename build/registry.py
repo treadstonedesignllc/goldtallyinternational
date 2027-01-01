@@ -58,8 +58,46 @@ NOINDEX_WEAK = {
 }
 
 
+# Visible dateline for Bangla and Hindi guides (A34, structured data audit, 1 Jan 2027). Their Article schema
+# carries datePublished and dateModified, but the page showed neither date, while every English guide has a
+# "Published ... Updated ..." byline. Google reads the visible date alongside the schema date, so the two should
+# agree. Inserted after the hero lede, from the same schema dates; pages that already have a byline are left alone.
+_DL_MONTHS = {
+    "bn": ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"],
+    "hi": ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"],
+}
+_DL_WORDS = {"bn": ("প্রকাশ", "হালনাগাদ"), "hi": ("प्रकाशित", "अपडेट")}
+
+
+def _local_dateline(body, schema, lang):
+    import re
+    if lang not in _DL_WORDS or 'class="byline"' in body:
+        return body
+    art_ld = next((s for s in (schema or []) if isinstance(s, dict) and s.get("@type") in ("Article", "NewsArticle")
+                   and s.get("datePublished")), None)
+    m = re.search(r'<p class="lede">.*?</p>', body, re.S)
+    if not art_ld or not m:
+        return body
+
+    def human(iso):
+        d = date.fromisoformat(iso[:10])
+        s = f"{d.day} {_DL_MONTHS[lang][d.month - 1]} {d.year}"
+        if lang == "bn":
+            from locales import bn_digits
+            s = f"{bn_digits(d.day)} {_DL_MONTHS[lang][d.month - 1]} {bn_digits(d.year)}"
+        return f'<time datetime="{iso[:10]}">{s}</time>'
+    pub, mod = art_ld["datePublished"], art_ld.get("dateModified") or art_ld["datePublished"]
+    w_pub, w_mod = _DL_WORDS[lang]
+    line = f'<div class="byline"><span><b>Gold Tally International</b></span><span>{w_pub} {human(pub)}</span>'
+    if mod[:10] != pub[:10]:
+        line += f'<span>{w_mod} {human(mod)}</span>'
+    line += '</div>'
+    return body[:m.end()] + "\n" + line + body[m.end():]
+
+
 def page(path, title, desc, body, schema=None, crumbs=None, nav=None, og_type="website", noindex=False, priority="0.7", lang="en", alt_of=None):
     """lang and alt_of (A12): a language version of the English page at alt_of. See build/locales.py."""
+    body = _local_dateline(body, schema, lang)
     PAGES.append(dict(path=path, title=title, desc=desc, body=body, schema=schema or [], crumbs=crumbs, nav=nav,
                       og_type=og_type, noindex=noindex or path in NOINDEX_WEAK, priority=priority, lang=lang))
     if alt_of:

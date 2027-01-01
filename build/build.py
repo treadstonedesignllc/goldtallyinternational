@@ -296,6 +296,7 @@ def content_key(doc):
 
 
 _DAY_NAMES = re.compile(r"\b(?:Mon|Tues?|Wed(?:nes)?|Thu(?:rs)?|Fri|Sat(?:ur)?|Sun)(?:day)?\b|\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\b")
+_LOCAL_MONTHS = re.compile("|".join(sorted(registry._DL_MONTHS["bn"] + registry._DL_MONTHS["hi"], key=len, reverse=True)))
 
 
 def figures_key(doc):
@@ -307,6 +308,10 @@ def figures_key(doc):
     # The cited source of a daily local rate is a new news article most days: keep the source's name, drop its URL and host.
     doc = re.sub(r'href="https?://[^"]*"', "", doc)
     doc = re.sub(r'<span class="muted">\([a-z0-9.-]+\)</span>', "", doc)
+    # A34 1 Jan (area 4): the Bangla and Hindi month names count as figures too (\d already drops Bangla and Devanagari
+    # digits). Before, a new BAJUS or IBJA date ("৩০ ডিসেম্বর ২০২৬", "31 दिसंबर 2026") moved the text-change date of
+    # every /bn/ and /hi/ guide, so their sitemap lastmod ran ahead of the date the page and its Article schema show.
+    doc = _LOCAL_MONTHS.sub("", doc)
     return content_key(_DAY_NAMES.sub("", re.sub(r"\d+(?:[.,\u066b\u066c]\d+)*", "", doc)))
 
 
