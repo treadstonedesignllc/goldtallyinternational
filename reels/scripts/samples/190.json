@@ -1,1 +1,369 @@
-{}
+{
+ "id": "sample-190",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "slot": 5,
+ "music": "hype",
+ "title": "The first global manhunt was for one pirate. Nobody caught him",
+ "lesson": "On 7 September 1695 the English pirate Henry Every captured the Ganj-i-Sawai, the Mughal emperor Aurangzeb's treasure ship, sailing in the convoy of the annual pilgrimage to Mecca. The haul was up to 600,000 pounds in precious metals and jewels, including 500,000 gold and silver pieces. Aurangzeb closed four English East India Company factories in India and imprisoned its officers; the company promised to pay all reparations, and a 500 pound bounty on Every was doubled to 1,000 pounds, starting what is called the first global manhunt in recorded history. Some of his crew were caught, but Every vanished from the records in 1696.",
+ "surprise": "The pirate who set off the world's first global manhunt was never caught, and nobody knows what happened to him.",
+ "on_screen_hook": "The first global manhunt. Nobody caught him.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "bay",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "title": "The first global manhunt. Nobody caught him.",
+   "highlight": [
+    "manhunt.",
+    "Nobody"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "everyposter",
+    "pos": "left",
+    "size": 560,
+    "hunt_cue": "manhunt",
+    "caught_cue": "caught"
+   },
+   "sfx": [
+    {
+     "at": "first",
+     "s": "whoosh"
+    },
+    {
+     "at": "manhunt",
+     "s": "impact"
+    },
+    {
+     "at": "caught",
+     "s": "impact"
+    },
+    {
+     "at": "him!",
+     "s": "ding"
+    }
+   ],
+   "say": "The first global manhunt in history was for one pirate. And nobody caught him!"
+  },
+  {
+   "type": "every",
+   "mode": "ask",
+   "title": "Who was he?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "q_cue": "who",
+   "name_cue": "Henry",
+   "pirate_cue": "pirate",
+   "year_cue": "1695,",
+   "fleet_cue": "fleet",
+   "mecca_cue": "Mecca.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "who",
+     "s": "pop"
+    },
+    {
+     "at": "Henry",
+     "s": "whoosh"
+    },
+    {
+     "at": "pirate",
+     "s": "impact"
+    },
+    {
+     "at": "1695,",
+     "s": "pop"
+    },
+    {
+     "at": "fleet",
+     "s": "whoosh"
+    },
+    {
+     "at": "Mecca.",
+     "s": "ding"
+    }
+   ],
+   "say": "So who was he? Meet Henry Every, an English pirate captain. In 1695, he went after a fleet of pilgrim ships on the yearly voyage to Mecca."
+  },
+  {
+   "type": "every",
+   "mode": "catch",
+   "title": "7 September 1695",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "date_cue": "September,",
+   "catch_cue": "caught",
+   "ship_cue": "treasure",
+   "emp_cue": "emperor,",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "September,",
+     "s": "pop"
+    },
+    {
+     "at": "caught",
+     "s": "impact"
+    },
+    {
+     "at": "treasure",
+     "s": "coin"
+    },
+    {
+     "at": "emperor,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Aurangzeb!",
+     "s": "ding"
+    }
+   ],
+   "say": "On 7 September, he caught the Ganj-i-Sawai, the treasure ship of the Mughal emperor, Aurangzeb!"
+  },
+  {
+   "type": "every",
+   "mode": "haul",
+   "title": "What was inside?",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "sparkle"
+   },
+   "count_cue": "500,000",
+   "jewel_cue": "jewels.",
+   "value_cue": "600,000",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "Inside",
+     "s": "riser"
+    },
+    {
+     "at": "500,000",
+     "s": "coin"
+    },
+    {
+     "at": "silver",
+     "s": "coin"
+    },
+    {
+     "at": "jewels.",
+     "s": "pop"
+    },
+    {
+     "at": "600,000",
+     "s": "impact"
+    },
+    {
+     "at": "treasure!",
+     "s": "ding"
+    }
+   ],
+   "say": "Inside were 500,000 gold and silver pieces, and jewels. Up to 600,000 pounds of treasure!"
+  },
+  {
+   "type": "every",
+   "mode": "fury",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug",
+    "emote": "shock"
+   },
+   "angry_cue": "furious.",
+   "close_cue": "closed",
+   "jail_cue": "jailed",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "furious.",
+     "s": "impact"
+    },
+    {
+     "at": "closed",
+     "s": "whoosh"
+    },
+    {
+     "at": "India,",
+     "s": "pop"
+    },
+    {
+     "at": "jailed",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist. The emperor was furious. He closed four English trading posts in India, and jailed their officers."
+  },
+  {
+   "type": "every",
+   "mode": "bounty",
+   "title": "A price on his head",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "pay_cue": "promised",
+   "b_cue": "500",
+   "double_cue": "doubled",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "promised",
+     "s": "coin"
+    },
+    {
+     "at": "500",
+     "s": "pop"
+    },
+    {
+     "at": "doubled",
+     "s": "impact"
+    },
+    {
+     "at": "1,000",
+     "s": "ding"
+    }
+   ],
+   "say": "So the English company promised to pay for everything. And a 500 pound bounty on Every was doubled, to 1,000!"
+  },
+  {
+   "type": "every",
+   "mode": "hunt",
+   "title": "The hunt goes global",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "spread_cue": "spread",
+   "first_cue": "first",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "hunt",
+     "s": "whoosh"
+    },
+    {
+     "at": "spread",
+     "s": "pop"
+    },
+    {
+     "at": "world.",
+     "s": "pop"
+    },
+    {
+     "at": "first",
+     "s": "impact"
+    },
+    {
+     "at": "history.",
+     "s": "ding"
+    }
+   ],
+   "say": "The hunt spread across the world. It's called the first global manhunt in recorded history."
+  },
+  {
+   "type": "every",
+   "mode": "vanish",
+   "title": "So what happened?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "crew_cue": "crew",
+   "vanish_cue": "vanished",
+   "year_cue": "1696.",
+   "nobody_cue": "Nobody",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "crew",
+     "s": "pop"
+    },
+    {
+     "at": "vanished",
+     "s": "whoosh"
+    },
+    {
+     "at": "1696.",
+     "s": "pop"
+    },
+    {
+     "at": "Nobody",
+     "s": "impact"
+    },
+    {
+     "at": "him.",
+     "s": "ding"
+    }
+   ],
+   "say": "Some of his crew were caught. But Every vanished from the records in 1696. Nobody is sure what happened to him."
+  },
+  {
+   "type": "end",
+   "line": "One pirate. The whole world looking.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.5
+  }
+ ],
+ "caption": "The first global manhunt in history was for one pirate. Nobody caught him.\n\nIn 1695, the English pirate captain Henry Every went after a fleet of ships on the yearly pilgrimage voyage to Mecca. On 7 September he caught the Ganj-i-Sawai, the treasure ship of the Mughal emperor Aurangzeb. On board were 500,000 gold and silver pieces, plus jewels: up to 600,000 pounds of treasure at the time.\n\nThe emperor was furious. He closed four of the English East India Company's trading posts in India and jailed their officers. The company promised to pay for the losses, and a 500 pound bounty on Every was doubled to 1,000 pounds. The search became the first global manhunt in recorded history.\n\nSome of his crew were caught. Every vanished from the records in 1696, and nobody is sure what happened to him.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#pirates",
+  "#history",
+  "#treasure",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-henry-every",
+ "sources": [
+  "Wikipedia, 'Henry Every' (opened 2027-01-01 after a search): 'On 7 September 1695'; a convoy 'making the annual pilgrimage to Mecca'; 'the treasure-laden Ghanjah dhow Ganj-i-Sawai'; 'Aurangzeb's treasure ship'; 'up to £600,000 in precious metals and jewels'; 'including 500,000 gold and silver pieces'; Aurangzeb 'quickly closed four of the EIC's factories in India and imprisoned its officers'; 'To appease Aurangzeb, the EIC promised to pay all financial reparations'; '£500 bounty', 'later doubled that reward (to £1000)'; 'initiating the first global manhunt in recorded history'; vanished 'from all records in 1696'. https://en.wikipedia.org/wiki/Henry_Every",
+  "Mental Floss, 'Henry Every pirate heist' (opened 2027-01-01): 'On September 7, they finally approached the Ganj-i-Sawai'; 'Aurangzeb was furious'; English officials 'compensated the emperor for the stolen goods and placed an enormous bounty on Every's head'; 'Several of Every's crew were captured and executed'; 'No one is certain what happened to Henry Every.' https://www.mentalfloss.com/article/649921/henry-every-pirate-heist"
+ ]
+}

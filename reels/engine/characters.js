@@ -3174,6 +3174,16 @@ function prop(type, label) {
         `<g class="gbtick" opacity="0"><circle cx="340" cy="70" r="40" fill="#2FA36B" stroke="#FFFFFF" stroke-width="6"/><path d="M322 70 L336 86 L360 56" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` +
         `<g class="gbq" opacity="0"><text x="70" y="300" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
     })(),
+    everyposter: (() => { // hook prop (190.json): see the every block in template.html. A WANTED poster (faceless hat silhouette, REWARD) in front of a slowly turning globe from frame 1; on hunt_cue four small copies fly out; on caught_cue a red NEVER CAUGHT stamp thumps down
+      const ok = typeof evPoster === "function";
+      return `<defs><radialGradient id="evpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="evpc"><circle cx="200" cy="190" r="170"/></clipPath></defs>` +
+        `<ellipse class="evpglow" cx="200" cy="200" rx="200" ry="200" fill="url(#evpg)" opacity=".45"/>` +
+        `<circle cx="200" cy="190" r="170" fill="#1E4A72" stroke="#F0C75A" stroke-width="6"/><g clip-path="url(#evpc)"><g class="evpglobe"><g transform="translate(-80 -40) scale(.6)">${ok ? evMap("#3E7A52") : ""}</g><g transform="translate(200 -40) scale(.6)">${ok ? evMap("#3E7A52") : ""}</g></g></g>` +
+        [0, 1, 2, 3].map(() => `<g class="evpmini" opacity="0">${ok ? evPoster("", 1) : ""}</g>`).join("") +
+        `<g class="evpmain" transform="translate(200 220)">${ok ? evPoster("REWARD", .66) : ""}</g>` +
+        `<rect class="evpflash" x="0" y="0" width="400" height="400" fill="#FFFFFF" opacity="0"/>` +
+        `<g class="evpstamp" opacity="0"><rect x="-175" y="-46" width="350" height="92" rx="14" fill="#FBF7EE" opacity=".92"/><rect x="-167" y="-38" width="334" height="76" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/><text y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#D63A32">NEVER CAUGHT</text></g>`;
+    })(),
     spitfire: (() => { // hook prop (159.json): see the drake block in template.html. A big generic galleon on a dusk sea from frame 1, CACAFUEGO painted on its side; on prize_cue a gold glow swells behind it; on fire_cue a cannon puff and flash burst from its bow and a red SPITS FIRE! tag pops
       const ok = typeof dkShip === "function";
       return `<defs>${ok ? dkGrad("dkpg") : ""}<radialGradient id="dkph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
