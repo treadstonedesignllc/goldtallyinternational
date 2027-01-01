@@ -3181,6 +3181,21 @@ function prop(type, label) {
         `<rect class="h8flash" x="0" y="40" width="400" height="360" fill="#FFFFFF" opacity="0"/></g>` +
         `<g class="h8more" opacity="0"><rect x="94" y="4" width="302" height="60" rx="30" fill="#2EAD5B" stroke="#FFFFFF" stroke-width="5"/><text x="245" y="43" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#FFFFFF">MORE GOLD THAN 18K</text></g>`;
     })(),
+    mintarch: (() => {
+      // hook prop (184.json): see the mint2015 block in template.html. A walk-through metal detector arch on a grey floor from frame 1, a gold puck floating in front of it; the puck shines on gold_cue; a MINT pill thuds in at the top on mint_cue; on beep_cue the arch lights red, BEEP! pops and the puck slides on through and out the other side. Generic drawing: no logo, no person
+      return `<defs><linearGradient id="pmag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pmah" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><radialGradient id="pmar" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF5A4E" stop-opacity=".8"/><stop offset="1" stop-color="#FF5A4E" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse cx="200" cy="372" rx="190" ry="22" fill="#000000" opacity=".35"/>` +
+        `<ellipse class="maglow" cx="200" cy="230" rx="190" ry="180" fill="url(#pmah)" opacity=".5"/>` +
+        `<ellipse class="mared" cx="200" cy="210" rx="200" ry="200" fill="url(#pmar)" opacity="0"/>` +
+        `<g class="maall"><rect x="70" y="40" width="44" height="330" rx="10" fill="#B9C0CA" stroke="#3A404A" stroke-width="6"/><rect x="286" y="40" width="44" height="330" rx="10" fill="#B9C0CA" stroke="#3A404A" stroke-width="6"/>` +
+        `<rect x="60" y="22" width="280" height="50" rx="14" fill="#8C949E" stroke="#3A404A" stroke-width="6"/>` +
+        `<circle class="malamp" cx="200" cy="47" r="14" fill="#3FBF7F" stroke="#1E2A22" stroke-width="4"/>` +
+        [0, 1, 2, 3, 4].map(k => `<rect class="mabar" x="80" y="${96 + k * 52}" width="24" height="30" rx="5" fill="#5A626E"/><rect class="mabar" x="296" y="${96 + k * 52}" width="24" height="30" rx="5" fill="#5A626E"/>`).join("") + `</g>` +
+        `<g class="mapuck"><g transform="translate(200 230)"><ellipse cx="0" cy="16" rx="62" ry="22" fill="#8A5E12"/><rect x="-62" y="-2" width="124" height="18" fill="#B07D22"/><ellipse cx="0" cy="-2" rx="62" ry="22" fill="url(#pmag)" stroke="#8A5E12" stroke-width="4"/><ellipse cx="-14" cy="-8" rx="26" ry="7" fill="#FFF6C8" opacity=".7"/></g></g>` +
+        `<g class="masp">${[[120, 150], [290, 160], [250, 300], [140, 300]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z" fill="#FFF6C8" opacity="0"/>`).join("")}</g>` +
+        `<g class="mabeep" opacity="0"><rect x="120" y="100" width="160" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="145" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">BEEP!</text></g>` +
+        `<g class="mapill" opacity="0"><rect x="120" y="330" width="160" height="52" rx="26" fill="#1F3A68" stroke="#F0C75A" stroke-width="4"/><text x="200" y="366" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFE7A0">MINT</text></g>`;
+    })(),
     dutylocket: (() => {
       // hook and loop prop (182.json): a plain oval gold locket with a row of three tiny generic marks (crown, 18, a head in an oval), and a magnifier whose lens shows the head mark big, from frame 1; the lens glows and thumps on head_cue; on receipt_cue a flash and a RECEIPT slip stamped PAID pops out of the lens; no town mark, no date letter, no likeness of any monarch
       const G = "url(#pdlg)";

@@ -1,1 +1,302 @@
-{}
+{
+ "id": "sample-184",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 1,
+ "music": "hype",
+ "title": "He smuggled gold out of a mint past the detectors",
+ "lesson": "Between November 2014 and May 2015, Royal Canadian Mint worker Leston Lawrence took 22 cookie-sized pucks of refined gold, worth about CA$165,000, past the Mint's metal detectors; a bank teller, not security, caught him.",
+ "surprise": "The metal detectors beeped several times and guards never found the gold; a bank teller noticing his cheques from a gold buyer is what brought in the police.",
+ "on_screen_hook": "He smuggled gold out of a mint, past the metal detectors.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "He smuggled gold out of a mint, past the metal detectors.",
+   "highlight": [
+    "gold",
+    "detectors."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "mintarch",
+    "pos": "left",
+    "size": 540,
+    "left": 30,
+    "top": 580,
+    "gold_cue": "gold",
+    "mint_cue": "mint,",
+    "beep_cue": "detectors!"
+   },
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "mint,",
+     "s": "whoosh"
+    },
+    {
+     "at": "detectors!",
+     "s": "impact"
+    }
+   ],
+   "say": "He smuggled solid gold out of a mint, right past the metal detectors!"
+  },
+  {
+   "type": "mint2015",
+   "mode": "ask",
+   "title": "How do you sneak gold out of a mint?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "q_cue": "sneak",
+   "city_cue": "Canada.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "sneak",
+     "s": "pop"
+    },
+    {
+     "at": "Canada.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "How do you sneak gold out of a mint? Let's go to Canada."
+  },
+  {
+   "type": "mint2015",
+   "mode": "pucks",
+   "title": "22 pucks of refined gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "name_cue": "Lawrence",
+   "num_cue": "twenty-two",
+   "cookie_cue": "cookie.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "Lawrence",
+     "s": "pop"
+    },
+    {
+     "at": "twenty-two",
+     "s": "impact"
+    },
+    {
+     "at": "cookie.",
+     "s": "ding"
+    }
+   ],
+   "source": "CTV Ottawa, 2 Feb 2017: 'smuggled 22 gold pucks out of the Mint'; 'Between November 2014 and May 2015'. CBS (AP), 2 Feb 2017: '22 cookie-sized pieces of refined gold'. Global News, 9 Nov 2016: worked at the Mint 'between July 2008 and March 2015'.",
+   "say": "Leston Lawrence worked at the Royal Canadian Mint. Over several months, he took twenty-two pucks of refined gold, each about the size of a cookie."
+  },
+  {
+   "type": "mint2015",
+   "mode": "detector",
+   "title": "The metal detectors beeped",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "beep_cue": "detectors",
+   "pat_cue": "patted",
+   "never_cue": "never",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "detectors",
+     "s": "impact"
+    },
+    {
+     "at": "patted",
+     "s": "whoosh"
+    },
+    {
+     "at": "never",
+     "s": "pop"
+    }
+   ],
+   "source": "CTV Ottawa, 2 Feb 2017: 'He set off metal detectors several times, but the gold was never detected in pat-downs by security guards.'",
+   "say": "He set off the metal detectors several times. But when guards patted him down, they never found any gold."
+  },
+  {
+   "type": "mint2015",
+   "mode": "body",
+   "title": "So where was the gold?",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "q_cue": "court",
+   "hide_cue": "inside",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "court",
+     "s": "riser"
+    },
+    {
+     "at": "inside",
+     "s": "impact"
+    }
+   ],
+   "source": "Global News, 9 Nov 2016: guilty of smuggling gold 'likely in his rectum'; the judge: 'His locker contained Vaseline and latex gloves, which could have been used to insert a puck into his rectum.' CBC, 2 Feb 2017: he 'apparently used his rectum'. Said plainly and non-graphically: 'inside his own body'.",
+   "say": "The court heard he most likely hid the gold inside his own body."
+  },
+  {
+   "type": "mint2015",
+   "mode": "shop",
+   "title": "Sold to a gold buyer",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sell_cue": "sold",
+   "num_cue": "hundred",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "sold",
+     "s": "whoosh"
+    },
+    {
+     "at": "hundred",
+     "s": "coin"
+    },
+    {
+     "at": "dollars.",
+     "s": "ding"
+    }
+   ],
+   "source": "CTV Ottawa: 'then sold them to Ottawa Gold Buyers'; '$165,000 worth of gold pucks'. CBS (AP): the gold 'was worth US$127,116.11 (CA$165,451.14)'. No shop named on screen.",
+   "say": "He sold them to a gold buying shop. All that gold was worth about a hundred and sixty-five thousand Canadian dollars."
+  },
+  {
+   "type": "mint2015",
+   "mode": "teller",
+   "title": "The twist: the bank teller",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "no_cue": "didn't",
+   "teller_cue": "teller",
+   "cheque_cue": "cheques",
+   "police_cue": "police.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "teller",
+     "s": "pop"
+    },
+    {
+     "at": "cheques",
+     "s": "whoosh"
+    },
+    {
+     "at": "police.",
+     "s": "impact"
+    }
+   ],
+   "source": "Global News, 9 Nov 2016: a Royal Bank of Canada teller noticed he 'kept depositing cheques' from the gold buyer; 'the teller smelled a rat and alerted the RCMP'. CTV: 'A curious teller noticed his large transactions seemed inappropriate and contacted the authorities.'",
+   "say": "Here's the twist. The detectors didn't catch him. A bank teller did! The teller noticed all his cheques from the gold shop, and alerted the police."
+  },
+  {
+   "type": "mint2015",
+   "mode": "sentence",
+   "title": "February 2017",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "year_cue": "2017,",
+   "jail_cue": "thirty",
+   "pay_cue": "ninety",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "2017,",
+     "s": "pop"
+    },
+    {
+     "at": "thirty",
+     "s": "impact"
+    },
+    {
+     "at": "ninety",
+     "s": "coin"
+    }
+   ],
+   "source": "CTV Ottawa, 2 Feb 2017: sentenced to 30 months; 'ordered Lawrence to pay $190,000 in restitution to the Mint'. TIME, 2 Feb 2017: 30 months and $190,000 restitution. CBS (AP): 30 months, 'a fine of US$145,900 (CA$190,000)'.",
+   "say": "In 2017, he got thirty months in prison, and was ordered to pay back a hundred and ninety thousand dollars."
+  },
+  {
+   "type": "end",
+   "line": "The detectors beeped. A bank teller caught him",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.5
+  }
+ ],
+ "caption": "He smuggled gold out of a mint, right past the metal detectors.\n\nLeston Lawrence worked at the Royal Canadian Mint in Ottawa. Between November 2014 and May 2015 he took 22 cookie-sized pucks of refined gold out of the Mint, worth about CA$165,000, and sold them to a gold buying shop. He set off the metal detectors several times, but guards never found the gold in pat-downs. The court heard he most likely hid it inside his own body.\n\nWhat caught him was not security. A bank teller noticed all the cheques from the gold buyer and alerted the police. In February 2017 he was sentenced to 30 months in prison and ordered to pay back CA$190,000.\n\nWho deserves the credit here, the teller or the detectors? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#canada",
+  "#history",
+  "#heist",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-canada/?utm_source=instagram&utm_medium=social&utm_campaign=tally-mint-gold-pucks",
+ "sources": [
+  "CTV News Ottawa, 2 Feb 2017, 'Mint gold smuggler gets 30-month sentence' (opened 2027-01-01 after a search): 'smuggled 22 gold pucks out of the Mint while he was an employee'; 'Between November 2014 and May 2015'; 'then sold them to Ottawa Gold Buyers'; 'He set off metal detectors several times, but the gold was never detected in pat-downs by security guards'; 'A curious teller noticed his large transactions seemed inappropriate and contacted the authorities'; 'ordered Lawrence to pay $190,000 in restitution to the Mint'. https://ottawa.ctvnews.ca/mint-gold-smuggler-gets-30-month-sentence-1.3267950",
+  "Global News, 9 Nov 2016 (opened 2027-01-01): found guilty of smuggling gold 'likely in his rectum'; worked at the Mint 'between July 2008 and March 2015'; a Royal Bank of Canada teller noticed he 'kept depositing cheques' from the gold buyer and 'alerted the RCMP'; the judge: 'His locker contained Vaseline and latex gloves'. https://globalnews.ca/news/3057844/ex-mint-employee-found-guilty-of-smuggling-gold-nuggets-in-rectum",
+  "CBS News (AP), 2 Feb 2017 (opened 2027-01-01): '22 cookie-sized pieces of refined gold'; worth 'US$127,116.11 (CA$165,451.14)'; 30 months; 'a fine of US$145,900 (CA$190,000)'. https://www.cbsnews.com/amp/news/leston-lawrence-ex-mint-employee-gets-30-months-for-hiding-stolen-gold-in-rectum",
+  "TIME, 2 Feb 2017 (opened 2027-01-01): worked 'from 2008 until March 2015'; $165,451.14; 30 months and $190,000 restitution; police found 'four gold nuggets along with Vaseline and latex gloves' in a safety deposit box. https://time.com/4658663/gold-smuggling-prison-sentence",
+  "CBC News, 2 Feb 2017 (opened 2027-01-01): '22 solid gold \"pucks\"'; he 'apparently used his rectum'; 30 months and $190,000. https://amp.cbc.ca/news/canada/ottawa/gold-smuggling-mint-sentencing-1.3961567"
+ ],
+ "notes": "Built from pitch #239 (A13, 1 Jan) for slot 1. Builder searched, then fetched CTV, Global, CBS (AP), TIME and CBC on 2027-01-01; every voice line confirmed. Hiding place kept to one plain, non-graphic line ('inside his own body'), hedged as the sources do ('most likely'). No shop named. New hook prop mintarch and new scene type mint2015 (ask, pucks, detector, body, shop, teller, sentence). Generic drawings only: faceless silhouettes, no real likeness, no Mint logo."
+}
