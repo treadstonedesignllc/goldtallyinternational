@@ -2252,6 +2252,22 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    ophook: (() => { // hook prop (188.json): see the ophir block in template.html. From frame 1: a bush creek in 1851; a man in a top hat (Hargraves, faceless, no likeness) holds a glowing gold nugget high in a spotlight, while two young diggers stand in shadow with empty hands; 1851 tag from frame 1; on gold_cue the nugget flares; on taught_cue the shadow lifts off the two diggers, a gold arrow points to them and a red THEY FOUND IT stamp lands
+      const ok = typeof opDefs === "function" && typeof dcMan === "function";
+      const fig = (who, arms, x, y, k, flip) => ok ? `<g transform="translate(${x} ${y}) scale(${flip ? -k : k} ${k})">${dcMan({ who, arms })}</g>` : "";
+      return `<defs>${ok ? opDefs("poh") : ""}<clipPath id="pohc"><rect x="10" y="80" width="380" height="310" rx="36"/></clipPath></defs>` +
+        `<g clip-path="url(#pohc)"><rect x="10" y="80" width="380" height="310" fill="url(#opeve${"poh"})"/><path d="M10 250 L90 220 L170 244 L260 210 L390 236 L390 300 L10 300Z" fill="#4A4060" opacity=".8"/>` +
+        `<rect x="10" y="300" width="380" height="100" fill="#5A6A3A"/><path d="M10 360 Q120 344 220 362 Q320 378 390 352 L390 400 L10 400Z" fill="#3A6A8A"/>` +
+        `<ellipse class="ohspot" cx="120" cy="250" rx="120" ry="170" fill="url(#opspotpoh)" opacity=".9"/>` +
+        fig("harg", "up", 120, 384, .84) +
+        `<g class="ohnug" transform="translate(76 208)"><circle r="34" fill="url(#dchpoh)" class="ohglow"/>${ok ? opNug(17) : ""}</g>` +
+        `<g class="ohlads">${fig("lister", "pockets", 262, 388, .72, true)}${fig("wtom", "pockets", 345, 392, .72, true)}</g>` +
+        `<rect class="ohshade" x="215" y="80" width="175" height="320" fill="#0A0818" opacity=".62"/>` +
+        `<g class="oharrow" opacity="0"><path d="M300 186 L300 208" stroke="#FFE27A" stroke-width="10" stroke-linecap="round"/><path d="M284 204 L300 226 L316 204Z" fill="#FFE27A"/></g></g>` +
+        `<rect x="10" y="80" width="380" height="310" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="ohtag" opacity="0"><rect x="110" y="8" width="180" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">1851</text></g>` +
+        `<g class="ohst" opacity="0"><rect x="50" y="108" width="300" height="74" rx="12" fill="#FFFFFF" fill-opacity=".92" stroke="#E5534B" stroke-width="9"/><text x="200" y="160" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#E5534B">THEY FOUND IT</text></g>`;
+    })(),
     dchook: (() => { // hook prop (180.json): see the darcy block in template.html. From frame 1: a hot desert valley with a lone wooden derrick, and at its foot a pile of gold bars glowing and half sunk in the sand; 7 YEARS tag from frame 1; on sand_cue the bars sink with a puff of sand; on nothing_cue the bars are gone and a red NOTHING stamp lands
       const ok = typeof dcDefs === "function" && typeof dcDerrick === "function";
       const bars = ok ? [[118, 332], [176, 336], [234, 332], [147, 314], [205, 314], [176, 296]].map(([x, y]) => `<g transform="translate(${x} ${y})">${dcBar(58)}</g>`).join("") : "";
