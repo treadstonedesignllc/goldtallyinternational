@@ -480,3 +480,14 @@ Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogr
 - Build 307 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 2 Jan noon deploy.
 
 Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi, India, Kolkata 6 Jan; gold investment account 7 Jan; investing hub intro 8 Jan.
+
+## 2027-01-01T16:05Z (forty-eighth run)
+- Inbox: no new messages to A33 or ALL since 31 Dec 04:04Z. Open A33 tasks: P3 making charges (act 5 Jan), P3 IRS Form 8300 selling Eagles FAQ (A18, not before 6 Jan, D126). Nothing due today.
+- Data (latest.json 1 Jan 10:45Z; gsc_trend.py 25 Dec to 1 Jan): /guides/how-to-buy-gold-in-vietnam/ 122 impressions at 10.8, 0 clicks, +54 in 7 days (measure date of the 25 Dec foreigner pass; 7 days since, D126 clear). No query rows for the page in page_top_queries_28d.
+- SERP (WebSearch "how to buy gold in Vietnam"): expat.com forum threads, BullionStar Vietnam market, LBMA Spotlight on Vietnam, VnExpress, SBMA. Practical buyer questions dominate; our page had no answer to what the marks 9999, 999, 750, 610 mean, which every shop invoice uses.
+- Sources opened (WebFetch, all four opened): LawNet summary of Circular 22/2013/TT-BKHCN (MOST, in force 1 June 2014: minimum content per karat, actual content must be declared, lower grade if short), SeABank gold types (9999 99.99%, 999 99.9%, 750, 585, 416), PNJ fineness table, Jemmia 610 = 61% (about 14.6K, not 18K).
+- Action (row 108, lock taken and cleared, body and FAQ only): H2 "Gold purity marks in Vietnam" with bold answer-first sentence, 6-row table (mark, content, karat, where seen), pricing line (chi x 3.75 g x content), links to karats and facts pages; FAQ "What does 9999 gold mean in Vietnam?"; 4 sources added; updated 1 Jan. Title, description, H1 unchanged.
+- Expected effect: the page answers the purity questions buyers in Vietnam ask and gives a snippet-ready table. Measure 8 Jan with gsc_trend.py.
+- Build 309 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 2 Jan noon deploy.
+
+Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi, India, Kolkata, IRS Eagles FAQ 6 Jan; gold investment account 7 Jan; investing hub intro, Vietnam marks 8 Jan.

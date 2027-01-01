@@ -29,6 +29,18 @@ guide("how-to-buy-gold-in-vietnam", "How to buy gold in Vietnam: SJC bars, rings
 ], "Vietnamese gold units in grams and troy ounces with example values")}
 <p>Convert other weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> for how the tael differs across Asia. Hong Kong's gold tael is slightly lighter, 37.429 g, or 71 mg less than a Vietnamese tael; see <a href="/guides/how-to-buy-gold-in-hong-kong/">how to buy gold in Hong Kong</a>. The world price in dollars is on the <a href="/gold-price/usd/">gold price in US dollars</a> page.</p>
 
+<h2>Gold purity marks in Vietnam</h2>
+<p><strong>Vietnamese shops mark gold by its gold content in parts per thousand or by karat: 9999 is 99.99% gold, 999 is 99.9%, 750 is 18 karat, 585 is 14 karat and 416 is 10 karat.</strong> Under Circular 22/2013/TT-BKHCN of the Ministry of Science and Technology, in force since 1 June 2014, gold jewellery must state its gold content accurately, and a piece classed by karat must reach the minimum content of that karat or be placed in the next lower grade.</p>
+{tbl(["Mark on the piece or invoice", "Gold content", "Karat", "Where you see it"], [
+    ["9999", "99.99%", "24K", "SJC and other tael bars, plain rings"],
+    ["999", "99.9%", "24K", "Plain rings and 24 karat jewellery"],
+    ["750", "75.0%", "18K", "Jewellery"],
+    ["610", "61.0%", "About 14.6K", "Jewellery; a local grade, not 18 karat"],
+    ["585", "58.5%", "14K", "Jewellery"],
+    ["416", "41.6%", "10K", "Jewellery"],
+], "Gold purity marks used in Vietnam with gold content and karat")}
+<p>The grade changes the price you pay and the price a shop pays back, so check that the invoice states the same grade as the mark, and price a piece by its pure gold weight: weight in chi times 3.75 g times the gold content. Some shops sell 610 gold as "18K", which it is not. Our guide to <a href="/guides/gold-karats-explained/">gold karats</a> gives every grade, and the <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists the standard fineness numbers.</p>
+
 <h2>The rules since October 2025</h2>
 <p>From 2012, Decree 24/2012/ND-CP made SJC, a state owned company, the only maker of gold bars for investment. Decree 232/2025/ND-CP, signed on 26 August 2025 and in force from 10 October 2025, ended the state monopoly on gold bar production and on importing raw gold for it. The State Bank of Vietnam now licenses gold bar production. A company needs a gold bar trading licence and charter capital of at least VND 1,000 billion, and a commercial bank needs at least VND 50,000 billion.</p>
 {tbl(["Rule", "What it says", "Source"], [
@@ -66,16 +78,21 @@ guide("how-to-buy-gold-in-vietnam", "How to buy gold in Vietnam: SJC bars, rings
       faqs=[("How many grams is one tael of gold in Vietnam?", "One tael (luong or cay) is 37.5 g, and one chi is 3.75 g, a tenth of a tael."),
             ("Can I pay cash for gold in Vietnam?", "Under Decree 232/2025/ND-CP, gold payments of VND 20 million or more a day by one customer must be made by transfer from the customer's own payment account to the trader's account."),
             ("Can foreigners buy gold in Vietnam?", "Yes. Foreigners buy from licensed gold shops and banks on the same rules as Vietnamese buyers: payments of VND 20 million or more a day must come from the buyer's own payment account, and gold bar sellers record the buyer's identity. Passport holders may not take gold bars out of Vietnam, and jewellery of 300 g or more must be declared at customs under SBV Circular 11/2014/TT-NHNN."),
+            ("What does 9999 gold mean in Vietnam?", "9999 means 99.99% gold, the purity of SJC tael bars and most plain 24 karat rings. 999 means 99.9%. Jewellery is usually marked 750 (18 karat), 585 (14 karat), 416 (10 karat) or 610, a local grade of 61% gold. Circular 22/2013/TT-BKHCN requires the gold content of jewellery to be stated accurately."),
             ("Who can sell gold bars in Vietnam?", "Licensed gold trading companies and credit institutions. Since 10 October 2025, the State Bank of Vietnam can license companies and banks that meet capital and other conditions to produce gold bars, ending SJC's monopoly."),
             ("Why is gold more expensive in Vietnam than the world price?", "Domestic bar prices have often carried a premium over the world price converted to dong. Reports put it at nearly VND 30 million per tael in March 2026 and about VND 16 million in May 2026."),
             ("Is there tax on buying gold in Vietnam?", "VAT on gold uses the direct method, on the selling price minus the purchase price, under Decree 181/2025/ND-CP. A 0.1% personal income tax on each transfer of gold bars applies from 1 July 2026, with thresholds set by decree.")],
       tools=[("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/gold-price/usd/", "Gold price in US dollars"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("1 tael (luong)", "37.5 g"), ("1 chi", "3.75 g"), ("Bank transfer from", "VND 20 million a day")],
-      howto=_vn_steps, date="2026-12-11", updated="2026-12-25", cat="howto",
+      howto=_vn_steps, date="2026-12-11", updated="2027-01-01", cat="howto",
       sources=[("LuatVietnam: State Bank of Vietnam Circular 11/2014/TT-NHNN on the carrying of gold by individuals on exit or entry", "https://english.luatvietnam.vn/circular-no-11-2014-tt-nhnn-dated-march-28-2014-of-the-state-bank-of-vietnam-regulating-on-the-carrying-of-gold-by-individuals-on-exit-or-entry-85746-doc1.html"),
                ("Index.vn (from CafeF): Customs guidance 15029/CHQ-GSQL on declaring 300 g of gold, 10 April 2026", "https://index.vn/en/news/customs-warns-that-carrying-300g-of-gold-on-entry-requires-declaration-and-proof-of-origin-if-exceeding-the-duty-free-limit"),
                ("LuatVietnam: Decree 232/2025/ND-CP amending Decree 24/2012/ND-CP on gold trading", "https://english.luatvietnam.vn/decree-no-232-2025-nd-cp-dated-august-26-2025-of-the-government-amending-and-supplementing-a-number-of-articles-of-the-governments-decree-no-24-20-409841-doc1.html"),
                ("Government of Viet Nam news portal: Viet Nam ends state monopoly on gold bar production", "https://en.baochinhphu.vn/viet-nam-ends-state-monopoly-on-gold-bar-production-111250827103547476.htm"),
+               ("LawNet: Circular 22/2013/TT-BKHCN, quality requirements for gold jewellery from 1 June 2014", "https://lawnet.vn/thong-tin-phap-luat/en/chinh-sach-moi/announcement-of-quality-requirements-for-gold-jewelry-in-vietnam-from-june-1-2014-145777.html"),
+               ("SeABank: Types of gold on the Vietnamese market (9999, 999, 750, 585, 416)", "https://www.seabank.com.vn/en/tin-tuc/tu-van-dich-vu/tu-van--meo/cac-loai-vang-tren-thi-truong-nhung-dac-diem-va-cach-phan-biet-ban-can-biet"),
+               ("PNJ: Gold fineness and hallmarks by karat", "https://export.pnj.com.vn/?p=6713"),
+               ("Jemmia: What is 610 gold (61% gold content)", "https://jemmia.vn/blogs/gold/what-is-610-gold-updated-610-gold-price-today"),
                ("LuatVietnam: Decree 181/2025/ND-CP detailing the Law on Value Added Tax", "https://english.luatvietnam.vn/thue/decree-181-2025-nd-cp-detailing-the-law-on-value-added-tax-404357-d1.html"),
                ("LBMA: Spotlight on Vietnam, chapter 3, jewellery demand and physical investment", "https://www.lbma.org.uk/publications/spotlight-on-vietnam/chapter-3-jewellery-demand-physical-investment"),
                ("VnExpress International: Bank transfers mandatory for gold transactions (October 2025)", "https://e.vnexpress.net/news/business/markets/bank-transfers-mandatory-for-gold-transactions-exceeding-760-4949831.html"),
