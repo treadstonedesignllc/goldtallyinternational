@@ -769,7 +769,7 @@ Notes:
 | /guides/gold-price-2026/ (hero added) | 500 | 908 | 0.001 | 8 | 89 | img |
 
 Notes:
-- All 20 pages within budget, no render-blocking files, no site change. 2 Jan noon queue (Hindi 916, /usd/ per gram, /tools/ hub, coin melt tool, Hong Kong, Vietnam, clean jewellery) adds no weight beyond its templates; /tools/ .tbl-stack CSS costs 0 KB gzip on /tools/ (70, was 66 on 31 Dec with site.css growth across all pages about 1 to 2 KB).
+- All 20 pages within budget, no render-blocking files, no site change. 2 Jan noon queue (Hindi 916, /usd/ per gram, /tools/ hub, coin melt tool, Hong Kong, Vietnam, clean jewellery) adds no weight beyond its templates; /tools/ rose from 66 to 70 KB gzip with the rewrite and .tbl-stack CSS; most other pages rose about 1 KB.
 - Heaviest page is now /guides/how-to-clean-gold-jewellery/ at 128 KB gzip (55 KB hero, 1,292 ms LCP), 22 KB under budget; 916 guide 123 KB. Watch both.
 - Gold in 2026 now has a hero image: 89 KB (72 before), LCP 908 ms.
 - Images (A14): 148 phone copies in /img/guides/800/ (145 last run), largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB.
