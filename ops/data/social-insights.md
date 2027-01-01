@@ -1,6 +1,12 @@
 # Social insights (A42): what to make more of
 
-Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-31. Evidence is still thin (about 85 measured reels); this page will change as the numbers come in.
+Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2027-01-01. Evidence is still thin (about 85 measured reels); this page will change as the numbers come in.
+
+## 1 Jan update (Postiz 10:49Z)
+- **Stamp reels keep winning on Instagram.** 174 (US 14K stamp) 312 views, 1 save, 1 share: the first reel since 165 in the top 10. 181 Portuguese 800 (156) and 182 British duty mark (164) both passed 150 within 11 h. 178 14KP (135 at 21 h) was the weakest: "plumb" is a US trade word few viewers have on their own gold. Pick marks people actually find on jewellery they own (a number, a country mark, a retired standard).
+- **On YouTube the old stamp Shorts compound** (136 +12, 118 +9 in a day) while crime Shorts stop within a day. E31: normal-slot crime median 3 on YouTube, the fifth batch under 10.
+- **Story reels live or die in the first 2 seconds.** 171 (Mel Fisher) was delivered normally but 66.7% of its first viewers skipped (162 Henderson: 33.3%, 180 views). 171 opened on a long search ("He searched 16 years..."); 162 opened on one decisive act ("One insult made sure he never got rich"). Open story reels on the moment that decides the fortune, not on the years before it.
+- **Slot 7 crime is our weakest Instagram slot** (175 13, 157 13, 148 29); 166 (police squad, 225) is the exception. A crime pitch headed for slot 7 should have an object the viewer could own or touch in frame 1.
 
 ## 31 Dec update (Postiz 10:50Z)
 - **Stamp reels win on both platforms.** 174 "In the US, a 14K stamp isn't meant to stand alone": 217 Instagram in about 5 h, 34% skip, the fastest start since 165. 118 (925 stamp) now 147 on YouTube and still climbing; 136 108, 142 104. Keep feeding the "stamp that lies" pattern below: one mark the viewer can find on their own ring, the legal meaning with the number, the surprise.
