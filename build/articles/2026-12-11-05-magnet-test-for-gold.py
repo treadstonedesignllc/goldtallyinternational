@@ -1,4 +1,4 @@
-_PUR = {24: 1.0, 22: 0.9167, 21: 0.875, 18: 0.75, 14: 0.585, 10: 0.417, 9: 0.375}
+_PUR = {24: 0.999, 22: 0.9167, 21: 0.875, 18: 0.75, 14: 0.585, 10: 0.417, 9: 0.375}
 _MARK = {24: "999", 22: "916", 21: "875", 18: "750", 14: "585", 10: "417", 9: "375"}
 _alloy = [[f"{k}K", _MARK[k], f"{_PUR[k] * 100:.1f}%", f"{100 - _PUR[k] * 100:.1f}%", f"{10 * (1 - _PUR[k]):.2f} g"] for k in (24, 22, 21, 18, 14, 10, 9)]
 
@@ -62,7 +62,8 @@ guide("magnet-test-for-gold", "How to Tell If Gold Is Real With a Magnet: The Ma
             ("Is white gold magnetic?", "Gold alloys made with silver are non magnetic, as Bullion By Post notes. If a white gold piece is pulled firmly by a magnet, have it tested by a jeweller.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/22k/", "22K gold price today")],
       keyfigs=[("Gold's response", "Diamagnetic"), ("Proves real gold?", "No"), ("Proves not solid gold?", "Yes, if strongly attracted")],
-      date="2026-12-11", updated="2026-12-28",
+      date="2026-12-11", updated="2027-01-01",
+      corrections=[("2027-01-01", "The karat table gave 24K, fineness mark 999, as 100.0% gold with 0.0% other metals and 0.00 g of other metal in a 10 g piece. A 999 mark means 99.9% gold, so the row now reads 99.9% gold, 0.1% other metals and 0.01 g.")],
       sources=[("University of Illinois, Ask the Van: Is gold magnetic?", "https://van.physics.illinois.edu/qa/listing.php?id=378"),
                ("University of Illinois, Ask the Van: Diamagnetic gold?", "https://van.physics.illinois.edu/ask/listing/17267"),
                ("University of Illinois, Ask the Van: Magnetic test for gold?", "https://van.physics.illinois.edu/ask/listing/16445"),
