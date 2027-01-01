@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2027-01-01T01:16Z",
+ "checked_at": "2027-01-01T08:08Z",
  "range": [
   "2026-12-25",
   "2027-01-01"
@@ -13,20 +13,20 @@
   },
   {
    "key": "2027-01-01",
-   "pageviews": 11,
-   "visits": 11
+   "pageviews": 24,
+   "visits": 24
   }
  ],
  "top_pages": [
   {
+   "key": "/",
+   "pageviews": 13,
+   "visits": 11
+  },
+  {
    "key": "/gold-market-report/2026-12-31/",
    "pageviews": 12,
    "visits": 12
-  },
-  {
-   "key": "/",
-   "pageviews": 8,
-   "visits": 6
   },
   {
    "key": "/gold-price/usd/",
@@ -34,14 +34,24 @@
    "visits": 4
   },
   {
+   "key": "/guides/how-to-store-gold-safely/",
+   "pageviews": 3,
+   "visits": 3
+  },
+  {
+   "key": "/gold-market-report/2026-12-25/",
+   "pageviews": 3,
+   "visits": 3
+  },
+  {
    "key": "/guides/gold-karats-explained/",
    "pageviews": 3,
    "visits": 3
   },
   {
-   "key": "/guides/how-to-store-gold-safely/",
-   "pageviews": 3,
-   "visits": 3
+   "key": "/guides/how-to-buy-gold-in-the-uk/",
+   "pageviews": 2,
+   "visits": 2
   },
   {
    "key": "/guides/gold-hallmarks-explained/",
@@ -49,12 +59,12 @@
    "visits": 2
   },
   {
-   "key": "/guides/how-to-understand-gold-mining-stocks/",
+   "key": "/guides/bringing-gold-to-kenya/",
    "pageviews": 2,
    "visits": 2
   },
   {
-   "key": "/guides/how-to-buy-gold-in-the-uk/",
+   "key": "/guides/how-to-understand-gold-mining-stocks/",
    "pageviews": 2,
    "visits": 2
   },
@@ -69,9 +79,9 @@
    "visits": 2
   },
   {
-   "key": "/guides/bringing-gold-to-nepal/",
+   "key": "/guides/",
    "pageviews": 1,
-   "visits": 1
+   "visits": 0
   },
   {
    "key": "/gold-price/bdt/",
@@ -79,17 +89,22 @@
    "visits": 1
   },
   {
-   "key": "/gold-price/idr/",
+   "key": "/tools/gold-unit-converter/",
    "pageviews": 1,
    "visits": 1
   },
   {
-   "key": "/guides/how-to-buy-gold-in-bangladesh/",
+   "key": "/gold-price/cny/",
    "pageviews": 1,
    "visits": 1
   },
   {
-   "key": "/guides/bringing-gold-to-indonesia/",
+   "key": "/guides/how-to-buy-gold-in-the-philippines/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "/guides/topics/karats-and-purity/",
    "pageviews": 1,
    "visits": 1
   },
@@ -104,12 +119,12 @@
    "visits": 1
   },
   {
-   "key": "/gold-price/eur/",
+   "key": "/gold-price/cad/",
    "pageviews": 1,
    "visits": 1
   },
   {
-   "key": "/guides/topics/karats-and-purity/",
+   "key": "/guides/bringing-gold-to-nepal/",
    "pageviews": 1,
    "visits": 1
   },
@@ -124,14 +139,14 @@
    "visits": 1
   },
   {
-   "key": "/gold-price/cad/",
+   "key": "/guides/how-to-buy-gold-in-bangladesh/",
    "pageviews": 1,
    "visits": 1
   },
   {
-   "key": "/guides/",
+   "key": "/guides/bringing-gold-to-indonesia/",
    "pageviews": 1,
-   "visits": 0
+   "visits": 1
   },
   {
    "key": "/gold-price/brl/",
@@ -164,7 +179,7 @@
    "visits": 1
   },
   {
-   "key": "/guides/bringing-gold-to-kenya/",
+   "key": "/gold-price/eur/",
    "pageviews": 1,
    "visits": 1
   },
@@ -189,12 +204,22 @@
    "visits": 1
   },
   {
+   "key": "/guides/how-to-buy-gold-coins/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "/guides/gold-rate-in-jaipur-today/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
    "key": "/gold-price/omr/",
    "pageviews": 1,
    "visits": 1
   },
   {
-   "key": "/tools/gold-unit-converter/",
+   "key": "/gold-price/idr/",
    "pageviews": 1,
    "visits": 1
   }
@@ -202,8 +227,8 @@
  "referrers": [
   {
    "key": "",
-   "pageviews": 49,
-   "visits": 49
+   "pageviews": 59,
+   "visits": 59
   },
   {
    "key": "www.goldtallyinternational.com",
@@ -211,31 +236,41 @@
    "visits": 0
   },
   {
+   "key": "www.google.com",
+   "pageviews": 6,
+   "visits": 6
+  },
+  {
    "key": "ahrefs.com",
    "pageviews": 5,
    "visits": 5
   },
   {
-   "key": "www.google.com",
-   "pageviews": 4,
-   "visits": 4
-  },
-  {
    "key": "m.facebook.com",
    "pageviews": 2,
    "visits": 2
+  },
+  {
+   "key": "m.baidu.com",
+   "pageviews": 1,
+   "visits": 1
   }
  ],
  "countries": [
   {
    "key": "US",
-   "pageviews": 14,
-   "visits": 14
+   "pageviews": 22,
+   "visits": 22
   },
   {
    "key": "BD",
    "pageviews": 9,
    "visits": 4
+  },
+  {
+   "key": "CN",
+   "pageviews": 7,
+   "visits": 7
   },
   {
    "key": "KW",
@@ -246,11 +281,6 @@
    "key": "TW",
    "pageviews": 6,
    "visits": 6
-  },
-  {
-   "key": "CN",
-   "pageviews": 5,
-   "visits": 5
   },
   {
    "key": "PK",
@@ -278,6 +308,11 @@
    "visits": 2
   },
   {
+   "key": "DE",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
    "key": "BR",
    "pageviews": 1,
    "visits": 1
@@ -289,6 +324,11 @@
   },
   {
    "key": "PT",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "PH",
    "pageviews": 1,
    "visits": 1
   },
@@ -318,7 +358,7 @@
    "visits": 1
   },
   {
-   "key": "DE",
+   "key": "IN",
    "pageviews": 1,
    "visits": 1
   }
@@ -326,13 +366,250 @@
  "devices": [
   {
    "key": "desktop",
-   "pageviews": 43,
-   "visits": 38
+   "pageviews": 53,
+   "visits": 48
   },
   {
    "key": "mobile",
-   "pageviews": 23,
-   "visits": 22
+   "pageviews": 26,
+   "visits": 25
+  }
+ ],
+ "referrer_pages": [
+  {
+   "key": " /",
+   "pageviews": 10,
+   "visits": 10
+  },
+  {
+   "key": " /gold-market-report/2026-12-31/",
+   "pageviews": 8,
+   "visits": 8
+  },
+  {
+   "key": " /gold-price/usd/",
+   "pageviews": 4,
+   "visits": 4
+  },
+  {
+   "key": " /gold-market-report/2026-12-25/",
+   "pageviews": 3,
+   "visits": 3
+  },
+  {
+   "key": " /guides/how-to-store-gold-safely/",
+   "pageviews": 3,
+   "visits": 3
+  },
+  {
+   "key": " /guides/how-to-understand-gold-mining-stocks/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": "ahrefs.com /guides/gold-karats-explained/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": "ahrefs.com /guides/how-to-buy-gold-in-the-uk/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": "www.google.com /guides/bringing-gold-to-kenya/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": "www.goldtallyinternational.com /",
+   "pageviews": 2,
+   "visits": 0
+  },
+  {
+   "key": " /guides/how-to-declare-gold-at-customs/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": "www.google.com /gold-market-report/2026-12-31/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": "m.facebook.com /gold-market-report/2026-12-31/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": " /guides/gold-hallmarks-explained/",
+   "pageviews": 2,
+   "visits": 2
+  },
+  {
+   "key": " /gold-price/omr/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/gold-rate-in-jaipur-today/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "www.goldtallyinternational.com /guides/",
+   "pageviews": 1,
+   "visits": 0
+  },
+  {
+   "key": "www.google.com /guides/bringing-gold-to-indonesia/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/idr/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/how-to-buy-gold-in-saudi-arabia/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/eur/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/cad/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/how-to-buy-gold-coins/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/gold-rate-in-colombo-today/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "www.goldtallyinternational.com /ar/gold-price/sar/",
+   "pageviews": 1,
+   "visits": 0
+  },
+  {
+   "key": " /guides/gold-facts-and-figures/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/gbp/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/how-to-buy-gold-in-the-philippines/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "www.goldtallyinternational.com /gold-market-signal/",
+   "pageviews": 1,
+   "visits": 0
+  },
+  {
+   "key": "www.goldtallyinternational.com /guides/reserve-bank-of-australia-gold-sale/",
+   "pageviews": 1,
+   "visits": 0
+  },
+  {
+   "key": " /tools/gold-unit-converter/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "ahrefs.com /guides/gold-rate-in-peshawar-today/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/reserve-bank-of-australia-gold-sale/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/brl/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/bdt/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/gold-karats-explained/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/aed/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/try/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/sar/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/php/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/topics/karats-and-purity/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "www.google.com /",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": "m.baidu.com /gold-price/cny/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/how-to-buy-gold-in-bangladesh/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/gold-etfs-explained/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /gold-price/sgd/",
+   "pageviews": 1,
+   "visits": 1
+  },
+  {
+   "key": " /guides/bringing-gold-to-nepal/",
+   "pageviews": 1,
+   "visits": 1
   }
  ]
 }
