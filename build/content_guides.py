@@ -1379,6 +1379,9 @@ _AZ = sorted(G, key=lambda x: x["title"].lower())
 # /guides/ under about 300 links at any size, every guide within 3 clicks of the homepage, and gives every guide a
 # breadcrumb Home > Guides > <cluster> > <guide>. Hub titles are "guides" collection titles, so they never compete
 # with the pillar, which stays the page that answers the topic.
+# A31 2027-01-01 (task 202612310523): the topic lists keep the OLDEST HUB_CAP guides of a cluster, not the newest.
+# The newest guides already get /guides/ links from the "How-to guides" and "Latest articles" card rows, and newest
+# first rotated proven pages off /guides/ at every publish (buying: 16 dropped, 7 clicks, 1,643 impressions in 28 days).
 HUB_MIN = 8
 HUB_CAP = 24
 HUBS = {
@@ -1460,7 +1463,7 @@ def _topic_sections():
         rest = [x for x in items if not pl or pl[0] != f'/guides/{x["slug"]}/']
         shown = rest
         if hub and len(rest) > HUB_CAP:
-            keep = set(x["slug"] for x in sorted(rest, key=lambda x: (x["date"], x["seq"]), reverse=True)[:HUB_CAP])
+            keep = set(x["slug"] for x in sorted(rest, key=lambda x: (x["date"], x["seq"]))[:HUB_CAP])
             shown = [x for x in rest if x["slug"] in keep]
         lis = []
         if pl:
