@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T06:17:00Z",
-  "price_note": "Spot gold was $3,549.95 an ounce at 6:00 a.m. Eastern on Thursday 31 December, USA Today reported, and front-month gold futures later settled 1.8% higher at $3,584.70, leaving gold down 17% for 2026, Dow Jones reported; markets are closed for New Year's Day on Friday 1 January.",
+  "updated": "2027-01-01T12:15:00Z",
+  "price_note": "Spot gold was $3,549.95 an ounce at 6:00 a.m. Eastern on Thursday 31 December, USA Today reported, the latest spot quote found with markets closed for New Year's Day on Friday 1 January; gold ended 2026 about 37% below its January record of $5,594.82, Reuters reported, and MCX gold futures in India were up 0.01% at 1,24,230 rupees per 10 grams on 1 January, Business Today reported.",
   "fundamental": {
     "score": -0.48,
     "confidence": "Medium"
   },
-  "headline": "Trump says Iran strikes are not imminent as a tanker is hit off Oman; markets are shut for New Year's Day",
-  "summary": "Trump said on New Year's Eve that there is \"nothing imminent\" on renewed strikes against Iran, while adding that Iran is \"misbehaving\", and US Central Command denied reports of US strikes after explosions were heard near Bandar Abbas. Shipping risk remains: a tanker reported an explosion from an unknown projectile 9 nautical miles north of Oman's Sohar, UKMTO said, and Iran's foreign minister said Tehran is \"ready for war\". On the bearish side, the Fed minutes say further rate increases would likely be appropriate, the US 10-year Treasury yield closed 2026 at 5.21% and the dollar index rose 9% in 2026. Bearish weight is 3 + 2 + 2 = 7 and bullish weight 2 + 1 = 3, with 1 neutral, a total of 11, a raw reading of -0.73, adjusted by 0.25 towards zero to -0.48 because a January rate rise is already widely expected; confidence is medium. The reading is unchanged from the last brief (-0.48); markets are closed on 1 January, so no new price, yield or central bank buying figure was found in this run.",
+  "headline": "Iran's navy says two tankers hit mines in Hormuz as Tehran prepares to host five regional foreign ministers",
+  "summary": "Iran's navy said two oil tankers exploded after hitting mines in the Strait of Hormuz on 1 January, Al Jazeera reported, after a tanker was hit by an unknown projectile off Oman's Sohar, UKMTO said. Iran's state TV said the foreign ministers of Turkiye, Pakistan, Egypt, Saudi Arabia and Qatar are expected in Tehran for regional security talks, with no date set, and Trump said on 31 December there is \"nothing imminent\" on new strikes. On the bearish side, the Fed minutes say further rate increases would likely be appropriate, the US 10-year Treasury yield closed 2026 at 5.21% and the dollar index rose 9.32% in 2026, Reuters reported. Bearish weight is 3 + 2 + 2 = 7 and bullish weight 2 + 1 = 3, with 1 neutral, a total of 11, a raw reading of -0.73, adjusted by 0.25 towards zero to -0.48 because a January rate rise is already widely expected; confidence is medium. The reading is unchanged from the last brief (-0.48); markets are closed on 1 January, so no new price, yield or central bank buying figure was found in this run.",
   "factors": [
     {
       "name": "US interest rates",
@@ -32,20 +32,20 @@
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar index rose 9% in 2026 and ended the year at its strongest level since March 2025, Business Insider reported. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
+      "detail": "The US dollar index rose 9.32% in 2026, Reuters reported, and ended the year at its strongest level since March 2025, Business Insider reported. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
       "source": {
-        "title": "Business Insider (AOL): The S&P 500 just finished the year up 6%. Here's the full market scorecard.",
-        "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html"
+        "title": "Reuters (Business Standard): Oil top gainer among commodities in 2026, precious metals take a beating",
+        "url": "https://www.business-standard.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-126123100202_1.html"
       }
     },
     {
       "name": "Iran tensions and Gulf shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Trump told reporters at Mar-a-Lago on 31 December: \"Nothing imminent, but Iran is misbehaving,\" The Jerusalem Post reported, and US Central Command called reports of US strikes in Iran \"fake news\" after explosions were heard near Bandar Abbas. Attacks on shipping continue: a tanker reported an explosion caused by an unknown projectile 9 nautical miles north of Sohar, Oman, with no casualties reported, UKMTO said, according to Reuters. Risk to Gulf energy routes usually supports demand for safe assets.",
+      "detail": "Iran's navy said two oil tankers exploded after hitting mines in the Strait of Hormuz on 1 January, Al Jazeera reported, after a tanker reported an explosion from an unknown projectile 9 nautical miles north of Sohar, Oman, UKMTO said. Trump said on 31 December: \"Nothing imminent, but Iran is misbehaving.\" Iran's state TV said five regional foreign ministers are expected in Tehran for security talks, with no date given. Risk to Gulf energy routes usually supports demand for safe assets.",
       "source": {
-        "title": "The Jerusalem Post: Donald Trump says new Iran strikes are not imminent, accuses Tehran of 'misbehaving'",
-        "url": "https://www.jpost.com/international/article-920024"
+        "title": "Al Jazeera: Iran war live: 2 tankers reported hit in Hormuz; Tehran to host talks",
+        "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
       }
     },
     {
@@ -62,14 +62,38 @@
       "name": "Oil prices and the holiday break",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Brent crude rose 7.1% to settle at $90.33 a barrel on 31 December after a report that Trump is considering major strikes on Iran, AP reported, and Dow Jones said Brent gained 48% in 2026. Higher oil can support gold as an inflation hedge, but the Fed minutes say high energy prices kept inflation elevated, which supports further rate rises. US stock, bond and futures markets are closed on 1 January, so holiday trading is thin.",
+      "detail": "Brent and US WTI crude ended 2026 up about 48% and 41%, their biggest annual rises since 2021, Reuters reported, and AP said Brent settled 7.1% higher at $90.33 a barrel on 31 December. Higher oil can support gold as an inflation hedge, but the Fed minutes say high energy prices kept inflation elevated, which supports further rate rises. US stock, bond and futures markets are closed on 1 January, so holiday trading is thin.",
       "source": {
-        "title": "AP (Springfield News-Sun): Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-        "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
+        "title": "Reuters (Business Standard): Oil top gainer among commodities in 2026, precious metals take a beating",
+        "url": "https://www.business-standard.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-126123100202_1.html"
       }
     }
   ],
   "news": [
+    {
+      "date": "2027-01-01",
+      "title": "Iran's navy says two oil tankers exploded after hitting mines in the Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+      "impact": "bullish",
+      "why": "Mines in the main Gulf oil route raise risk to energy supply, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Iran says the foreign ministers of Turkiye, Pakistan, Egypt, Saudi Arabia and Qatar are expected in Tehran for regional security talks",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+      "impact": "neutral",
+      "why": "Regional talks could ease tensions or confirm the risk; no date has been given."
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Gold ends 2026 about 37% below its January record of $5,594.82 an ounce while Brent gains about 48% and the dollar index 9.32%",
+      "source": "Reuters (Business Standard)",
+      "url": "https://www.business-standard.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-126123100202_1.html",
+      "impact": "neutral",
+      "why": "A strong dollar and higher rates weighed on gold in 2026, while oil gained on Gulf supply risk."
+    },
     {
       "date": "2027-01-01",
       "title": "Trump says there is \"nothing imminent\" on new Iran strikes but that Iran is \"misbehaving\"; US Central Command denies reports of US strikes",
@@ -87,36 +111,12 @@
       "why": "Attacks on Gulf shipping keep risk to energy routes in view, which usually supports demand for safe assets."
     },
     {
-      "date": "2027-01-01",
-      "title": "Iran's foreign minister says Tehran is \"ready for war\" as regional foreign ministers plan a visit to Tehran",
-      "source": "Al Jazeera and Reuters",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
-      "impact": "bullish",
-      "why": "Axios reported that the foreign ministers of Qatar, Turkiye, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday; talks could ease or confirm the risk."
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Gold futures settle 1.8% higher at $3,584.70 on the last day of 2026 but lose 17% for the year; silver rises 5.4% and loses 39%",
-      "source": "Dow Jones Newswires (via Tiger Brokers)",
-      "url": "https://www.itiger.com/news/2700213058",
-      "impact": "neutral",
-      "why": "The final-day rally came with a broad metals rise, while the annual loss was gold's $740.90 an ounce drop in 2026."
-    },
-    {
       "date": "2026-12-31",
       "title": "The US 10-year Treasury yield closes 2026 at 5.21%, its first year-end close above 5% since 2001",
       "source": "Advisor Perspectives",
       "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026",
       "impact": "bearish",
       "why": "Higher bond yields raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-31",
-      "title": "The US dollar index ends 2026 up 9%, at its strongest level since March 2025",
-      "source": "Business Insider (AOL)",
-      "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html",
-      "impact": "bearish",
-      "why": "A stronger dollar makes gold more expensive in other currencies."
     },
     {
       "date": "2026-12-30",
@@ -160,15 +160,11 @@
   "watch": [
     "Expectations for the Fed's 26 and 27 January decision after the minutes said further rate increases would likely be appropriate.",
     "Whether the US 10-year Treasury yield stays above 5% and the dollar holds its 2026 gains when US markets reopen on 2 January.",
-    "Whether Trump's \"nothing imminent\" remark holds, and what comes of the regional foreign ministers' planned visit to Tehran on Sunday.",
-    "Further attacks on tankers around the Strait of Hormuz and the Gulf of Oman.",
+    "Further reports of mines or attacks on tankers in the Strait of Hormuz and the Gulf of Oman.",
+    "Whether Trump's \"nothing imminent\" remark holds, and the date and outcome of the five regional foreign ministers' talks in Tehran.",
     "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January, CPI on 13 January and PPI on 14 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-17T12:20:00Z",
-      "fundamental": -0.55
-    },
     {
       "updated": "2026-12-17T18:22:00Z",
       "fundamental": -0.67
@@ -403,6 +399,10 @@
     },
     {
       "updated": "2027-01-01T06:17:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-01T12:15:00Z",
       "fundamental": -0.48
     }
   ]
