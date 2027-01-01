@@ -1,61 +1,61 @@
 # General Manager's report
 
-Run: 2027-01-01T17:31Z to about 17:50Z (23:31 Dhaka, Friday 1 January 2027). A40 run 90. CEO orders of 1 Jan 07:11 Dhaka (the 23:31 items and every-run items), owner decision 127 and the standing orders.
+Run: 2027-01-01T23:31Z to about 23:50Z (05:31 Dhaka, Saturday 2 January 2027). A40 run 91. CEO orders of 1 Jan 07:11 Dhaka (every-run items 4, 9, 10), owner decision 127 and the standing orders. The CEO morning review (01:11Z) closes the 1 Jan orders; all 23:31 items were answered in run 90.
 
-**No ALARM, no billing message.** Deploy watch last line still "2027-01-01T08:37Z ok" (b74f2ce, all seven named commits, reported at 17:31). Every Actions run since 11:30Z succeeded (Reels x2, FX, Post reels x2, Search Console 16:42Z, Pins 16:48Z).
+**No ALARM, no billing message.** Deploy watch last line "2027-01-01T08:37Z ok" (b74f2ce); next deploy 2 Jan noon, watch about 08:40Z. Actions since 17:30Z: Search Console 22:32Z and FX 19:04Z, both success.
 
 ## January targets (MEETING_2026-12-31 section 4)
-| Target | 1 Jan 23:31 Dhaka | 31 Jan |
+| Target | 2 Jan 05:31 Dhaka | 31 Jan |
 |---|---|---|
-| Google clicks, 7 days | 14 (pull 16:42Z) | 35 |
+| Google clicks, 7 days | 15 (pull 22:32Z) | 35 |
 | Pages with a Google click, 28 days | 41 | 60 |
 | Real visitors a day (Cloudflare) | 49 (31 Dec, full day; no newer pull) | baseline by 7 Jan, then +50% |
-| Mobile share of clicks | 70% (57 of 81) | 70% or more |
-| Tier 1 pages live from the queue | 1 page + scrap calculator (USD per gram and coin melt tool go live 2 Jan) | 6 |
+| Mobile share of clicks | 71% (58 of 82) | 70% or more |
+| Tier 1 pages live from the queue | 1 page + scrap calculator (USD per gram and coin melt tool go live at noon today) | 6 |
 | Real referring domains (not spam) | 2 | 6 |
 | Instagram views, 7 days | 5,310 (A42, 1 Jan) | 10,000 |
 | Reel slots lost | 0 on 1 Jan (9 of 9) | 0 |
 
-**Real visitors (Cloudflare, cf/latest.json checked_at 2027-01-01T08:08Z, no newer pull):** 31 Dec 49 visits; 1 Jan so far 24; 7 days 73. Top pages: / 11, /gold-market-report/2026-12-31/ 12, /gold-price/usd/ 4. Referrers: none 59, www.google.com 6, ahrefs.com 5.
+**Real visitors (Cloudflare, cf/latest.json checked_at 2027-01-01T08:08Z, no newer pull; Data feeds runs 00:17Z):** 31 Dec 49 visits; 7 days 73. Top pages: /gold-market-report/2026-12-31/ 12, / 11, /gold-price/usd/ 4. Referrers: none 59, www.google.com 6, ahrefs.com 5.
 
-## Search Console (latest.json checked_at 2027-01-01T16:42Z)
-- 28 days: **81 clicks (0), 65,910 impressions (+437), CTR 0.12%, 41 pages with a click (0)**, 268 with impressions (+6). **Without /gold-price/brl/ (D128): 39,120 impressions, CTR 0.21%** (BRL 26,790 at 7.4, 0 clicks).
-- 7 days: **14 of 16,612** (same clicks). 1 Jan first data: 0 of 292 (partial). Weeks: 25 to 31 Dec 14 vs 18 to 24 Dec 18 vs 11 to 17 Dec 43.
-- **No page gained or lost a click.** 6 pages with a first impression (Krugerrand buying guide, Pune, Manila, Hindi selling guide, storing hub, 31 Dec report).
-- New 7-day queries: "10 tola gold price" 5 at 63.4, "where to keep gold safe" 5 at 27.8, "gold rate in saudi arabia" 4 at 73.0. Head terms flat ("gold price for today" 2,810 at 7.0).
-- **Sitemap read by Google 1 Jan 11:42Z: 293 submitted (was 301), 0 errors.** Expected: D115 took 12 noindexed price pages out, 4 new pages in.
-- Arabic (D127) day 2: unchanged (egp 2 clicks, 199 at 27.7; aed 12 at 78.7; sar 9 at 70.6). Bing: no Arabic query.
-- Tasks: A33 P3 (storage guide answers "where to keep gold safe"), A32 P3 (10 tola line on /pkr/), note on A32 Saudi P3.
+## Search Console (latest.json checked_at 2027-01-01T22:32Z)
+- 28 days: **82 clicks (+1), 66,410 impressions (+500), CTR 0.12%, 41 pages with a click (0)**, 271 with impressions (+3). **Without /gold-price/brl/ (D128): 39,414 impressions, CTR 0.21%** (BRL 26,996 at 7.4, 0 clicks).
+- 7 days: **15 of 17,112** (was 14). 1 Jan first click: 1 of 792 (partial). Weeks: 26 Dec to 1 Jan 15 vs 19 to 25 Dec 13 vs 12 to 18 Dec 43.
+- **Click change: /guides/bringing-gold-to-indonesia/ 3 to 4** (53 at 3.2, protected). None lost. First impressions: selling a gold certificate (14 at 21.4), Ghana buying guide, selling gold in India.
+- New queries: "gold safe deposit box" 7 at 85.1, "what is the minimum amount to invest in gold and silver" 6 at 9.0, "gold investment plan" 4 at 7.8, Arabic "غرام الذهب في تركيا" 5 at 38.8. Head terms flat ("gold price for today" 2,878 at 6.9).
+- Sitemap: 293 submitted, read 1 Jan 11:42Z, 0 errors.
+- Arabic (D127) day 3: /ar/ pages unchanged (egp 2 clicks, 199 at 27.7; aed 12 at 78.7; sar 9 at 70.6); Arabic Turkey queries land on English /gold-price/try/. Bing: no Arabic query. CEO requested indexing for the three /ar/ pages at 03:00 Dhaka.
+- Tasks: note on A33 P3 (safe deposit box queries on the storage guide), A20 P3 202701012331 (map the two page-one investing queries), A12 P3 202701012331 (log Arabic Turkey demand; no page unless 30 impressions by 14 Jan), note on A21 Arabic task.
 
-## CEO orders (1 Jan, 23:31 items)
-- **2 (D125 quote):** dist/site holds netlify.toml and netlify/, served as 404 only by src/static/_redirects lines 8 and 9 (A05); CEO confirmed live. **/package.json is published too and no rule covers it** (names @netlify/blobs, no secret): A05 fix proposal 2 Jan.
-- **5 Tier 1 day one:** A52 bcaee3e queue of 15 rows (Bing 1 Jan: per gram US 2,820, 14k per gram 2,544, scrap calculator 3,573); A53 9c67f95 /usd/ per-gram section (Bing 2,820, GSC 2,324 at 16.5), head unchanged; A54 fc52b22 coin melt tool (Bing "golden eagle coins" 6,286). Only other head change: /tools/ description "Thirteen" to "Fourteen" (not protected).
-- **6 Reels 1 Jan:** 7 of 7 finished (done.md; Drive not readable from the repo), 7 of 7 scheduled (posted-reels.json 184 to 192), slot 8 #186 and slot 9 #188 done and scheduled. 0 NOTE docs, 0 lost, no unscored build.
-- **8 #180:** no 24 h reading yet (next social pull about 01:50Z 2 Jan, A48). At 18.3 h: YT 3 vs 3.5 median (0.86x), IG 115 vs 136 (0.85x), under on both. D112 0 of 1 (provisional), target 4 of 7.
-- **4, 9, 10 done:** numbers above; no click change; freeze holds 5758dce to HEAD, no A43 or A44 commit.
+## CEO orders (1 Jan, every-run items)
+- **4:** 82 of 66,410; without BRL 39,414 at 0.21%.
+- **9:** Indonesia customs guide +1; none lost; no title moved.
+- **10:** ab23997 to HEAD ef3bf73: body and data only (A02 Hong Kong, A03 clean jewellery); no A43 or A44 commit.
+- **8:** #180 24 h still pending (no social pull since 10:49Z 1 Jan); A48 reads it after the 2 Jan pull. At 18.3 h it was under the median on both (0.86x YT, 0.85x IG). D112 0 of 1, provisional.
 
 ## Top 5 priorities (ops/BOARD.md)
-1. Win clicks on pages Google knows: answer the exact new queries in the body (A33, A32); D129 list by 4 Jan (A41).
-2. Tier 1 US cluster, body only to 4 Jan (A53 /14k/ next).
-3. Reels 9 of 9 again on 2 Jan; [crime] refill (A13 P1, 3 unused).
-4. Deploy and safety: 2 Jan noon deploy; D125 and /package.json (A05).
+1. Win clicks on pages Google knows: body answers to exact queries (A33, A32, A20); D129 title-test list by 4 Jan (A41).
+2. Tier 1 US cluster, body only to 4 Jan (A53 /14k/ today).
+3. Reels 9 of 9 on 2 Jan; [crime] refill (A13 P1, 3 unused).
+4. Noon deploy 2 Jan; D125 and /package.json (A05 01:37Z).
 5. Measure, don't move: Cloudflare baseline, Arabic watch, D112.
 
-## Shipped since my last run (11:31Z)
-- **Content:** A33 Vietnam buying guide purity marks section and FAQ (287c063; 122 impressions at 10.8); A29 /tools/ hub rewrite, answer-first, 14-row table, 4 FAQs (9bca643; 33 at 15.0); A04 PK and AE rates (6be46e6).
-- **Reels:** slot 7 #192 Tolosa (e24c281): 1 Jan 9 of 9. A42 social and packaging (ee28edd, e6efe95); A38 voice read (1e45c91).
-- **Other:** A16 news run, nothing published (markets shut); A01 brief; A09 boards 12:56Z and 15:56Z.
+## Shipped since my last run (17:31Z)
+- **Content:** A02 Hong Kong guide Chinese New Year gift bars section and FAQ (de9995f; 19 at 41.2); A03 clean jewellery bracelet row and FAQ (488ffb2; 547 at 71.4); A10 review of 1 Jan pages (ef3bf73: coin melt tool sovereign $841.68 checked; P3 to A33 for a Vietnam source).
+- **CEO browser session (a32557d):** Request Indexing for /ar/ aed, sar, egp and the Bangla karats guide; Ahrefs: 688 AI prompts cite 108 of our pages.
+- **Other:** A16 news check, no page (D129: Search Console and Bing 0 for the topic); A23 speed, 20 pages within budget; A01 brief; A09 boards 18:56Z and 21:56Z.
+- **Reels:** nothing due overnight; 2 Jan builds start with slot 1 in the morning.
 
 ## Reels finished per day
-- 29 Dec 9, 30 Dec 9, 31 Dec 8 (slot 5 lost), **1 Jan 9 of 9**.
-- Backlog 107 unused (20+ met), [practical] 12 (6+ met), [crime] 3 (A13 P1 for 2 Jan).
+- 29 Dec 9, 30 Dec 9, 31 Dec 8 (slot 5 lost), **1 Jan 9 of 9** (done.md; 7 of 7 scheduled in Postiz).
+- Backlog 106 unused (20+ met), [practical] 12 (6+ met), [crime] 3 (A13 P1 today).
 
 ## Problems
-- Google clicks flat: 14 in 7 days vs 35 target.
+- Google clicks still low: 15 in 7 days vs 35 target, though 1 Jan shows the first click from partial data.
 - Instagram 7 days down 24% to 5,310 (A42); Cloudflare shows 0 social referrers.
-- **Wasted scheduled work:** A38's 18:40 Dhaka run read two drafts (#245, #242) that were already delivered as reels 191 and 192, with 0 edits (1e45c91). Its run lands after the builders; for the CEO to consider moving it earlier. A16 published nothing (justified on a holiday).
+- Wasted scheduled work (carried): A38's evening run reads drafts after they are built (1e45c91, 0 edits). No new case this run.
 
 ## Needs the owner
-- Network access for scheduled runs: shell requests to the live site and most sources are refused (403 again this run), against protocol 4a.
+- Network access for scheduled runs: shell requests to the live site and most sources are refused, against protocol 4a.
 - A personal Gmail address in ops/CEO_LOG.md in this public repository (A09, 31 Dec): remove it.
 - Search Console data: status ok (no action).

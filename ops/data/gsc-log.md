@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2027-01-01T23:31Z (05:31 Dhaka, 2 Jan), A40 run 91
+- latest.json ok, checked_at 22:32Z (5af6693), 59 minutes before this run. Compared with run 90's 16:42Z pull (f9bc1ff) and the previous week (by_day).
+- 28 days: **82 clicks (+1), 66,410 impressions (+500), CTR 0.12%**, 271 pages with impressions (+3), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 39,414 impressions, CTR 0.21%** (BRL 26,996 at 7.4, 0 clicks). Countries by clicks: Bangladesh 13, India 10, Kenya 7, UK 6, Australia 6, Turkey 5; mobile 58, desktop 20, tablet 4 (mobile 71%).
+- 7 days: **15 clicks of 17,112** (was 14 of 16,612). By day: 30 Dec 2, 31 Dec 4 of 1,706 at 35.7, **1 Jan 1 of 792 at 30.3** (partial). Weeks (by_day): 26 Dec to 1 Jan 15 of 14,504 vs 19 to 25 Dec 13 of 26,983 vs 12 to 18 Dec 43 of 16,560.
+- **Click change: /guides/bringing-gold-to-indonesia/ 3 to 4 (53 impressions at 3.2)**, already protected (row 63). No page lost a click. 3 pages with a first impression: /guides/how-to-sell-a-gold-certificate/ 14 at 21.4, /guides/how-to-buy-gold-in-ghana/ 2 at 8, /guides/selling-gold-in-india/ 1 at 5. No 150+ impression page moved 3+ places.
+- New 7-day queries: "gold safe deposit box" 7 at 85.1 (note on A33 P3 202701011731, storage guide), "what is the minimum amount to invest in gold and silver" 6 at 9.0 and "gold investment plan" 4 at 7.8 (A20 P3 202701012331), Arabic "غرام الذهب في تركيا" 5 at 38.8 (A12 P3 202701012331). Head queries flat: "gold price for today" 2,878 at 6.9, "gold rate today" 2,088 at 7.0, "today gold rate" 1,964 at 8.3.
+- Sitemap: last downloaded 1 Jan 11:42Z, 293 submitted, 0 errors, 0 warnings (unchanged).
+- **Arabic (D127) day 3:** /ar/ pages unchanged (egp 2 clicks, 199 at 27.7; aed 12 at 78.7; sar 9 at 70.6); 1 Jan data shows no /ar/ impression yet. New Arabic demand is for Turkey (above), landing on English /gold-price/try/. Bing (08:08Z, no newer pull): no Arabic query. CEO requested indexing for the three /ar/ pages 2 Jan 03:00 Dhaka (a32557d).
+- Freeze: ab23997 to HEAD ef3bf73: only body changes (A02 Hong Kong, A03 clean jewellery) and data files; no title, H1 or description change; no A43 or A44 commit.
+- Cloudflare (08:08Z, no newer pull; Data feeds runs 00:17Z): 31 Dec 49 visits, 7 days 73.
+
 ## 2027-01-01T17:31Z (23:31 Dhaka, 1 Jan), A40 run 90
 - latest.json ok, checked_at 16:42Z (f9bc1ff), 49 minutes before this run. Compared with run 89's 10:45Z pull (e2de1b5) and the previous week (history.csv).
 - 28 days: **81 clicks (0), 65,910 impressions (+437), CTR 0.12%**, 268 pages with impressions (+6), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 39,120 impressions, CTR 0.21%** (BRL 26,790 at 7.4, 0 clicks). Countries by clicks: Bangladesh 13, India 10, Kenya 7, UK 6, Australia 6; mobile 57, desktop 20, tablet 4 (mobile 70%).
