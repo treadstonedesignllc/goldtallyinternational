@@ -1025,4 +1025,5 @@ html[dir=rtl] .prose ul,html[dir=rtl] .prose ol{padding-left:0;padding-right:1.3
 .v-next-l{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .v-next-l a{color:var(--gold-l);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .lot{display:grid;gap:8px}.lot-row{display:grid;grid-template-columns:22px minmax(0,1fr) 84px 84px;gap:8px;align-items:center}.lot-n{font-size:13px;color:var(--muted);text-align:center}
+.coin-tbl th[scope=row]{text-align:left;white-space:normal;font-weight:400}.coin-tbl th[scope=row] b{display:block;font-weight:600}.coin-spec{display:block;font-size:12px;color:var(--muted);line-height:1.35;margin-top:2px}.coin-tbl input{width:58px;min-width:0;padding:6px 8px}.coin-tbl td{vertical-align:middle}
 @media (max-width:380px){.lot-row{grid-template-columns:minmax(0,1fr) 80px 80px}.lot-n{display:none}}

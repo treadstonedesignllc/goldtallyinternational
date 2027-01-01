@@ -642,6 +642,99 @@ tool_page("/tools/scrap-gold-calculator/", "Scrap Gold Calculator", "Scrap Gold 
            G("10k-gold-worth", "How much is 10K gold worth?", "41.7% gold, priced per gram and per dwt.")],
           priority="0.9")
 
+# Gold coin melt value table (A54, 1 Jan 2027; TIER1.md tools list, queue themes "melt value of a gold sovereign",
+# "American Gold Eagle melt value"). Coin facts live once, in ui.COINS, each with the mint's own page.
+def _coin_figs():
+    if not REF:
+        return None
+    gp = REF["oz"] / OZT_G
+    f = {"when": REF["updated"].strftime("%d %B %Y").lstrip("0"), "oz": money_ref(REF["oz"], "USD", 0),
+         "sov": money_ref(7.322 * gp), "half": money_ref(3.661 * gp), "GBP": ref_has("GBP")}
+    if f["GBP"]:
+        f["sovgbp"] = money_ref(7.322 * gp, "GBP")
+        f["ozgbp"] = money_ref(REF["oz"], "GBP", 0)
+    return f
+
+
+def coin_lede():
+    rule = "A gold coin's melt value is the fine gold in it times the spot price. A 1 oz American Eagle, Buffalo, Maple Leaf, Britannia, Krugerrand or Kangaroo each holds exactly one troy ounce of gold"
+    f = _coin_figs()
+    if not f:
+        return rule + ", and a full sovereign 7.322 g. The table below values each coin at the live price."
+    uk = f' In pounds: {f["ozgbp"]} for a 1 oz Britannia and {f["sovgbp"]} for a sovereign.' if f["GBP"] else ""
+    return (rule + f', so at the last reported spot price ({f["when"]}) each is worth {f["oz"]} as metal. '
+            f'A full <a href="/guides/how-to-buy-gold-sovereigns/">gold sovereign</a> (7.322 g of gold) is worth {f["sov"]} and a half sovereign {f["half"]}.' + uk +
+            " The table below updates with the live price.")
+
+
+def coin_desc():
+    f = _coin_figs()
+    if not f:
+        return "Gold coin melt value at the live price: American Eagle, Buffalo, Maple Leaf, Britannia, Sovereign, Krugerrand and Kangaroo, with each mint's weights."
+    day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+    return (f"{day}: a 1 oz Eagle, Maple Leaf or Krugerrand holds {f['oz']} of gold, a sovereign {f['sov']}. "
+            "Melt value of 11 coins in USD, GBP, CAD, AUD.")
+
+
+def coin_faq_sov():
+    q = "What is the melt value of a gold sovereign?"
+    f = _coin_figs()
+    if not f:
+        return (q, "A full sovereign weighs 7.98 g and is 22 carat, and the Royal Mint gives its gold content as 7.322 g. Multiply 7.322 by today's price of 1 gram of pure gold; the table does it live.")
+    gbp = f" ({f['sovgbp']})" if f["GBP"] else ""
+    return (q, f"A full sovereign weighs 7.98 g and is 22 carat; the Royal Mint gives its gold content as 7.322 g. At the last reported spot price ({f['when']}) that gold was worth {f['sov']}{gbp}, "
+               f"and a half sovereign about {f['half']}. Set the currency above for the live figure.")
+
+
+def coin_faq_eagle():
+    q = "What is the melt value of a 1 oz American Gold Eagle?"
+    f = _coin_figs()
+    tail = "It weighs 33.931 g because it is 22K: 91.67% gold, 3% silver and the rest copper. The extra weight is alloy, so it adds nothing to the melt value."
+    if not f:
+        return (q, "The US Mint states that the 1 oz Eagle contains one troy ounce of gold, so its melt value is the spot price of one ounce. " + tail)
+    return (q, f"The US Mint states that the 1 oz Eagle contains one troy ounce of gold, so its melt value is the spot price of one ounce: {f['oz']} at the last reported price ({f['when']}). " + tail)
+
+
+def _coin_spec_table():
+    from ui import COINS, COIN_SRC
+    rows = "".join(f'<tr><th scope="row">{nm}</th><td>{cty}</td><td>{gw}</td><td>{pur}</td><td>{ft}</td><td><a href="{COIN_SRC[sk][1]}" rel="noopener" target="_blank">mint page</a></td></tr>'
+                   for _, nm, cty, gw, pur, _, ft, sk, _ in COINS)
+    return ('<div class="tbl-wrap"><table class="tbl"><caption>Official weight, purity and gold content of each coin, from the issuing mint</caption>'
+            '<thead><tr><th scope="col">Coin</th><th scope="col">Country</th><th scope="col">Weight</th><th scope="col">Purity</th><th scope="col">Fine gold</th><th scope="col">Source</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>')
+
+
+def coin_how():
+    from ui import COIN_SRC
+    src = "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{t}</a></li>' for t, u in COIN_SRC.values())
+    return f'''<h2>How the table values each coin</h2>
+<p><strong>Melt value = fine gold in the coin × spot price of pure gold</strong>, in grams: one troy ounce is 31.1034768 g (NIST). The fine gold is the figure each mint publishes, not the weight on a scale.</p>
+<p>A 22 carat coin weighs more than the gold in it. A 1 oz <a href="/guides/how-to-buy-krugerrands/">Krugerrand</a> weighs 33.930 g and a 1 oz American Eagle 33.931 g, because copper (and in the Eagle some silver) is added to make the coin harder. Both still contain one troy ounce of gold, the same as a 31.1 g Maple Leaf or Britannia in 99.99% gold. So a Krugerrand and a Maple Leaf have the same melt value.</p>
+<p>The sovereign is the exception that is not a whole ounce. The Royal Mint gives 7.980 g at 22 carat, with 7.322 g of gold, about 0.2354 troy oz. The Royal Mint's sizes page lists the half sovereign at 3.99 g in the same 916.7 alloy; we use half of the full coin's 7.322 g, 3.661 g, as its gold content. Our guide on <a href="/guides/sovereign-gold-weight/">sovereign gold weight</a> covers the pawn and pavan units too.</p>
+{_coin_spec_table()}
+<p class="small muted">The US Mint gives the Buffalo's fine gold (1.000 troy ounce, 99.99%) but not its weight on a scale. The Kangaroo weight is the Perth Mint's minimum.</p>
+<h2>Melt value is not the price you pay or receive</h2>
+<p>Dealers sell bullion coins for more than their melt value and buy them back for less, and the gap changes with the coin and the market. As one published reference point, the <a href="https://royalmint.com/invest/sell-your-precious-metals" rel="noopener" target="_blank">Royal Mint says</a> it buys back gold bullion coins at 96% of the live gold price. Ask any buyer for its price as a percentage of melt value, and compare. Older coins in poor condition, proofs, rare dates and graded coins are priced by collectors and can be worth well above their gold. Our guides on <a href="/guides/how-to-sell-gold-coins/">selling gold coins</a>, <a href="/guides/how-to-buy-gold-coins/">buying gold coins</a> and <a href="/guides/how-to-spot-fake-gold-coins/">spotting fake gold coins</a> go further.</p>
+<h2>Sources</h2>
+<p>Coin weights, purity and gold content are from each issuing mint's specification page, checked 1 January 2027. Unit factor from NIST.</p>
+<ul>{src}<li><a href="https://www.nist.gov/document/2027-hb-44-appendix-c" rel="noopener" target="_blank">NIST Handbook 44 (2027), Appendix C: General Tables of Units of Measurement</a></li></ul>'''
+
+
+tool_page("/tools/gold-coin-melt-value/", "Gold Coin Melt Value", "Gold Coin Melt Value: Eagle, Sovereign, Krugerrand and More",
+          coin_desc(),
+          "Gold coin melt value: what the gold in each coin is worth", coin_lede(),
+          art.art_value(), ui.coin_tool(), coin_how(),
+          [coin_faq_eagle(), coin_faq_sov(),
+           ("Why does a 22 carat coin weigh more than an ounce?", "Because the ounce is the gold in it. A 1 oz Krugerrand or American Eagle is 91.67% gold, so it needs about 33.93 g of metal to hold 31.10 g of gold. The rest is copper, and in the Eagle some silver."),
+           ("Is a Krugerrand worth less than a Maple Leaf because it is 22 carat?", "Not as metal. Both hold one troy ounce of gold, so they have the same melt value. Dealers may price them differently because of demand, which is a question of premium, not gold content."),
+           ("Will a dealer pay the melt value for my coins?", "Usually a little less. A dealer buys below the spot value of the gold and sells above it. Ask for the offer as a percentage of melt, and get more than one quote."),
+           ("Does the face value matter?", "No. The $50 on an Eagle or a Maple Leaf, or the £100 on a Britannia, is legal tender value only. A bullion coin trades on its gold.")],
+          [G("how-to-sell-gold-coins", "How to sell gold coins", "Where to sell and how offers compare to melt."),
+           G("how-to-buy-gold-sovereigns", "How to buy gold sovereigns", "Sizes, weights and UK tax."),
+           G("how-to-buy-krugerrands", "How to buy Krugerrands", "Every size and its gold content."),
+           G("how-to-buy-gold-coins", "How to buy gold coins", "Bullion coins compared, with premiums.")],
+          priority="0.9")
+
 # hub (the count follows TOOLS, so it stays right when a tool is added)
 _N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))
 page("/tools/", "Gold calculators and tools", f"{_N_TOOLS.capitalize()} free gold tools: live prices in 36 currencies, value, unit, jewellery and zakat calculators, karat converter, savings planner and more.",

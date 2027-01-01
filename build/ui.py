@@ -424,3 +424,70 @@ def scrap_tool():
 <div class="note">Melt value is the pure gold at the spot price. Buyers pay a share of it after refining cost and margin, so ask each buyer for its percentage of melt, its measured weight and the purity it found.</div>
 {STAMP}
 </div></form>'''
+
+
+# Gold coin melt value table (A54, 1 Jan 2027, tier 1 tools list): the gold in each coin comes from the mint's own
+# specification page (fine gold as the mint states it), priced live. Each row carries its fine gold in grams in
+# data-fine, so app.js reads the same figures this table prints; there is one list of coin facts, here.
+_US_EAGLE = "https://www.usmint.gov/learn/coins-and-medals/collectible-coins/american-eagle/gold-proof"
+COIN_SRC = {
+    "eagle": ("United States Mint: American Eagle gold coin specifications (1 oz weighs 33.931 g, 91.67% gold, 3% silver, balance copper, contains one troy ounce of gold)", _US_EAGLE),
+    "buffalo": ("United States Mint: American Buffalo one ounce gold coin (99.99% gold, gold fine weight 1.000 troy ounce)", "https://www.usmint.gov/american-buffalo-2025-one-ounce-gold-proof-coin-25EL.html"),
+    "maple": ("Royal Canadian Mint: 2026 Gold Maple Leaf 1 oz (31.11 g, 99.99% pure gold)", "https://www.mint.ca/en/shop/coins/2026/2026-gml-1-oz-9999-pure-gold-coin-bullion"),
+    "britannia": ("The Royal Mint: Britannia one ounce gold bullion coin (31.210 g, 999.9 fine)", "https://www.royalmint.com/collect/archive/britannia-2018-one-ounce-gold-bullion-coin/"),
+    "sovereign": ("The Royal Mint: The Sovereign gold bullion coin (7.980 g, 22 carat, 0.9167, 7.322 g gold content)", "https://www.royalmint.com/collect/archive/the-sovereign-2018-gold-bullion-coin/"),
+    "sovsizes": ("The Royal Mint: gold sovereign sizes and weights (half sovereign 3.99 g, 916.7)", "https://www.royalmint.com/sovereign/weight/"),
+    "kruger": ("The Royal Mint: South African Gold Krugerrand 1 oz (33.930 g, 22 carat, .9167, contains 1 troy ounce of gold)", "https://www.royalmint.com/collect/archive/south-african-2018-gold-krugerrand-one-ounce-gold-coin-7fa39e9e/"),
+    "roo": ("The Perth Mint: Australian Kangaroo 2026 1oz gold bullion coin (99.99% gold, 1 troy oz gold content)", "https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2026-1oz-gold-bullion-coin/"),
+}
+_OZG = 31.1034768
+# (id, coin, country, weight on a scale, purity, fine gold in grams, fine gold as the mint states it, source key, default quantity)
+COINS = (
+    ("eagle1", "American Gold Eagle 1 oz", "US", "33.931 g", "22K, 91.67%", _OZG, "1 troy oz", "eagle", 1),
+    ("eagle12", "American Gold Eagle 1/2 oz", "US", "16.966 g", "22K, 91.67%", _OZG / 2, "0.5 troy oz", "eagle", 0),
+    ("eagle14", "American Gold Eagle 1/4 oz", "US", "8.483 g", "22K, 91.67%", _OZG / 4, "0.25 troy oz", "eagle", 0),
+    ("eagle110", "American Gold Eagle 1/10 oz", "US", "3.393 g", "22K, 91.67%", _OZG / 10, "0.1 troy oz", "eagle", 0),
+    ("buffalo", "American Gold Buffalo 1 oz", "US", "not stated by the mint", "24K, 99.99%", _OZG, "1 troy oz", "buffalo", 0),
+    ("maple", "Canadian Gold Maple Leaf 1 oz", "Canada", "31.11 g", "99.99%", _OZG, "1 troy oz", "maple", 0),
+    ("britannia", "Britannia 1 oz gold", "UK", "31.210 g", "999.9", _OZG, "1 troy oz", "britannia", 0),
+    ("sovereign", "Gold Sovereign (full)", "UK", "7.98 g", "22ct, 916.7", 7.322, "7.322 g", "sovereign", 1),
+    ("halfsov", "Half Sovereign", "UK", "3.99 g", "22ct, 916.7", 3.661, "3.661 g (half of 7.322 g)", "sovsizes", 0),
+    ("kruger", "Krugerrand 1 oz", "South Africa", "33.930 g", "22ct, .9167", _OZG, "1 troy oz", "kruger", 0),
+    ("roo", "Australian Gold Kangaroo 1 oz", "Australia", "31.107 g minimum", "99.99%", _OZG, "1 troy oz", "roo", 0),
+)
+COIN_CURS = ("USD", "GBP", "CAD", "AUD")
+
+
+def _coin_defaults():
+    from registry import ref_has, money_ref
+    if not _REF:
+        return None
+    spot = _REF["oz"] / _OZT
+    pure = sum(f * q for _, _, _, _, _, f, _, _, q in COINS)
+    return {"each": {c[0]: _usd(c[5] * spot) for c in COINS}, "value": _usd(pure * spot), "pure": f"{_trim(pure, 3)} g ({_trim(pure / _OZT, 4)} troy oz)",
+            "n": str(sum(c[8] for c in COINS)), "cur": {c: (money_ref(pure * spot, c) if ref_has(c) else "") for c in COIN_CURS}}
+
+
+def coin_tool():
+    d = _coin_defaults() or {"each": {}, "cur": {}}
+    rows = "".join(
+        f'<tr data-coin="{i}" data-fine="{f:.4f}"><th scope="row"><b>{nm}</b><span class="coin-spec">{" · ".join(x for x in (pur, gw if gw[0].isdigit() else "", "fine gold " + ft) if x)}</span></th>'
+        f'<td data-o="cm-{i}">{d["each"].get(i, "")}</td>'
+        f'<td><input name="q-{i}" type="number" inputmode="numeric" min="0" step="1" value="{q or ""}" placeholder="0" aria-label="How many {nm}"></td></tr>'
+        for i, nm, _, gw, pur, f, ft, _, q in COINS)
+    curs = "".join(f'<dt>{c}</dt><dd data-o="coin-{c}">{d["cur"].get(c, "")}</dd>' for c in COIN_CURS)
+    return f'''<form class="tool tool-coins" data-tool="coins" novalidate aria-label="Gold coin melt value">
+<div class="tool-in">
+<div class="fgrid"><div class="field"><label for="cm-c">Currency</label>{cur_select("cm-c")}</div></div>
+<p class="muted small mt2">Melt value of one coin at the live spot price. Type how many of each coin you have to value them together.</p>
+<div class="tbl-wrap"><table class="tbl coin-tbl"><caption>Gold coin melt value per coin (<span data-o="cmcur">USD</span>)</caption>
+<thead><tr><th scope="col">Coin</th><th scope="col">Melt value</th><th scope="col">How many</th></tr></thead><tbody>{rows}</tbody></table></div>
+</div>
+<div class="tool-out" aria-live="polite">
+<div><div class="lbl">Melt value of your coins</div><div class="big" data-o="value">{d.get("value", "…")}</div></div>
+<dl class="kv"><dt>Coins</dt><dd data-o="count">{d.get("n", "")}</dd><dt>Fine gold in them</dt><dd data-o="pure">{d.get("pure", "")}</dd></dl>
+<div><div class="lbl">The same coins in four currencies</div><dl class="kv">{curs}</dl></div>
+{formula(body="")}
+<div class="note">Melt value is the gold in the coin at the spot price. Dealers sell bullion coins above it and buy them back below it, and rare dates, proofs and graded coins can be worth more than their gold.</div>
+{STAMP}
+</div></form>'''

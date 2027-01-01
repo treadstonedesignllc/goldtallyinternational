@@ -115,6 +115,7 @@ TOOLS = [
     ("/gold-price/", "Live Gold Price", "Spot per ounce, gram, kilo and tola in 36 currencies, by karat, with history.", "price"),
     ("/tools/gold-value-calculator/", "Gold Value Calculator", "Karat and weight in, melt value out, plus what buyers usually pay.", "value"),
     ("/tools/scrap-gold-calculator/", "Scrap Gold Calculator", "A mixed lot of 9K to 22K in dwt, grams or ounces, valued in USD, GBP, CAD and AUD.", "value"),
+    ("/tools/gold-coin-melt-value/", "Gold Coin Melt Value", "The gold in an Eagle, Buffalo, Maple Leaf, Britannia, Sovereign, Krugerrand or Kangaroo, valued live.", "value"),
     ("/tools/gold-unit-converter/", "Unit Converter", "Grams, troy ounces, tola, pennyweight, kilos and tael.", "convert"),
     ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Gold value, making charge and tax: the real bill.", "jewel"),
     ("/tools/zakat-on-gold-calculator/", "Zakat Calculator", "Gold or silver nisab, 2.5% due, every step of the working shown.", "zakat"),

@@ -83,7 +83,7 @@ guide("how-to-buy-krugerrands", "How to Buy Krugerrands: Sizes, Gold Content and
             ("Are Krugerrands VAT free in the UK?", "Yes, for private individuals who are not registered for VAT, according to the Royal Mint. They are not exempt from capital gains tax, unlike sovereigns and Britannias."),
             ("Why do small Krugerrands cost more per gram?", "Striking, packing and handling cost about the same for a small coin as for a large one, so the premium is a larger share of the price. Compare sizes on the price per gram of pure gold."),
             ("Can you buy Krugerrands from the South African Reserve Bank?", "No. The Reserve Bank says it does not sell coins to the public. It buys Krugerrands back for their gold content, and new coins come from the South African Mint or authorised dealers.")],
-      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/22k/", "22K gold price"), ("/gold-price/zar/", "Gold price in rand")],
+      tools=[("/tools/gold-coin-melt-value/", "Gold Coin Melt Value"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/22k/", "22K gold price"), ("/gold-price/zar/", "Gold price in rand")],
       keyfigs=[("1 oz Krugerrand", "33.930 g, 22 carat"), ("Pure gold", "31.10 g (1 troy oz)"), ("First struck", "1967")],
       howto=_kr_steps, date="2026-12-26", cat="howto",
       sources=[("South African Mint: 2022 Krugerrand and Big Five range (sizes, mass, diameter)", _kr_sam),

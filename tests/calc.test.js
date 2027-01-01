@@ -43,4 +43,8 @@ const lot=GT.scrapLot([{weight:5,unit:'dwt',karat:14},{weight:3,unit:'dwt',karat
 eq('scrap lot grams (5 dwt + 3 dwt + 2 g)',lot.grams,14.44);eq('scrap lot pure grams',lot.pureGrams,7.99);eq('scrap lot value',lot.value,916.43);
 console.log((lot.rows.length===3?'PASS':'FAIL')+' scrap lot skips empty rows');if(lot.rows.length!==3)fail++;
 eq('14K per pennyweight',lot.perDwt(14),104.29);
+const cm=GT.coinMelt([{id:'eagle1',fineGrams:31.1035,qty:1},{id:'sovereign',fineGrams:7.322,qty:2},{id:'kruger',fineGrams:31.1035,qty:0},{id:'halfsov',fineGrams:3.661,qty:1.7}],g);
+eq('coin melt count (1 + 2 + 0 + floor 1.7)',cm.count,4);eq('coin melt fine gold grams',cm.pureGrams,49.41);eq('coin melt value',cm.value,5663.87);
+console.log((cm.rows.length===3?'PASS':'FAIL')+' coin melt skips zero quantities');if(cm.rows.length!==3)fail++;
+eq('1 oz coin melt equals spot per ounce',GT.coinMelt([{fineGrams:GT.CONST.OZT,qty:1}],g).value,3565.5);
 console.log(fail?fail+' FAILED':'ALL PASS');process.exit(fail?1:0);

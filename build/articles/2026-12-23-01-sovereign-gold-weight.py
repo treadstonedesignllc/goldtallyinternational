@@ -63,7 +63,7 @@ guide("sovereign-gold-weight", "Sovereign Gold Weight: 7.98 g Coin and the 8 g P
             ("How much pure gold is in a sovereign coin?", "About 7.32 grams. The Royal Mint lists the coin at 7.98 grams with a fineness of 0.9167 and a gold content of 7.322."),
             ("How much does a half sovereign weigh?", "3.99 grams, with a diameter of 19.30 mm, in the same 22 carat gold as the full sovereign. That is about 3.66 grams of pure gold."),
             ("How much is a sovereign of gold worth today?", _sv_dated(faq=True))],
-      tools=[("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/gold-price/lkr/", "Gold price in Sri Lanka"), ("/gold-price/gbp/", "Gold price in pounds")],
+      tools=[("/tools/gold-coin-melt-value/", "Gold Coin Melt Value"), ("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/gold-price/lkr/", "Gold price in Sri Lanka"), ("/gold-price/gbp/", "Gold price in pounds")],
       keyfigs=[("Sovereign coin", "7.98 g, 22K"), ("Pure gold in a sovereign", "7.322 g"), ("1 pawn (Sri Lanka)", "8 g")],
       sources=[("The Royal Mint: The Sovereign 2018 gold bullion coin (weight, fineness, gold content, first struck 1817)", "https://www.royalmint.com/collect/archive/the-sovereign-2018-gold-bullion-coin/"),
                ("The Royal Mint: Sovereign weight (five sizes, diameters, 916.7 alloy)", "https://lifestyle.royalmint.com/sovereign/weight"),

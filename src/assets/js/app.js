@@ -323,6 +323,25 @@
     }).join("<br>") + "<br>" + trim(lot.pureGrams, 4) + " g × " + money(spot, cur, 2) + " per gram (24K) = <b>" + money(lot.value, cur, 2) + "</b>" : "Enter a weight on at least one line.");
   };
 
+  TOOLS.coins = function (root) {
+    var cur = rootCur(root), spot = GT.spotPerGram(SNAP, cur), items = [], names = {};
+    $$("[data-coin]", root).forEach(function (r) {
+      var id = r.getAttribute("data-coin"), f = parseFloat(r.getAttribute("data-fine")) || 0;
+      names[id] = (r.querySelector("b") || {}).textContent || id;
+      out(root, "cm-" + id, money(f * spot, cur, 2));
+      items.push({ id: id, fineGrams: f, qty: n(root, "q-" + id) });
+    });
+    var t = GT.coinMelt(items, spot), oz = GT.CONST.OZT;
+    out(root, "cmcur", esc(cur));
+    out(root, "value", money(t.value, cur, 2));
+    out(root, "count", String(t.count));
+    out(root, "pure", trim(t.pureGrams, 3) + " g (" + trim(t.pureGrams / oz, 4) + " troy oz)");
+    ["USD", "GBP", "CAD", "AUD"].forEach(function (c) { out(root, "coin-" + c, money(t.pureGrams * GT.spotPerGram(SNAP, c), c, 2)); });
+    out(root, "formula", t.rows.length ? t.rows.map(function (r) {
+      return r.qty + " × " + esc(names[r.id]) + " = " + r.qty + " × " + trim(r.fineGrams, 4) + " g = " + trim(r.pureGrams, 4) + " g fine gold";
+    }).join("<br>") + "<br>" + trim(t.pureGrams, 4) + " g × " + money(spot, cur, 2) + " per gram (24K) = <b>" + money(t.value, cur, 2) + "</b>" : "Type how many of at least one coin.");
+  };
+
   TOOLS.convert = function (root) {
     var from = val(root, "from") || "g", v = n(root, "amount"), g = GT.toGrams(v, from);
     Object.keys(GT.UNITS).forEach(function (u) { out(root, "u-" + u, trim(GT.fromGrams(g, u), u === "kg" ? 6 : 4)); });

@@ -93,7 +93,7 @@ guide("how-to-buy-gold-sovereigns", "How to Buy Gold Sovereigns: Sizes, Premiums
             ("Are sovereigns free of capital gains tax in the UK?", "HMRC treats coins that are sterling currency as not chargeable assets. Which sovereigns qualify depends on whether they are legal tender; our UK capital gains guide gives the detail."),
             ("Do half sovereigns cost more per gram than full sovereigns?", "Compare them on the price per gram of pure gold. Divide each price by the coin's gold content: 7.32 g for a full sovereign and 3.66 g for a half."),
             ("What is the difference between a bullion and a proof sovereign?", "They contain the same gold. A proof coin is struck to a higher finish for collectors and is priced well above its gold value; a bullion coin is priced mainly on its gold.")],
-      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/gbp/", "Gold price in pounds"), ("/gold-price/22k/", "22K gold price")],
+      tools=[("/tools/gold-coin-melt-value/", "Gold Coin Melt Value"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/gbp/", "Gold price in pounds"), ("/gold-price/22k/", "22K gold price")],
       keyfigs=[("Full sovereign", "7.98 g, 22 carat"), ("Pure gold", "About 7.32 g"), ("UK VAT price test", "Up to 180% of gold value")],
       howto=_sv_steps, date="2026-12-25", cat="howto",
       sources=[("The Royal Mint: Sovereign weight (five sizes, diameters, 916.7 alloy)", _sv_rm_weight),

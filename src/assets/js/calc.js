@@ -79,6 +79,18 @@
     return t;
   };
 
+  // 2c. Gold coins: fine gold as each mint states it, times how many, valued at spot (gold coin melt value table)
+  GT.coinMelt = function (items, spotPerGram) {
+    var t = { count: 0, pureGrams: 0, value: 0, rows: [] };
+    (items || []).forEach(function (it) {
+      var q = Math.floor(+it.qty || 0), f = +it.fineGrams || 0;
+      if (!(q > 0) || !(f > 0)) return;
+      t.count += q; t.pureGrams += q * f; t.value += q * f * spotPerGram;
+      t.rows.push({ id: it.id, qty: q, fineGrams: f, pureGrams: q * f, value: q * f * spotPerGram });
+    });
+    return t;
+  };
+
   // 4. Jewellery bill
   GT.jewelleryBill = function (o) {
     var grams = GT.toGrams(o.weight, o.unit || "g");
