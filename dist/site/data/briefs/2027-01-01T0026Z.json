@@ -1,0 +1,409 @@
+{
+  "updated": "2027-01-01T00:26:00Z",
+  "price_note": "Spot gold was near $3,576 an ounce on the morning of Thursday 31 December, 24/7 Wall St. reported, and front-month gold futures settled 1.8% higher at $3,584.70, leaving gold down 17% for 2026, Dow Jones reported.",
+  "fundamental": {
+    "score": -0.48,
+    "confidence": "Medium"
+  },
+  "headline": "Gold ends 2026 down 17% after a 1.8% final-day gain, as the 10-year yield closes the year at 5.21%",
+  "summary": "Front-month gold futures settled 1.8% higher at $3,584.70 an ounce on 31 December, but gold lost 17% in 2026 and silver 39%, Dow Jones reported. On the bearish side, the Fed minutes say further rate increases would likely be appropriate, the US 10-year Treasury yield closed the year at 5.21%, its first year-end above 5% since 2001, and the dollar index rose 9% in 2026. On the bullish side, Trump is still weighing renewed strikes on Iran, Iran says its forces are \"locked and loaded\", attacks on Hormuz shipping continue and metals rallied on the last trading day as a US copper tariff took effect. Bearish weight is 7 and bullish weight 3, with 1 neutral, out of 11 (3 + 2 + 2 bearish, 2 + 1 bullish), a raw reading of -0.73, adjusted by 0.25 towards zero to -0.48 because a January rate rise is already widely expected; confidence is medium. The reading is unchanged from the last brief (-0.48); no new figure for central bank buying was found in this run, and markets are closed on 1 January.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its target range by a quarter point to 4.00% to 4.25% on 9 December by a 12 to 0 vote. The minutes, released on 30 December, say participants judged that further increases would likely be appropriate under their baseline outlooks, and AP reported that they reinforced expectations of another rise as soon as the 26 and 27 January meeting. Higher rates raise the cost of holding gold, which pays no interest.",
+      "source": {
+        "title": "Federal Reserve: Minutes of the FOMC, December 8 and 9, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      }
+    },
+    {
+      "name": "US Treasury yields above 5%",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US 10-year Treasury yield closed 2026 at 5.21%, the first year-end close above 5% since 2001, and the 2-year yield finished at its highest level since April 2024, Advisor Perspectives reported. AP put the 10-year at 5.21% on 31 December, up from 5.06% a day earlier. Higher bond yields usually weigh on gold.",
+      "source": {
+        "title": "Advisor Perspectives: Treasury yields snapshot, December 31, 2026",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US dollar index rose 9% in 2026 and ended the year at its strongest level since March 2025, Business Insider reported. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
+      "source": {
+        "title": "Business Insider (AOL): The S&P 500 just finished the year up 6%. Here's the full market scorecard.",
+        "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html"
+      }
+    },
+    {
+      "name": "Iran strike talks and Hormuz shipping attacks",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "No decision on renewed US strikes on Iran is believed to have been made after Trump met security officials at Mar-a-Lago, The National reported, and Iran's foreign minister said \"Our powerful armed forces are locked and loaded.\" Iran has stepped up missile and drone attacks on shipping around the Strait of Hormuz, and at least seven sailors were killed in December, according to the IMO. Risk to Gulf energy routes usually supports demand for safe assets.",
+      "source": {
+        "title": "The National: Tehran says armed forces 'locked and loaded' as Trump weighs more strikes",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
+      }
+    },
+    {
+      "name": "Year-end metals rally",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Front-month gold futures settled 1.8% higher at $3,584.70 an ounce on 31 December and silver futures rose 5.4% to $42.442, Dow Jones reported, as a 15% US tariff on refined copper took effect on 1 January. A broad metals rally can lift gold with it.",
+      "source": {
+        "title": "Tiger Brokers, citing Dow Jones Newswires: Global Commodities Roundup: Market Talk",
+        "url": "https://www.itiger.com/news/2700213058"
+      }
+    },
+    {
+      "name": "Oil prices and the holiday break",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Brent crude rose 7.1% to settle at $90.33 a barrel on 31 December after a report that Trump is considering major strikes on Iran, AP reported, and Dow Jones said Brent gained 48% in 2026. Higher oil can support gold as an inflation hedge, but the Fed minutes say high energy prices kept inflation elevated, which supports further rate rises. US stock and bond markets are closed on 1 January.",
+      "source": {
+        "title": "AP (Springfield News-Sun): Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+        "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-31",
+      "title": "Gold futures settle 1.8% higher at $3,584.70 on the last day of 2026 but lose 17% for the year; silver rises 5.4% and loses 39%",
+      "source": "Dow Jones Newswires (via Tiger Brokers)",
+      "url": "https://www.itiger.com/news/2700213058",
+      "impact": "neutral",
+      "why": "The final-day rally came with a broad metals rise, while the annual loss was gold's $740.90 an ounce drop in 2026."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "The US 10-year Treasury yield closes 2026 at 5.21%, its first year-end close above 5% since 2001",
+      "source": "Advisor Perspectives",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026",
+      "impact": "bearish",
+      "why": "Higher bond yields raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "US stocks fall 0.9% on the last day of 2026 as Brent crude jumps 7.1% to $90.33 on a report of possible Iran strikes",
+      "source": "AP",
+      "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html",
+      "impact": "neutral",
+      "why": "Higher oil can support gold but also pushed yields higher; the S&P 500 still gained 6.1% for the year."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "The US dollar index ends 2026 up 9%, at its strongest level since March 2025",
+      "source": "Business Insider (AOL)",
+      "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html",
+      "impact": "bearish",
+      "why": "A stronger dollar makes gold more expensive in other currencies."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Trump weighs more strikes on Iran with no decision believed made; Iran's foreign minister says its forces are \"locked and loaded\"",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
+      "impact": "bullish",
+      "why": "A wider conflict near Gulf energy routes usually raises demand for safe assets."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Iran's army says 13 ships hit naval mines east of the Strait of Hormuz over two nights",
+      "source": "The New Arab",
+      "url": "https://www.newarab.com/news/iran-says-ready-war-trump-mulls-renewed-strikes",
+      "impact": "bullish",
+      "why": "The mine reports are Iranian statements and have not been independently confirmed."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Fed minutes say further rate increases would likely be appropriate as high energy prices keep inflation elevated",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "impact": "bearish",
+      "why": "Expectations of more rate rises lift yields and the dollar, which usually weigh on gold."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/news.release/jolts.htm"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "US Employment Situation report for December",
+      "country": "US",
+      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "when": "2027-01-13T13:30:00Z",
+      "event": "US Consumer Price Index for December",
+      "country": "US",
+      "why": "Inflation figures shape expectations for further Fed rate rises, which affect yields and the dollar.",
+      "source": "https://www.bls.gov/news.release/cpi.htm"
+    },
+    {
+      "when": "2027-01-14T13:30:00Z",
+      "event": "US Producer Price Index for December",
+      "country": "US",
+      "why": "Producer prices show whether energy costs are still passing into inflation, which shapes Fed expectations.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "Expectations for the Fed's 26 and 27 January decision after the minutes said further rate increases would likely be appropriate.",
+    "Whether the US 10-year Treasury yield stays above 5% and the dollar holds its 2026 gains when US markets reopen on 2 January.",
+    "Any US decision on renewed strikes against Iran, and independent confirmation of the Hormuz mine reports.",
+    "How metals trade now that the 15% US tariff on refined copper is in effect.",
+    "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January, CPI on 13 January and PPI on 14 January."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T00:26:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T06:25:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-28T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T18:15:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T00:25:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T06:22:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T12:20:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-29T18:25:00Z",
+      "fundamental": -0.66
+    },
+    {
+      "updated": "2026-12-30T00:22:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2026-12-30T06:15:00Z",
+      "fundamental": -0.75
+    },
+    {
+      "updated": "2026-12-30T12:15:00Z",
+      "fundamental": -0.92
+    },
+    {
+      "updated": "2026-12-30T18:20:00Z",
+      "fundamental": -0.66
+    },
+    {
+      "updated": "2026-12-31T00:21:00Z",
+      "fundamental": -0.58
+    },
+    {
+      "updated": "2026-12-31T06:20:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2026-12-31T12:18:00Z",
+      "fundamental": -0.25
+    },
+    {
+      "updated": "2026-12-31T18:24:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-01T00:26:00Z",
+      "fundamental": -0.48
+    }
+  ]
+}

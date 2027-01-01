@@ -1,122 +1,130 @@
 {
-  "updated": "2026-12-31T18:24:00Z",
-  "price_note": "Spot gold was at $3,549.95 an ounce at 6:00 a.m. ET on Thursday 31 December, up 0.81%, USA Today reported, and February gold futures later rose 1.6% to $3,590.20, Reuters reported, while gold is still down about 17% for 2026.",
+  "updated": "2027-01-01T00:26:00Z",
+  "price_note": "Spot gold was near $3,576 an ounce on the morning of Thursday 31 December, 24/7 Wall St. reported, and front-month gold futures settled 1.8% higher at $3,584.70, leaving gold down 17% for 2026, Dow Jones reported.",
   "fundamental": {
     "score": -0.48,
     "confidence": "Medium"
   },
-  "headline": "Gold gains on the last day of 2026 as oil jumps on Iran strike talk and the 10-year yield reaches 5.18%",
-  "summary": "February gold futures rose 1.6% to $3,590.20 on 31 December, but Reuters said gold is down about 17% in 2026, its worst year since 2013, and silver is set to fall about 40%. On the bearish side, CME FedWatch shows an 87% chance of a Fed rate rise in January, the US 10-year Treasury yield rose 10 basis points to 5.18% and is set for its first year-end above 5% since 2001, and the dollar is on track for a gain of about 9% in 2026, its best year since 2015. On the bullish side, President Trump is weighing renewed strikes on Iran, Iran's army says more ships hit mines near the Strait of Hormuz, Brent crude rose 6.5% and a 15% US tariff on refined copper lifted metals. Bearish weight is 7 and bullish weight 3 out of 11, a raw reading of -0.73, adjusted by 0.25 towards zero to -0.48 because a January rate rise is already largely priced in; confidence is medium. The reading is lower than the last brief (-0.25) because yields rose further and central bank buying is left out, as no new figure was found in this run.",
+  "headline": "Gold ends 2026 down 17% after a 1.8% final-day gain, as the 10-year yield closes the year at 5.21%",
+  "summary": "Front-month gold futures settled 1.8% higher at $3,584.70 an ounce on 31 December, but gold lost 17% in 2026 and silver 39%, Dow Jones reported. On the bearish side, the Fed minutes say further rate increases would likely be appropriate, the US 10-year Treasury yield closed the year at 5.21%, its first year-end above 5% since 2001, and the dollar index rose 9% in 2026. On the bullish side, Trump is still weighing renewed strikes on Iran, Iran says its forces are \"locked and loaded\", attacks on Hormuz shipping continue and metals rallied on the last trading day as a US copper tariff took effect. Bearish weight is 7 and bullish weight 3, with 1 neutral, out of 11 (3 + 2 + 2 bearish, 2 + 1 bullish), a raw reading of -0.73, adjusted by 0.25 towards zero to -0.48 because a January rate rise is already widely expected; confidence is medium. The reading is unchanged from the last brief (-0.48); no new figure for central bank buying was found in this run, and markets are closed on 1 January.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised rates twice in 2026 to 4.00% to 4.25%, and CME's FedWatch tool shows an 87% chance of another rise in January, Reuters reported. The minutes of the December meeting say almost all officials judged that further rises would likely be appropriate. Higher rates raise the cost of holding gold, which pays no interest.",
+      "detail": "The Fed raised its target range by a quarter point to 4.00% to 4.25% on 9 December by a 12 to 0 vote. The minutes, released on 30 December, say participants judged that further increases would likely be appropriate under their baseline outlooks, and AP reported that they reinforced expectations of another rise as soon as the 26 and 27 January meeting. Higher rates raise the cost of holding gold, which pays no interest.",
       "source": {
-        "title": "The Fly (TipRanks), citing Reuters: Silver jumps into year end with annual rout intact",
-        "url": "https://www.tipranks.com/news/the-fly-commod/silver-jumps-into-year-end-with-annual-rout-intact"
+        "title": "Federal Reserve: Minutes of the FOMC, December 8 and 9, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
       }
     },
     {
       "name": "US Treasury yields above 5%",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US 10-year Treasury yield rose 10 basis points to 5.18% on 31 December, on track for its highest close since 13 October, Benzinga reported. Investing.com said the yield is up about 112 basis points in 2026 and set for its first year-end above 5% since 2001. Higher bond yields usually weigh on gold.",
+      "detail": "The US 10-year Treasury yield closed 2026 at 5.21%, the first year-end close above 5% since 2001, and the 2-year yield finished at its highest level since April 2024, Advisor Perspectives reported. AP put the 10-year at 5.21% on 31 December, up from 5.06% a day earlier. Higher bond yields usually weigh on gold.",
       "source": {
-        "title": "Benzinga: S&P 500 slides on final day of 2026 as copper soars, oil jumps",
-        "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+        "title": "Advisor Perspectives: Treasury yields snapshot, December 31, 2026",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar index is on track to finish 2026 with a gain of about 9%, its best year since 2015, 24/7 Wall St. reported, citing Reuters. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
+      "detail": "The US dollar index rose 9% in 2026 and ended the year at its strongest level since March 2025, Business Insider reported. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
       "source": {
-        "title": "24/7 Wall St.: The US dollar is heading for its biggest annual gain in over a decade",
-        "url": "https://247wallst.com/investing/2026/12/31/the-u-s-dollar-is-heading-for-its-biggest-annual-gain-in-over-a-decade-thats-a-big-problem-for-corporate-profits/"
+        "title": "Business Insider (AOL): The S&P 500 just finished the year up 6%. Here's the full market scorecard.",
+        "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html"
       }
     },
     {
-      "name": "Iran strike talks and Hormuz mine reports",
+      "name": "Iran strike talks and Hormuz shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Trump held a national security meeting at Mar-a-Lago on resuming major strikes on Iran, and a US official told Axios \"He hasn't made a decision yet\", The New Arab reported. Iran's army says 13 ships hit naval mines east of the Strait of Hormuz over two nights, seven of them late on 30 December. Risk to Gulf energy routes usually supports demand for safe assets.",
+      "detail": "No decision on renewed US strikes on Iran is believed to have been made after Trump met security officials at Mar-a-Lago, The National reported, and Iran's foreign minister said \"Our powerful armed forces are locked and loaded.\" Iran has stepped up missile and drone attacks on shipping around the Strait of Hormuz, and at least seven sailors were killed in December, according to the IMO. Risk to Gulf energy routes usually supports demand for safe assets.",
       "source": {
-        "title": "The New Arab: Trump mulls new Iran strikes as more tankers hit in Hormuz",
-        "url": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz"
+        "title": "The National: Tehran says armed forces 'locked and loaded' as Trump weighs more strikes",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
       }
     },
     {
-      "name": "Metals rally on the US copper tariff",
+      "name": "Year-end metals rally",
       "direction": "bullish",
       "weight": 1,
-      "detail": "A 15% US tariff on refined copper imports takes effect on 1 January and rises to 30% in 2028, Benzinga reported; copper futures jumped 9.9% to $6.02 a pound and silver rose 5% to $42.58. A broad metals rally can lift gold with it.",
+      "detail": "Front-month gold futures settled 1.8% higher at $3,584.70 an ounce on 31 December and silver futures rose 5.4% to $42.442, Dow Jones reported, as a 15% US tariff on refined copper took effect on 1 January. A broad metals rally can lift gold with it.",
       "source": {
-        "title": "Benzinga: S&P 500 slides on final day of 2026 as copper soars, oil jumps",
-        "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+        "title": "Tiger Brokers, citing Dow Jones Newswires: Global Commodities Roundup: Market Talk",
+        "url": "https://www.itiger.com/news/2700213058"
       }
     },
     {
-      "name": "Oil prices and the New Year holiday",
+      "name": "Oil prices and the holiday break",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Brent crude rose 6.5% to $89.79 a barrel and WTI rose 5.7% to $80.70, Benzinga reported. Higher oil can support gold as an inflation hedge but also pushed yields higher. US markets are closed on 1 January, so the first full session of 2027 may react to news from the holiday.",
+      "detail": "Brent crude rose 7.1% to settle at $90.33 a barrel on 31 December after a report that Trump is considering major strikes on Iran, AP reported, and Dow Jones said Brent gained 48% in 2026. Higher oil can support gold as an inflation hedge, but the Fed minutes say high energy prices kept inflation elevated, which supports further rate rises. US stock and bond markets are closed on 1 January.",
       "source": {
-        "title": "Benzinga: S&P 500 slides on final day of 2026 as copper soars, oil jumps",
-        "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+        "title": "AP (Springfield News-Sun): Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+        "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-31",
-      "title": "US stocks fall about 1% on the last trading day of 2026 as copper futures jump 9.9% and oil rises; gold up 1.6% to $3,590",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
+      "title": "Gold futures settle 1.8% higher at $3,584.70 on the last day of 2026 but lose 17% for the year; silver rises 5.4% and loses 39%",
+      "source": "Dow Jones Newswires (via Tiger Brokers)",
+      "url": "https://www.itiger.com/news/2700213058",
       "impact": "neutral",
-      "why": "The metals rally lifted gold, while higher oil pushed the 10-year yield to 5.18%."
+      "why": "The final-day rally came with a broad metals rise, while the annual loss was gold's $740.90 an ounce drop in 2026."
     },
     {
       "date": "2026-12-31",
-      "title": "Gold heads for a fall of about 17% in 2026, its worst year since 2013, and silver for its steepest yearly fall in LSEG records",
-      "source": "The Fly (TipRanks), citing Reuters",
-      "url": "https://www.tipranks.com/news/the-fly-commod/silver-jumps-into-year-end-with-annual-rout-intact",
-      "impact": "bearish",
-      "why": "Reuters linked the decline to central bank rate rises; FedWatch shows 87% odds of a January rise."
-    },
-    {
-      "date": "2026-12-31",
-      "title": "The US dollar index heads for a gain of about 9% in 2026, its best year since 2015",
-      "source": "24/7 Wall St. (citing Reuters)",
-      "url": "https://247wallst.com/investing/2026/12/31/the-u-s-dollar-is-heading-for-its-biggest-annual-gain-in-over-a-decade-thats-a-big-problem-for-corporate-profits/",
-      "impact": "bearish",
-      "why": "A stronger dollar makes gold more expensive in other currencies."
-    },
-    {
-      "date": "2026-12-31",
-      "title": "The US 10-year Treasury yield heads for its first year-end above 5% since 2001",
-      "source": "Investing.com (Yahoo Finance)",
-      "url": "https://ca.finance.yahoo.com/news/u-10-yield-heads-1st-143812655.html",
+      "title": "The US 10-year Treasury yield closes 2026 at 5.21%, its first year-end close above 5% since 2001",
+      "source": "Advisor Perspectives",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026",
       "impact": "bearish",
       "why": "Higher bond yields raise the cost of holding gold, which pays no interest."
     },
     {
       "date": "2026-12-31",
-      "title": "Oil rises about 6% on reports the White House is considering new strikes on Iran; Iran's foreign minister says the country is \"ready for war\"",
-      "source": "Tribune India (ANI)",
-      "url": "https://www.tribuneindia.com/news/business/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions",
+      "title": "US stocks fall 0.9% on the last day of 2026 as Brent crude jumps 7.1% to $90.33 on a report of possible Iran strikes",
+      "source": "AP",
+      "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html",
+      "impact": "neutral",
+      "why": "Higher oil can support gold but also pushed yields higher; the S&P 500 still gained 6.1% for the year."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "The US dollar index ends 2026 up 9%, at its strongest level since March 2025",
+      "source": "Business Insider (AOL)",
+      "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html",
+      "impact": "bearish",
+      "why": "A stronger dollar makes gold more expensive in other currencies."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Trump weighs more strikes on Iran with no decision believed made; Iran's foreign minister says its forces are \"locked and loaded\"",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
       "impact": "bullish",
       "why": "A wider conflict near Gulf energy routes usually raises demand for safe assets."
     },
     {
       "date": "2026-12-31",
-      "title": "Trump weighs renewed strikes on Iran as Iran's army says 13 ships hit mines near Hormuz over two nights",
+      "title": "Iran's army says 13 ships hit naval mines east of the Strait of Hormuz over two nights",
       "source": "The New Arab",
-      "url": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz",
+      "url": "https://www.newarab.com/news/iran-says-ready-war-trump-mulls-renewed-strikes",
       "impact": "bullish",
       "why": "The mine reports are Iranian statements and have not been independently confirmed."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Fed minutes say further rate increases would likely be appropriate as high energy prices keep inflation elevated",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "impact": "bearish",
+      "why": "Expectations of more rate rises lift yields and the dollar, which usually weigh on gold."
     }
   ],
   "calendar": [
@@ -125,7 +133,7 @@
       "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
       "country": "US",
       "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
-      "source": "https://www.bls.gov/schedule/news_release/jolts.htm"
+      "source": "https://www.bls.gov/news.release/jolts.htm"
     },
     {
       "when": "2027-01-08T13:30:00Z",
@@ -139,21 +147,24 @@
       "event": "US Consumer Price Index for December",
       "country": "US",
       "why": "Inflation figures shape expectations for further Fed rate rises, which affect yields and the dollar.",
-      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      "source": "https://www.bls.gov/news.release/cpi.htm"
+    },
+    {
+      "when": "2027-01-14T13:30:00Z",
+      "event": "US Producer Price Index for December",
+      "country": "US",
+      "why": "Producer prices show whether energy costs are still passing into inflation, which shapes Fed expectations.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
     }
   ],
   "watch": [
-    "The odds of a Fed rate rise at the 27 January decision, 87% on CME FedWatch.",
-    "Whether the US 10-year Treasury yield stays above 5% and the dollar holds its 2026 gains in the first sessions of 2027.",
+    "Expectations for the Fed's 26 and 27 January decision after the minutes said further rate increases would likely be appropriate.",
+    "Whether the US 10-year Treasury yield stays above 5% and the dollar holds its 2026 gains when US markets reopen on 2 January.",
     "Any US decision on renewed strikes against Iran, and independent confirmation of the Hormuz mine reports.",
-    "How metals trade once the 15% US tariff on refined copper takes effect on 1 January.",
-    "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January and inflation on 13 January."
+    "How metals trade now that the 15% US tariff on refined copper is in effect.",
+    "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January, CPI on 13 January and PPI on 14 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-17T00:21:00Z",
-      "fundamental": -0.55
-    },
     {
       "updated": "2026-12-17T06:24:00Z",
       "fundamental": -0.73
@@ -388,6 +399,10 @@
     },
     {
       "updated": "2026-12-31T18:24:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-01T00:26:00Z",
       "fundamental": -0.48
     }
   ]
