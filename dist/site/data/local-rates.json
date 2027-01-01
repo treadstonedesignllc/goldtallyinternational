@@ -47,31 +47,37 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://english.aaj.tv/news/330487004/gold-prices-plunge-by-rs5900-per-tola-in-pakistan",
-    "announced": "2026-12-30",
-    "updated": "2026-12-30T13:28:00Z",
+    "source_url": "https://www.nation.com.pk/01-Jan-2027/gold-prices-rise-rs1-600-per-tola",
+    "announced": "2027-01-01",
+    "updated": "2027-01-01T13:40:00Z",
     "gold": {
-      "24": 32454
+      "24": 32591,
+      "22": 29876
     },
     "sources": [
-      "https://english.aaj.tv/news/330487004/gold-prices-plunge-by-rs5900-per-tola-in-pakistan",
-      "https://www.dialoguepakistan.com/en/business/gold-price-falls-rs5-900-per-tola-in-pakistan"
-    ]
+      "https://www.nation.com.pk/01-Jan-2027/gold-prices-rise-rs1-600-per-tola"
+    ],
+    "previous": {
+      "announced": "2026-12-30",
+      "gold": {
+        "24": 32454
+      }
+    }
   },
   "AE": {
     "currency": "AED",
     "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
-    "source_url": "https://gulfnews.com/business/retail/war-rate-hikes-hand-gold-its-worst-year-since-2013-1.500801381",
-    "announced": "2026-12-31",
-    "updated": "2026-12-31T13:29:00Z",
+    "source_url": "https://gulfnews.com/business/retail/gold-starts-2027-far-cheaper-for-buyers-in-the-uae-1.500802445",
+    "announced": "2027-01-01",
+    "updated": "2027-01-01T13:40:00Z",
     "gold": {
-      "24": 431.0,
+      "24": 431.25,
       "22": 399.25,
-      "18": 328.0,
+      "18": 328.25,
       "14": 256.0
     },
     "sources": [
-      "https://gulfnews.com/business/retail/war-rate-hikes-hand-gold-its-worst-year-since-2013-1.500801381"
+      "https://gulfnews.com/business/retail/gold-starts-2027-far-cheaper-for-buyers-in-the-uae-1.500802445"
     ]
   },
   "EG": {
