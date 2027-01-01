@@ -108,7 +108,7 @@ Added 2027-01-01 by A13: pitches 239 to 248, every source opened today (web fetc
 - Visuals: a magnifier over a brooch pin with "15" and ".625" glowing on "15 carat"; a calendar page 1932 with 15 and 12 crossed out and 14 sliding in on "cancelled"; two bars filling to 62.5% and 58.5% side by side on "more gold".
 - Note: 62.5% is 15/24 (arithmetic), not a quote. Keep apart from 86 (1 gram rule), 121 (date letter), 136 (assay office symbols), 182 (duty mark; its draft left the 1854 marks out on purpose: this pitch uses the Assay Office London wording, 9, 12 and 15). Rule line for viewers: "a 15 or 12 carat mark means pre-1932 British gold".
 
-### 245. [practical] Your gold says 875. That's 21 karat, and Britain can't hallmark it (added 2027-01-01) pattern: practical
+### 245. [practical] Your gold says 875. That's 21 karat, and Britain can't hallmark it (added 2027-01-01) pattern: practical DRAFTED reels/drafts/2027-01-01-875-gold-21-karat-uk.json (A36 2027-01-01)
 - Format: practical, stamp that lies (Gulf, Middle East, UK), channel YT first, IG. [practical]
 - Hook: Your gold says 875. Britain's hallmarks have no such number.
 - Story: a person (a traveller bringing a 21 karat bangle from the Gulf to Britain), a want (to have it hallmarked or simply understood), an obstacle (875 is not one of the UK's gold standards), an ending (UK assay offices mark a piece to the lowest standard it meets, so it would be hallmarked as 750, 18 karat).
