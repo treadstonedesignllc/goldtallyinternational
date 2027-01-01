@@ -152,7 +152,7 @@ def inr_page():
 <tr><th scope="row">18 कैरेट</th><td>75%</td><td>18K750</td></tr>
 <tr><th scope="row">14 कैरेट</th><td>58.5%</td><td>14K585</td></tr>
 </tbody></table></div>
-<p>916 का मतलब और उसकी कीमत समझने के लिए <a href="/guides/what-is-916-gold/">What is 916 gold</a>, और हॉलमार्क जांचने के लिए हिंदी में <a href="/hi/guides/check-bis-hallmark-huid/">BIS हॉलमार्क और HUID कैसे चेक करें</a> देखें।</p>
+<p>916 का मतलब और उसकी कीमत समझने के लिए हिंदी में <a href="/hi/guides/what-is-916-gold/">916 Gold क्या है</a>, और हॉलमार्क जांचने के लिए हिंदी में <a href="/hi/guides/check-bis-hallmark-huid/">BIS हॉलमार्क और HUID कैसे चेक करें</a> देखें।</p>
 </div></div></section>
 <section class="band band-cream2"><div class="wrap" style="display:grid;gap:20px">
 <div class="sec-head"><div><h2>रुपये में Gold का लाइव अंतरराष्ट्रीय भाव</h2><p>अंतरराष्ट्रीय स्पॉट भाव भारतीय रुपये में, आयात शुल्क, GST, मेकिंग चार्ज और डीलर के मार्जिन के बिना। यह दुकान का भाव नहीं है।</p></div></div>
@@ -600,7 +600,7 @@ def hallmark_page():
 <h2>शुद्धता ग्रेड कैसे पढ़ें</h2>
 <p>ग्रेड में पहले कैरेट और फिर हज़ार में शुद्धता लिखी होती है। Gold के गहनों के आम ग्रेड ये हैं:</p>
 <div class="tbl-wrap"><table class="tbl"><caption>BIS के Gold शुद्धता ग्रेड</caption><thead><tr><th scope="col">BIS ग्रेड</th><th scope="col">कैरेट</th><th scope="col">शुद्ध Gold</th></tr></thead><tbody>{grades}</tbody></table></div>
-<p>जुलाई 2025 में 9 कैरेट (375) को हॉलमार्किंग ग्रेड में जोड़ा गया, इसलिए कम कीमत वाले 9 कैरेट गहनों पर भी अब BIS हॉलमार्क लग सकता है। ज़्यादातर पारंपरिक भारतीय गहने 22K916 होते हैं, और हीरे या नग जड़े गहने आम तौर पर 18K750। 22 कैरेट का पूरा मतलब <a href="/guides/what-is-916-gold/">What is 916 gold</a> (अंग्रेज़ी में) में है, और हर ग्रेड का हिसाब <a href="/tools/karat-purity-converter/">karat and purity converter</a> से कर सकते हैं।</p>
+<p>जुलाई 2025 में 9 कैरेट (375) को हॉलमार्किंग ग्रेड में जोड़ा गया, इसलिए कम कीमत वाले 9 कैरेट गहनों पर भी अब BIS हॉलमार्क लग सकता है। ज़्यादातर पारंपरिक भारतीय गहने 22K916 होते हैं, और हीरे या नग जड़े गहने आम तौर पर 18K750। 22 कैरेट का पूरा मतलब हिंदी में <a href="/hi/guides/what-is-916-gold/">916 Gold क्या है</a> में है, और हर ग्रेड का हिसाब <a href="/tools/karat-purity-converter/">karat and purity converter</a> से कर सकते हैं।</p>
 <h2>HUID कैसे चेक करें: क़दम दर क़दम</h2>
 <ol>{"".join(f"<li><b>{a}।</b> {b}</li>" for a, b in steps)}</ol>
 <p>सही रिकॉर्ड यह पक्का करता है कि कोड किसी हॉलमार्क वाले गहने के लिए जारी हुआ था। ऐप बिल का वज़न नहीं दिखाता, इसलिए वज़न दुकान के तराज़ू पर अलग से जांचें।</p>

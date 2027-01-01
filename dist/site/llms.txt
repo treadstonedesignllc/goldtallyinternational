@@ -410,6 +410,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [BAJUS এর Gold এর দামের ইতিহাস: জুন ২০২৬ থেকে প্রতিটি পরিবর্তন](https://www.goldtallyinternational.com/bn/guides/bajus-gold-price-history/): জুন ২০২৬ থেকে BAJUS এর প্রতিটি Gold এর দাম পরিবর্তন এক টেবিলে: ২২, ২১, ১৮ ক্যারেট ও সনাতন পদ্ধতি প্রতি ভরি, তারিখ, সর্বোচ্চ-সর্বনিম্ন দাম ও খবরের উৎস। (language: bn)
 - [১ ভরি Gold কত গ্রাম? ভরি, আনা ও রতির হিসাব টেবিল](https://www.goldtallyinternational.com/bn/guides/vori-to-gram/): ১ ভরি Gold ১১.৬৬৪ গ্রাম, ১ আনা ০.৭২৯ গ্রাম, ১ রতি ০.১২১৫ গ্রাম। ভরি থেকে গ্রাম, গ্রাম থেকে ভরি-আনা-রতির টেবিল, ২২, ২১ ও ১৮ ক্যারেটে খাঁটি Gold সহ। (language: bn)
 - [২২, ২১, ১৮ ক্যারেট ও সনাতন Gold: কোনটি কতটা খাঁটি](https://www.goldtallyinternational.com/bn/guides/gold-karats-explained/): ২২ ক্যারেট ৯১.৬৭%, ২১ ক্যারেট ৮৭.৫%, ১৮ ক্যারেট ৭৫% খাঁটি Gold। ১ ভরিতে কত খাঁটি Gold, BAJUS রেটে তার দাম, আর সনাতন পদ্ধতি। (language: bn)
+- [916 Gold क्या है: 22 कैरेट, 91.6% शुद्ध, हॉलमार्क का मतलब](https://www.goldtallyinternational.com/hi/guides/what-is-916-gold/): 916 Gold यानी 22 कैरेट, 91.6% शुद्ध Gold। 22K916 हॉलमार्क कैसे पढ़ें, 10 ग्राम और एक तोले में कितना शुद्ध Gold, IBJA का 22 कैरेट रेट और KDM का मतलब। (language: hi)
 
 ## Trust and methodology
 - [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.
