@@ -1426,6 +1426,16 @@ HUB_NOTES = {
 }
 
 
+# A33 2027-01-01 (task 202612311731, merged with A19 202612310355): answer-first intro for a hub that ranks for the topic's head query.
+# Two sentences, the descriptive pillar link replaces the "Start here" callout on that hub only. Facts are those the pillar already sources.
+HUB_INTROS = {
+    "investing": ("Gold investment means owning gold, or a product whose value follows the gold price, as part of your savings or portfolio. "
+                  "You can invest in gold through six main routes, physical bars and coins, vaulted gold, ETFs, mutual funds, mining shares and futures, "
+                  'and our guide <a href="/guides/how-to-invest-in-gold/">how to invest in gold: the six ways compared on cost, regulation and risk</a> '
+                  "explains each one; the guides below go deeper on one part each."),
+}
+
+
 def _hub_note(key):
     if key not in HUB_NOTES:
         return ""
@@ -1501,7 +1511,9 @@ def _hub_pages():
         local = [x for x in rest if _re_t.search(r"(?:^|-)in-(?!instalments|an?-)", x["slug"])]
         general = [x for x in rest if x not in local]
         start = ""
-        if pl:
+        if t[0] in HUB_INTROS:
+            start = f'<p class="hub-intro">{HUB_INTROS[t[0]]}</p>'
+        elif pl:
             start = (f'<div class="callout"><p><strong>Start here:</strong> <a href="{pl[0]}">{pl[1]}</a>. '
                      f'It covers {t[1][0].lower() + t[1][1:]} from start to finish; the guides below go deeper on one part each.</p></div>')
         secs = ""
