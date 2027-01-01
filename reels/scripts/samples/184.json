@@ -205,8 +205,8 @@
    "no_cue": "didn't",
    "teller_cue": "teller",
    "cheque_cue": "cheques",
-   "police_cue": "police.",
-   "hold": 0.3,
+   "police_cue": "alerted",
+   "hold": 1.0,
    "sfx": [
     {
      "at": "twist.",
@@ -221,7 +221,7 @@
      "s": "whoosh"
     },
     {
-     "at": "police.",
+     "at": "alerted",
      "s": "impact"
     }
    ],
