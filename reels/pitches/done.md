@@ -186,3 +186,4 @@
 - The Louvre bought an ancient gold crown. It was brand new (185.json, delivered 2027-01-01 slot 2)
 - '20 YR' in your gold watch means not solid (186.json, delivered 2027-01-01 slot 8)
 - 83 tonnes of gold backed the loans. Some was copper (187.json, delivered 2027-01-01 slot 3)
+- IN PROGRESS 2027-01-01 slot 9: Hargraves and the Ophir gold (story)
