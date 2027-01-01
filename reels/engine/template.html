@@ -14796,7 +14796,7 @@ function buildTolosa(el, sc) {
     svgEl("circle", { cx: 110, cy: 590, r: 14, fill: "#8A3A22" }, cl);
     o.endDot = svgEl("circle", { cx: 826, cy: 590, r: 14, fill: "#8A3A22", opacity: 0 }, cl);
     o.wagon = W("rw"); o.wagon._b = [0, 1, 2].map(k => o.wagon.querySelector(".rwb" + k)); o.wagon._c = o.wagon.querySelector(".rwcov");
-    o.shields = [[280, -20], [420, 15], [560, -8]].map(([x, r]) => { const e = g(tlShield(36, r)); e._x = x; return e; });
+    o.shields = [[250, -20], [340, 15], [430, -8]].map(([x, r]) => { const e = g(tlShield(46, r)); e._x = x; return e; });
     cl.appendChild(o.flash);
     o.tFrom = lakePill(s, 170, 660, 220, "#FFFFFF", "#1B120C", sc.from_label || "TOLOSA", 34);
     o.tTo = lakePill(s, 700, 660, 420, "#FFFFFF", "#1B120C", sc.to_label || "MASSILIA (MARSEILLE)", 34);
@@ -14893,7 +14893,7 @@ function drawTolosa(o, sc, lt) {
     const fade = [2, 1, 0].map((k, j) => eo(prog(lt, v0 - .1 + j * .18, .3)));
     o.wagon._b.forEach((b, k) => b && b.setAttribute("opacity", (1 - fade[2 - k]).toFixed(2)));
     if (o.wagon._c) { const cq = eo(prog(lt, v0 + .3, .4)); o.wagon._c.setAttribute("opacity", cq.toFixed(2)); o.wagon._c.setAttribute("transform", "translate(0 " + (-6 * cq * Math.sin(lt * 7)).toFixed(1) + ")"); }
-    o.shields.forEach((e, k) => { const sq = eo(prog(lt, k0 - .05 + k * .1, .35)); e.style.opacity = clamp(sq * 2, 0, 1); e.setAttribute("transform", "translate(" + e._x + " " + (610 - 260 * (1 - sq)).toFixed(1) + ")"); });
+    o.shields.forEach((e, k) => { const sq = eo(prog(lt, k0 - .05 + k * .1, .35)); e.style.opacity = clamp(sq * 2, 0, 1); e.setAttribute("transform", "translate(" + e._x + " " + (548 - 300 * (1 - sq) + 10 * Math.sin(Math.PI * clamp(sq * 1.4, 0, 1))).toFixed(1) + ") scale(1 .55)"); });
     popIn(o.tFrom, eb(prog(lt, .05, .35)), 170, 660);
     popIn(o.tTo, eb(prog(lt, r0 - .05, .35)), 700, 660);
     popIn(o.tNever, eb(prog(lt, v0 - .05, .35)), 468, 90);
