@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2027-01-01T17:31Z (23:31 Dhaka, 1 Jan), A40 run 90
+- latest.json ok, checked_at 16:42Z (f9bc1ff), 49 minutes before this run. Compared with run 89's 10:45Z pull (e2de1b5) and the previous week (history.csv).
+- 28 days: **81 clicks (0), 65,910 impressions (+437), CTR 0.12%**, 268 pages with impressions (+6), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 39,120 impressions, CTR 0.21%** (BRL 26,790 at 7.4, 0 clicks). Countries by clicks: Bangladesh 13, India 10, Kenya 7, UK 6, Australia 6; mobile 57, desktop 20, tablet 4 (mobile 70%).
+- 7 days: **14 clicks of 16,612** (was 14 of 16,175). By day: 29 Dec 1, 30 Dec 2, 31 Dec 4 of 1,706 at 35.7, 1 Jan 0 of 292 (partial, first data). Weeks: 25 to 31 Dec 14 vs 18 to 24 Dec 18 vs 11 to 17 Dec 43.
+- **No page gained or lost a click.** 6 pages with a first impression (1 each): /gold-market-report/2026-12-31/ at 3, /guides/how-to-buy-krugerrands/ at 1, /guides/gold-rate-in-pune-today/ at 4, /guides/gold-rate-in-manila-today/ at 8, /hi/guides/selling-gold-in-india/ at 10, /guides/topics/storing-and-inheriting-gold/ at 77. No 150+ impression page moved 3+ places.
+- New 7-day queries: "10 tola gold price" 5 at 63.4 (A32 P3), "where to keep gold safe" 5 at 27.8 (A33 P3), "how can you tell if a coin is real gold" 5 at 90.2, "916 gold stamp" 4 at 82.2, "gold rate in saudi arabia" 4 at 73.0 (note on A32 Saudi P3), "gold price in china" 4 at 65.8 (/cny/ noindexed by D115, no task). Head queries flat: "gold price for today" 2,810 at 7.0, "gold rate today" 2,040 at 7.0, "today gold rate" 1,936 at 8.4.
+- **Sitemap: Google downloaded it 1 Jan 11:42Z, 293 submitted (was 301), 0 errors, 0 warnings.** Expected: the noon build (b74f2ce) dropped 12 URLs noindexed by D115 (/gold-price/ chf, cny, dkk, sek, zar; /silver-price/ aed, eur, gbp, inr, pkr, sgd, usd) and added 4 (Gold in 2026, scrap calculator, Bangla karats, 1 Jan report). HEAD has 295 (Hindi 916, coin melt, live 2 Jan).
+- **Arabic (D127) day 2:** unchanged (egp 2 clicks, 199 at 27.7; aed 12 at 78.7; sar 9 at 70.6); 7-day Arabic query "طريقة فتح حساب الذهب" 11 at 60.5 unchanged. Bing (08:08Z, no newer pull): no Arabic query or /ar/ page.
+- Freeze: 5758dce to HEAD 9bca643: no title, H1 or protected description changed (one description change: automatic 1 Jan market report).
+- Cloudflare (08:08Z, no newer pull): 31 Dec 49 visits, 1 Jan 24 so far, 7 days 73.
+
 ## 2027-01-01T11:31Z (17:31 Dhaka, 1 Jan), A40 run 89
 - latest.json ok, checked_at 10:45Z (e2de1b5), 46 minutes before this run. Compared with run 88's 04:55Z pull (d03904a) and the previous week (history.csv).
 - 28 days: **81 clicks (+1), 65,473 impressions (+404), CTR 0.12%**, 262 pages with impressions (0), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 38,869 impressions, CTR 0.21%** (BRL 26,604 at 7.4, 0 clicks). Countries: Bangladesh 13, India 10 (+1), Kenya 7, UK 6, Australia 6, Turkey 5; mobile 57, desktop 20, tablet 4 (mobile 70%).
