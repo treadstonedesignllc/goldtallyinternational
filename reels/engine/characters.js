@@ -3181,6 +3181,18 @@ function prop(type, label) {
         `<rect class="h8flash" x="0" y="40" width="400" height="360" fill="#FFFFFF" opacity="0"/></g>` +
         `<g class="h8more" opacity="0"><rect x="94" y="4" width="302" height="60" rx="30" fill="#2EAD5B" stroke="#FFFFFF" stroke-width="5"/><text x="245" y="43" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#FFFFFF">MORE GOLD THAN 18K</text></g>`;
     })(),
+    saitiara: (() => {
+      // hook prop (185.json): see the tiara1896 block in template.html. A generic dome-shaped gold tiara (stTiara) on a red velvet stand under a spotlight from frame 1, with an "ANCIENT?" museum label; it shines on gold_cue; the spotlight glow pulses on louvre_cue; on new_cue the label flips to a red BRAND NEW! tag. No logo, no real photo
+      return `<defs><linearGradient id="psta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pstl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<path d="M150 0 L250 0 L360 380 L40 380 Z" fill="#FFF3C4" opacity=".12"/>` +
+        `<ellipse class="stglow" cx="200" cy="230" rx="190" ry="170" fill="url(#pstl)" opacity=".5"/>` +
+        `<g class="stall"><rect x="110" y="316" width="180" height="60" rx="8" fill="#7A1E24" stroke="#3E0A10" stroke-width="5"/><ellipse cx="200" cy="316" rx="96" ry="16" fill="#A62A32" stroke="#3E0A10" stroke-width="4"/>` +
+        `<g class="sttiara"><g transform="translate(200 318)">${stTiara("url(#psta)", .82, "pst")}</g></g></g>` +
+        `<g class="stsp">${[[90, 110], [310, 130], [300, 270], [100, 260]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z" fill="#FFF6C8" opacity="0"/>`).join("")}</g>` +
+        `<g class="stlab"><rect x="120" y="354" width="160" height="40" rx="6" fill="#F4E9CF" stroke="#3E2A14" stroke-width="4"/><text x="200" y="383" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#3E2A14">ANCIENT?</text></g>` +
+        `<g class="stnew" opacity="0"><rect x="92" y="340" width="216" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="383" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">BRAND NEW!</text></g>` +
+        ``;
+    })(),
     mintarch: (() => {
       // hook prop (184.json): see the mint2015 block in template.html. A walk-through metal detector arch on a grey floor from frame 1, a gold puck floating in front of it; the puck shines on gold_cue; a MINT pill thuds in at the top on mint_cue; on beep_cue the arch lights red, BEEP! pops and the puck slides on through and out the other side. Generic drawing: no logo, no person
       return `<defs><linearGradient id="pmag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pmah" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><radialGradient id="pmar" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF5A4E" stop-opacity=".8"/><stop offset="1" stop-color="#FF5A4E" stop-opacity="0"/></radialGradient></defs>` +
@@ -3533,4 +3545,23 @@ function ckStone() {
     '<path d="M-30 -30 L-26 -150 L26 -150 L30 -30 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/><path d="M-30 -150 L30 -150 L24 -220 L-24 -220 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/>' +
     '<path d="M-60 -176 L60 -176 L60 -160 L-60 -160 Z" fill="#BDB5A4" stroke="' + st + '" stroke-width="5"/><path d="M-20 -242 A20 22 0 1 0 20 -242 A20 22 0 1 0 -20 -242 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/>' +
     '<path d="M-16 -262 L-12 -300 L12 -300 L16 -262 Z" fill="' + f + '" stroke="' + st + '" stroke-width="5"/><circle cx="-7" cy="-244" r="3" fill="' + st + '"/><circle cx="7" cy="-244" r="3" fill="' + st + '"/>';
+}
+/* tiara1896 helpers (185.json): a GENERIC drawing of a dome-shaped gold tiara like the Tiara of Saitaphernes (Guinness: "a large gold helmet weighing more than 800 g"), bought by the Louvre in 1896 and made in Odessa by Israel Rouchomovsky. No photograph, no copied frieze: plain bands, tiny abstract figures, a bead rim, a row of abstract inscription ticks (class stins), a small knob on top. Base centre at 0,0, about 300 wide and 330 tall at k=1. */
+function stTiara(G, k, id) {
+  k = k || 1; id = id || "st";
+  const dome = "M-150 0 L-150 -50 Q-152 -200 -78 -272 Q0 -336 78 -272 Q152 -200 150 -50 L150 0 Z";
+  const fig = (x, y, s) => '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><circle cx="0" cy="-34" r="7" fill="#8A5E12"/><path d="M-8 -26 L8 -26 L10 0 L-10 0 Z" fill="#8A5E12"/><path d="M-8 -20 L-18 -6 M8 -20 L18 -8" stroke="#8A5E12" stroke-width="4" stroke-linecap="round"/></g>';
+  return '<g transform="scale(' + k + ')"><defs><clipPath id="' + id + 'c"><path d="' + dome + '"/></clipPath></defs>' +
+    '<ellipse cx="0" cy="6" rx="168" ry="26" fill="#000000" opacity=".3"/>' +
+    '<path d="' + dome + '" fill="' + G + '" stroke="#7A5210" stroke-width="7" stroke-linejoin="round"/>' +
+    '<g clip-path="url(#' + id + 'c)">' +
+    [-58, -132, -200, -252].map(y => '<rect x="-160" y="' + (y - 7) + '" width="320" height="14" fill="#B07D22" opacity=".85"/><path d="M-160 ' + (y - 7) + ' L160 ' + (y - 7) + '" stroke="#FFF0B8" stroke-width="3" opacity=".7"/>').join("") +
+    [-120, -80, -40, 0, 40, 80, 120].map((x, i) => fig(x, -70, .9 + (i % 2) * .08)).join("") +
+    [-96, -48, 0, 48, 96].map(x => fig(x, -142, .8)).join("") +
+    Array.from({ length: 11 }, (_, i) => '<path d="M' + (-110 + i * 22) + ' -214 Q' + (-99 + i * 22) + ' -232 ' + (-88 + i * 22) + ' -214" fill="none" stroke="#8A5E12" stroke-width="4"/>').join("") +
+    '<rect x="-60" y="-340" width="26" height="340" fill="#FFFBEA" opacity=".35" transform="skewX(-14)"/></g>' +
+    '<g class="stins">' + Array.from({ length: 16 }, (_, i) => '<path d="M' + (-120 + i * 16) + ' -30 l0 -12 m-4 0 l8 0" stroke="#5E3F0A" stroke-width="3" stroke-linecap="round"/>').join("") + '</g>' +
+    Array.from({ length: 19 }, (_, i) => '<circle cx="' + (-144 + i * 16) + '" cy="-6" r="6" fill="#FFE7A0" stroke="#7A5210" stroke-width="2.5"/>').join("") +
+    '<path d="M-150 0 Q0 24 150 0" fill="none" stroke="#7A5210" stroke-width="7"/>' +
+    '<circle cx="0" cy="-322" r="20" fill="' + G + '" stroke="#7A5210" stroke-width="6"/><path d="M-8 -322 Q0 -336 8 -322 Q0 -312 -4 -322" fill="none" stroke="#7A5210" stroke-width="4"/></g>';
 }

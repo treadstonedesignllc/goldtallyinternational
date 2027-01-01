@@ -1,1 +1,326 @@
-{}
+{
+ "id": "sample-185",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "slot": 2,
+ "music": "drive",
+ "title": "The Louvre bought an ancient gold crown. It was brand new",
+ "lesson": "In April 1896 the Louvre paid a record 200,000 gold francs for a gold tiara of more than 800 g, said to be a gift from the Greek city of Olbia to the Scythian king Saitaphernes in the 3rd century BC. Scholars called it a fake within months, but the Louvre defended it for years. In 1903 a jeweller's letter in the Paris newspaper Le Matin named its maker, Israel Rouchomovsky, a goldsmith in Odessa, who proved it in Paris by remaking a section from memory. Guinness lists it as the greatest goldsmith fraud, and the Louvre keeps it in its storerooms.",
+ "surprise": "The Louvre's 'ancient' gold crown was brand new, and its maker proved it by making part of it again from memory.",
+ "on_screen_hook": "The Louvre bought an ancient gold crown. It was brand new.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "The Louvre bought an ancient gold crown. It was brand new.",
+   "highlight": [
+    "ancient",
+    "new."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "saitiara",
+    "pos": "left",
+    "size": 540,
+    "left": 30,
+    "top": 580,
+    "louvre_cue": "Louvre",
+    "gold_cue": "gold",
+    "new_cue": "new!"
+   },
+   "sfx": [
+    {
+     "at": "Louvre",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "new!",
+     "s": "impact"
+    }
+   ],
+   "say": "The Louvre paid a fortune for an ancient gold crown. It was brand new!"
+  },
+  {
+   "type": "tiara1896",
+   "mode": "ask",
+   "title": "Who really made it?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "q_cue": "made",
+   "city_cue": "Paris.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "made",
+     "s": "pop"
+    },
+    {
+     "at": "Paris.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "So who made it, and how did it fool the Louvre? Let's go to Paris."
+  },
+  {
+   "type": "tiara1896",
+   "mode": "bought",
+   "title": "April 1896: a record price",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "year_cue": "1896,",
+   "num_cue": "thousand",
+   "gram_cue": "eight",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "1896,",
+     "s": "pop"
+    },
+    {
+     "at": "thousand",
+     "s": "coin"
+    },
+    {
+     "at": "eight",
+     "s": "impact"
+    }
+   ],
+   "source": "Wikipedia: 'On April 1, 1896', 'The museum had purchased the artifact for 200,000 gold French francs.' Guinness: 'a record 200,000 gold French francs', 'weighing more than 800 g'.",
+   "say": "In 1896, the Louvre paid two hundred thousand gold francs for this golden tiara. More than eight hundred grams of gold!"
+  },
+  {
+   "type": "tiara1896",
+   "mode": "inscr",
+   "title": "A gift for a Scythian king?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "greek_cue": "Greek",
+   "king_cue": "king,",
+   "olbia_cue": "Olbia.",
+   "years_cue": "thousand",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "Greek",
+     "s": "ding"
+    },
+    {
+     "at": "king,",
+     "s": "pop"
+    },
+    {
+     "at": "Olbia.",
+     "s": "whoosh"
+    },
+    {
+     "at": "thousand",
+     "s": "impact"
+    }
+   ],
+   "source": "Wikipedia: 'A Greek inscription on the tiara read \"The council and citizens of Olbia honor the great and invincible King Saitapharnes\"'. Archaeology: 'a gift from Olbia, a Greek colony on the Black Sea coast, to the 3rd-century B.C. Scythian king Saitaphernes'.",
+   "say": "A Greek inscription said it honoured a Scythian king, Saitaphernes, from the city of Olbia. So it had to be over two thousand years old."
+  },
+  {
+   "type": "tiara1896",
+   "mode": "doubt",
+   "title": "Fake? The Louvre said no",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "fake_cue": "fake.",
+   "defend_cue": "defended",
+   "years_cue": "years.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "fake.",
+     "s": "impact"
+    },
+    {
+     "at": "defended",
+     "s": "pop"
+    },
+    {
+     "at": "years.",
+     "s": "whoosh"
+    }
+   ],
+   "source": "Artnet: 'Within two months of the Louvre's inaugural display of the tiara, Russian scholar Alexander Veselovsky publicly declared the relic a fake.' Archaeology: Vesselovsky and Furtwangler 'both condemned it in print in 1896'. Wikipedia: 'For several years, the Louvre defended the authenticity'.",
+   "say": "Within months, scholars called it a fake. But the Louvre defended it for years."
+  },
+  {
+   "type": "tiara1896",
+   "mode": "letter",
+   "title": "The twist: a letter in 1903",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "year_cue": "1903,",
+   "friend_cue": "friend",
+   "name_cue": "Israel",
+   "odessa_cue": "Odessa.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "1903,",
+     "s": "pop"
+    },
+    {
+     "at": "friend",
+     "s": "whoosh"
+    },
+    {
+     "at": "Israel",
+     "s": "impact"
+    },
+    {
+     "at": "Odessa.",
+     "s": "ding"
+    }
+   ],
+   "source": "Archaeology: 'In 1903, the newspaper Le Matin published a letter by a Russian jeweler named Lifschitz, who said he witnessed a friend named Israel Rouchomovski making the tiara.' Artnet: 'an extraordinary goldsmith who lived and worked in Odessa.' Louvre: 'created in Odessa by a certain Israel Rouchomovsky'.",
+   "say": "Here's the twist. In 1903, a jeweller wrote to a Paris newspaper. He said he'd watched a friend make it: Israel Rouchomovsky, a goldsmith in Odessa."
+  },
+  {
+   "type": "tiara1896",
+   "mode": "proof",
+   "title": "Prove it",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "gold_cue": "gold",
+   "memory_cue": "memory,",
+   "his_cue": "his.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "whoosh"
+    },
+    {
+     "at": "memory,",
+     "s": "pop"
+    },
+    {
+     "at": "tiara",
+     "s": "coin"
+    },
+    {
+     "at": "his.",
+     "s": "ding"
+    }
+   ],
+   "source": "Wikipedia: 'He traveled to Paris in 1903', 'until he demonstrated the ability to reproduce a portion of the crown.' Artnet: 'Given gold leaf and tools, he recreated a section of the tiara from memory, confirming his role as its creator.' Archaeology: 'given a sheet of gold and asked to prove his skill'.",
+   "say": "So in Paris, they handed him gold and tools. From memory, he made a piece of the tiara again. That proved it was his."
+  },
+  {
+   "type": "tiara1896",
+   "mode": "record",
+   "title": "Real gold, fake history",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "record_cue": "record:",
+   "store_cue": "Louvre",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "record:",
+     "s": "impact"
+    },
+    {
+     "at": "fraud.",
+     "s": "ding"
+    },
+    {
+     "at": "Louvre",
+     "s": "whoosh"
+    },
+    {
+     "at": "storerooms.",
+     "s": "coin"
+    }
+   ],
+   "source": "Guinness: record title 'Greatest goldsmith fraud' (Israel Rouchomowsky, tiara of Saitaphernes, 1896). Louvre, 'Fakes' trail: 'Today, the Louvre keeps it in its storerooms.'",
+   "say": "Today it holds a world record: the greatest goldsmith fraud. The Louvre keeps it in its storerooms."
+  },
+  {
+   "type": "end",
+   "line": "Real gold. Fake history.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.5
+  }
+ ],
+ "caption": "The Louvre paid a fortune for an ancient gold crown. It was brand new.\n\nIn April 1896, the Louvre paid a record 200,000 gold francs for a golden tiara weighing more than 800 grams. A Greek inscription said it honoured the Scythian king Saitaphernes, from the city of Olbia, so it had to be more than 2,000 years old. Within months, scholars called it a fake, but the Louvre defended it for years.\n\nThen, in 1903, a jeweller wrote to a Paris newspaper saying he had watched a friend make it: Israel Rouchomovsky, a goldsmith in Odessa. In Paris, given gold and tools, he made a piece of the tiara again from memory. Today it holds the world record for the greatest goldsmith fraud, and the Louvre keeps it in its storerooms.\n\nReal gold, fake history. Would you have spotted it? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#louvre",
+  "#history",
+  "#museum",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/topics/hallmarks-and-testing/?utm_source=instagram&utm_medium=social&utm_campaign=tally-louvre-tiara",
+ "sources": [
+  "Wikipedia, 'Tiara of Saitaferne' (opened 2027-01-01 after a search): 'On April 1, 1896'; 'The museum had purchased the artifact for 200,000 gold French francs'; 'A Greek inscription on the tiara read \"The council and citizens of Olbia honor the great and invincible King Saitapharnes\"'; 'For several years, the Louvre defended the authenticity'; 'He traveled to Paris in 1903'. https://en.wikipedia.org/wiki/Tiara_of_Saitaferne",
+  "Archaeology magazine, 'Saitaphernes Tiara' (opened 2027-01-01): 'a gift from Olbia, a Greek colony on the Black Sea coast, to the 3rd-century B.C. Scythian king Saitaphernes'; 'In 1903, the newspaper Le Matin published a letter by a Russian jeweler named Lifschitz, who said he witnessed a friend named Israel Rouchomovski making the tiara'; 'given a sheet of gold and asked to prove his skill'. https://archive.archaeology.org/online/features/hoaxes/saitaphernes_tiara.html",
+  "Artnet News, 'The Ornate Tiara, and Fabulous Fake, That Fooled Even the Louvre' (opened 2027-01-01): 'Within two months ... publicly declared the relic a fake'; 'an extraordinary goldsmith who lived and worked in Odessa'; 'Given gold leaf and tools, he recreated a section of the tiara from memory'; 'the world record for the greatest goldsmith fraud'. https://news.artnet.com/art-world/the-hunt-the-tiara-of-saitaphernes-2558944",
+  "Guinness World Records, 'Greatest goldsmith fraud' (opened 2027-01-01): 'weighing more than 800 g (1 lb 12 oz)'; 'the Louvre bought it for a record 200,000 gold French francs'. https://www.guinnessworldrecords.com/world-records/115161-greatest-goldsmith-fraud",
+  "Louvre, 'My Louvre by Antoine Compagnon: Fakes' (opened 2027-01-01): 'expensively acquired by the museum in 1896. It had just been created in Odessa by a certain Israel Rouchomovsky'; 'Today, the Louvre keeps it in its storerooms.' https://www.louvre.fr/en/explore/visitor-trails/my-louvre-by-antoine-compagnon/fakes"
+ ]
+}
