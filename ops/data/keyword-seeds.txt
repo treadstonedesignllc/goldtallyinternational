@@ -55,3 +55,6 @@ mail in gold buyers
 # A16 Hormuz price reaction (2 Jan 2027; remove after the 3 Jan pull is read)
 gold price iran hormuz
 gold price strait of hormuz
+# A03 Dubai selling page demand check for task 202612131040 (2 Jan 2027; remove after the 3 Jan pull is read)
+sell gold in dubai
+gold exchange dubai

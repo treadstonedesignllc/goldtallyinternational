@@ -21,6 +21,7 @@ guide("how-to-clean-gold-jewellery", "How to Clean Gold Jewellery at Home: 6 Saf
     ["Chlorine bleach, pool and hot tub water", "Chlorine can pit or damage gold alloys; heat makes it worse", "GIA; Jewelers Mutual"],
     ["Toothpaste and metal polish", "Abrasive: can wear the metal and scratch some gems", "GIA"],
     ["Household cleaners", "Chemicals can damage or discolour precious metals", "GIA"],
+    ["Alcohol, acetone, window cleaner, vinegar and lemon juice", "Too strong or acidic: can damage gold or dull its finish over time", "Jewelers Mutual"],
     ["Hot water, baking soda, vinegar, hydrogen peroxide on plated pieces", "Can damage the thin gold plating", "Jewelers Mutual"],
     ["Ultrasonic and steam cleaners on many gems", "Vibration and heat can loosen, chip or harm treated and delicate stones", "GIA"],
     ["Hairspray, perfume and lotion", "Can permanently damage pearls and porous gems such as turquoise", "GIA"],
@@ -45,8 +46,9 @@ guide("how-to-clean-gold-jewellery", "How to Clean Gold Jewellery at Home: 6 Saf
     ["Solid gold bangle or kada", "Warm soapy water and a soft brush, with extra care on engraved or patterned areas", "Soap film in engraving; rinse well", "GIA; Jewelers Mutual"],
     ["Hollow bangle", "No soaking; wipe with a soft, lint free cloth", "Any soaking or rinsing", "Jewelers Mutual"],
     ["Tennis bracelet or bracelet set with stones", "Brush around each setting and under the stones; rinse in a bowl, not over a drain", "A loose stone or a weak clasp: see a jeweller before wearing it", "GIA"],
+    ["Gold plated bracelet or bangle", "A few minutes in warm water with mild dish soap, a soft cloth, then dry completely with a soft, lint free cloth", "Long soaking, hot water, baking soda, vinegar, hydrogen peroxide and chlorine wear the plating", "Jewelers Mutual"],
 ], "Cleaning gold bracelets and bangles by type")}
-<p>After cleaning a bracelet set with stones, check each stone and the clasp, and follow GIA's advice to have pieces checked by a jeweller about every six months.</p>
+<p>After cleaning a bracelet set with stones, check each stone and the clasp, and follow GIA's advice to have pieces checked by a jeweller about every six months. A bracelet is worn against the skin and knocks against surfaces more than most pieces, so GIA's advice to take fine jewellery off before a chlorinated swimming pool or household cleaners matters most here. To store it, GIA suggests a box with posts for hanging necklaces and bracelets, so links do not tangle or scratch against other pieces. Jewelers Mutual suggests cleaning gold plated pieces every week or two and before putting them away, and replating when wear shows.</p>
 
 <h2>Kundan, polki and antique gold jewellery</h2>
 <p><strong>Keep kundan and polki jewellery away from water: wipe it with a soft, lint free cloth instead of washing it.</strong> Tanishq's jewellery care guide describes kundan and polki pieces as delicate and says they must be kept away from moisture or water. Jewelers Mutual gives the same rule for any jewellery with closed back settings, where the back of each stone is enclosed in metal.</p>
@@ -81,14 +83,14 @@ guide("how-to-clean-gold-jewellery", "How to Clean Gold Jewellery at Home: 6 Saf
 <h2>Storing gold jewellery after cleaning</h2>
 <p>GIA advises keeping pieces in a lined box or individual pouches rather than loose in a drawer, where harder stones and metals scratch each other. Put rings and bracelets on after lotion and perfume have dried, and take them off before swimming, cleaning the house or using a hot tub. For valuable collections, see <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>, and record what you own in <a href="/my-gold/">My Gold Vault</a>.</p>''',
       faqs=[("What is the best way to clean gold jewellery at home?", "Warm water with a few drops of mild dish soap, a soft toothbrush, a rinse in a bowl of clean water and a soft, lint free cloth to dry. GIA recommends this method for gold and most gems."),
-            ("How do I clean a gold chain or bracelet?", "Soak it in warm water with a few drops of mild dish soap, lay it flat and brush gently along the links and around the clasp, rinse it in a bowl and pat it dry along its length. Do not soak a hollow bangle: Jewelers Mutual says water should be avoided for hollow pieces, so wipe it with a soft, lint free cloth. Chains and bracelets tangle and scratch easily, so clean and store each one separately."),
+            ("How do I clean a gold chain?", "Soak it in warm water with a few drops of mild dish soap, lay it flat and brush gently along the links and around the clasp, rinse it in a bowl and pat it dry along its length. Chains tangle and scratch easily, so clean, dry and store each one separately."),
+            ("How do I clean a gold bracelet?", "Soak a solid gold link bracelet or bangle for a few minutes in warm water with mild dish soap, brush along the links, around the clasp and under any stones with a soft toothbrush, rinse it in a bowl and pat it dry. Do not soak a hollow bangle: Jewelers Mutual says water should be avoided for hollow pieces, so wipe it with a soft, lint free cloth. Keep a gold plated bracelet's soak short and dry it at once. Check the clasp and stones before wearing it again."),
             ("How do I make dull gold jewellery shine again?", "Most dullness is skin oil, lotion and soap film. A short soak in warm soapy water, a gentle brush and drying with a soft, lint free cloth usually brings the shine back. If white gold looks yellow, the rhodium plating has worn and a jeweller needs to replate it; harder scrubbing will not help. GIA suggests a professional check and clean about every six months."),
-            ("Can I clean gold jewellery with rubbing alcohol?", "It is not needed and is best avoided. Jewelers Mutual lists alcohol, with bleach, acetone, window cleaner, vinegar and lemon juice, among household products too harsh for gold jewellery. Mild dish soap in warm water removes the same skin oil and lotion."),
             ("Can I clean gold with hydrogen peroxide, baking soda, vinegar or toothpaste?", "No. Jewelers Mutual warns that hydrogen peroxide, baking soda, vinegar and hot water can damage gold plating, and neither it nor GIA uses them for solid gold. GIA says abrasives such as toothpaste can wear the metal and scratch gems.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("Water", "Warm, not hot"), ("Professional check", "every 6 months"), ("Avoid", "chlorine and abrasives")],
       howto=_steps,
-      date="2026-12-11", updated="2026-12-27",
+      date="2026-12-11", updated="2027-01-02",
       sources=[("GIA: Tips on caring for jewelry", "https://www.gia.edu/gia-news-research-tips-caring-jewelry"),
                ("GIA 4Cs: How to clean jewelry", "https://4cs.gia.edu/en-us/blog/holiday-buying-guide-clean-jewelry"),
                ("Jewelers Mutual: How to clean gold jewelry the right way", "https://www.jewelersmutual.com/the-jewelry-box/how-to-clean-gold-jewelry-the-right-way"),
