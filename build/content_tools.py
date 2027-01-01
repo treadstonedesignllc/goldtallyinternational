@@ -737,10 +737,84 @@ tool_page("/tools/gold-coin-melt-value/", "Gold Coin Melt Value", "Gold Coin Mel
 
 # hub (the count follows TOOLS, so it stays right when a tool is added)
 _N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))
+
+# Hub body (A29, task 202612212321): answer-first lede, "Which tool do I need?" table, method and source per tool, FAQs.
+# Keyed by href so a tool removed from TOOLS drops out here too; a new tool without a row simply has no row.
+HUB_PICK = {
+    "/gold-price/": ("What is the gold rate today?", "Currency", "The price per ounce, gram, kilo and tola for 24K down to 9K, with its time"),
+    "/tools/gold-value-calculator/": ("What is my gold jewellery worth?", "Weight, karat and currency; optionally a buyer's offer as a % of melt", "The melt value, and what an offer at that % would pay"),
+    "/tools/scrap-gold-calculator/": ("What is a mixed lot of scrap gold worth?", "Up to five lines of weight (dwt, grams or troy ounces) and karat, 9K to 24K", "The melt value of the whole lot in USD, GBP, CAD and AUD"),
+    "/tools/gold-coin-melt-value/": ("How much gold is in my coins?", "How many of each coin you hold", "The fine gold in each coin and its melt value, with a total"),
+    "/tools/gold-unit-converter/": ("How many grams are in a tola or an ounce?", "An amount and its unit", "The same weight in grams, troy ounces, tola, vori, pennyweight, kilos and other units, and its value at a karat"),
+    "/tools/jewellery-price-calculator/": ("Why is a jewellery bill higher than the gold rate?", "Weight, karat, the rate per gram, making charge, other charges and tax", "The gold value, making charge, tax, total bill and cost per gram"),
+    "/tools/zakat-on-gold-calculator/": ("How much zakat do I owe on my gold?", "Gold by karat in grams, tola or vori; optionally cash and debts", "The pure gold, the nisab check and the 2.5% due, step by step"),
+    "/tools/karat-purity-converter/": ("What do 916, 750 and 585 mean?", "A karat, a purity percentage or a hallmark", "The other two, and the value of a gram at that purity"),
+    "/tools/dubai-vs-home-gold-price/": ("Is gold cheaper in Dubai than at home?", "Home country, weight, karat, making charges, VAT, duty or a local quote", "Both prices side by side, with spot figures kept apart from retail costs"),
+    "/tools/gold-price-on-a-date/": ("What was the gold price on a past date?", "A date, a currency and a karat", "The daily close per gram, ounce, 10 g and tola, and the change since"),
+    "/tools/gold-savings-planner/": ("How much should I save each month to own gold?", "The gold you want, its karat, what you own now and a target date", "The monthly saving needed at today's price"),
+    "/my-gold/": ("What is all the gold I own worth?", "Each piece: what it is, weight, karat, stones and, optionally, what you paid", "The value of each piece and the total, by karat, with a zakat check"),
+    "/gold-market-signal/": ("What is moving the gold price?", "Nothing: open the page", "A reading scored from bearish to bullish, with the forces behind it"),
+    "/tools/gold-price-widget/": ("How do I show gold prices on my website?", "Currency, unit, karats and style", "One line of code that shows live prices on your page"),
+}
+
+HUB_METHOD = {
+    "/gold-price/": "Spot gold in US dollars from xaus.com, converted at the day's exchange rate and multiplied by the purity of each karat.",
+    "/tools/gold-value-calculator/": "Weight in grams × purity × the price of a gram of pure gold.",
+    "/tools/scrap-gold-calculator/": "The same melt formula for each line, with pennyweight and troy ounces converted to grams at the NIST factors, then added up.",
+    "/tools/gold-coin-melt-value/": "The fine gold in each coin, from the issuing mint's specification page, × the spot price.",
+    "/tools/gold-unit-converter/": "Fixed factors: 31.1034768 g a troy ounce and 1.55517384 g a pennyweight (NIST), 11.6638 g a tola, 11.664 g a vori, 37.429 g a Hong Kong tael, 37.7994 g a Singapore tahil.",
+    "/tools/jewellery-price-calculator/": "Gold value + making charge + other charges, then tax on all three. The rate can be the spot-based rate or your jeweller's own.",
+    "/tools/zakat-on-gold-calculator/": "Pure gold by karat, compared with the nisab of 85 g of gold or 595 g of silver, then 2.5% of the zakatable total.",
+    "/tools/karat-purity-converter/": "The fineness of each standard hallmark (916 for 22K, 750 for 18K, 585 for 14K, 375 for 9K); any other karat is karat ÷ 24.",
+    "/tools/dubai-vs-home-gold-price/": "One spot price converted into dirhams and your currency; the making charges, VAT and duty you enter are added separately.",
+    "/tools/gold-price-on-a-date/": "Daily closing prices in US dollars from xaus.com, held in our daily history; pegged currencies convert at the peg.",
+    "/tools/gold-savings-planner/": "Gold still needed × purity × today's price ÷ the months left.",
+    "/my-gold/": "The melt formula for each piece at the live price. Your pieces stay in your browser unless you choose to sign in.",
+    "/gold-market-signal/": "Technical indicators on daily xaus.com prices, combined with a brief from our analysis desk, updated four times a day, that cites official sources.",
+    "/tools/gold-price-widget/": "The live spot feed, reused for up to 5 minutes in each visitor's browser, and exchange rates for up to 6 hours.",
+}
+
+HUB_FAQS = [
+    ("Are these gold calculators free?", "Yes. Every tool is free to use, with no account and no limit. My Gold Vault works without signing in; an email sign-in is optional and only saves your pieces to an account."),
+    ("Which gold price do the tools use?", "The international spot price of gold in US dollars per troy ounce, from xaus.com, converted into your currency at the daily rate from ExchangeRate-API. The price of a karat is that spot price × its purity, for example 0.9167 for 22K and 0.75 for 18K. The jewellery and Dubai tools also accept a rate you were quoted."),
+    ("How often do the prices update?", "Your browser fetches the spot price when a page opens and keeps it for 60 seconds, and each page shows the time of the price next to its figures. Exchange rates update once a day. At weekends the price is the last close from Friday. If the feed cannot be reached, the tools show a fixed example set labelled as examples, never an old price presented as current."),
+    ("Is the result the price a shop will charge or pay?", "No. The tools give spot-based values: what the gold itself is worth at the international price. Shops charge more because of making charges, dealer premiums, duty and tax, and buyers pay less than melt value. The jewellery price, scrap and value calculators let you add those costs or a buyer's percentage to see a realistic figure."),
+]
+
+
+def hub_pick_table():
+    names = {h: n for h, n, _, _ in TOOLS}
+    rows = "".join(f'<tr><th scope="row" data-l="Question">{HUB_PICK[h][0]}</th><td data-l="Tool"><a href="{h}">{names[h]}</a></td><td data-l="You enter">{HUB_PICK[h][1]}</td><td data-l="You get">{HUB_PICK[h][2]}</td></tr>'
+                   for h, _, _, _ in TOOLS if h in HUB_PICK)
+    return ('<div class="tbl-wrap tbl-stack"><table class="tbl tbl-text"><caption>Which gold tool answers your question</caption>'
+            '<thead><tr><th scope="col">Your question</th><th scope="col">Tool</th><th scope="col">You enter</th><th scope="col">You get</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>')
+
+
+def hub_method_list():
+    return "<ul>" + "".join(f'<li><a href="{h}"><strong>{n}</strong></a>: {HUB_METHOD[h]}</li>' for h, n, _, _ in TOOLS if h in HUB_METHOD) + "</ul>"
+
+
+def hub_lede():
+    return (f"{_N_TOOLS.capitalize()} free gold tools, each answering one question: what your gold is worth, today's rate by karat, "
+            "how much zakat is due, what a unit or a hallmark means. Prices are the live spot price from xaus.com converted at the day's exchange rate, "
+            "with the source and time shown beside every figure. Find your question in the table below.")
+
+
 page("/tools/", "Gold calculators and tools", f"{_N_TOOLS.capitalize()} free gold tools: live prices in 36 currencies, value, unit, jewellery and zakat calculators, karat converter, savings planner and more.",
-     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold calculators</h1><p class="lede">{_N_TOOLS.capitalize()} free tools that cover every common gold calculation. Each one shows its formula with your numbers, and the source and time of every price.</p></div>
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold calculators</h1><p class="lede">{hub_lede()}</p></div>
 <div class="art">{art.art_price()}</div></div></section>
-<section class="band"><div class="wrap">{tool_grid(lambda x: x)}</div></section>''',
+<section class="band"><div class="wrap">{tool_grid(lambda x: x)}</div></section>
+<section class="band band-cream2"><div class="wrap"><div class="prose">
+<h2>Which tool do I need?</h2>
+<p>Start from the question you have. Each row names the tool, what you type in and what it gives back.</p>
+{hub_pick_table()}
+<h2>How each tool works and where its numbers come from</h2>
+<p>Every tool calculates at full precision and rounds only the figure it shows. The formulas, constants and rounding rules are set out in full on our <a href="/methodology/">methodology and sources</a> page, and the standard units and purities, with their sources, are in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
+{hub_method_list()}
+<h2>Questions</h2>
+{faq_block(HUB_FAQS)}
+</div></div></section>''',
      schema=[{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
-         {"@type": "ListItem", "position": i + 1, "name": n, "url": DOMAIN + h} for i, (h, n, _, _) in enumerate(TOOLS)]}],
+         {"@type": "ListItem", "position": i + 1, "name": n, "url": DOMAIN + h} for i, (h, n, _, _) in enumerate(TOOLS)]}, faq_ld(HUB_FAQS)],
      crumbs=[(None, "Tools")], nav="tools", priority="0.9")
