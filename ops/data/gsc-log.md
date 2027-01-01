@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2027-01-01T05:31Z (11:31 Dhaka, 1 Jan), A40 run 88
+- latest.json ok, checked_at 04:55Z (d03904a), 36 minutes before this run. Compared with run 87's 22:35Z pull (03556a2) and the previous week (by_day).
+- 28 days: **80 clicks (0), 65,069 impressions (+471), CTR 0.12%**, 262 pages with impressions (+2), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 38,658 impressions, CTR 0.21%** (BRL 26,411 at 7.4, 0 clicks). Countries: Bangladesh 13, India 9, Kenya 7, UK 6, Australia 6; mobile 56, desktop 20, tablet 4 (mobile 70%).
+- 7 days: **13 clicks of 15,771** (was 14 of 18,533; window moved a day). By day: 29 Dec 1, 30 Dec 2, 31 Dec 3 of 1,157 at 35.5 (best CTR day of the month, partial). Weeks: 25 to 31 Dec 13 of 15,771 vs 18 to 24 Dec 18 of 28,128 vs 11 to 17 Dec 43 of 15,524.
+- **No page gained or lost a click.** New pages with a first impression: /guides/how-to-understand-gold-mining-stocks/ (1 at 10), /guides/sterling-silver-value/ (1 at 64). No new 7-day query with 8+ impressions; no 150+ impression page moved 3+ places. Head queries flat: "gold price for today" 2,678 at 7.0, "gold rate today" 1,944 at 7.0, "today gold rate" 1,868 at 8.4; "gold price" 28 at 44.5.
+- **Arabic (D127) day 2:** unchanged (egp 2 clicks, 199 at 27.7; aed 12 at 78.7; sar 9 at 70.6); no 1 Jan data in the pull yet. Bing (01:16Z): no Arabic query or /ar/ page.
+- Sitemap last read 31 Dec 08:24Z, 301 submitted, 0 errors, 0 warnings. Inspection: 39 of 40 indexed (A34 b74f2ce).
+- Freeze: built 8897c53 and HEAD: **no title or H1 changed** on 307 shared pages; 31 description changes, all automatic dated prices; 1 new page, the automatic 1 Jan market report.
+- D129 candidates (position 8 to 20, 100+ impressions, 0 clicks, not BRL): 11 pages, listed in A41 P2 202701010535.
+- Bing (01:16Z): 303 impressions, 0 clicks in 21 days. Cloudflare (01:16Z): 49 visits on 31 Dec.
+
 ## 2026-12-31T23:31Z (05:31 Dhaka, 1 Jan), A40 run 87
 - latest.json ok, checked_at 22:35Z (03556a2), 56 minutes before this run. Compared with run 86's 16:44Z pull (322cec5) and the previous week (history.csv).
 - 28 days: **80 clicks (+2), 64,598 impressions (+436), CTR 0.12%**, 260 pages with impressions (0), **41 with a click (0)**. Countries: Bangladesh 13, India 9, Kenya 7 (+1), UK 6, Australia 6, Turkey 5; mobile 56, desktop 20, tablet 4 (mobile 70%).
