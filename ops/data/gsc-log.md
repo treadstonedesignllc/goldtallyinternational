@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2027-01-01T11:31Z (17:31 Dhaka, 1 Jan), A40 run 89
+- latest.json ok, checked_at 10:45Z (e2de1b5), 46 minutes before this run. Compared with run 88's 04:55Z pull (d03904a) and the previous week (history.csv).
+- 28 days: **81 clicks (+1), 65,473 impressions (+404), CTR 0.12%**, 262 pages with impressions (0), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 38,869 impressions, CTR 0.21%** (BRL 26,604 at 7.4, 0 clicks). Countries: Bangladesh 13, India 10 (+1), Kenya 7, UK 6, Australia 6, Turkey 5; mobile 57, desktop 20, tablet 4 (mobile 70%).
+- 7 days: **14 clicks of 16,175** (was 13 of 15,771). By day: 29 Dec 1, 30 Dec 2, 31 Dec 4 of 1,561 at 35.4 (was 3), 1 Jan no data yet. Weeks: 25 to 31 Dec 14 of 16,175 vs 18 to 24 Dec 18 of 28,128 vs 11 to 17 Dec 43 of 15,524.
+- **Click change: /guides/bringing-gold-to-kenya/ 2 to 3 (29 at 3.2)**, already protected. No page lost a click. No new page with impressions, no 150+ impression page moved 3+ places. New 7-day query: "saudi arabia gold price" 9 at 68.7. Head queries flat: "gold price for today" 2,756 at 7.0, "gold rate today" 1,994 at 7.0, "today gold rate" 1,890 at 8.4.
+- **Arabic (D127) day 2:** unchanged (egp 2 clicks, 199 at 27.7; aed 12 at 78.7; sar 9 at 70.6); no 1 Jan data yet. Bing 08:08Z: no Arabic query or /ar/ page.
+- Sitemap last read 31 Dec 08:24Z, 301 submitted, 0 errors, 0 warnings.
+- Freeze: ec7a34f to HEAD b5b88d6: **no title or H1 changed**; 27 description changes, all dated prices plus /tools/ "Thirteen" to "Fourteen" tools (not protected); 2 new pages: A12 /hi/guides/what-is-916-gold/ and A54 /tools/gold-coin-melt-value/ (neither A43 nor A44, D114 holds).
+- D129 candidates now 12 (same 11 plus /guides/topics/investing-in-gold/ 102 at 12.8); note added to A41 P2 202701010535.
+- Tasks: A13 P1 202701011135 ([crime] 4 unused), A32 P3 202701011135 (Saudi query, /sar/ body after 4 Jan), A19 P3 202701011135 (body links to the Kenya guide).
+- Bing (08:08Z): 53 queries, 0 Arabic. Cloudflare (08:08Z): 31 Dec 49 visits, 1 Jan 24 so far, 73 in 7 days.
+
 ## 2027-01-01T05:31Z (11:31 Dhaka, 1 Jan), A40 run 88
 - latest.json ok, checked_at 04:55Z (d03904a), 36 minutes before this run. Compared with run 87's 22:35Z pull (03556a2) and the previous week (by_day).
 - 28 days: **80 clicks (0), 65,069 impressions (+471), CTR 0.12%**, 262 pages with impressions (+2), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 38,658 impressions, CTR 0.21%** (BRL 26,411 at 7.4, 0 clicks). Countries: Bangladesh 13, India 9, Kenya 7, UK 6, Australia 6; mobile 56, desktop 20, tablet 4 (mobile 70%).
