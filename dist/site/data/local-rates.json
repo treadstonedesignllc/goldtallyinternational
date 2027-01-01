@@ -31,18 +31,17 @@
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://www.goodreturns.in/gold/gold-rate-today-rises-on-29-december-22k-24k-18k-prices-at-malabar-ibja-joyalukkas-kalyan-jew-1556937.html",
-    "announced": "2026-12-29",
-    "updated": "2026-12-29T13:33:00Z",
+    "source_url": "https://itdcindia.com/gold-prices-rise-across-major-jewellery-brands-today/",
+    "announced": "2026-12-31",
+    "updated": "2027-01-01T03:25:00Z",
     "gold": {
-      "24": 12475,
-      "22": 11427,
-      "18": 9356,
-      "14": 7298
+      "24": 12379,
+      "22": 11339,
+      "18": 9284,
+      "14": 7242
     },
     "sources": [
-      "https://www.goodreturns.in/gold/gold-rate-today-rises-on-29-december-22k-24k-18k-prices-at-malabar-ibja-joyalukkas-kalyan-jew-1556937.html",
-      "https://sundayguardianlive.com/business/gold-rate-today-december-29-mcx-gold-rises-127-lakh-check-24k-18k-22k-gold-prices-in-delhi-mumbai-hyderabad-kerala-chennai-bengaluru-and-other-indian-cities-342490/"
+      "https://itdcindia.com/gold-prices-rise-across-major-jewellery-brands-today/"
     ]
   },
   "PK": {
