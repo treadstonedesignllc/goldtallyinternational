@@ -1068,5 +1068,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-etfs-explained/|c": {
+  "when_dhaka": "2027-01-02 07:30",
+  "board": "gold-basics",
+  "title": "What Is a Gold ETF? How It Works, Fees and How to Buy",
+  "postiz": [
+   {
+    "postId": "cmyd898kk02v6qp06pmhr64le",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/zakat-on-gold-explained/|c": {
+  "when_dhaka": "2027-01-02 11:30",
+  "board": "zakat-on-gold",
+  "title": "Zakat on Gold: Nisab, the 2.5% Rate and Jewellery Rules",
+  "postiz": [
+   {
+    "postId": "cmyd89alp09b1mk06fczn6n4z",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-price-history-explained/|b": {
+  "when_dhaka": "2027-01-02 15:30",
+  "board": "gold-facts",
+  "title": "Gold Price History: Key Prices From 1971 to 2025",
+  "postiz": [
+   {
+    "postId": "cmyd89cnn09bvlq07ns8uxvhm",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-india/|c": {
+  "when_dhaka": "2027-01-02 19:30",
+  "board": "gold-buying-guide",
+  "title": "How to buy gold in India: hallmark, GST and bill checks",
+  "postiz": [
+   {
+    "postId": "cmyd89enx02vbqp06415uhnko",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/|c": {
+  "when_dhaka": "2027-01-02 23:30",
+  "board": "gold-coins-and-bars",
+  "title": "How to Spot Fake Gold Coins: 6 Checks With Official Specs",
+  "postiz": [
+   {
+    "postId": "cmyd89gpy09bylq07as118v3c",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
