@@ -75,7 +75,7 @@ Added 2027-01-01 by A13: pitches 239 to 248, every source opened today (web fetc
 - Visuals: a vault wall of gold bars with a counter rolling to 83 tonnes on "83 tonnes"; a drill or scratch revealing orange copper under a gold skin on "copper"; a loan document stamp thumping down, then cracking on "collateral".
 - Note: say "at least some of" the 83 tonnes (no source says all were fake). No money in the hook beyond tonnes; no talk of gold prices. Name the company once (the case is famous under its name), no executive names. Keep apart from tungsten bar pitches (127.json).
 
-### 242. [crime] A Roman consul took a city's gold. It vanished on the road (added 2027-01-01) victim: gold
+### 242. [crime] A Roman consul took a city's gold. It vanished on the road (added 2027-01-01) victim: gold DRAFTED reels/drafts/2027-01-01-gold-of-tolosa-vanished.json (A36 2027-01-01)
 - Format: crime, ancient history (Toulouse, France, and Rome), channel YT and IG. [crime]; victim: gold (the treasure of Tolosa).
 - Hook: A Roman general's stolen gold became a curse with its own proverb.
 - Story: a person (Quintus Servilius Caepio, Roman consul), a want (the treasure of Tolosa, today's Toulouse), an obstacle (it had to travel to Massilia, today's Marseille, under guard), an ending (the guards were killed, the gold never found, and Caepio died in exile).
