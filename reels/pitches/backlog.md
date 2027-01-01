@@ -64,7 +64,7 @@ Added 2027-01-01 by A13: pitches 239 to 248, every source opened today (web fetc
 - Visuals: a gold tiara on a velvet stand under a spotlight with "2,000 years old?" on "ancient"; a goldsmith's bench with a hammer tapping a gold sheet on "sheet of gold"; a museum label flipping from "Scythian" to "Odessa, 1890s" on "made".
 - Note: no opened page dates when it was made: say "brand new", never a year. Sources differ on who commissioned it (Hochmann, Gokhman brothers): name no dealer. Do not say the goldsmith knew it would be sold as ancient (sources differ). Keep apart from 20.json (Fabergé egg).
 
-### 241. [crime] 83 tonnes of gold were loan collateral. It was gilded copper (added 2027-01-01) victim: lenders (gold that was copper)
+### 241. [crime] 83 tonnes of gold were loan collateral. It was gilded copper (added 2027-01-01) victim: lenders (gold that was copper) USED 2027-01-01 slot 3 (187.json)
 - Format: crime, financial fraud (Wuhan, China), channel YT. [crime]; victim: gold that never was.
 - Hook: 83 tonnes of gold backed the loans. Some was just copper.
 - Story: a person (a lender, Dongguan Trust, trying to sell what it was owed), a want (to turn Kingold Jewelry's gold bars into cash), an obstacle (the bars looked and weighed right), an ending (a court-ordered test returned copper alloy).
