@@ -1,6 +1,6 @@
 To: ask@sharetrip.net
 Subject: Gold allowance in your cabin baggage guide: the 2025 rules changed it
-Status: ready
+Status: sent 2027-01-01 by the CEO with the owner present (Gmail id 1a2d0a0768ef046b)
 
 Hello ShareTrip team,
 

@@ -1,6 +1,6 @@
 To: corrections@thenationalnews.com
 Subject: Correction request: UAE declaration threshold in "Declaring gold" (26 July 2021) is now AED 60,000
-Status: ready
+Status: sent 2027-01-01 by the CEO with the owner present (Gmail id 1a2d075d08589049)
 
 Hello,
 

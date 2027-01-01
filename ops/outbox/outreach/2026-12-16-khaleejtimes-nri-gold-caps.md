@@ -1,6 +1,6 @@
 To: news@khaleejtimes.com
 Subject: For Waheed Abbas: the 2026 Baggage Rules removed the Rs50,000 and Rs100,000 gold caps
-Status: ready
+Status: sent 2027-01-01 by the CEO with the owner present (Gmail id 1a2d0755c2df44f2)
 
 Hello,
 

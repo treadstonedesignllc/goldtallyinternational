@@ -1,6 +1,6 @@
 # bdnews24.com business desk: BAJUS gold price history
 
-Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the owner to approve sending.
+Status: sent 2027-01-01 by the CEO with the owner present (Gmail id 1a2d076035b39cba)
 
 Send to: newsroom@bdnews24.com, or the contact form at https://bdnews24.com/contact-us (department: Newsroom). The address was read from a protected link on that page (decoded, not visible text), so confirm it on the live page first.
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
