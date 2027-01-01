@@ -81,7 +81,8 @@ def karat_table(day):
 
 # A22, 23 Dec: report readers follow the price day by day, yet no report linked price alerts, and on phones the
 # vault came only in the sidebar card after the report (6,810 px of 8,568). It is an <aside>, so the sitemap
-# content key ignores it and no report's lastmod changes.
+# content key ignores it and no report's lastmod changes. A22, 1 Jan: moved up from after "Today's live reading" to
+# after the day's price and summary (31 Dec report, 12 of 49 Cloudflare visits on 31 Dec: phones reached it at 7,348 px).
 REPORT_NEXT = ('<aside class="callout whatnext" aria-label="What next"><p><strong>Follow the price from here</strong></p><ul>'
                '<li><a href="/alerts/">Price alerts</a>: one free email when 24K gold reaches a price per gram you choose.</li>'
                '<li><a href="/my-gold/">My Gold Vault</a>: add the gold you own once and see what it is worth at each day\'s price.</li>'
@@ -111,13 +112,13 @@ def report(day, b, prev_day, next_day):
 <p><strong>{e(b["price_note"])}</strong></p>
 {karat_table(day)}
 <p>{e(b["summary"])}</p>
+{REPORT_NEXT}
 <h2>What moved gold</h2><ul>{factors}</ul>
 <h2>The news behind it</h2><ul>{news}</ul>
 {f"<h2>Events ahead</h2><ul>{cal}</ul>" if cal else ""}
 {f"<h2>What to watch</h2><ul>{watch}</ul>" if watch else ""}
 <h2>Today's live reading</h2>
 <p>This report records the market brief published on {long_date(day)} by the {BRAND} analysis desk. For the live technical reading, the current brief and countdowns to the next events, open the <a href="/gold-market-signal/">Gold Market Signal</a>. For prices in your currency, see the <a href="/gold-price/">live gold price</a>, and browse <a href="/gold-market-report/">all daily reports</a> or the weekly recap in <a href="/newsletter/">The Weekly Gold Tally</a>.</p>
-{REPORT_NEXT}
 <p class="callout">This report describes market conditions on the day it was written. It is not investment advice and does not predict prices or tell anyone to buy or sell.</p>
 <p class="mt2">{nav}</p>
 </article><aside class="aside"><div class="card"><h2>Live tools</h2><ul><li><a href="/gold-market-signal/">Gold Market Signal</a></li><li><a href="/my-gold/">My Gold Vault</a></li><li><a href="/gold-price/">Live gold price</a></li></ul></div></aside></div></section>'''
