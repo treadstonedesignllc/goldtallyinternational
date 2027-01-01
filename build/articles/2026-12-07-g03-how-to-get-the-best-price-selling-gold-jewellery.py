@@ -53,6 +53,7 @@ guide("how-to-get-the-best-price-selling-gold-jewellery", "Selling Gold Jeweller
 <ul>
 <li><strong>Ask for the price per gram for each karat,</strong> not a single figure for the lot.</li>
 <li><strong>Watch the unit.</strong> Some buyers quote per pennyweight (1.555 g) or per tola (11.6638 g). Convert to grams with the <a href="/tools/gold-unit-converter/">unit converter</a> before comparing.</li>
+<li><strong>Ask which rate the offer is based on.</strong> In some markets two rates are in use on the same day. In Faisalabad, Pakistan, the national association rate was Rs 387,536 a tola for 24K on 21 December 2026 while the Karachi bazaar board closed at Rs 400,500, so a buyer using the lower rate pays about 3% less for the same gold; see the <a href="/guides/gold-rate-in-faisalabad-today/">gold rate in Faisalabad</a>.</li>
 <li><strong>Ask about fees</strong> for testing, refining, shipping or payment, and whether the quote already includes them.</li>
 <li><strong>Get it in writing,</strong> with the date, the weight, the karat and the price.</li>
 <li><strong>Refuse pressure to decide on the spot.</strong> A fair buyer will hold a written quote while you compare.</li>
@@ -70,7 +71,8 @@ guide("how-to-get-the-best-price-selling-gold-jewellery", "Selling Gold Jeweller
             ("Will I get the making charges or stone value back when I sell?", "Usually not. Buyers of old gold generally pay for the gold content only, so the making charge you paid is not recovered, and stones are assessed separately or not at all. Some jewellers also leave the original making charge and tax out of exchange valuations. Ask how the buyer treats stones before you agree a price.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/gold-price/22k/", "22K gold price today")],
       keyfigs=[("22K purity", "91.67%"), ("18K purity", "75%"), ("1 pennyweight", "1.555 g")],
-      sources=[("Khaleej Times, Selling old gold in UAE before Diwali? Avoid these five mistakes, 19 October 2026", "https://www.khaleejtimes.com/business/selling-old-gold-in-uae-before-diwali-avoid-these-five-mistakes"),
+      sources=[("UrduPoint: Gold rate in Faisalabad (association rate and Karachi board, 21 December 2026)", "https://www.urdupoint.com/business/faisalabad-gold-rates.html"),
+               ("Khaleej Times, Selling old gold in UAE before Diwali? Avoid these five mistakes, 19 October 2026", "https://www.khaleejtimes.com/business/selling-old-gold-in-uae-before-diwali-avoid-these-five-mistakes"),
                ("Gulf News, Buying gold in the UAE: how making charges affect your profits when selling, 1 October 2026", "https://gulfnews.com/business/retail/buying-gold-in-the-uae-how-making-charges-affect-your-profits-when-selling-1.500694154"),
                ("GOV.UK: Capital Gains Tax on personal possessions, what you pay it on", "https://www.gov.uk/capital-gains-tax-personal-possessions/what-you-pay-it-on"),
                ("GOV.UK: Capital Gains Tax on personal possessions, sets", "https://www.gov.uk/capital-gains-tax-personal-possessions/sets")],

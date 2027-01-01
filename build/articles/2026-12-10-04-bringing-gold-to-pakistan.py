@@ -25,7 +25,7 @@ guide("bringing-gold-to-pakistan", "How Much Gold Can I Bring to Pakistan? Airpo
 <p>Not in the published rules. "Reasonable quantity" is not defined, which means the customs officer at the airport decides whether the jewellery you carry is personal. Jewellery worn and carried for your own use on a family visit is the case the rule is written for. Jewellery in quantities that look like stock for sale is treated as commercial, and Rule 15 excludes commercial quantities from every allowance.</p>
 <p>To judge the value you are carrying, the table shows 22K jewellery by tola at our <strong>example</strong> price of {money(_pk_t, "PKR", 0)} per tola, gold value only. Today's figures are on the <a href="/gold-price/pkr/">gold price in Pakistan</a> page.</p>
 {tbl(["22K jewellery", "Example gold value"], _pk_rows, "Example value of 22K gold jewellery by tola in Pakistan")}
-<p>One tola is 11.6638 grams. See <a href="/guides/tola-to-grams/">tola to grams</a> for the conversion table.</p>
+<p>One tola is 11.6638 grams. See <a href="/guides/tola-to-grams/">tola to grams</a> for the conversion table. If you plan to sell or remake the jewellery at home, the rate differs little between Punjab cities: PakBiz notes that Faisalabad shop owners adjust the day's rate only slightly for transport and supply costs, and that wedding season and Eid push demand up in the sarafa bazaar. The <a href="/guides/gold-rate-in-faisalabad-today/">gold rate in Faisalabad</a> page compares the national association rate with the bazaar board shops quote.</p>
 
 <h2>How much gold can you carry on an international flight to Pakistan?</h2>
 <p><strong>The amount is set by customs law at both ends of the trip, not by a single international limit. Pakistan lets you bring personal jewellery in reasonable quantity duty free on your first visit of the year, and the country you fly from decides only when you must declare your gold before you board.</strong> On the Gulf routes most flights to Pakistan take, none of the departure countries sets a weight limit; each sets a value above which you declare.</p>
@@ -79,7 +79,8 @@ guide("bringing-gold-to-pakistan", "How Much Gold Can I Bring to Pakistan? Airpo
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/pkr/", "Gold price in Pakistan"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery allowance", "Reasonable quantity"), ("Allowances apply", "First visit in a year"), ("Rules", "SRO 666(I)/2006")],
       date="2026-12-10", updated="2026-12-26",
-      sources=[("FBR: Baggage Rules, 2006, SRO 666(I)/2006", "https://download1.fbr.gov.pk/SROs/2024129141213475172006sro666.pdf"),
+      sources=[("PakBiz: Gold rate in Faisalabad today (1 January 2027; rate practice in Faisalabad)", "https://pakbiz.com/gold-rate/faisalabad/"),
+               ("FBR: Baggage Rules, 2006, SRO 666(I)/2006", "https://download1.fbr.gov.pk/SROs/2024129141213475172006sro666.pdf"),
                ("Islamabad International Airport: Customs rules", "https://islamabadairport.com.pk/Procedures/Pro-CustomRules.aspx"),
                ("FBR: press release on the draft baggage rules amendment, December 2024", "https://fbr.gov.pk/pr/press-release-baggage-rules/174181"),
                ("FBR: amendment to the Baggage Rules, declaration form and currency limits, 10 October 2022", "https://download1.fbr.gov.pk/SROs/2022101116105519224sro1864.pdf"),

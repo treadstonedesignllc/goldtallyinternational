@@ -584,7 +584,7 @@ guide("tola-to-grams", "Tola to Grams: 1 Tola = 11.6638 g, Gold Price per Tola",
 <p>Bullion is priced per troy ounce worldwide, so it helps to see the tola next to the ounce and the common metric bar sizes. One troy ounce is 31.1034768 grams (480 grains), and one tola is 180 grains, so a tola is exactly 0.375 troy ounce. The <a href="/guides/troy-ounce-vs-ounce/">troy ounce guide</a> explains why the troy ounce differs from the ordinary ounce.</p>
 {tbl(["Item", "Grams", "Tola", "Troy ounces"], oz_rows, "Tola, troy ounce and bar sizes compared")}
 <h2>Masha and ratti</h2>
-<p>Smaller weights still appear on jewellers' receipts in Pakistan and parts of India:</p>
+<p>Smaller weights still appear on jewellers' receipts in Pakistan and parts of India. Rate sites for Faisalabad, for example, still quote 24K per tola: PakBiz gave Rs 392,000 a tola on 1 January 2027 at 10:13 am Pakistan time, which is about Rs 33,608 per gram; our <a href="/guides/gold-rate-in-faisalabad-today/">gold rate in Faisalabad</a> page explains which of the city's two rates such a figure is. The smaller units work like this:</p>
 <ul><li>1 tola = 12 masha, so 1 masha ≈ 0.972 g</li><li>1 masha = 8 ratti, so 1 ratti ≈ 0.1215 g</li></ul>
 <p>To turn a weight in grams into tola, masha and ratti, divide by 11.6638, then turn the remainder into masha and ratti. A 25 gram necklace is 2.1434 tola. The 0.1434 tola left over is 1.72 masha (0.1434 × 12), which is 1 masha and 5.8 ratti (0.72 × 8). A receipt would show it as 2 tola, 1 masha and about 6 ratti.</p>
 <h2>Price per tola from price per gram</h2>
@@ -606,7 +606,8 @@ guide("tola-to-grams", "Tola to Grams: 1 Tola = 11.6638 g, Gold Price per Tola",
                ("India Code: The Assam Adoption of Standard Weights Act, 1955 (standard tola of 180 grains, seer of 80 tolas)", "https://www.indiacode.nic.in/bitstream/123456789/14805/1/mdf_the_assam_adoption_of_standard_weights_act%2c_1955._0.pdf"),
                ("National Zakat Foundation: converting bhoris, tolas and voris into grams", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
                ("Business Recorder, 8 December 2025: gold price gains Rs1,600 per tola in Pakistan (APGJSA rates per tola and per 10 grams)", "https://www.brecorder.com/news/40396314/gold-price-gains-rs1600-per-tola-in-pakistan"),
-               ("The Kathmandu Post, 19 November 2026: gold price slides by Rs78,400 a tola in 10 months (1 tola = 11.664 g)", "https://kathmandupost.com/money/2026/11/19/gold-cheaper-by-rs78-400-a-tola-in-10-months")],
+               ("The Kathmandu Post, 19 November 2026: gold price slides by Rs78,400 a tola in 10 months (1 tola = 11.664 g)", "https://kathmandupost.com/money/2026/11/19/gold-cheaper-by-rs78-400-a-tola-in-10-months"),
+               ("PakBiz: Gold rate in Faisalabad today (1 January 2027, 10:13 am PKT)", "https://pakbiz.com/gold-rate/faisalabad/")],
       updated="2026-12-21")
 
 # 5 ---------------------------------------------------------------
