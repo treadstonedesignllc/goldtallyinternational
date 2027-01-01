@@ -69,11 +69,11 @@ def cloudflare():
             CF_ACCOUNT, since, until, HOST, dim)
     out = {"status": "ok", "checked_at": now, "range": [since, until]}
     hdr = {"Authorization": "Bearer " + tok, "Content-Type": "application/json"}
-    for label, dim in (("by_day", "date"), ("top_pages", "requestPath"), ("referrers", "refererHost"), ("countries", "countryName"), ("devices", "deviceType")):
+    for label, dim in (("by_day", "date"), ("top_pages", "requestPath"), ("referrers", "refererHost"), ("countries", "countryName"), ("devices", "deviceType"), ("referrer_pages", "refererHost requestPath")):
         try:
             r = get("https://api.cloudflare.com/client/v4/graphql", hdr, json.dumps({"query": q(dim)}).encode())
             rows = r["data"]["viewer"]["accounts"][0]["rumPageloadEventsAdaptiveGroups"]
-            out[label] = [{"key": list(x["dimensions"].values())[0], "pageviews": x["count"], "visits": x["sum"]["visits"]} for x in rows]
+            out[label] = [{"key": " ".join(str(v) for v in x["dimensions"].values()), "pageviews": x["count"], "visits": x["sum"]["visits"]} for x in rows]
         except Exception as e:
             out[label] = {"error": str(e)[:200]}
     write("cf", out)

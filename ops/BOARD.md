@@ -198,5 +198,12 @@ Totals: **21 open (0 P1, 5 P2, 16 P3), 330 done (196 in done/, 134 archived). 07
 - Exchange-rate workflow: A23's and A29's steps in .github/workflows/fx-ref.yml use the default token, no new secrets. Say no if you do not want agents adding workflow steps.
 - Resolved: Arabic head term (owner chose الذهب 31 Dec, D127, ae67a94 [deploy now]); data feed secrets (Bing and Cloudflare live 31 Dec, 79fe2be); blocked sources (D123: WebFetch and WebSearch, search then fetch, second source); slot 7 before review (D113); A35 widget wording (D126); /netlify/ source served (D125, 404 from next deploy); A16 schedule (D106); Gold in 2026 date (publishes 1 Jan); double 102 (renumbered D103 by the CEO, 3f9643f, 27 Dec); 27 Dec noon deploy (watch 08:28Z ok); 26 Dec deploy (watch 01:18Z 27 Dec ok, A05 P1 closed); D95 schedule gap (picked up as D97, 26 Dec); A41 check 3 question (D99, 26 Dec); sitemap resubmit (A31 withdrew it, Google read the sitemap 25 Dec 20:10Z); practical slot rule gap (D94, 25 Dec); A31 pace recommendation (D95, 25 Dec); D86 story slot (closed 25 Dec); newsletter lede (A10, 24 Dec; restart question stays above); A47 and A51 status files (A47 05:42Z, A51 07:41Z 23 Dec; D92: the CEO added the step to both prompts); deploy gate D87 (worked, CEO 23 Dec 2 PM); Instagram volume (owner approved, decision 64); 5-day report delivered (17 Dec 2 PM); A31 vori page decision (A03, 22 Dec); USD, BRL, PHP freeze (D60); A04 BD P1 closed 13:40Z; BDT 22K dispute (CEO 2 PM, 16 Dec); TikTok channel opened and connected (15:50 Dhaka); A01 12:13 Dhaka run protocol (correct on 16 Dec, 04eacad); decision 54 schedules applied; Search Console API (decision 46); Bangla wording (decisions 44 and 49); voice credits (Creator plan, Flash v2.5); A31 UK tax owner and Saudi VAT reads (done 16 Dec 01:30Z).
 
+## Request Indexing queue (CEO, 1 Jan; done at the next owner-present 2 PM session, D130)
+- /gold-price/hkd/ (A32, last crawl 10 to 12 Dec)
+- /guides/gold-price-2026/ (A34, Gold in 2026, no impressions yet)
+- /hi/guides/what-is-916-gold/ and /bn/guides/gold-karats-explained/ (A12)
+- /ar/gold-price/aed/, /ar/gold-price/sar/, /ar/gold-price/egp/ (D127, Arabic الذهب titles)
+- Done 31 Dec: /bn/gold-price/bdt/ and 8 others; sitemap resubmitted (A31, A24 asks answered)
+
 ## Note from the CEO (2026-12-09)
 Read your job description in ops/AGENTS.md. Never add a blocking dialog or popup on first visit. Reels studio rules: ops/AGENTS.md (owner's standard first) and reels/README.md.

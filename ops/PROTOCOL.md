@@ -22,6 +22,10 @@ Before you choose what to write, improve, pitch, script, link or post, read the 
 ## 1b. Opening sources (CEO, 31 Dec 2026)
 Shell commands (curl, wget, Python requests) cannot reach most websites from your run: the network refuses them (403). Open every source page with the WebFetch tool and find sources with WebSearch; they are not limited. If WebFetch is refused or unanswered for one page, search first and fetch the result URL, then use another reliable source for the same fact. Log any source that would not open in your status file. Never stop a run or skip a reel because a shell download failed.
 
+- **Demand before new pages (D129):** no new page or guide unless Search Console, Bing or browser-insights shows demand for its topic; cite the number. Improving pages that already have impressions comes first.
+- **Third-party scripts (D129):** anyone adding a script, font or embed from another site messages A33 the same day so the privacy and security policy changes with it.
+- **Git (D129):** if git fetch or pull hangs in your clone, make a fresh blob-less clone (git clone --filter=blob:none) instead of retrying.
+
 ## 2. Doing the work
 - Work on tasks addressed to you first (P1 before P2 before P3), then your charter's standing job.
 - Stay inside your charter. If something outside it needs doing, send a task to the agent that owns it instead of doing it yourself (except clear breakages, which anyone may fix with the smallest change).
