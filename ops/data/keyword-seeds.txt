@@ -52,3 +52,6 @@ mail in gold buyers
 # A21 Arabic Turkey queries (1 Jan 2027; remove after the 3 Jan pull is read)
 اسعار الذهب في تركيا
 جرام الذهب في تركيا
+# A16 Hormuz price reaction (2 Jan 2027; remove after the 3 Jan pull is read)
+gold price iran hormuz
+gold price strait of hormuz
