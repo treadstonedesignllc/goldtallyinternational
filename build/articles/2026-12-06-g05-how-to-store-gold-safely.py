@@ -46,7 +46,7 @@ guide("how-to-store-gold-safely", "Where to Store Gold Safely: Home, Safe Deposi
     ["The Royal Mint (UK): single coins and gold bars of 1 g to 1 oz", "2% + VAT a year", "As above", "200 a year plus VAT"],
     ["The Perth Mint (Australia): allocated gold", "1% a year", "Depository Program: charged quarterly, invoiced every six months", "100 a year"],
     ["The Perth Mint (Australia): unallocated gold", "0%", "No storage fee; converting to allocated adds fabrication and storage fees", "0"]], "Published vault storage fees, examples")}
-<p>The 10,000 holding is an example value to show how a percentage fee works. The Perth Mint states that it is owned by the Government of Western Australia and that its holdings are backed by a government guarantee; the Royal Mint charges no fee to take your metal out of its vault. Other costs to ask about: buying back from storage, delivery, and any account fee.</p>
+<p>The 10,000 holding is an example value to show how a percentage fee works. The Perth Mint states that it is owned by the Government of Western Australia and that its holdings are backed by a government guarantee; the Royal Mint charges no fee to take your metal out of its vault. Other costs to ask about: buying back from storage, delivery, and any account fee. If your stored metal is recorded on a certificate, such as one from the Perth Mint Certificate Program, our guide to <a href="/guides/how-to-sell-a-gold-certificate/">selling a gold certificate</a> covers the sale fees and payment times.</p>
 
 <h2>How to move gold to a vault</h2>
 <ol>

@@ -99,7 +99,7 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
     ["Central bank purchases in the third quarter", "321 tonnes", "675 tonnes in the first nine months of 2026"],
     ["Inflows into gold ETFs in the third quarter", "211 tonnes", "Global ETF holdings a record 4,256 tonnes"],
 ], "Gold market figures for 2026 to the end of September, World Gold Council")}
-<p>The third quarter average was below the second quarter's, but higher than any full year average before 2026. For the price on any day since 14 October 2026, see the daily closes below.</p>
+<p>The third quarter average was below the second quarter's, but higher than any full year average before 2026. For the price on any day since 14 October 2026, see the daily closes below. Our page <a href="/guides/gold-price-2026/">Gold in 2026: the year in data</a> sets out the quarterly averages per gram in US dollars, dirhams and riyals.</p>
 
 <p>The LBMA PM price is the afternoon London benchmark, and the World Gold Council uses it for its average prices. The <a href="/guides/gold-spot-price-explained/">gold spot price explained</a> guide shows how spot and benchmark prices differ.</p>
 

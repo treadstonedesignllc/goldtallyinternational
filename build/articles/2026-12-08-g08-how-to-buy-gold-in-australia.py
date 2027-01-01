@@ -32,7 +32,7 @@ guide("how-to-buy-gold-in-australia", "How to Buy Gold in Australia: Where to Bu
 <p>GST rules can change and individual products can be borderline. Confirm the treatment of a specific item with the ATO or a tax adviser. Our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists standard purities such as 999.9 and 995. New Zealand draws its GST line at the same 99.5% fineness, as our guide on <a href="/guides/how-to-buy-gold-in-new-zealand/">how to buy gold in New Zealand</a> explains.</p>
 
 <h2>The Perth Mint and the Kangaroo coin</h2>
-<p>The Perth Mint is owned by the Government of Western Australia and run by Gold Corporation. According to the Perth Mint, the government guarantees Gold Corporation's liabilities under the Gold Corporation Act 1987. It sells bullion coins and bars directly, and many dealers stock its products.</p>
+<p>The Perth Mint is owned by the Government of Western Australia and run by Gold Corporation. According to the Perth Mint, the government guarantees Gold Corporation's liabilities under the Gold Corporation Act 1987. It sells bullion coins and bars directly, and many dealers stock its products. It also runs the Perth Mint Certificate Program, in which the mint stores metal for you and approved distributors handle purchases and sales; see <a href="/guides/how-to-sell-a-gold-certificate/">how to sell a gold certificate</a> for the fees and steps.</p>
 <p>The Perth Mint gives these specifications for its 2026 1 oz gold Kangaroo bullion coin:</p>
 {tbl(["Specification", "1 oz gold Kangaroo (2026)"], [
     ["Gold content", "1 troy ounce"],

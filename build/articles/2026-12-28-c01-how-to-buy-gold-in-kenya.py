@@ -67,7 +67,7 @@ guide("how-to-buy-gold-in-kenya", "How to Buy Gold in Kenya: Dealers, 16% VAT an
 ], "Ways to buy gold in Kenya, as of 28 December 2026")}
 
 <h2>Buying the gold ETF on the Nairobi Securities Exchange</h2>
-<p>The Capital Markets Authority approved Kenya's first exchange traded fund on 17 February 2017: <strong>400,000 Gold Bullion Debentures issued by NewGold Issuer (RF) Limited</strong>, a South African company, as a secondary listing on the NSE main investment market segment. NewGold's primary listing has been on the Johannesburg Stock Exchange since 2004. According to the CMA, the gold behind it is held as physical unwrought gold in London Good Delivery bars, and the value of the ETF tracks the price of gold.</p>
+<p>The Capital Markets Authority approved Kenya's first exchange traded fund on 17 February 2017: <strong>400,000 Gold Bullion Debentures issued by NewGold Issuer (RF) Limited</strong>, a South African company, as a secondary listing on the NSE main investment market segment. NewGold's primary listing has been on the Johannesburg Stock Exchange since 2004; our guide to <a href="/guides/how-to-buy-gold-in-south-africa/">buying gold in South Africa</a> covers the other ways to buy gold there. According to the CMA, the gold behind it is held as physical unwrought gold in London Good Delivery bars, and the value of the ETF tracks the price of gold.</p>
 <p>NewGold's Kenya disclosure document of 31 March 2026 gives the details a buyer needs:</p>
 {tbl(["Item", "NewGold ETF in Kenya"], [
     ["Exchange code", "GLD on the Nairobi Securities Exchange (ISIN ZAE000060067)"],
