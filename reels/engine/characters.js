@@ -3285,6 +3285,21 @@ function prop(type, label) {
         `<rect class="dlflash" x="0" y="20" width="400" height="380" fill="#FFFFFF" opacity="0"/></g>` +
         `<g class="dlrcpt" opacity="0">${typeof dhReceipt === "function" ? dhReceipt(.62) : ""}</g>`;
     })(),
+    brooch15: (() => {
+      // hook and loop prop (189.json): a plain gold bar brooch with two tiny marks (15 and .625) and a magnifier whose lens shows them big, from frame 1; the lens glows and thumps on mark_cue; on cancel_cue a flash, a shake and a red CANCELLED 1932 stamp thumps down; lit: stamp shown from frame 1. No town mark, date letter, maker's mark or crown
+      const G = "url(#pb15g)";
+      return `<defs><linearGradient id="pb15g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pb15h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="b15glow" cx="200" cy="230" rx="200" ry="180" fill="url(#pb15h)" opacity=".55"/>` +
+        `<g class="b15all"><g transform="translate(170 290)">${typeof u15Brooch === "function" ? u15Brooch(G, .72) : ""}</g>` +
+        `<path d="M236 280 L262 236" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 7" opacity=".85"/>` +
+        `<g class="b15lens" transform="translate(262 140)"><circle r="104" fill="#1B2A4A" opacity=".35"/><circle r="86" fill="#22170A"/>` +
+        `<text y="6" text-anchor="middle" font-family="Inter" font-weight="900" font-size="78" fill="${G}" stroke="#5E3F0A" stroke-width="2">15</text><text y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFE7A0">.625</text>` +
+        `<circle r="88" fill="none" stroke="#2A2E36" stroke-width="16"/><circle r="88" fill="none" stroke="#8A929C" stroke-width="8"/><path d="M-58 -50 A76 76 0 0 1 -20 -78" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".6"/>` +
+        `<path d="M-64 64 L-104 104" stroke="#2A2E36" stroke-width="30" stroke-linecap="round"/><path d="M-68 68 L-104 104" stroke="#6E4A22" stroke-width="20" stroke-linecap="round"/></g>` +
+        `<rect class="b15flash" x="0" y="20" width="400" height="380" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="b15stamp" opacity="0"><g transform="rotate(-9)"><rect x="-150" y="-52" width="300" height="104" rx="14" fill="#FBF7EE" opacity=".92"/><rect x="-142" y="-44" width="284" height="88" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/>` +
+        `<text y="-2" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#D63A32" letter-spacing="2">CANCELLED</text><text y="36" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#D63A32">1932</text></g></g>`;
+    })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
@@ -3517,6 +3532,26 @@ function ptTag(G, txt, w, h) {
     '<text class="pttxt" x="0" y="' + (h * .22).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (h * .62).toFixed(1) + '" fill="#5E3F0A" stroke="#FFE7A0" stroke-width="' + (h * .015).toFixed(1) + '" letter-spacing="2">' + txt + '</text>';
 }
 
+/* uk15 helpers (189.json): GENERIC old British gold marks for the 15 and 12 carat story (Assay Office London history of hallmarking: 1854 "9, 12, and 15 carat gold were introduced, indicated by marks denoting their actual fineness"; 1932 "the 15 and 12 carat standards for gold were cancelled, and substitute for one of 14 carats"; vintagewatchstraps: "15/.625, 12/.5 and 9/.375", "14/.585"). u15Tile(G, a, b, w, h): a dark punch with a gold number a and an optional smaller fineness b, centred at 0,0. u15Brooch(G, k): a plain gold bar brooch, centred at 0,0, about 300 x 80 at k = 1, with two tiny punches 15 and .625 at its right end (class u15bm). No town mark, no date letter, no maker's mark, no crown. */
+function u15Tile(G, a, b, w, h) {
+  w = w || 150; h = h || 120;
+  const big = b ? h * .46 : h * .62, y1 = b ? -h * .04 : h * .21;
+  return '<rect x="' + (-w / 2 - 5) + '" y="' + (-h / 2 - 5) + '" width="' + (w + 10) + '" height="' + (h + 10) + '" rx="18" fill="#5E3F0A"/>' +
+    '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="14" fill="#22170A" stroke="#FFE7A0" stroke-width="3"/>' +
+    '<text y="' + y1.toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + big.toFixed(1) + '" fill="' + G + '" stroke="#5E3F0A" stroke-width="2">' + a + '</text>' +
+    (b ? '<text y="' + (h * .36).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (h * .27).toFixed(1) + '" fill="#FFE7A0">' + b + '</text>' : '');
+}
+function u15Brooch(G, k) {
+  k = k || 1;
+  return '<g transform="scale(' + k + ')"><path d="M-150 6 L150 6" stroke="#7A5210" stroke-width="8" stroke-linecap="round" transform="translate(6 10)" opacity=".5"/>' +
+    '<rect x="-154" y="-30" width="308" height="60" rx="30" fill="#5E3F0A"/><rect x="-150" y="-26" width="300" height="52" rx="26" fill="' + G + '" stroke="#7A5210" stroke-width="5"/>' +
+    '<path d="M-130 -14 Q0 -24 130 -14" stroke="#FFFBEA" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>' +
+    '<ellipse cx="-40" cy="0" rx="46" ry="40" fill="#5E3F0A"/><ellipse cx="-40" cy="0" rx="42" ry="36" fill="' + G + '" stroke="#7A5210" stroke-width="4"/>' +
+    [0, 72, 144, 216, 288].map(a => '<ellipse cx="' + (-40 + 18 * Math.cos(a * Math.PI / 180)).toFixed(1) + '" cy="' + (18 * Math.sin(a * Math.PI / 180)).toFixed(1) + '" rx="11" ry="11" fill="none" stroke="#B07D22" stroke-width="4"/>').join("") +
+    '<circle cx="-40" cy="0" r="7" fill="#B07D22"/>' +
+    '<g class="u15bm"><rect x="36" y="-14" width="40" height="28" rx="5" fill="#22170A" stroke="#FFE7A0" stroke-width="2"/><text x="56" y="8" text-anchor="middle" font-family="Inter" font-weight="900" font-size="20" fill="#FFE27A">15</text>' +
+    '<rect x="82" y="-14" width="56" height="28" rx="5" fill="#22170A" stroke="#FFE7A0" stroke-width="2"/><text x="110" y="8" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="#FFE27A">.625</text></g></g>';
+}
 /* dutyhead helpers (182.json): GENERIC old British gold marks for the duty mark story. dhProfile: a plain head in profile (no crown, no likeness of any monarch), facing left at 0,0, about 64 x 84. dhMark(G, k, fx): that profile raised in gold in a dark oval punch, fx = 1 faces left, -1 faces right. dhCrownPunch(G, k): a plain five-point crown in a dark shaped punch. dhNumPunch(G, num, k): a number in a dark rectangular punch. dhLocket(G, k): a plain oval gold locket on a bail, centred at 0,0, about 240 x 300 at k = 1. dhReceipt(k): a white receipt slip with a red PAID stamp (class dhstamp). No town mark, no date letter, no maker's mark. */
 function dhProfile() {
   return "M8 -42 C-8 -44 -22 -32 -23 -17 L-30 -4 L-22 0 L-24 7 L-20 10 L-22 16 C-19 23 -11 23 -6 25 L-9 42 L19 42 C14 31 17 22 23 14 C31 3 31 -22 23 -33 C19 -39 14 -42 8 -42 Z";

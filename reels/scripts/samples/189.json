@@ -1,1 +1,330 @@
-{}
+{
+ "id": "sample-189",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "slot": 4,
+ "music": "curious",
+ "title": "Your old gold says 15 carat. Britain cancelled it in 1932",
+ "lesson": "In 1854 Britain added three lower gold standards, 15, 12 and 9 carat, each marked with its carat and its fineness (15 and .625, 12 and .5, 9 and .375). Before that, British gold was hallmarked as 22 or 18 carat. In 1932 an Order in Council cancelled 15 and 12 carat and replaced both with one standard, 14 carat, marked 14 and .585. Today's UK gold standards are 375, 585, 750, 916, 990 and 999, so a 15 or 12 carat mark with its fineness dates a British hallmark to between 1854 and 1932.",
+ "surprise": "A number no modern British hallmark can show is not a mistake: 15 carat was a legal standard for 78 years, and it holds more gold (62.5%) than the 14 carat that replaced it (58.5%).",
+ "on_screen_hook": "15 carat gold. Cancelled in 1932.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "brooch15",
+    "pos": "left",
+    "size": 600,
+    "mark_cue": "15",
+    "cancel_cue": "cancelled"
+   },
+   "title": "15 carat gold. Cancelled in 1932.",
+   "highlight": [
+    "15",
+    "1932."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "15",
+     "s": "impact"
+    },
+    {
+     "at": "cancelled",
+     "s": "impact"
+    },
+    {
+     "at": "1932!",
+     "s": "ding"
+    }
+   ],
+   "say": "Your old gold says 15 carat? Britain cancelled that in 1932!"
+  },
+  {
+   "type": "uk15",
+   "mode": "ask",
+   "title": "Is yours a fake?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "today_cue": "Today,",
+   "no_cue": "15.",
+   "fake_cue": "fake?",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "Today,",
+     "s": "whoosh"
+    },
+    {
+     "at": "15.",
+     "s": "impact"
+    },
+    {
+     "at": "fake?",
+     "s": "pop"
+    }
+   ],
+   "say": "Today, no new British gold can be hallmarked 15. So is yours a fake?"
+  },
+  {
+   "type": "uk15",
+   "mode": "y1854",
+   "title": "Rewind to 1854",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "year_cue": "1854.",
+   "a_cue": "22",
+   "b_cue": "18",
+   "law_cue": "law",
+   "c1_cue": "15,",
+   "c2_cue": "12",
+   "c3_cue": "9",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "Rewind",
+     "s": "riser"
+    },
+    {
+     "at": "1854.",
+     "s": "impact"
+    },
+    {
+     "at": "22",
+     "s": "pop"
+    },
+    {
+     "at": "18",
+     "s": "pop"
+    },
+    {
+     "at": "law",
+     "s": "whoosh"
+    },
+    {
+     "at": "15,",
+     "s": "pop"
+    },
+    {
+     "at": "12",
+     "s": "pop"
+    },
+    {
+     "at": "9",
+     "s": "ding"
+    }
+   ],
+   "say": "Rewind to 1854. British gold was marked 22 or 18 carat. Then a new law added three lower standards: 15, 12 and 9 carat."
+  },
+  {
+   "type": "uk15",
+   "mode": "marks",
+   "title": "Carat and fineness",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "fin_cue": "fineness.",
+   "r1_cue": "15",
+   "r2_cue": "12",
+   "r3_cue": "9",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "fineness.",
+     "s": "whoosh"
+    },
+    {
+     "at": "15",
+     "s": "pop"
+    },
+    {
+     "at": "12",
+     "s": "pop"
+    },
+    {
+     "at": "9",
+     "s": "ding"
+    }
+   ],
+   "say": "Each was stamped with its carat and its fineness. 15 with point six two five. 12 with point five. 9 with point three seven five."
+  },
+  {
+   "type": "uk15",
+   "mode": "cancel",
+   "title": "The twist",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain",
+    "emote": "exclaim"
+   },
+   "year_cue": "1932,",
+   "order_cue": "Order",
+   "cancel_cue": "cancelled",
+   "new_cue": "14",
+   "both_cue": "both:",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "1932,",
+     "s": "impact"
+    },
+    {
+     "at": "Order",
+     "s": "whoosh"
+    },
+    {
+     "at": "cancelled",
+     "s": "impact"
+    },
+    {
+     "at": "both:",
+     "s": "pop"
+    },
+    {
+     "at": "14",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. In 1932, an Order in Council cancelled 15 and 12 carat. One new standard replaced both: 14 carat, point five eight five."
+  },
+  {
+   "type": "uk15",
+   "mode": "more",
+   "title": "15K vs 14K",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "a_cue": "62.5%",
+   "more_cue": "More",
+   "b_cue": "58.5%!",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "62.5%",
+     "s": "pop"
+    },
+    {
+     "at": "More",
+     "s": "impact"
+    },
+    {
+     "at": "58.5%!",
+     "s": "pop"
+    }
+   ],
+   "say": "So 15 carat holds 62.5% gold. More than the 14 carat that replaced it, at 58.5%!"
+  },
+  {
+   "type": "uk15",
+   "mode": "check",
+   "title": "Read yours",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "sparkle"
+   },
+   "look_cue": "15",
+   "date_cue": "1854",
+   "end_cue": "1932.",
+   "ret_cue": "retired",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "yours.",
+     "s": "whoosh"
+    },
+    {
+     "at": "15",
+     "s": "pop"
+    },
+    {
+     "at": "1854",
+     "s": "pop"
+    },
+    {
+     "at": "1932.",
+     "s": "impact"
+    },
+    {
+     "at": "retired",
+     "s": "ding"
+    }
+   ],
+   "say": "So check yours. 15 or 12 beside its fineness? It was hallmarked between 1854 and 1932. Not a mistake, a retired standard."
+  },
+  {
+   "type": "end",
+   "line": "15 or 12 carat = British gold, 1854 to 1932",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your old gold says 15 carat? Britain cancelled that standard in 1932.\nIn 1854 a new law added three lower gold standards in Britain: 15, 12 and 9 carat. Before that, British gold was hallmarked as 22 or 18 carat. Each new standard was stamped with its carat and its fineness: 15 with .625, 12 with .5, 9 with .375.\nThe twist: in 1932 an Order in Council cancelled 15 and 12 carat and replaced both with one new standard, 14 carat, marked .585.\nSo 15 carat is 62.5% gold, more than the 14 carat that replaced it (58.5%).\nRule to keep: a British hallmark reading 15 or 12 beside its fineness was struck between 1854 and 1932. Not a mistake, a retired standard. What does yours say?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#hallmark",
+  "#antiquejewellery",
+  "#vintagegold",
+  "#goldjewellery",
+  "#karat"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-15-carat-1932",
+ "sources": [
+  "Assay Office London, History of hallmarking (opened 1 Jan 2027): 1854 \"9, 12, and 15 carat gold were introduced, indicated by marks denoting their actual fineness (17 & 18 Vic. c.96)\"; 1932 \"By an Order in Council the 15 and 12 carat standards for gold were cancelled, and substitute for one of 14 carats. (S.R. & O. 1932/654)\"; 1798 18 carat with \"the figure 18\"; 1844 \"22 carat gold was finally recognised with marks featuring a crown and the number 22\". https://www.assayofficelondon.co.uk/about-us/history-of-hallmarking",
+  "The Assay Office (Birmingham), timeline 1932 (opened 1 Jan 2027): \"15 and 12 carat gold discontinued and 14 carat introduced.\" https://www.theassayoffice.co.uk/timeline-post/1932/",
+  "The Goldsmiths' Company, history of hallmarking (opened 1 Jan 2027): 1932 \"the 15 and 12 carat standards for gold were cancelled, and substituted for one of 14 carats.\" https://dunstan.thegoldsmiths.co.uk/company/history/hallmarking",
+  "Vintage watch straps, British hallmarks (opened 1 Jan 2027): \"When the lower standards of 15, 12 and 9 carats were introduced in 1854\"; \"Their fineness marks were the carat and its decimal equivalent, i.e. 15/.625, 12/.5 and 9/.375\"; \"replaced in 1932 by the 14 carat standard, that fineness was marked with 14/.585.\" https://vintagewatchstraps.com/britishhallmarks.php",
+  "Antique Jewellers, 15ct gold (opened 1 Jan 2027): \"The Gold and Silver Wares Act of 1854 introduced three new legal gold standards\"; \"both 15ct and 12ct gold were abolished as legal hallmarking standards on 1 January 1932. A single new standard of 14ct (585 millesimal fineness) replaced them both.\" https://antiquejewellers.com/blogs/hallmarks/15ct-gold",
+  "Hallmarking Convention, UK country profile (opened 1 Jan 2027, updated 2021): legal gold standards 999, 990, 916, 750, 585, 375; The Assay Office (Birmingham), Gold assay and hallmarking: the same six UK gold standards. https://hallmarkingconvention.org/en/country-profile/united-kingdom ; https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/",
+  "Arithmetic: 15 / 24 = 62.5%; 14 carat fineness .585 = 58.5%."
+ ],
+ "sources_checked": "1 Jan 2027, slot 4 builder: searched, then fetched Assay Office London, The Assay Office (Birmingham) 1932 timeline and gold standards page, the Goldsmiths' Company, vintagewatchstraps, Antique Jewellers and the Hallmarking Convention UK profile; every spoken line confirmed. The Goldsmiths' Company page reads '15, 13 and 9' for 1854 (a typo against Assay Office London, vintagewatchstraps and Antique Jewellers, which all say 12); 12 is used.",
+ "from": "reels/pitches/backlog.md #244 (A13, 1 Jan 2027)"
+}
