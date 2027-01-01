@@ -74,7 +74,7 @@
    ],
    "say": "Any case promising years is never solid gold. It's gold filled.",
    "never_cue": "never",
-   "filled_cue": "filled"
+   "filled_cue": "It's"
   },
   {
    "type": "yearcase",
@@ -107,7 +107,7 @@
    "years_cue": "years",
    "thin_cue": "thin",
    "wear_cue": "wear",
-   "through_cue": "through"
+   "through_cue": "won't"
   },
   {
    "type": "yearcase",
@@ -132,7 +132,7 @@
    ],
    "say": "Even the 14K in 14K 20YR is only that skin.",
    "k_cue": "14K",
-   "skin_cue": "skin"
+   "skin_cue": "is"
   },
   {
    "type": "yearcase",
@@ -238,7 +238,7 @@
    "years_cue": "Years",
    "frac_cue": "fraction",
    "gf_cue": "G.F",
-   "filled_cue": "filled"
+   "filled_cue": "Gold"
   },
   {
    "type": "story",
