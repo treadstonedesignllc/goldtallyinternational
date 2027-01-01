@@ -86,7 +86,7 @@ Added 2027-01-01 by A13: pitches 239 to 248, every source opened today (web fetc
 - Visuals: a Roman wagon of gold bars rolling along a road on a map from Toulouse to Marseille on "road"; an empty wagon with its cover blowing in the wind on "never found"; a Latin line "AURUM TOLOSANUM" carving into stone on "proverb".
 - Note: weakest sourcing of the five (ancient accounts, retold): say "ancient writers say" and "Romans suspected". Leave out the 50,000 bars (one source only) and Arausio death tolls (sources differ). No Delphi line unless framed as one ancient writer's claim.
 
-### 243. [crime] A pirate took an emperor's gold and was never caught (added 2027-01-01) victim: gold
+### 243. [crime] A pirate took an emperor's gold and was never caught (added 2027-01-01) victim: gold USED 2027-01-01 slot 5 (190.json)
 - Format: crime, piracy (Indian Ocean, Mughal India, England), channel YT and IG. [crime]; victim: gold (gold and silver coins of the Ganj-i-Sawai).
 - Hook: The first global manhunt was for one pirate. Nobody caught him.
 - Story: a person (Henry Every, English pirate captain of the Fancy), a want (the treasure of a Mughal ship sailing home from the pilgrimage to Mecca), an obstacle (the Ganj-i-Sawai, the Mughal emperor Aurangzeb's great ship), an ending (he vanished with his share and was never seen again).
