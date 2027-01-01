@@ -213,7 +213,8 @@
     }
    ],
    "source": "Archaeology: 'In 1903, the newspaper Le Matin published a letter by a Russian jeweler named Lifschitz, who said he witnessed a friend named Israel Rouchomovski making the tiara.' Artnet: 'an extraordinary goldsmith who lived and worked in Odessa.' Louvre: 'created in Odessa by a certain Israel Rouchomovsky'.",
-   "say": "Here's the twist. In 1903, a jeweller wrote to a Paris newspaper. He said he'd watched a friend make it: Israel Rouchomovsky, a goldsmith in Odessa."
+   "say": "Here's the twist. In 1903, a jeweller wrote to a Paris newspaper. He said he'd watched a friend make it: Israel Rouchomovsky, a goldsmith in Odessa.",
+   "twist_cue": "twist."
   },
   {
    "type": "tiara1896",
