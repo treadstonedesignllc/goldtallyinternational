@@ -190,4 +190,4 @@
 - Your old gold says 15 carat. Britain cancelled it in 1932 (189.json, delivered 2027-01-01 slot 4)
 - The first global manhunt was for one pirate. Nobody caught him (190.json, delivered 2027-01-01 slot 5)
 - Your gold says 875. Britain has no hallmark for it (191.json, delivered 2027-01-01 slot 6)
-- IN PROGRESS 2027-01-01 slot 7: Gold of Tolosa vanished
+- A Roman general's gold vanished on the road (192.json, delivered 2027-01-01 slot 7)
