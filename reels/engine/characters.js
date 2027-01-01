@@ -314,6 +314,15 @@ function setting(name) {
         `<ellipse cx="600" cy="790" rx="70" ry="14" fill="#FF7A2A"/><ellipse cx="600" cy="788" rx="44" ry="8" fill="#FFD27A"/>` +
         `<path d="M-40 1200 Q300 1150 560 1220 Q820 1170 1120 1210 L1120 1540 L-40 1540Z" fill="url(#anice)"/><path d="M-40 1330 Q360 1290 700 1340 Q900 1310 1120 1330" stroke="#FFFFFF" stroke-width="10" fill="none" opacity=".7"/>`) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#DCEAF4"/><path d="M-40 1544 Q540 1508 1120 1544" stroke="#FFFFFF" stroke-width="18" fill="none"/>` + Array.from({ length: 9 }, (_, i) => `<ellipse cx="${(i * 131) % 1080}" cy="${1620 + (i * 53) % 220}" rx="${30 + i % 3 * 14}" ry="8" fill="#B8D2E4"/>`).join(""));
+    case "gaul": return L("far", `<defs><linearGradient id="glsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E8CC8"/><stop offset=".42" stop-color="#A6CBE6"/><stop offset=".72" stop-color="#F6DCA6"/><stop offset="1" stop-color="#F2C27A"/></linearGradient><radialGradient id="glsun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6D0" stop-opacity=".95"/><stop offset="1" stop-color="#FFE7A0" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#glsk)"/>` +
+        `<circle cx="820" cy="640" r="240" fill="url(#glsun)"/><circle cx="820" cy="640" r="70" fill="#FFF6D0"/>` +
+        Array.from({ length: 4 }, (_, k) => `<ellipse cx="${(k * 287) % 1000 + 60}" cy="${330 + k * 90}" rx="${110 + k * 14}" ry="24" fill="#FFFFFF" opacity=".5"/>`).join("") +
+        `<path d="M-40 1120 Q160 1010 360 1070 Q560 990 760 1060 Q940 1000 1120 1050 L1120 1400 L-40 1400Z" fill="#C9A06A" opacity=".8"/>` +
+        `<path d="M-40 1190 Q220 1110 480 1170 Q760 1120 1120 1160 L1120 1500 L-40 1500Z" fill="#B88446"/>` +
+        [[90, 1180, 1], [150, 1172, .8], [880, 1160, 1.1], [960, 1168, .8]].map(([x, y, q]) => `<ellipse cx="${x}" cy="${y - 90 * q}" rx="${22 * q}" ry="${96 * q}" fill="#3E5A2A"/><ellipse cx="${x - 5 * q}" cy="${y - 100 * q}" rx="${9 * q}" ry="${70 * q}" fill="#56743A" opacity=".7"/>`).join("") +
+        `<path d="M-40 1300 Q300 1240 640 1290 Q880 1260 1120 1280 L1120 1600 L-40 1600Z" fill="#D9A860"/>` +
+        Array.from({ length: 10 }, (_, i) => `<path d="M${40 + i * 110} ${1330 + (i * 47) % 150} q16 -30 32 0" stroke="#A67C3A" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>`).join("")) +
+      L("near", `<path d="M-40 1550 Q300 1520 600 1545 Q860 1565 1120 1535 L1120 1960 L-40 1960Z" fill="#B27A3C"/><path d="M-40 1550 Q300 1520 600 1545 Q860 1565 1120 1535" stroke="#D9A860" stroke-width="12" fill="none"/>` + Array.from({ length: 8 }, (_, i) => `<circle cx="${(i * 137) % 1080}" cy="${1630 + (i * 61) % 220}" r="${5 + i % 3 * 4}" fill="#8A5A2A"/>`).join(""));
     case "mountain": return L("far", `<defs><linearGradient id="mtsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2550"/><stop offset=".45" stop-color="#6A4A8A"/><stop offset=".75" stop-color="#E98A6A"/><stop offset="1" stop-color="#F7C27A"/></linearGradient><linearGradient id="mtmist" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient><radialGradient id="mtsun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE7B0" stop-opacity=".95"/><stop offset="1" stop-color="#FFC07A" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#mtsk)"/>` +
         Array.from({ length: 30 }, (_, i) => `<circle cx="${(i * 197) % 1080}" cy="${60 + (i * 131) % 520}" r="${i % 3 ? 2 : 3.2}" fill="#FFFFFF" opacity=".55"/>`).join("") +
         `<circle cx="300" cy="1020" r="260" fill="url(#mtsun)"/>` +
@@ -3295,6 +3304,16 @@ function prop(type, label) {
         `<rect class="dlflash" x="0" y="20" width="400" height="380" fill="#FFFFFF" opacity="0"/></g>` +
         `<g class="dlrcpt" opacity="0">${typeof dhReceipt === "function" ? dhReceipt(.62) : ""}</g>`;
     })(),
+    tolosawagon: (() => {
+      // hook prop (192.json): an ox cart piled with plain gold bars on a dusty road from frame 1; bars shine on gold_cue; on vanish_cue the rows fade out top first and a cloth cover flaps over the empty cart; on curse_cue a cracked stone tablet (AURUM TOLOSANUM) thuds in top right. Generic drawing, no soldiers, no real insignia
+      const G = "url(#ptwg)";
+      return `<defs><linearGradient id="ptwg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="ptwh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="twglow" cx="150" cy="230" rx="190" ry="120" fill="url(#ptwh)" opacity=".6"/>` +
+        `<path d="M-20 328 Q200 310 420 322" stroke="#E2B978" stroke-width="26" fill="none" stroke-linecap="round" opacity=".85"/>` +
+        `<g class="twall"><g transform="translate(158 322) scale(.8)">${typeof tlWagon === "function" ? tlWagon(G, "tw") : ""}</g></g>` +
+        `<g class="twdust">` + Array.from({ length: 5 }, (_, j) => `<circle cx="${40 + j * 26}" cy="${318 - (j % 2) * 14}" r="${12 + j * 3}" fill="#E9D3A8" opacity="0"/>`).join("") + `</g>` +
+        `<g class="twtab" opacity="0">${typeof tlTablet === "function" ? tlTablet(200, 130, [["AURUM", 30], ["TOLOSANUM", 22]]) : ""}</g>`;
+    })(),
     bangle875: (() => {
       // hook and loop prop (191.json): a plain gold bangle with a tiny 875 plate and a magnifier whose lens shows 875 big, from frame 1; the lens glows and thumps on mark_cue; on cancel_cue a flash, a shake and a red NOT ON THE UK LIST stamp thumps down; lit: stamp shown from frame 1. No maker's mark, town mark or shop name
       const G = "url(#pb8g)";
@@ -3696,4 +3715,66 @@ function stTiara(G, k, id) {
     Array.from({ length: 19 }, (_, i) => '<circle cx="' + (-144 + i * 16) + '" cy="-6" r="6" fill="#FFE7A0" stroke="#7A5210" stroke-width="2.5"/>').join("") +
     '<path d="M-150 0 Q0 24 150 0" fill="none" stroke="#7A5210" stroke-width="7"/>' +
     '<circle cx="0" cy="-322" r="20" fill="' + G + '" stroke="#7A5210" stroke-width="6"/><path d="M-8 -322 Q0 -336 8 -322 Q0 -312 -4 -322" fill="none" stroke="#7A5210" stroke-width="4"/></g>';
+}
+
+/* tolosa helpers (192.json, the Gold of Tolosa, 106 to 105 BC; Wikipedia Gold of Tolosa and Caepio (consul 106 BC), History of War Siege of Tolosa, Classical Wisdom). GENERIC drawings only: an ox cart of plain gold bars, a generic consul (laurel, red cloak, two dot eyes, no real portrait), round shields and plain standards (no legion numbers, no real insignia), a cracked stone tablet, a small sailing boat. No people fighting, no bodies, no blood, no weapons. */
+function tlBar(G, x, y, w, h) { // a plain gold bar, bottom centre x,y
+  return '<path d="M' + (x - w / 2) + ' ' + y + ' L' + (x - w / 2 + w * .16) + ' ' + (y - h) + ' L' + (x + w / 2 - w * .16) + ' ' + (y - h) + ' L' + (x + w / 2) + ' ' + y + ' Z" fill="' + G + '" stroke="#7A5210" stroke-width="3" stroke-linejoin="round"/>' +
+    '<path d="M' + (x - w / 2 + w * .22) + ' ' + (y - h + 4) + ' L' + (x + w / 2 - w * .26) + ' ' + (y - h + 4) + '" stroke="#FFF6D0" stroke-width="3" stroke-linecap="round" opacity=".8"/>';
+}
+function tlWagon(G, pre, ox) { // ox cart facing right, ground line y 0 under the wheels, about 420 wide; bars in rows with classes pre+"b0".."b2", cloth cover pre+"cov" (hidden)
+  pre = pre || "tw";
+  const rows = [[-130, -88, -46, -4, 38], [-109, -67, -25, 17], [-88, -46, -4]];
+  const bars = rows.map((r, k) => '<g class="' + pre + 'b' + k + '">' + r.map(x => tlBar(G, x, -112 - k * 22, 40, 22)).join("") + '</g>').join("");
+  const wheel = (cx) => '<g class="' + pre + 'wh"><circle cx="' + cx + '" cy="-38" r="38" fill="#6A4422" stroke="#2E1A0C" stroke-width="6"/><circle cx="' + cx + '" cy="-38" r="26" fill="none" stroke="#2E1A0C" stroke-width="4"/>' +
+    [0, 45, 90, 135].map(a => '<path d="M' + (cx + 26 * Math.cos(a * Math.PI / 180)).toFixed(1) + ' ' + (-38 + 26 * Math.sin(a * Math.PI / 180)).toFixed(1) + ' L' + (cx - 26 * Math.cos(a * Math.PI / 180)).toFixed(1) + ' ' + (-38 - 26 * Math.sin(a * Math.PI / 180)).toFixed(1) + '" stroke="#2E1A0C" stroke-width="5"/>').join("") +
+    '<circle cx="' + cx + '" cy="-38" r="8" fill="#C9A24B" stroke="#2E1A0C" stroke-width="3"/></g>';
+  const oxSvg = ox === false ? "" : '<g class="' + pre + 'ox">' +
+    [[160, 1], [176, -1], [214, 1], [230, -1]].map(([x, s]) => '<path d="M' + x + ' -60 L' + (x + 3 * s) + ' -4" stroke="#4A2E16" stroke-width="12" stroke-linecap="round"/>').join("") +
+    '<ellipse cx="196" cy="-80" rx="60" ry="34" fill="#A8764A" stroke="#4A2E16" stroke-width="5"/><ellipse cx="190" cy="-68" rx="36" ry="14" fill="#C9986A" opacity=".7"/>' +
+    '<path d="M138 -86 Q124 -70 130 -52" stroke="#4A2E16" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="258" cy="-96" rx="26" ry="22" fill="#A8764A" stroke="#4A2E16" stroke-width="5"/><ellipse cx="272" cy="-86" rx="14" ry="10" fill="#D8AE86" stroke="#4A2E16" stroke-width="3"/>' +
+    '<path d="M244 -112 Q232 -132 246 -140 M268 -114 Q282 -134 270 -142" stroke="#F4EAD2" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="262" cy="-100" r="4" fill="#1B120C"/>' +
+    '<path d="M222 -112 L222 -62" stroke="#5A3A1C" stroke-width="8" stroke-linecap="round"/></g>';
+  return oxSvg +
+    '<path d="M60 -88 L222 -92" stroke="#5A3A1C" stroke-width="9" stroke-linecap="round"/>' +
+    '<rect x="-166" y="-116" width="232" height="44" rx="6" fill="#8A5A2E" stroke="#3E2410" stroke-width="5"/>' +
+    [-130, -80, -30, 20].map(x => '<path d="M' + x + ' -114 L' + x + ' -74" stroke="#5E3A1A" stroke-width="3" opacity=".6"/>').join("") +
+    bars + wheel(-112) + wheel(22) +
+    '<g class="' + pre + 'cov" opacity="0"><path d="M-170 -114 Q-120 -150 -50 -140 Q10 -152 70 -114 L60 -100 Q0 -118 -60 -108 Q-120 -118 -160 -100 Z" fill="#E8D8B0" stroke="#8A7650" stroke-width="4"/><path d="M-100 -138 Q-90 -124 -96 -110 M-20 -140 Q-10 -126 -18 -112" stroke="#B8A47A" stroke-width="3" fill="none"/></g>';
+}
+function tlTablet(w, h, lines, pre) { // cracked stone tablet, centre 0,0; lines: [[text, size, fill, cls]]
+  pre = pre || "tt";
+  let y = -h / 2 + 18;
+  const gap = (h - 36) / (lines.length || 1);
+  return '<rect x="' + (-w / 2 + 8) + '" y="' + (-h / 2 + 10) + '" width="' + w + '" height="' + h + '" rx="16" fill="#4A4436" opacity=".45"/>' +
+    '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="16" fill="#CFC6B0" stroke="#6E6654" stroke-width="6"/>' +
+    '<rect x="' + (-w / 2 + 14) + '" y="' + (-h / 2 + 14) + '" width="' + (w - 28) + '" height="' + (h - 28) + '" rx="10" fill="none" stroke="#A89E86" stroke-width="3"/>' +
+    '<path d="M' + (w / 2 - 20) + ' ' + (-h / 2) + ' L' + (w / 2 - 32) + ' ' + (-h / 2 + 22) + ' L' + (w / 2 - 22) + ' ' + (-h / 2 + 36) + ' L' + (w / 2 - 36) + ' ' + (-h / 2 + 54) + '" stroke="#6E6654" stroke-width="4" fill="none" stroke-linejoin="round"/>' +
+    lines.map(([t, sz, f, cls], k) => '<text class="' + (cls || "") + '" x="0" y="' + (-h / 2 + 18 + gap * (k + .5) + sz * .35).toFixed(1) + '" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="' + sz + '" fill="' + (f || "#4A4030") + '" letter-spacing="3">' + t + '</text>').join("");
+}
+function tlConsul(s) { // generic Roman consul, feet at 0,0, about 240 tall: laurel ring, red cloak, white tunic, two dot eyes
+  s = s || 1;
+  return '<g transform="scale(' + s + ')"><path d="M-22 -4 L-20 -70 M22 -4 L20 -70" stroke="#6E4A2A" stroke-width="12" stroke-linecap="round"/>' +
+    '<ellipse cx="-24" cy="-2" rx="16" ry="7" fill="#5A3A1C"/><ellipse cx="24" cy="-2" rx="16" ry="7" fill="#5A3A1C"/>' +
+    '<path d="M-50 -150 Q-64 -100 -40 -64 L40 -64 Q64 -100 50 -150 Q0 -176 -50 -150 Z" fill="#F4EEE0" stroke="#8A8270" stroke-width="4"/>' +
+    '<path d="M-52 -156 Q-78 -100 -56 -56 L-30 -60 Q-44 -110 -20 -156 Z" fill="#B3262A" stroke="#6A1014" stroke-width="4"/>' +
+    '<path d="M44 -160 Q60 -120 50 -76" stroke="#B3262A" stroke-width="14" fill="none" stroke-linecap="round"/>' +
+    '<circle cx="0" cy="-196" r="36" fill="#E8B48A" stroke="#8A5A3A" stroke-width="4"/>' +
+    '<circle cx="-12" cy="-198" r="4.5" fill="#1B120C"/><circle cx="12" cy="-198" r="4.5" fill="#1B120C"/>' +
+    '<path d="M-34 -212 Q0 -236 34 -212" stroke="#3E7A34" stroke-width="9" fill="none" stroke-linecap="round"/>' +
+    [-28, -16, -4, 8, 20].map((x, k) => '<ellipse cx="' + x + '" cy="' + (-220 - (k === 2 ? 6 : 3)) + '" rx="7" ry="4" fill="#5AA24A" transform="rotate(' + (-30 + k * 15) + ' ' + x + ' -222)"/>').join("") +
+    '</g>';
+}
+function tlShield(r, rot) { // round shield, centre 0,0
+  return '<g transform="rotate(' + (rot || 0) + ')"><circle r="' + r + '" fill="#A82A26" stroke="#4A1210" stroke-width="' + (r * .12).toFixed(1) + '"/><circle r="' + (r * .72) + '" fill="none" stroke="#E8C766" stroke-width="' + (r * .07).toFixed(1) + '"/><circle r="' + (r * .22) + '" fill="#E8C766" stroke="#7A5210" stroke-width="3"/></g>';
+}
+function tlStandard(rot) { // a plain standard (pole, crossbar, cloth, a simple bird-shaped finial), foot at 0,0, about 220 tall; broken at a tilt
+  return '<g transform="rotate(' + (rot || 0) + ')"><path d="M0 0 L0 -200" stroke="#5A3A1C" stroke-width="9" stroke-linecap="round"/><path d="M-44 -170 L44 -170" stroke="#5A3A1C" stroke-width="7" stroke-linecap="round"/>' +
+    '<path d="M-40 -168 L40 -168 L40 -108 L0 -118 L-40 -108 Z" fill="#B3262A" stroke="#6A1014" stroke-width="4"/>' +
+    '<path d="M-22 -214 Q0 -232 22 -214 L10 -208 L0 -220 L-10 -208 Z" fill="#E8C766" stroke="#7A5210" stroke-width="3"/></g>';
+}
+function tlBoat() { // small sailing boat facing right, waterline centre 0,0, about 200 wide
+  return '<path d="M-96 -6 L96 -6 L70 26 L-74 26 Z" fill="#7A4A26" stroke="#2E1A0E" stroke-width="5" stroke-linejoin="round"/><path d="M0 -6 L0 -150" stroke="#3E2410" stroke-width="7"/>' +
+    '<path d="M6 -144 Q70 -90 60 -20 L6 -20 Z" fill="#F4EEE0" stroke="#8A8270" stroke-width="4"/><path d="M-6 -130 Q-50 -80 -44 -20 L-6 -20 Z" fill="#E8DCC0" stroke="#8A8270" stroke-width="4"/>';
 }
