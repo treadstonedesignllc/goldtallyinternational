@@ -55,6 +55,20 @@ guide("how-to-buy-gold-in-hong-kong", "How to buy gold in Hong Kong: marks, tael
 ], "Hong Kong gold weights in grams and troy ounces with example values")}
 <p>Today's price per gram and per tael in Hong Kong dollars, for each karat, is on the <a href="/gold-price/hkd/">gold price in Hong Kong</a> page. The <a href="/tools/gold-unit-converter/">gold unit converter</a> turns taels into grams and ounces, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> gives the gold value of any weight and karat.</p>
 
+<h2>Small gold bars and coins as Chinese New Year gifts</h2>
+<p><strong>Small gold bars and coins are bought in Hong Kong as Chinese New Year gifts, and the smaller the piece, the more you usually pay per gram above its gold value.</strong> Before the 2026 festival, the Arabian Post (12 February 2026) reported queues in Sheung Wan, Mong Kok and Causeway Bay for small bars and commemorative coins, with traders saying buyers chose one tael bars and smaller pieces that fit in a red packet. MT Newswires (11 February 2026) also reported retail clients buying small bars and coins as gifts. Chinese New Year falls on 6 February 2027.</p>
+<p>Gift pieces are sold by the tael and its fractions and by the troy ounce. One mace is a tenth of a tael. The Perth Mint's 2027 Year of the Goat gold coins, for example, are 99.99% gold and come in sizes from 1/20 oz to 10 oz. The table gives the gold weight of common gift sizes and its value at our <strong>example</strong> world price in US dollars, before any shop charge.</p>
+{tbl(["Gift size", "Gold weight", "Gold value at 999.9 (example, USD)"], [
+    ["1 mace (one tenth of a tael)", f"{_tael / 10:.4f} g", money(_g9999 * _tael / 10)],
+    ["Half tael", f"{_tael / 2:.4f} g", money(_g9999 * _tael / 2)],
+    ["1 tael", f"{_tael} g", money(_g9999 * _tael)],
+    ["1/20 oz coin", f"{OZT / 20:.4f} g", money(_g9999 * OZT / 20)],
+    ["1/10 oz coin", f"{OZT / 10:.4f} g", money(_g9999 * OZT / 10)],
+    ["1/4 oz coin", f"{OZT / 4:.4f} g", money(_g9999 * OZT / 4)],
+    ["1 oz coin", f"{OZT:.4f} g", money(_g9999 * OZT)],
+], "Gold weight of common Chinese New Year gift sizes with example values")}
+<p>Why a small piece costs more per gram: producing a bar or coin carries a cost for each piece, whatever its weight. APMEX, a US dealer, explains that this fixed cost is spread over fewer units of metal in a small bar, so its premium per unit is higher. To compare shops, divide the price by the weight in grams and set it against the gold value of 1 gram on the same day, as described in our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a>. Ask which tael the price is quoted in, and, if you may sell the piece later, what the shop pays back for it.</p>
+
 <h2>Checking the weight in the shop</h2>
 <p>Hong Kong Customs and Excise enforces the Weights and Measures Ordinance (Chapter 68). Its advice to shoppers is to check that a scale reads zero before weighing, to watch how the seller weighs, and to shop at reputable shops. If you doubt a weight afterwards, it says public scales are available in markets run by the Food and Environmental Hygiene Department, although these are not built for small jewellery weights. A jeweller's scale that reads to 0.01 g gives a better check; see <a href="/guides/how-to-calculate-gold-value-at-home/">how to calculate gold value at home</a>.</p>
 
@@ -70,10 +84,10 @@ guide("how-to-buy-gold-in-hong-kong", "How to buy gold in Hong Kong: marks, tael
             ("How many grams is one tael of gold in Hong Kong?", "The troy tael used by the Chinese Gold and Silver Exchange Society is 37.429 g. Ask a shop which tael it quotes and for the weight in grams."),
             ("Is there sales tax or VAT on gold in Hong Kong?", "No. According to the Hong Kong government, Hong Kong has no sales tax or VAT, and no capital gains tax."),
             ("What should a Hong Kong gold receipt show?", "The shop's name and address, the price, the date, the mark and the fineness it stands for, and for a piece that is 999 or finer, its weight."),
-            ("Is 18K gold in Hong Kong the same as 18K elsewhere?", "Yes. Hong Kong sets 18 carat at a minimum of 750 parts per thousand, the same 75% standard used in most countries.")],
+            ("Why does a small gold bar cost more per gram than a tael bar?", "Each bar or coin carries a production cost whatever its size, so on a 1 mace piece that cost is spread over 3.7429 g instead of 37.429 g. Compare prices per gram against the gold value, and ask which tael the shop quotes.")],
       tools=[("/gold-price/hkd/", "Gold price in Hong Kong"), ("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("足金 (Chuk Kam)", "999 or more"), ("1 troy tael", "37.429 g"), ("Sales tax or VAT", "none"), ("Dealer registration threshold", "HK$120,000")],
-      howto=_hk_steps, date="2026-12-12", updated="2026-12-26", cat="howto",
+      howto=_hk_steps, date="2026-12-12", updated="2027-01-02", cat="howto",
       sources=[("Hong Kong Trade Descriptions (Marking) (Gold and Gold Alloy) Order, Cap. 362A (WIPO Lex)", "https://www.wipo.int/wipolex/en/text/187038"),
                ("Hong Kong Customs and Excise Department: Tips for buying precious accessories (Customs Newsletter, September 2024)", "https://www.customs.gov.hk/hcms/filemanager/common/customs_newsletter/issue_71/en/article/21/"),
                ("Hong Kong Customs and Excise Department: Weights and measures", "https://www.customs.gov.hk/en/service-enforcement-information/consumer-protection/weights-measures/index.html"),
@@ -81,4 +95,8 @@ guide("how-to-buy-gold-in-hong-kong", "How to buy gold in Hong Kong: marks, tael
                ("Hong Kong government (HK Engage): Low tax advantage", "https://www.hkengage.gov.hk/en/why-hk/work/low-tax-advantage"),
                ("Hong Kong Tourism Board: Shopping tips", "https://www.discoverhongkong.com/eng/shop/qts-scheme/shopping-tips.jsp"),
                ("Hong Kong Customs and Excise Department: non-registered precious metals and stones dealer case (23 October 2025)", "https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_4878.html"),
-               ("Hong Kong government press release: cash transaction without Category B registration (20 November 2026)", "https://www.info.gov.hk/gia/general/202611/20/P2026112000568.htm")])
+               ("Hong Kong government press release: cash transaction without Category B registration (20 November 2026)", "https://www.info.gov.hk/gia/general/202611/20/P2026112000568.htm"),
+               ("The Perth Mint: 2027 Australian Lunar Series III Year of the Goat bullion program (sizes and fineness)", "https://ebulletin.perthmint.com/the-perth-mint-2027-australian-lunar-series-iii-year-of-the-goat-bullion-program/0326366001788500937/p2"),
+               ("Arabian Post: Hong Kong gold buying accelerates before Lunar New Year (12 February 2026)", "https://thearabianpost.com/hong-kong-gold-buying-accelerates-before-lunar-new-year/"),
+               ("MT Newswires via MarketScreener: Gold demand surges in Hong Kong ahead of Lunar New Year (11 February 2026)", "https://www.marketscreener.com/news/gold-demand-surges-in-hong-kong-ahead-of-lunar-new-year-ce7e5adddb8ef021"),
+               ("APMEX: Why do smaller rounds and bars cost more per ounce than larger rounds and bars?", "https://learn.apmex.com/answers/why-do-smaller-rounds-and-bars-cost-more-per-ounce-than-larger-rounds-and-bars/")])
