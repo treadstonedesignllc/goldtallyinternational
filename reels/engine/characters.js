@@ -2688,11 +2688,11 @@ function prop(type, label) {
         `<circle cx="200" cy="200" r="160" fill="#5E3F0A"/><circle cx="200" cy="200" r="152" fill="url(#wlg)"/><circle cx="200" cy="200" r="146" fill="url(#wli)"/>` +
         `<g clip-path="url(#wlclip)">${ring(128, .35)}${ring(110, .25)}<path d="M70 120 Q120 70 190 62" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".55"/>` +
         `<circle class="wlred" cx="200" cy="246" r="120" fill="url(#wlr)" opacity="0"/>` +
-        `<text x="200" y="150" text-anchor="middle" font-family="Inter" font-weight="900" font-size="60" fill="#7A5210" stroke="#3E2A06" stroke-width="2" letter-spacing="4">14K</text>` +
-        `<text class="wlyr" x="200" y="262" text-anchor="middle" font-family="Inter" font-weight="900" font-size="90" fill="#6A4A0E" stroke="#3E2A06" stroke-width="2">20 YR</text>` +
+        `<text x="200" y="150" text-anchor="middle" font-family="Inter" font-weight="900" font-size="60" fill="#7A5210" stroke="#3E2A06" stroke-width="2" stroke-linejoin="round" letter-spacing="4">14K</text>` +
+        `<text class="wlyr" x="200" y="262" text-anchor="middle" font-family="Inter" font-weight="900" font-size="90" fill="#6A4A0E" stroke="#3E2A06" stroke-width="2" stroke-linejoin="round">20 YR</text>` +
         `<rect class="wlflash" x="40" y="40" width="320" height="320" fill="#FFFFFF" opacity="0"/></g>` +
         `<path d="M44 200 m0 -26 l-14 0 l0 52 l14 0" fill="#8A5E12" stroke="#5E3F0A" stroke-width="4"/></g>` +
-        `<g class="wlnot" opacity="0"><rect x="46" y="304" width="308" height="76" rx="18" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="356" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">NOT SOLID GOLD</text></g>`;
+        `<g class="wlnot" opacity="0"><rect x="46" y="304" width="308" height="76" rx="18" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="356" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF" textLength="270" lengthAdjust="spacingAndGlyphs">NOT SOLID GOLD</text></g>`;
     })(),
     sipanpit: (() => { // hook prop (164.json): see the sipan block in template.html. Night over a worn, stepped mud-brick pyramid cut away to show a chamber deep inside, where a generic gold mask, two ear discs and gold and silver peanuts glow from frame 1; on dig_cue a looter's tunnel snakes in from the left with a shovel at its tip; on found_cue the gold flashes and a A LORD'S GOLD tag swings on
       const pn = (x, y, r, f, e) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(.42)"><ellipse cx="0" cy="-16" rx="18" ry="20" fill="${e}" stroke="${e}" stroke-width="6"/><ellipse cx="0" cy="16" rx="20" ry="21" fill="${e}" stroke="${e}" stroke-width="6"/><ellipse cx="0" cy="-16" rx="18" ry="20" fill="${f}"/><ellipse cx="0" cy="16" rx="20" ry="21" fill="${f}"/></g>`;
