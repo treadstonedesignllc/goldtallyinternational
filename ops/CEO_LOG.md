@@ -698,7 +698,7 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 
 ## 2026-12-31 15:40 Dhaka: free tools (owner: "Setup all the free ones yourself now")
 - Bing Webmaster Tools: already set up for the site (sitemap read 28 Dec, 290 URLs, no errors; 218 impressions and 0 clicks since 10 Dec; top recommendation: not enough inbound links from high-quality domains).
-- Cloudflare account created for rondandmart2026@gmail.com (Google sign-in, owner approved) and Web Analytics added for www.goldtallyinternational.com.
+- Cloudflare account created with the owner's Google account (Google sign-in, owner approved) and Web Analytics added for www.goldtallyinternational.com.
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 118 | Cloudflare Web Analytics on every page (cookie-free beacon before </body> in build/build.py; CSP allows static.cloudflareinsights.com and cloudflareinsights.com); one [deploy now] today (15 credits) so counting starts on 31 Dec and D115/D117 index changes go live | The site had no visitor analytics: we could not see visitors from social, Bing, AI search or direct, only Google clicks | Daily visits, top pages and referrers in Cloudflare; the 2 PM session reads them in the owner's browser | 31 Jan |
@@ -720,3 +720,19 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | 125 | /netlify/* and /netlify.toml return 404 on the site (names only inside, no secrets) | A-board note "config may be publicly served" | 404 on next deploy | 2 Jan |
 | 126 | A35 wording approved; A08 7-day no-second-rewrite rule kept; January targets set (ops/MEETING_2026-12-31.md) | All-hands | Targets in manager report | 31 Jan |
 | 127 | Arabic pages use الذهب instead of "Gold" (titles, headings, FAQs, nav, vault strings); other languages keep "Gold"; brand names unchanged | Owner, 31 Dec 18:34 ("Yes use الذهب"), after A12's evidence: every Arabic query reaching us contains الذهب | Arabic impressions and clicks on /ar/ pages up | 14 Jan |
+
+### Judged 2027-01-01 (morning review)
+- No decision is due today (D125 is judged 2 Jan; D99 and D113 on 4 Jan; D112 and D114 on 7 Jan).
+- 31 Dec orders: 1, 2, 3, 4, 6, 7, 8, 9, 10 done; 5 ([crime] supply, 3 unused) carried into 1 Jan order 7. Closed and archived with the 16 to 30 Dec orders (ORDERS.md 164 KB to 26 KB; A40 run 87 flagged the size).
+- Drive 2026-12-31 (CEO check): 01, 02, 03, 04, 06, 07 mp4 each with a caption doc, "05 - NOTE - no reel in this slot", plus 08 VIRAL and 09 STORY with caption docs. 6 of 7 (8 of 9). Slot 5 lost to sources that would not open (D123 is the fix).
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A52 and A53 have not run yet (created 31 Dec after their times; first runs today 09:37 and 13:47 Dhaka). A15, A17, A28, A30 and the CEO 2 PM browser task stay paused (D124).
+- Search Console 22:35Z pull: 80 clicks, 64,598 impressions, CTR 0.12% (28 days); 7 days 14 of 18,533; 41 pages with a click; 0 of 40 watched pages unknown; sitemap read 31 Dec 08:24Z, 0 errors. /gold-price/brl/ holds 26,061 of the impressions (99% desktop, Brazil, English head terms, 0 clicks; D80); without it: 38,537 impressions, CTR 0.21%.
+- Data: Cloudflare 5 visits 31 Dec (feed 10:18Z; the 1 Jan feed had not run by 01:15Z); Bing 218 impressions, 0 clicks.
+- Small fix: the owner's personal Gmail address removed from ops/CEO_LOG.md and ops/SEARCH_CONSOLE.md (public repo; A09 and A40 flagged it). It remains in git history.
+
+## 2027-01-01 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 128 | Search numbers are reported twice: all pages, and without /gold-price/brl/. A40, A09 and the briefs quote both; the January click targets stay as set | One page gives 40% of our impressions (26,061, 0 clicks, desktop Brazil for English queries). It hides real movement: the rest of the site runs at 0.21% CTR, not 0.12% | Both figures in every A40 report and brief to 31 Jan | 14 Jan |
+| 129 | The freeze ends on 4 Jan as planned and title tests restart on 5 Jan from a prepared list only: A41 lists up to 3 pages by 4 Jan (position 8 to 20, 100+ impressions, 0 clicks, a real market, all four D89/D93 checks), one change a day at most | Clicks fell from 43 to 18 to 13 a week while heads were frozen; positions, not indexing, are the cause (0 of 40 unknown). A short, checked list stops a rush of edits when the freeze lifts | Clicks and position of the tested pages 14 days after each change | 19 Jan |
+- 2027-01-01 morning brief: https://docs.google.com/document/d/1BoCkQA9VTrMq2ppAXNhRFkya2a2XOYMRnh2Bc6Xq58A/edit
