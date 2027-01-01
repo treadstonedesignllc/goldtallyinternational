@@ -742,3 +742,35 @@ Notes:
 - Heaviest page still /guides/what-is-916-gold/ at 122 KB gzip (120 last run), 28 KB under budget.
 - Images (A14): 145 phone copies in /img/guides/800/ (139 last run), largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. Gold in 2026 and Ghana guides have no hero image yet.
 - Real visitors (ops/data/cf/latest.json, 31 Dec 10:18Z): 5 visits, 4 desktop and 1 mobile, so lab phone numbers remain the main signal. Cloudflare beacon is blocked in the lab (third party, not counted).
+
+## 2027-01-01T22:19Z (build of 309 pages, main at 5dcc4a68; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 696 | 724 | 0.011 | 8 | 90 | p.h2-today-n |
+| /my-gold/ | 572 | 572 | 0 | 9 | 101 | p.lede |
+| /gold-market-signal/ | 632 | 636 | 0.016 | 8 | 87 | p.sx-lede |
+| /gold-price/ | 476 | 492 | 0 | 7 | 74 | p.lede |
+| /gold-price/usd/ (A53 per gram) | 496 | 528 | 0 | 7 | 81 | p.lede |
+| /gold-price/18k/ (A04 rates) | 488 | 496 | 0 | 7 | 74 | p.lede |
+| /gold-price/pkr/ | 484 | 524 | 0.001 | 7 | 75 | p.lede |
+| /ar/gold-price/aed/ (A04 rates) | 524 | 528 | 0 | 7 | 72 | p.lede |
+| /guides/ | 548 | 548 | 0 | 7 | 79 | p.lede |
+| /guides/what-is-916-gold/ | 496 | 1240 | 0 | 8 | 123 | img |
+| /hi/guides/what-is-916-gold/ (new, A12) | 568 | 596 | 0 | 7 | 71 | p.lede |
+| /guides/gold-facts-and-figures/ | 484 | 1096 | 0.001 | 8 | 107 | img |
+| /guides/how-to-buy-gold-in-hong-kong/ (A02 body) | 520 | 944 | 0 | 8 | 94 | img |
+| /guides/how-to-clean-gold-jewellery/ (A03 body) | 512 | 1292 | 0 | 8 | 128 | img |
+| /guides/how-to-buy-gold-in-vietnam/ (A33 body) | 540 | 812 | 0 | 8 | 83 | img |
+| /tools/ (A29 rewrite, .tbl-stack) | 496 | 496 | 0 | 7 | 70 | p.lede |
+| /tools/gold-coin-melt-value/ (new, A54) | 484 | 524 | 0 | 7 | 72 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 484 | 496 | 0 | 7 | 72 | p.lede |
+| /gold-market-report/ | 472 | 504 | 0 | 7 | 68 | p.lede |
+| /guides/gold-price-2026/ (hero added) | 500 | 908 | 0.001 | 8 | 89 | img |
+
+Notes:
+- All 20 pages within budget, no render-blocking files, no site change. 2 Jan noon queue (Hindi 916, /usd/ per gram, /tools/ hub, coin melt tool, Hong Kong, Vietnam, clean jewellery) adds no weight beyond its templates; /tools/ .tbl-stack CSS costs 0 KB gzip on /tools/ (70, was 66 on 31 Dec with site.css growth across all pages about 1 to 2 KB).
+- Heaviest page is now /guides/how-to-clean-gold-jewellery/ at 128 KB gzip (55 KB hero, 1,292 ms LCP), 22 KB under budget; 916 guide 123 KB. Watch both.
+- Gold in 2026 now has a hero image: 89 KB (72 before), LCP 908 ms.
+- Images (A14): 148 phone copies in /img/guides/800/ (145 last run), largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB.
+- Real visitors (ops/data/cf/latest.json, 1 Jan 08:08Z, 25 Dec to 1 Jan): 48 desktop and 25 mobile visits, so a third of visitors are on phones; lab phone numbers stay the main signal. Cloudflare beacon blocked in the lab (third party, not counted).
