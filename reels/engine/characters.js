@@ -3295,6 +3295,21 @@ function prop(type, label) {
         `<rect class="dlflash" x="0" y="20" width="400" height="380" fill="#FFFFFF" opacity="0"/></g>` +
         `<g class="dlrcpt" opacity="0">${typeof dhReceipt === "function" ? dhReceipt(.62) : ""}</g>`;
     })(),
+    bangle875: (() => {
+      // hook and loop prop (191.json): a plain gold bangle with a tiny 875 plate and a magnifier whose lens shows 875 big, from frame 1; the lens glows and thumps on mark_cue; on cancel_cue a flash, a shake and a red NOT ON THE UK LIST stamp thumps down; lit: stamp shown from frame 1. No maker's mark, town mark or shop name
+      const G = "url(#pb8g)";
+      return `<defs><linearGradient id="pb8g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pb8h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="b8glow" cx="200" cy="240" rx="200" ry="180" fill="url(#pb8h)" opacity=".55"/>` +
+        `<g class="b8all"><g transform="translate(160 250)">${typeof k8Bangle === "function" ? k8Bangle(G, .72) : ""}</g>` +
+        `<path d="M186 330 L250 236" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 7" opacity=".85"/>` +
+        `<g class="b8lens" transform="translate(278 140)"><circle r="104" fill="#1B2A4A" opacity=".35"/><circle r="86" fill="#22170A"/>` +
+        `<text y="26" text-anchor="middle" font-family="Inter" font-weight="900" font-size="74" fill="${G}" stroke="#5E3F0A" stroke-width="2">875</text>` +
+        `<circle r="88" fill="none" stroke="#2A2E36" stroke-width="16"/><circle r="88" fill="none" stroke="#8A929C" stroke-width="8"/><path d="M-58 -50 A76 76 0 0 1 -20 -78" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".6"/>` +
+        `<path d="M-64 64 L-104 104" stroke="#2A2E36" stroke-width="30" stroke-linecap="round"/><path d="M-68 68 L-104 104" stroke="#6E4A22" stroke-width="20" stroke-linecap="round"/></g>` +
+        `<rect class="b8flash" x="0" y="20" width="400" height="380" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="b8stamp" opacity="0"><g transform="rotate(-8)"><rect x="-160" y="-54" width="320" height="108" rx="14" fill="#FBF7EE" opacity=".94"/><rect x="-152" y="-46" width="304" height="92" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/>` +
+        `<text y="-6" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#D63A32" letter-spacing="1">NOT ON THE</text><text y="34" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#D63A32" letter-spacing="1">UK LIST</text></g></g>`;
+    })(),
     brooch15: (() => {
       // hook and loop prop (189.json): a plain gold bar brooch with two tiny marks (15 and .625) and a magnifier whose lens shows them big, from frame 1; the lens glows and thumps on mark_cue; on cancel_cue a flash, a shake and a red CANCELLED 1932 stamp thumps down; lit: stamp shown from frame 1. No town mark, date letter, maker's mark or crown
       const G = "url(#pb15g)";
@@ -3542,6 +3557,16 @@ function ptTag(G, txt, w, h) {
     '<text class="pttxt" x="0" y="' + (h * .22).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (h * .62).toFixed(1) + '" fill="#5E3F0A" stroke="#FFE7A0" stroke-width="' + (h * .015).toFixed(1) + '" letter-spacing="2">' + txt + '</text>';
 }
 
+/* k875 helpers (191.json): a GENERIC plain gold bangle for the 875 story (Bullion By Post: "875 gold is a gold alloy of 87.5%, and more commonly referred to as 21 carat gold"; Hallmarking Act 1973 Sch. 2 and the Birmingham Assay Office list UK gold standards 375, 585, 750, 916, 990, 999). k8Bangle(G, k, lbl, dim): a thick round bangle seen at a slight tilt, centred at 0,0, about 300 x 190 at k = 1, with one small dark plate stamped lbl (default 875) at the front (class k8plate); dim greys it out. No maker's mark, no town mark, no shop name. */
+function k8Bangle(G, k, lbl, dim) {
+  k = k || 1; lbl = lbl == null ? "875" : lbl;
+  const f = dim ? "#8A929C" : G, e = dim ? "#4E555E" : "#5E3F0A", r = dim ? "#6B737E" : "#7A5210";
+  return '<g transform="scale(' + k + ')"' + (dim ? ' opacity=".55"' : '') + '><ellipse cx="6" cy="16" rx="150" ry="92" fill="none" stroke="#0F1A30" stroke-width="40" opacity=".35"/>' +
+    '<ellipse cx="0" cy="0" rx="150" ry="92" fill="none" stroke="' + e + '" stroke-width="46"/><ellipse cx="0" cy="0" rx="150" ry="92" fill="none" stroke="' + f + '" stroke-width="36"/>' +
+    '<ellipse cx="0" cy="-6" rx="150" ry="88" fill="none" stroke="' + r + '" stroke-width="3" opacity=".6"/>' +
+    '<path d="M-118 -52 Q-60 -92 20 -92" stroke="#FFFBEA" stroke-width="8" fill="none" stroke-linecap="round" opacity="' + (dim ? .3 : .75) + '"/>' +
+    (lbl ? '<g class="k8plate" transform="translate(0 92)"><rect x="-34" y="-15" width="68" height="30" rx="6" fill="#22170A" stroke="#FFE7A0" stroke-width="2"/><text y="9" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#FFE27A">' + lbl + '</text></g>' : '') + '</g>';
+}
 /* uk15 helpers (189.json): GENERIC old British gold marks for the 15 and 12 carat story (Assay Office London history of hallmarking: 1854 "9, 12, and 15 carat gold were introduced, indicated by marks denoting their actual fineness"; 1932 "the 15 and 12 carat standards for gold were cancelled, and substitute for one of 14 carats"; vintagewatchstraps: "15/.625, 12/.5 and 9/.375", "14/.585"). u15Tile(G, a, b, w, h): a dark punch with a gold number a and an optional smaller fineness b, centred at 0,0. u15Brooch(G, k): a plain gold bar brooch, centred at 0,0, about 300 x 80 at k = 1, with two tiny punches 15 and .625 at its right end (class u15bm). No town mark, no date letter, no maker's mark, no crown. */
 function u15Tile(G, a, b, w, h) {
   w = w || 150; h = h || 120;

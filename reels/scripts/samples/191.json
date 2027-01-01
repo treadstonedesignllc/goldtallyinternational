@@ -1,1 +1,320 @@
-{}
+{
+ "id": "191",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "Your gold says 875. Britain has no hallmark for it",
+ "lesson": "875 is a millesimal fineness mark: 875 parts gold in 1,000, or 87.5%, which is 21 carat (21 / 24 = 87.5%). 21 carat is more common in Arabic countries and rare in the UK (Bullion By Post). The UK's legal gold standards are 999, 990, 916, 750, 585 and 375 (Hallmarking Convention UK profile, 2021; The Assay Office Birmingham), so 875 is not one of them. A UK hallmark means the whole article is no less than the fineness shown (Assay Office London: 'We mark a piece to the lowest standard of precious metal'), so the highest UK standard a 21 carat piece meets is 750, 18 carat.",
+ "surprise": "A real, common gold standard, 21 carat, has no number on Britain's list: the highest British mark a 21 carat piece could meet is 750, 18 carat, less gold than it holds.",
+ "on_screen_hook": "875 gold. Not on Britain's list.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "875 gold. Not on Britain's list.",
+   "highlight": [
+    "875"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "875?",
+     "s": "impact"
+    },
+    {
+     "at": "number!",
+     "s": "ding"
+    }
+   ],
+   "say": "Your gold says 875? Britain has no hallmark with that number!",
+   "wall": false,
+   "prop": {
+    "type": "bangle875",
+    "pos": "left",
+    "size": 600,
+    "mark_cue": "875",
+    "cancel_cue": "number"
+   }
+  },
+  {
+   "type": "k875",
+   "mode": "ask",
+   "title": "Fake number, or real karat?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "fake_cue": "fake",
+   "karat_cue": "karat?",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "fake",
+     "s": "pop"
+    },
+    {
+     "at": "karat?",
+     "s": "whoosh"
+    }
+   ],
+   "say": "So is 875 a fake number, or a real karat?"
+  },
+  {
+   "type": "k875",
+   "mode": "read",
+   "title": "Read the number",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "parts_cue": "parts",
+   "thou_cue": "1,000.",
+   "pct_cue": "87.5%.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "parts",
+     "s": "whoosh"
+    },
+    {
+     "at": "1,000.",
+     "s": "pop"
+    },
+    {
+     "at": "87.5%.",
+     "s": "ding"
+    }
+   ],
+   "say": "875 means 875 parts gold in every 1,000. That's 87.5%."
+  },
+  {
+   "type": "k875",
+   "mode": "karat",
+   "title": "In karats",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "a_cue": "21",
+   "k_cue": "karat:",
+   "b_cue": "24.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "21",
+     "s": "impact"
+    },
+    {
+     "at": "karat:",
+     "s": "ding"
+    },
+    {
+     "at": "24.",
+     "s": "pop"
+    }
+   ],
+   "say": "And 87.5% is 21 karat: 21 parts gold out of 24."
+  },
+  {
+   "type": "k875",
+   "mode": "where",
+   "title": "Where it's worn",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "common_cue": "common",
+   "rare_cue": "rare.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "common",
+     "s": "whoosh"
+    },
+    {
+     "at": "rare.",
+     "s": "pop"
+    }
+   ],
+   "say": "21 karat is more common in Arabic countries. In the UK, it's rare."
+  },
+  {
+   "type": "k875",
+   "mode": "list",
+   "title": "The twist",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "list_cue": "six",
+   "no_cue": "875!",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "375,",
+     "s": "pop"
+    },
+    {
+     "at": "585,",
+     "s": "pop"
+    },
+    {
+     "at": "750,",
+     "s": "pop"
+    },
+    {
+     "at": "916,",
+     "s": "pop"
+    },
+    {
+     "at": "990",
+     "s": "pop"
+    },
+    {
+     "at": "999.",
+     "s": "pop"
+    },
+    {
+     "at": "875!",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist. Britain's gold hallmarks use six numbers: 375, 585, 750, 916, 990 and 999. No 875!"
+  },
+  {
+   "type": "k875",
+   "mode": "promise",
+   "title": "A hallmark is a promise",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "promise_cue": "promises",
+   "hi_cue": "highest",
+   "m_cue": "750.",
+   "k_cue": "karat!",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "promises",
+     "s": "whoosh"
+    },
+    {
+     "at": "highest",
+     "s": "pop"
+    },
+    {
+     "at": "750.",
+     "s": "impact"
+    },
+    {
+     "at": "karat!",
+     "s": "ding"
+    }
+   ],
+   "say": "A British hallmark promises no less gold than its number. So the highest mark your 21 karat could meet is 750. That's 18 karat!"
+  },
+  {
+   "type": "k875",
+   "mode": "check",
+   "title": "Check yours",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "look_cue": "look",
+   "k_cue": "21",
+   "p_cue": "87.5%",
+   "real_cue": "real",
+   "list_cue": "list.",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "look",
+     "s": "whoosh"
+    },
+    {
+     "at": "21",
+     "s": "pop"
+    },
+    {
+     "at": "87.5%",
+     "s": "pop"
+    },
+    {
+     "at": "real",
+     "s": "ding"
+    },
+    {
+     "at": "list.",
+     "s": "impact"
+    }
+   ],
+   "say": "So look closely at your bangle. 875 there means 21 karat, 87.5% gold. A real gold purity, just not on Britain's list."
+  },
+  {
+   "type": "end",
+   "line": "875 = 21 karat. Britain's list skips it",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your gold says 875? That's 21 karat, and Britain has no hallmark with that number.\n\n875 means 875 parts gold in every 1,000: 87.5%, the same as 21 parts out of 24. 21 karat is more common in Arabic countries and rare in the UK.\n\nThe twist: Britain's gold hallmark standards are 375, 585, 750, 916, 990 and 999. A British hallmark promises no less gold than its number, so the highest UK mark a 21 karat piece could meet is 750, 18 karat.\n\nSave this: look closely at your bangle. 875 there means 21 karat, 87.5% gold, a real gold purity, just not on Britain's list.\n\nWhat number is stamped on yours?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#21kgold",
+  "#hallmark",
+  "#goldjewellery",
+  "#goldbangles",
+  "#karat"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/21k-gold-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-875-gold",
+ "sources": [
+  "Bullion By Post, 875 gold (re-opened by the slot 6 builder 2027-01-01, search then fetch; dealer page): \"875 gold is a gold alloy of 87.5%, and more commonly referred to as 21 carat gold\"; \"21 carat gold is more common in Arabic countries\"; \"21 carat, 875 fineness is rare in the UK.\" https://www.bullionbypost.co.uk/index/gold/875-gold/",
+  "Hallmarking Act 1973, Schedule 2 Part I (legislation.gov.uk, opened 2027-01-01): gold standards of fineness 375, 585, 750, 916.6 (mark 916), 990, 999; 875 is not among them. https://www.legislation.gov.uk/ukpga/1973/43/schedule/2/part/I",
+  "The Assay Office (Birmingham), Gold assay and hallmarking (opened 2027-01-01): common UK gold standards 375 (9ct), 585 (14ct), 750 (18ct), 916 (22ct), 990, 999. https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/",
+  "Assay Office London, UK hallmarks (opened 2027-01-01): \"We mark a piece to the lowest standard of precious metal\"; the mark means \"the quality of the whole article is no less than the fineness indicated.\" https://assayofficelondon.co.uk/hallmarking/uk-hallmarks",
+  "Arithmetic: 875 / 1,000 = 87.5%; 21 / 24 = 87.5%."
+ ]
+}
