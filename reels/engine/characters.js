@@ -2050,6 +2050,22 @@ function rdDoor(w, h, open) { // farmhouse doorway, base centre 0,0, w wide, h t
 }
 function rdStar(x, y, r) { return '<path transform="translate(' + x + ' ' + y + ')" d="M0 -' + r + ' L' + r * .25 + ' -' + r * .25 + ' L' + r + ' 0 L' + r * .25 + ' ' + r * .25 + ' L0 ' + r + ' L-' + r * .25 + ' ' + r * .25 + ' L-' + r + ' 0 L-' + r * .25 + ' -' + r * .25 + 'Z" fill="#FFF6C8"/>'; }
 
+function kgBar(G, C, k, cls) { // generic gold bar in 3/4 view, centre 0,0, about 200 wide, 76 tall; cls: a hidden copper layer (class cls) the scene fades in to show gilded copper under a torn gold skin (187.json)
+  k = k || 1;
+  const top = 'M-64 -34 L64 -34 L80 -10 L-80 -10 Z', front = 'M-80 -10 L80 -10 L100 40 L-100 40 Z';
+  return '<g transform="scale(' + k + ')"><ellipse cx="0" cy="44" rx="104" ry="10" fill="#000000" opacity=".28"/>' +
+    '<path d="' + top + '" fill="#FFF0B8" stroke="#8A5E12" stroke-width="4" stroke-linejoin="round"/>' +
+    '<path d="' + front + '" fill="url(#' + G + ')" stroke="#8A5E12" stroke-width="4" stroke-linejoin="round"/>' +
+    '<path d="M-58 -22 L-6 -22" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".6"/>' +
+    '<text x="0" y="24" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#8A5E12" opacity=".75">999.9</text>' +
+    (cls ? '<g class="' + cls + '" opacity="0"><path d="' + front + '" fill="url(#' + C + ')" stroke="#6A2E14" stroke-width="4" stroke-linejoin="round"/><path d="' + top + '" fill="#F2A072" stroke="#6A2E14" stroke-width="4" stroke-linejoin="round"/>' +
+      '<path d="M-80 -10 L-40 -10 L-52 4 L-34 14 L-60 22 L-90 16 Z" fill="url(#' + G + ')" stroke="#8A5E12" stroke-width="3" stroke-linejoin="round"/>' +
+      '<path d="M80 -10 L34 -10 L46 6 L28 18 L56 30 L96 30 Z" fill="url(#' + G + ')" stroke="#8A5E12" stroke-width="3" stroke-linejoin="round"/>' +
+      '<path d="M-64 -34 L-20 -34 L-34 -22 L-72 -20 Z" fill="#FFF0B8" stroke="#8A5E12" stroke-width="3" stroke-linejoin="round"/>' +
+      '<path d="M-30 6 L30 6" stroke="#FFD2A8" stroke-width="5" stroke-linecap="round" opacity=".7"/>' +
+      '<text x="0" y="30" text-anchor="middle" font-family="Inter" font-weight="900" font-size="20" fill="#5A2410" opacity=".8">Cu</text></g>' : '') + '</g>';
+}
+function kgCopperGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7B27A"/><stop offset=".5" stop-color="#C8693A"/><stop offset="1" stop-color="#7A3A1C"/></linearGradient>'; }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -3225,6 +3241,18 @@ function prop(type, label) {
         `<g class="masp">${[[120, 150], [290, 160], [250, 300], [140, 300]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z" fill="#FFF6C8" opacity="0"/>`).join("")}</g>` +
         `<g class="mabeep" opacity="0"><rect x="120" y="100" width="160" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="145" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">BEEP!</text></g>` +
         `<g class="mapill" opacity="0"><rect x="120" y="330" width="160" height="52" rx="26" fill="#1F3A68" stroke="#F0C75A" stroke-width="4"/><text x="200" y="366" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFE7A0">MINT</text></g>`;
+    })(),
+    kgbars: (() => {
+      // hook prop (187.json): see the kingold block in template.html. A pyramid of six generic gold bars (kgBar) in a warm vault glow from frame 1; an 83 TONNES pill thuds in on tonnes_cue; on copper_cue the front bar's gold skin tears away to show copper (the .kgpcu layer), gold flakes fly and a red COPPER! badge pops. No logo, no company name
+      const ok = typeof kgBar === "function";
+      const rows = [[-132, 340, 1], [0, 340, 1], [132, 340, 0], [-66, 262, 0], [66, 262, 0], [0, 184, 0]];
+      return `<defs>${typeof cwGrad === "function" ? cwGrad("pkgg") : ""}${typeof kgCopperGrad === "function" ? kgCopperGrad("pkgc") : ""}<radialGradient id="pkgh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="kgpglow" cx="200" cy="260" rx="200" ry="170" fill="url(#pkgh)" opacity=".55"/>` +
+        `<g class="kgpall">` + rows.map((r, k) => `<g class="kgpb" transform="translate(${r[0] + 200} ${r[1] - 20})">${ok ? kgBar("pkgg", "pkgc", .63, k === 1 ? "kgpcu" : "") : ""}</g>`).join("") + `</g>` +
+        `<g class="kgpfl">${[[170, 300], [230, 296], [200, 320], [150, 312], [250, 316]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M-10 -6 L8 -8 L12 6 L-6 9 Z" fill="#F0C75A" stroke="#8A5E12" stroke-width="2" opacity="0"/>`).join("")}</g>` +
+        `<g class="kgpsp">${[[90, 180], [320, 190], [300, 300], [80, 290]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z" fill="#FFF6C8" opacity="0"/>`).join("")}</g>` +
+        `<g class="kgpt" opacity="0"><rect x="90" y="74" width="220" height="60" rx="30" fill="#1F3A68" stroke="#F0C75A" stroke-width="4"/><text x="200" y="116" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFE7A0">83 TONNES</text></g>` +
+        `<g class="kgpc" opacity="0"><rect x="100" y="72" width="200" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="116" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">COPPER!</text></g>`;
     })(),
     dutylocket: (() => {
       // hook and loop prop (182.json): a plain oval gold locket with a row of three tiny generic marks (crown, 18, a head in an oval), and a magnifier whose lens shows the head mark big, from frame 1; the lens glows and thumps on head_cue; on receipt_cue a flash and a RECEIPT slip stamped PAID pops out of the lens; no town mark, no date letter, no likeness of any monarch
