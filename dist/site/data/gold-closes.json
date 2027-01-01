@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T01:28:43Z",
+ "updated": "2027-01-01T07:32:41Z",
  "source": "xaus.com",
  "source_url": "https://xaus.com/api/v1/history",
  "unit": "USD per troy ounce, daily close",
- "history_from": "2021-12-31",
+ "history_from": "2022-01-03",
  "points": [
   {
    "d": "2026-10-29",
