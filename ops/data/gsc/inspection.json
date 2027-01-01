@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-31T10:46Z",
+ "checked_at": "2027-01-01T04:56Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -44,7 +44,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/ar/gold-price/egp/",
@@ -87,9 +89,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-nepal/",
@@ -188,7 +188,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/gold-price/php/",
@@ -201,9 +203,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/sgd/",
@@ -216,7 +216,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/gold-price/jpy/",
@@ -289,9 +291,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/leaving-qatar-with-gold/",
@@ -334,9 +334,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/gold-rate-in-lagos-today/",
@@ -349,7 +347,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/how-to-buy-krugerrands/",
@@ -358,7 +358,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-krugerrands/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-krugerrands/",
-   "lastCrawlTime": "2026-12-31T08:51:42Z",
+   "lastCrawlTime": "2026-12-31T11:25:53Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -373,7 +373,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kuwait/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kuwait/",
-   "lastCrawlTime": "2026-12-31T08:44:16Z",
+   "lastCrawlTime": "2026-12-31T11:19:13Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -388,13 +388,11 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-manila-today/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-manila-today/",
-   "lastCrawlTime": "2026-12-31T08:44:58Z",
+   "lastCrawlTime": "2026-12-31T11:20:03Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/how-to-understand-gold-futures/",
@@ -403,7 +401,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-understand-gold-futures/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-understand-gold-futures/",
-   "lastCrawlTime": "2026-12-31T08:53:19Z",
+   "lastCrawlTime": "2026-12-31T11:24:36Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -418,13 +416,11 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-much-gold-can-you-keep-at-home-in-india/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-much-gold-can-you-keep-at-home-in-india/",
-   "lastCrawlTime": "2026-12-31T08:44:31Z",
+   "lastCrawlTime": "2026-12-31T11:56:47Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/916-gold-rate-today/",
@@ -448,7 +444,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/hi/guides/how-to-buy-gold-in-india/",
    "userCanonical": "https://www.goldtallyinternational.com/hi/guides/how-to-buy-gold-in-india/",
-   "lastCrawlTime": "2026-12-31T10:47:16Z",
+   "lastCrawlTime": "2026-12-31T11:20:39Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -463,13 +459,11 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kenya/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kenya/",
-   "lastCrawlTime": "2026-12-31T10:04:43Z",
+   "lastCrawlTime": "2026-12-31T11:28:57Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/hi/guides/check-bis-hallmark-huid/",
@@ -478,11 +472,13 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/hi/guides/check-bis-hallmark-huid/",
    "userCanonical": "https://www.goldtallyinternational.com/hi/guides/check-bis-hallmark-huid/",
-   "lastCrawlTime": "2026-12-31T08:42:09Z",
+   "lastCrawlTime": "2026-12-31T11:42:47Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/how-to-sell-a-gold-certificate/",
@@ -491,7 +487,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-sell-a-gold-certificate/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-sell-a-gold-certificate/",
-   "lastCrawlTime": "2026-12-31T10:00:46Z",
+   "lastCrawlTime": "2026-12-31T11:35:50Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -506,7 +502,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-indonesia/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-indonesia/",
-   "lastCrawlTime": "2026-12-31T08:57:59Z",
+   "lastCrawlTime": "2026-12-31T11:30:55Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -521,7 +517,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-understand-gold-mining-stocks/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-understand-gold-mining-stocks/",
-   "lastCrawlTime": "2026-12-31T08:58:50Z",
+   "lastCrawlTime": "2026-12-31T11:27:09Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -536,7 +532,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/selling-gold-in-india/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/selling-gold-in-india/",
-   "lastCrawlTime": "2026-12-31T10:00:37Z",
+   "lastCrawlTime": "2026-12-31T12:06:59Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
@@ -555,9 +551,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/bdt/",
@@ -581,11 +575,13 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-ghana/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-ghana/",
-   "lastCrawlTime": "2026-12-31T08:59:01Z",
+   "lastCrawlTime": "2026-12-31T11:31:01Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   }
  ],
  "errors": []
