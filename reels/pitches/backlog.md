@@ -97,7 +97,7 @@ Added 2027-01-01 by A13: pitches 239 to 248, every source opened today (web fetc
 - Visuals: a huge ship with gold coins spilling from its hold on "gold and silver"; a wanted poster multiplying across a world map on "manhunt"; footprints leading off a beach and fading out on "trail goes cold".
 - Note: the raid involved violence against passengers (History.com calls it "bloody"): leave it out entirely, no details, family-safe. Fate of the Fancy differs between sources: leave it out. Keep apart from 159.json (Drake) and #65 (Kidd).
 
-### 244. [practical] Your grandmother's gold says 15. Britain cancelled that karat in 1932 (added 2027-01-01) pattern: practical
+### 244. [practical] Your grandmother's gold says 15. Britain cancelled that karat in 1932 (added 2027-01-01) pattern: practical IN PROGRESS 2027-01-01 slot 4 (189.json)
 - Format: practical, stamp that lies (UK and any old British gold), channel YT first, IG. [practical]
 - Hook: Your old gold says 15 carat. That standard disappeared in 1932.
 - Story: a person (someone sorting a grandparent's jewellery box), a want (to know what "15" and ".625" on a brooch mean), an obstacle (no modern UK gold is sold as 15 or 12 carat), an ending (the mark is genuine: it comes from a standard that lasted from 1854 to 1932).

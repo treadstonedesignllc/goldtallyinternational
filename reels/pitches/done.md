@@ -187,3 +187,4 @@
 - '20 YR' in your gold watch means not solid (186.json, delivered 2027-01-01 slot 8)
 - 83 tonnes of gold backed the loans. Some was copper (187.json, delivered 2027-01-01 slot 3)
 - He found five specks. They found the gold rush (188.json, delivered 2027-01-01 slot 9)
+- IN PROGRESS 2027-01-01 slot 4: Your old gold says 15 carat. Britain cancelled it in 1932 (pitch #244, 189.json)
