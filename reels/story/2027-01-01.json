@@ -55,19 +55,19 @@
    ],
    "sfx": [
     {
-     "at": "credit",
+     "at": "fortune",
      "s": "impact"
     },
     {
-     "at": "rush.",
+     "at": "gold.",
      "s": "coin"
     },
     {
-     "at": "others",
+     "at": "taught",
      "s": "whoosh"
     }
    ],
-   "say": "One man takes the credit for Australia's first gold rush. Two others find the gold.",
+   "say": "Australia pays one man a fortune for finding gold. The men he taught found it.",
    "visual_note": "A creek in the New South Wales bush, 1851. A man in a top hat and frock coat (Edward Hargraves, shown, never voiced) holds a gold nugget high for a crowd; behind him, in shadow, two young bushmen with muddy sleeves stare at their empty hands. Tally points at the nugget."
   },
   {
@@ -88,11 +88,11 @@
      "s": "ding"
     },
     {
-     "at": "broke.",
+     "at": "empty-handed.",
      "s": "pop"
     },
     {
-     "at": "Lister,",
+     "at": "Lister",
      "s": "whoosh"
     },
     {
@@ -100,8 +100,8 @@
      "s": "coin"
     }
    ],
-   "say": "1851. Edward Hargraves is back from California's gold rush, broke. A guide, John Lister, leads him to a creek. Five tiny specks.",
-   "visual_note": "Hargraves, a big, bearded man in his thirties fresh off a ship, turns out his empty pockets; then John Lister, a young man in a cabbage-tree hat, leads him along a bush creek, where Hargraves swirls a pan and five specks glint in the black sand. Tally leans in with a magnifier."
+   "say": "1851. Edward Hargraves comes home from California empty-handed. John Lister leads him to a creek. Five tiny specks.",
+   "visual_note": "Hargraves, a big, bearded man in his thirties fresh off a ship, steps off a ship with an empty purse; then John Lister, a young man in a cabbage-tree hat, leads him along a bush creek, where Hargraves swirls a pan and five specks glint in the black sand. Tally leans in with a magnifier."
   },
   {
    "type": "story",
@@ -129,7 +129,7 @@
      "s": "coin"
     }
    ],
-   "say": "He teaches Lister and the Tom brothers to work a cradle, then rides off chasing a reward.",
+   "say": "He teaches Lister and the Tom brothers to work a cradle, then rides off for a reward.",
    "visual_note": "Hargraves shows Lister and three Tom brothers, farm lads in shirtsleeves, how to rock a wooden cradle by the water. Then he rides off toward the city, a road sign reading SYDNEY. Tally waves him off, unsure."
   },
   {
@@ -159,7 +159,7 @@
      "s": "impact"
     }
    ],
-   "say": "While he's away, William Tom pulls a two-ounce nugget from a rock.",
+   "say": "While he's away, William Tom spots a two-ounce nugget in a rock.",
    "hold": 0.6,
    "visual_note": "William Tom, a wiry young man, reaches into a crack in a rock and pulls out a fat gold nugget; Lister and the brothers crowd round the cradle, gold piling in a tin dish. Tally jumps with joy."
   },
@@ -189,8 +189,8 @@
      "s": "impact"
     }
    ],
-   "say": "They beg him to stay quiet. Hargraves buys their gold and tells the papers he found it.",
-   "visual_note": "Lister and William Tom hold a finger to their lips; Hargraves pays them a few coins for the nuggets, then stands on a printing press floor as a newspaper page rolls out with his name in bold. Tally covers his eyes."
+   "say": "They beg him to keep quiet. Hargraves buys their gold and tells the world he found it.",
+   "visual_note": "Lister and William Tom hold a finger to their lips; Hargraves pays them a few coins for the nuggets, then stands before a cheering crowd in Bathurst holding the gold up as his own. Tally covers his eyes."
   },
   {
    "type": "number",
@@ -272,16 +272,16 @@
      "s": "impact"
     },
     {
-     "at": "never",
+     "at": "pound,",
      "s": "pop"
     },
     {
-     "at": "reward.",
+     "at": "end.",
      "s": "ding"
     }
    ],
-   "say": "Lister dies that year. Hargraves never shares the reward.",
-   "visual_note": "A quiet country churchyard at Blayney with a fresh grave. Then an old Hargraves in an armchair in Sydney, a fat purse on the table and a portrait of himself over the fireplace. Tally sits on the armrest, sad."
+   "say": "Lister dies that year. Hargraves keeps every pound, and a pension, to the end.",
+   "visual_note": "A quiet country churchyard at Blayney with a fresh grave. Then an old Hargraves in an armchair in Sydney, pension papers and a fat purse on the table, a portrait of himself over the fireplace. Tally sits on the armrest, sad."
   },
   {
    "type": "statement",
@@ -338,10 +338,10 @@
    "visual_note": "End card, Tally waves."
   }
  ],
- "caption": "He found five specks of gold. Two other men found the gold rush, and he took the credit.\n\nIn January 1851 Edward Hargraves came home to Sydney from the California gold rush without a fortune. On 12 February, with John Lister as his guide, he panned five specks of gold from Lewis Ponds Creek in New South Wales. He taught Lister and the sons of William Tom Californian panning and how to build a wooden cradle, then went to Sydney to seek a government reward. While he was away, Lister and the Tom brothers found four ounces, including a two-ounce nugget William Tom spotted in a rock crevice. They asked him to keep quiet. Hargraves bought the nuggets, announced the field, named it Ophir and said he had discovered payable gold. By 15 May about 300 diggers had arrived. The government gave him £10,000 and a post as commissioner of crown lands, and from 1877 a pension of £250 a year. In 1890 a Legislative Assembly select committee found that Tom and Lister were the first discoverers of gold in payable quantity. Lister died that year. Hargraves never shared the reward and drew his pension until he died in 1891.\n\nWhat would you have done in Lister's boots?\n\nFollow for a new gold story every day.",
+ "caption": "Australia paid one man a fortune for finding gold. The men he taught found it.\n\nIn January 1851 Edward Hargraves came home to Sydney from the California gold rush without a fortune. On 12 February, with John Lister as his guide, he panned five specks of gold from Lewis Ponds Creek in New South Wales. He taught Lister and the sons of William Tom Californian panning and how to build a wooden cradle, then went to Sydney to seek a government reward. While he was away, Lister and the Tom brothers found four ounces, including a two-ounce nugget William Tom spotted in a rock crevice. They asked him to keep quiet. Hargraves bought the nuggets, announced the field, named it Ophir and said he had discovered payable gold. By 15 May about 300 diggers had arrived. The government gave him £10,000 and a post as commissioner of crown lands, and from 1877 a pension of £250 a year. In 1890 a Legislative Assembly select committee found that Tom and Lister were the first discoverers of gold in payable quantity. Lister died that year. Hargraves never shared the reward and drew his pension until he died in 1891.\n\nWhat would you have done in Lister's boots?\n\nFollow for a new gold story every day.",
  "caption_options": [
   {
-   "text": "He found five specks of gold. Two other men found the gold rush, and he took the credit.\n\nIn January 1851 Edward Hargraves came home to Sydney from the California gold rush without a fortune. On 12 February, with John Lister as his guide, he panned five specks of gold from Lewis Ponds Creek in New South Wales. He taught Lister and the sons of William Tom Californian panning and how to build a wooden cradle, then went to Sydney to seek a government reward. While he was away, Lister and the Tom brothers found four ounces, including a two-ounce nugget William Tom spotted in a rock crevice. They asked him to keep quiet. Hargraves bought the nuggets, announced the field, named it Ophir and said he had discovered payable gold. By 15 May about 300 diggers had arrived. The government gave him £10,000 and a post as commissioner of crown lands, and from 1877 a pension of £250 a year. In 1890 a Legislative Assembly select committee found that Tom and Lister were the first discoverers of gold in payable quantity. Lister died that year. Hargraves never shared the reward and drew his pension until he died in 1891.\n\nWhat would you have done in Lister's boots?\n\nFollow for a new gold story every day.",
+   "text": "Australia paid one man a fortune for finding gold. The men he taught found it.\n\nIn January 1851 Edward Hargraves came home to Sydney from the California gold rush without a fortune. On 12 February, with John Lister as his guide, he panned five specks of gold from Lewis Ponds Creek in New South Wales. He taught Lister and the sons of William Tom Californian panning and how to build a wooden cradle, then went to Sydney to seek a government reward. While he was away, Lister and the Tom brothers found four ounces, including a two-ounce nugget William Tom spotted in a rock crevice. They asked him to keep quiet. Hargraves bought the nuggets, announced the field, named it Ophir and said he had discovered payable gold. By 15 May about 300 diggers had arrived. The government gave him £10,000 and a post as commissioner of crown lands, and from 1877 a pension of £250 a year. In 1890 a Legislative Assembly select committee found that Tom and Lister were the first discoverers of gold in payable quantity. Lister died that year. Hargraves never shared the reward and drew his pension until he died in 1891.\n\nWhat would you have done in Lister's boots?\n\nFollow for a new gold story every day.",
    "pick": true
   },
   {
@@ -403,8 +403,8 @@
   "Obituaries Australia, John Hardman Lister (https://oa.anu.edu.au/obituary/lister-john-hardman-32032): died 17 September 1890 at Blayney; efforts to secure recognition of his and W. Tom's claim as first discoverers",
   "Wikipedia, Ophir, New South Wales (https://en.wikipedia.org/wiki/Ophir,_New_South_Wales): Ophir diggings at the meeting of Summer Hill Creek and Lewis Ponds Creek (gives the reward as £10,500 and credits Parson Tom with the name; we use the ADB, SLNSW figure £10,000 and do not say who named it in the voice)"
  ],
- "notes": "A49 1 Jan 2027. Playbook 1 Jan: one named person (Hargraves) whose one act (claiming the find) won him a fortune, every beat on him; frame 1 states the win and its cause in 7 words, no money figure, no death; money figure only in scene 6. 138 spoken words; turn ('tells the papers he found it') ends at word 83. Facts from ADB, SLNSW, Wikipedia and Obituaries Australia, all opened 1 Jan. Dramatised: 'beg him to stay quiet' (ADB 'pleas ... for secrecy'), 'rides off' (he went to Sydney in March). Not stated: that Tom and Lister never got any money (no source says either way); who named Ophir (sources differ).",
- "words": 138,
- "planned_seconds": 54,
- "twist_at_word": 83
+ "notes": "A49 1 Jan 2027. Playbook 1 Jan: one named person (Hargraves) whose one act (claiming the find) won him a fortune, every beat on him; frame 1 states the win and its cause in 7 words, no money figure, no death; money figure only in scene 6. 138 spoken words; turn ('tells the papers he found it') ends at word 83. Facts from ADB, SLNSW, Wikipedia and Obituaries Australia, all opened 1 Jan. Dramatised: 'beg him to stay quiet' (ADB 'pleas ... for secrecy'), 'rides off' (he went to Sydney in March). Not stated: that Tom and Lister never got any money (no source says either way); who named Ophir (sources differ). A50 1 Jan: hook rewritten (win and its cause), 'broke' to 'empty-handed', 'tells the papers' to 'tells the world' (SLNSW 'announced'), scene 8 now ends on the kept reward and pension (ADB pension from 1877, died 1891).",
+ "words": 139,
+ "planned_seconds": 55,
+ "twist_at_word": 80
 }
