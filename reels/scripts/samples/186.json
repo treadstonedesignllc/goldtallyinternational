@@ -1,1 +1,318 @@
-{}
+{
+ "id": "sample-186",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "'20 YR' in your gold watch means not solid",
+ "lesson": "A watch case stamped with a promise in years ('20 YR', '14K 20YR', 'Warranted 20 Years') is gold filled, not solid gold: the years promised the gold layer would not wear through to the metal underneath, and the karat figure describes that layer only. In 1923 several major case companies petitioned the US Federal Trade Commission to outlaw year-based promises (dishonest makers could stamp premium ones on thinner gold); from 1 January 1924 those makers stopped stamping them. The rule runs one way: years mean gold filled; no years proves nothing.",
+ "surprise": "The years stamped inside an old gold watch, read by owners as a mark of quality, are the proof it is not solid gold.",
+ "on_screen_hook": "'20 YR' means not solid gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.3,
+   "prop": {
+    "type": "watchlid",
+    "pos": "left",
+    "size": 600,
+    "yr_cue": "YR",
+    "not_cue": "solid",
+    "hot": true
+   },
+   "title": "'20 YR' means not solid gold.",
+   "highlight": [
+    "YR'",
+    "solid"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "20",
+     "s": "impact"
+    },
+    {
+     "at": "YR",
+     "s": "impact"
+    },
+    {
+     "at": "solid",
+     "s": "impact"
+    }
+   ],
+   "say": "20 YR inside your gold watch means it isn't solid gold."
+  },
+  {
+   "type": "yearcase",
+   "mode": "skin",
+   "title": "Years on the case",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "never",
+     "s": "impact"
+    },
+    {
+     "at": "filled.",
+     "s": "ding"
+    }
+   ],
+   "say": "Any case promising years is never solid gold. It's gold filled.",
+   "never_cue": "never",
+   "filled_cue": "filled"
+  },
+  {
+   "type": "yearcase",
+   "mode": "wear",
+   "title": "The promise",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "years?",
+     "s": "whoosh"
+    },
+    {
+     "at": "thin",
+     "s": "pop"
+    },
+    {
+     "at": "wear",
+     "s": "whoosh"
+    },
+    {
+     "at": "through.",
+     "s": "ding"
+    }
+   ],
+   "say": "Those years? A promise the thin gold skin won't wear through.",
+   "years_cue": "years",
+   "thin_cue": "thin",
+   "wear_cue": "wear",
+   "through_cue": "through"
+  },
+  {
+   "type": "yearcase",
+   "mode": "karat",
+   "title": "Read the 14K",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "14K",
+     "s": "impact"
+    },
+    {
+     "at": "skin.",
+     "s": "impact"
+    }
+   ],
+   "say": "Even the 14K in 14K 20YR is only that skin.",
+   "k_cue": "14K",
+   "skin_cue": "skin"
+  },
+  {
+   "type": "yearcase",
+   "mode": "petition",
+   "title": "The twist",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "1923,",
+     "s": "impact"
+    },
+    {
+     "at": "regulator",
+     "s": "pop"
+    },
+    {
+     "at": "end",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist: in 1923, case makers asked the US trade regulator to end year promises.",
+   "twist_cue": "twist",
+   "yr_cue": "1923",
+   "makers_cue": "makers",
+   "reg_cue": "regulator",
+   "end_cue": "end"
+  },
+  {
+   "type": "yearcase",
+   "mode": "thin",
+   "title": "Same promise, less gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Dishonest",
+     "s": "impact"
+    },
+    {
+     "at": "thinner",
+     "s": "pop"
+    },
+    {
+     "at": "1924,",
+     "s": "impact"
+    },
+    {
+     "at": "years.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Dishonest makers could stamp long ones on thinner gold. So from 1924, those makers dropped the years.",
+   "dish_cue": "Dishonest",
+   "thin_cue": "thinner",
+   "y24_cue": "1924",
+   "drop_cue": "dropped"
+  },
+  {
+   "type": "yearcase",
+   "mode": "check",
+   "title": "Check yours",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Open",
+     "s": "whoosh"
+    },
+    {
+     "at": "Years,",
+     "s": "pop"
+    },
+    {
+     "at": "fraction",
+     "s": "pop"
+    },
+    {
+     "at": "G.F.",
+     "s": "pop"
+    },
+    {
+     "at": "filled.",
+     "s": "impact"
+    }
+   ],
+   "say": "Open the back of yours. Years, a fraction or G.F. by the karat? Gold filled.",
+   "years_cue": "Years",
+   "frac_cue": "fraction",
+   "gf_cue": "G.F",
+   "filled_cue": "filled"
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "prop": {
+    "type": "watchlid",
+    "pos": "left",
+    "size": 600,
+    "lit": true,
+    "look_cue": "watch"
+   },
+   "title": "14K 20 YR",
+   "highlight": [
+    "20"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "happy",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Save",
+     "s": "whoosh"
+    },
+    {
+     "at": "watch.",
+     "s": "ding"
+    }
+   ],
+   "say": "Save this before you open an old gold watch."
+  },
+  {
+   "type": "end",
+   "line": "20 YR on a case = gold filled",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "20 YR inside your gold watch means it isn't solid gold.\nA case that promises years is gold filled: a gold layer bonded over base metal. The years were a promise that the gold would not wear through to the metal underneath.\nEven the 14K in a 14K 20YR stamp describes only the gold layer.\nThe twist: in 1923 case makers asked the US Federal Trade Commission to end year promises on cases, because dishonest makers could stamp long ones on thinner gold. From 1924 those makers stopped stamping the years.\nOpen the back of yours: years, a fraction or G.F. beside the karat means gold filled. No years does not prove solid gold.\nSave this before you open an old gold watch.\nWhat does the inside of your old watch say?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#pocketwatch",
+  "#goldfilled",
+  "#vintagewatch",
+  "#antiques"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-20yr-watch",
+ "sources": [
+  "antique-pocket-watch.com, Pocket Watch Case Markings: What the Stamps Inside Actually Mean, opened 1 Jan 2027: a case carrying a year promise \"is never solid gold\"; \"It promised that the gold would not wear through to the metal underneath for twenty years.\"; the karat figure \"describes the purity of the gold layer only.\"; \"A solid gold case carries a karat number or a fineness and nothing else.\"; a fraction, G.F. \"or any promise measured in years, the case is gold filled.\"; date table: 'Warranted 20 Years' indicates a case earlier than about 1924, when year promises were \"driven off case backs by trade-practice action.\" https://www.antique-pocket-watch.com/pocket-watch-case-markings.html",
+  "Pocket Watch Database blog, Identifying Solid Gold Watch Cases: General Rules of Guidance, opened 1 Jan 2027: Rule 1, a year-based promise 'indicates a gold-filled, rolled gold plate, or electroplated case'; wear through to the composition layer 'is typically referred to as Brassing'; 'As always, exceptions exist.' https://blog.pocketwatchdatabase.com/2025/07/13/identifying-solid-gold-watch-cases-general-rules-of-guidance",
+  "Pocket Watch Database blog, Policing the Case Back (the FTC trade-practice ban and the end of time promises), opened 1 Jan 2027: in 1923 case companies joined to petition the Federal Trade Commission 'to outlaw all year-based' promises on watch cases; \"this was not a law or statute passed by Congress\"; ad: \"all cases manufactured by us after January 1st, 1924, will not contain time\" stamps; dishonest makers could \"manufacture cases with thinner gold layers and stamp them with a premium-level\" promise; caption \"Revealing the Brass Composition Layer\"; 14K gold-filled cases 'often' carried 25 or 20 years. https://blog.pocketwatchdatabase.com/?p=5519",
+  "Pocket Watch Database blog, 5 Common Myths, opened 1 Jan 2027: \"Myth 3: Cases marked '14K' are solid gold if no other\" year promise is present; Myth 4: cases without a year promise are always solid gold (a myth). https://blog.pocketwatchdatabase.com/?p=5446"
+ ],
+ "sources_checked": "1 Jan 2027, A47: re-opened antique-pocket-watch.com case markings, Pocket Watch Database ?p=5519 and ?p=5446, and the Dennison 10K 20YR grade page (Material: Gold-Filled, 20-Year). Every voice line confirmed. 'Dishonest makers could stamp' follows the source's 'could easily manufacture cases with thinner gold layers'. Not claimed: no years means solid (Myth 4), every case after 1924 lacks years, a date from a stamp.",
+ "from": "reels/viral/2027-01-01.json (A46, hook n1, total 28, truth 5)"
+}
