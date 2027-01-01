@@ -115,6 +115,8 @@ def describe(p, guides):
             return "বাংলা · My Gold Vault", "বিনামূল্যে, বাংলায়", art.art_save(), "cream"
         if "bringing-gold" in path:  # Bangla travel guide: travel kicker and emblem (A14, 22 Dec)
             return "বাংলা · ভ্রমণ ও কাস্টমস", "সীমা ও শুল্ক · উৎস ও তারিখ সহ", travel_art(), "ink big"
+        if "karats" in path:  # Bangla karat guide: karat emblem, not the generic board (A14, 1 Jan)
+            return "বাংলা · ক্যারেট ও বিশুদ্ধতা", "BAJUS রেটে হিসাব · উৎস ও তারিখ সহ", art.art_guide("karat"), "ink big"
         if "zakat" in path:
             return "বাংলা · যাকাত", "BAJUS রেটে পূর্ণ উদাহরণ", art.art_guide("zakat"), "ink big"
         return "বাংলা", "প্রতিটি দামের সাথে উৎস ও সময়", art.board_art(), "ink"
@@ -147,6 +149,8 @@ def describe(p, guides):
         g = guides.get(parts[1])
         if g and parts[1] in NEWS:  # news pages whose guide kind is only a fallback (A14, 15 Dec)
             return NEWS[parts[1]], f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
+        if g and parts[1] == "gold-price-2026":  # year in data: our BAJUS step chart, not the 22K and 24K karat bars (A14, 1 Jan)
+            return "Guide · Year in data", f'{g["minutes"]} min read · {human(g["date"])}', charts.bajus_step_svg(740, 660, font=1.9, labels=False), "cream"
         if g and "price-history" in parts[1]:
             return "Guide · Price history", f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g and (any(w in parts[1] for w in ("bringing-gold-to", "leaving-", "declare-gold", "travelling"))

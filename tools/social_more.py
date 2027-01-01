@@ -239,6 +239,17 @@ def v_years(scale=1.0, h=50, gap=12):
     return f'<div class="bars" style="gap:{gap}px">{"".join(out)}</div>'
 
 
+def v_quarters(scale=1.0, h=50, gap=12):
+    """WGC quarterly averages of the LBMA Gold Price PM, Q3 2025 to Q3 2026 (A27, 31 Dec; page /guides/gold-price-2026/). Bars start at zero."""
+    rows = [("Q3 2025", 3456.5), ("Q4 2025", 4135.2), ("Q1 2026", 4872.9), ("Q2 2026", 4506.3), ("Q3 2026", 4262.2)]
+    out = []
+    for name, v in rows:
+        w = v / 4872.9 * 66
+        out.append(f'<div class="bar" style="font-size:{26 * scale:.0f}px;grid-template-columns:5.2em 1fr"><span>{name}</span><div class="tr" style="height:{h}px">'
+                   f'<i style="top:{h // 8}px;bottom:{h // 8}px;left:1%;width:{w:.1f}%"></i><em style="left:{w + 3:.1f}%">${v:,.1f}</em></div></div>')
+    return f'<div class="bars" style="gap:{gap}px">{"".join(out)}</div>'
+
+
 CARDS = {
     "gold-yearly-average-2021-2025": dict(
         page="/guides/gold-price-history-explained/", kicker="Gold price history",
@@ -247,6 +258,13 @@ CARDS = {
         body=lambda: v_years() + '<p class="note">US dollars per troy ounce, annual average of the LBMA Gold Price PM. Source: World Gold Council, Gold Demand Trends full year reports. Past averages, not a forecast.</p>',
         extra="The 2025 average was nearly twice the 2021 one. Per gram of 24K: $57.84 in 2021, $110.33 in 2025.",
         check=["$1,799", "$1,800.09", "$1,940.54", "$2,386.2", "$3,431.5", "$57.84", "$110.33", "World Gold Council", "LBMA Gold Price PM", "nearly twice"]),
+    "gold-price-2026": dict(
+        page="/guides/gold-price-2026/", kicker="Gold in 2026",
+        title="Quarterly average gold price, Q3 2025 to Q3 2026",
+        xbody=lambda: v_quarters(0.9, 38, 6) + '<p class="note">USD per troy ounce, LBMA Gold Price PM quarterly average. Source: World Gold Council. Not a forecast.</p>',
+        body=lambda: v_quarters() + '<p class="note">US dollars per troy ounce, quarterly average of the LBMA Gold Price PM. Source: World Gold Council, Gold Demand Trends. Past averages, not a forecast.</p>',
+        extra="Q1 2026 was the highest quarterly average on record. Q3 2026 was 23.3% above Q3 2025. Q4 comes in late January.",
+        check=["3,456.5", "4,135.2", "4,872.9", "4,506.3", "4,262.2", "highest quarterly average on record", "23.3%", "World Gold Council", "LBMA Gold Price PM"]),
     "fed-rate-decision-and-gold": dict(
         page="/guides/fed-rate-decision-and-gold/", kicker="Gold and the Fed",
         title="Gold's average real return a year, by US 10-year yield trend",

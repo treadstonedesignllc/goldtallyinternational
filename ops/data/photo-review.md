@@ -293,3 +293,6 @@ Rejected 3 (files and entries deleted, ids in image_rejects.json; tools/pexels_i
 | how-to-buy-gold-in-ghana | Pixabay 7139689 | 3D render of a balance with the words "sloth" and "vitality", nothing to do with the guide | gold nuggets on a weighing scale -> raw gold nuggets closeup |
 
 Still waiting for a photo from the 30 Dec rejects: how-much-gold-can-you-keep-at-home-in-india, how-to-buy-gold-bars, how-to-buy-gold-in-qatar, how-to-buy-krugerrands (no photo found today).
+
+## Review 25, 2027-01-01T05:14Z
+New since review 24: 0. Every entry in build/data/article_images.json has alt_seen equal to its photo_id (145 entries). Today's "Article images" run (slot 11:17 Dhaka, 05:17Z) had not committed when this review ran; its replacements for bringing-gold-to-nepal, gold-rate-in-jaipur-today, how-to-buy-gold-in-ghana and the four 30 Dec slugs (how-much-gold-can-you-keep-at-home-in-india, how-to-buy-gold-bars, how-to-buy-gold-in-qatar, how-to-buy-krugerrands) go to review 26.
