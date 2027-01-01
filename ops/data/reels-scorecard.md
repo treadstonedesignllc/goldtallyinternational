@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2027-01-01T11:20Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2027-01-01-875-gold-21-karat-uk (built as 191.json, slot 6, built unscored) | 8.5 | 8.5 | 7.5 | 8.5 | 9 | 8.4 | USED, scored after the build | Scored on the built script (191.json). Direct fetch of all 3 cited pages unanswered; search then fetch opened Hallmarking Act 1973 Sch. 2 Pt I (gold 375, 585, 750, 916.6 mark 916, 990, 999; no 875) and GOV.UK 'Hallmarking is the law' (fineness mark means 'at least 375 parts gold per 1,000', supports 'no less gold than its number'). Bullion By Post (Arabic countries, rare in UK) not reopened: BullionStar and Wikipedia routes also failed; relies on the slot 6 builder's fetch. Arithmetic checked. check.py ok. Story lower: an explainer, no person. |
+
+Day average 8.4 (with Tolosa 8.3). None under 8, so no returns to A36.
+- Note: an 'at least' or 'no less than' line in a reel can be sourced to GOV.UK's hallmark guidance when an assay office page will not open.
+
 ## Drafts, checked 2027-01-01T09:20Z
 
 | draft | H | S | St | C | A | total | status | notes |
