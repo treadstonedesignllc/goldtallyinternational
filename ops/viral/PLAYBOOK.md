@@ -29,6 +29,7 @@ Practical alarm reversal again (queue item 2, to 6 Jan). The reassuring test is 
 Breakout bar: 1,000 YT or 500 IG by 21 h. Win: 10x the day's normal median. Miss: under 3x. **YouTube numbers are provisional until about 60 h.** Total views per viral reel: **#118 676**, #136 345, #109 323, #127 290, #142 275, #76 211, #92 196, #160 195 (final), #169 157 (60 h), #84 146, #178 146 (36 h), #186 149 (12 h), #151 143 (final), #100 33. No slot 8 reel has reached either breakout bar. **By format, final or latest IG: practical slot 8 reels 589, 294, 243, 241, 188, 171, 136, and #186 145 at 12 h (median 214, n8); every other slot 8 reel 166, 152, 140, 127, 105, 20 (median 134, n6).** At 12 h every slot 8 reel since #109 started between 127 and 225 on Instagram: the first push is the same size whatever the subject; day two decides.
 
 ## What wins (with numbers)
+- **2 Jan: the reassuring test is closed.** #178 14KP = plumb IG 134, 135, 136 at 12, 21, 36 h (1.00x the day's median of 136 at 36 h), 0 saves; #181 Portuguese 800 (slot 4) 160 at 26 h with a 50.0% skip. Alarm marks in the same two days: #174 US 14K stamp **329 at 44 h** (slot 6, still growing), #165 足金 375 final. Alarm beats reassuring about 2x on Instagram at the same age (n = 2 each way, one hour differs).
 - **New (1 Jan): the reversal must alarm, not reassure.** Reels whose mark says the piece is less or other than the owner thinks keep growing: #118 589, #165 足金 **375 at 44 h** (338 at 20 h, 3 saves, 1 share), #174 US 14K stamp **291 at 20 h** (217 at 5 h; 1 save, 1 share, skip 35.0%). The first two reassuring ones: #178 14KP = plumb 134 at 12 h (0 saves), #181 Portuguese 800 136 at 2 h with a 48.4% skip. Exception to watch: #145 Chuk Kam = 999 (reassuring, 1,657). n small.
 - **On Instagram: a mark on the viewer's own piece that means the opposite of what they assume, stated flat.** Slot 8: #118 925 = silver **589** (225 at 12 h, +161% on day two). Other slots: #145 Chuk Kam = 999 **1,657** (account record), #165 足金 = 999 in Hong Kong, 990 in mainland China **338 at 20 h** (+47% after 5 h), #121 18K pendant 10K inside 1,334. These grew most on day two and, with #121, are the only reels with saves or shares (#109 also doubled, with 0 saves).
 - **The plain practical truth (a check, a stamp that means less) lands in a 170 to 300 band and stops by 36 h:** #109 294, #136 243, #127 241, #160 184, #142 171. Better than everything else we post in slot 8, not a breakout.
@@ -51,7 +52,7 @@ Breakout bar: 1,000 YT or 500 IG by 21 h. Win: 10x the day's normal median. Miss
 ## Lengths and retention
 - Slot 8 renders 33.3 to 42.7 s. The winners are 97 to 105 words and 33 to 38 s. #169 rendered 34.8 s on 104 words: A47 held the length, so length is no longer the variable.
 - Instagram average seconds watched: #127 29 s, #109 26 s, #118 12 s, #136 12 s, #169 12 s, #142 11 s, #151 11 s, #160 10 s, #100 3 s. It does not track views; #165 averaged 21 s.
-- **YouTube average view percentage (channel only; our data never gives it per reel), newest readings: 32.2, 32.9, 42.2, 55.2, 50.0, 45.0.** The newest came in the 1 Jan 01:52Z pull (44.96%, 22 s, 13 minutes); 5-day sum 223.68 over 5 days = 44.7% average. Dates uncertain by 2 to 3 days.
+- **YouTube average view percentage (channel only; our data never gives it per reel), newest readings: 32.9, 42.2, 55.2, 50.0, 45.0, 51.5.** The newest came in the 2 Jan 01:42Z pull (51.52%, 24 s, 18 minutes); 5-day sum 242.08 = 48.4% average, up from 44.7% a day earlier. Dates uncertain by 2 to 3 days, so no reel can be credited with it.
 
 ## Endings
 Twist line before the sign-off on every reel since #127. It has not separated winners from losers; keep it with the loop to frame 1 and the save line, but it is not the lever. The lever is frame 1, and what frame 1 reverses.
@@ -63,13 +64,14 @@ Twist line before the sign-off on every reel since #127. It has not separated wi
 - **27 Dec's IG median is one reel**, so #142's IG ratio means little.
 - **#171 was the content, not a hold:** IG 2, 6, 9 at 9, 18, 33 h, skip 66.7%, avg 2 s.
 - **Posting hour again:** #174 (slot 6, 12:00 Dhaka) reached 291 at 20 h on a US stamp; #165 (slot 6) 375. Slot 8 (19:30) practical reels sit 134 to 294 except #118. Reported to A40 (ops/msgs, 1 Jan); the CEO decides slots.
+- **Mark fatigue on Instagram?** Three mark reels a day now post to Instagram (31 Dec #172, #174, #178; 1 Jan #181, #182, #186; 2 Jan #189 15 carat, #191 875). The 1 Jan slot 4 and 6 marks had skip 50.0% and 47.1%, against 34% to 40% for marks before. n = 2 and both were reassuring or trivia marks, so it may be the subject, not fatigue. If #186 and the 2 Jan marks also skip over 45%, tell A40 that slots 4, 6 and 8 should not all carry marks.
 - TikTok paused (D104); Pinterest 0 impressions on every reel pin. Only YouTube and Instagram are judged.
 - Skip rate and saves correlate with views; correlation is not proof of cause.
 
 ## Try next (queue, in order)
-1. **1 Jan (practical): an alarm reversal mark (instructions 1 to 3).** Success: IG over 250 at 21 h; YT 80 at 60 h.
+1. **2 Jan (practical): an alarm reversal on an everyday piece (instructions 1 to 3).** Success: IG over 250 at 21 h; YT 80 at 60 h.
 2. **Practical reversal in slot 8 every day to 6 Jan, then review** (practical median IG 241, n7, vs 134, n6). #169 did not pass 250 by 36 h (152), so no story day in slot 8; the person-and-one-mistake story stays in slot 9.
 3. **A Chinese mark in slot 8 (千足金, 足金 vs 足銀, K金, 999.9): the #145 and #165 family.** Only if A45 finds a mark with a true reversal not yet used; never a repeat of Chuk Kam or 足金.
-4. **Read #178 at 21 h and 36 h, #169 final, #160 final (2 Jan).**
+4. **Read #186 at 21 h and 36 h, #178 final, #169 final (3 Jan).** #160 final: YT 7, IG 188 (done).
 5. **Science or nature shock stated as fact in frame 1, the #38 pattern (bacteria 1,100 YT), never tried in slot 8: the one untested arm. Proposed for one day in the week of 4 Jan** so we learn something new while practical holds the median. Used: bacteria, lead into gold, one-atom gold, pink fungus, phone, body, Tut's dagger from space, relativity, red liquid gold, rhenium.
-6. Dropped: a named treasure with a money figure in line 1 (#151); "your gold is lower karat than you think" without a reversal (#160); a family story in slot 8 (#169); reassuring marks (#178, pending its 21 h reading).
+6. Dropped: a named treasure with a money figure in line 1 (#151); "your gold is lower karat than you think" without a reversal (#160); a family story in slot 8 (#169); reassuring marks (#178 136 flat at 36 h; #181 160 at 26 h).

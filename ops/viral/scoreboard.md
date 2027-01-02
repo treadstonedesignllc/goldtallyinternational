@@ -1,6 +1,6 @@
 # Viral scoreboard (A48)
 
-Last update: 1 Jan 2027 about 08:20 Dhaka (A48), pulls to **1 Jan 01:52Z** (31 Dec 10:50Z and 1 Jan 01:52Z, the latter 8 minutes later than usual). Filled this run: #151 final (69.0 h) and 84 h, #160 at 45.0 h and 60.1 h, #169 at 21.1 h and 36.2 h, **#178 14KP at 12.1 h**, story #171 at 18.3 h, 24 h and 33.4 h, **story #180 D'Arcy at 9.4 h**. Still pending: #160 final (1 Jan 10:50Z), #169 60 h and final, #178 21 h, 36 h and final, #180 24 h (1 Jan 10:50Z pull; A40 reads it at 23:31 Dhaka).
+Last update: 2 Jan 2027 about 08:05 Dhaka (A48), pulls to **2 Jan 01:42Z** (1 Jan 10:49Z and 2 Jan 01:42Z). Filled this run: #160 final (69.0 h), #169 at 60.0 h, #178 at 21.0 h and 35.9 h, **#186 20 YR at 11.9 h**, story #180 at 18.3 h, 24 h and 33.2 h, story #188 at 9.2 h. Still pending: #169 final (2 Jan 10:50Z), #178 final (3 Jan 10:50Z), #186 21 h and 36 h, #188 24 h.
 
 **New data from the 28 Dec 10:55Z pull: Instagram now reports per reel "Average Seconds Watched", "Minutes Watched" and "Skip Rate"** (absent from every earlier pull). Skip rate is the share of plays swiped away at the start: the first-second test we never had. See "Instagram skip rate" below the viral table.
 
@@ -80,13 +80,18 @@ YT, IG and TikTok are views; Pinterest is impressions. "Normal median" is the me
 | 2026-12-29 | 160 | | | | | **35.9 h** (31 Dec 01:44Z) | **4** (0 likes) | **184** (flat since 21 h; 0 likes, 0 saves, 0 shares) | not posted | not listed | 6.0 / 127.0 (YT n5: #150 11.9, #152 0.0, #154 11.0, #157 4.4, #158 6.0 at 34.7 h; IG n3: #154 127, #156 130, #157 13) | **0.67x / 1.45x** | channel only |
 | 2026-12-29 | 160 | | | | | 45.0 h (31 Dec 10:50Z) | 5 | 184 (flat since 21 h) | not posted | not listed | 7.0 / 127.0 (YT n5: #150 13.0, #152 0.0, #154 11.0, #157 5.5, #158 7.0; IG n3) | 0.71x / 1.45x | channel only |
 | 2026-12-29 | 160 | | | | | **60.1 h** (1 Jan 01:52Z) | **5** (0 likes) | **185** (reach 169, 0 likes, 0 saves, 0 shares) | not posted | not listed | 8.0 / 127.0 (YT n5: #150 13.0, #152 0.0, #154 12.3, #157 6.0, #158 8.0; IG n3: #154 127, #156 130, #157 13) | **0.62x / 1.46x** | channel 45.0% / 22 s on the newest day (date uncertain) |
-| 2026-12-29 | 160 | | | | | 69 h (1 Jan 10:50Z pull; read 2 Jan; final) | pending | pending | | | pending | pending | |
+| 2026-12-29 | 160 | | | | | **69.0 h** (1 Jan 10:49Z; final) | **7** (0 likes) | **188** (reach 171, 0 likes, 0 saves, 0 shares; skip 38.0%, avg 10 s) | not posted | not listed | 8.0 / 127.0 (YT n5: #150 13.0, #152 0.0, #154 14.7, #157 6.0, #158 8.0; IG n3: #154 127, #156 130, #157 13) | **0.88x / 1.48x** | channel only |
 | 2026-12-30 | 169 | Reed family's doorstop was gold. They sold it | "Their doorstop was gold. They sold it." (farmhouse door held open by a glowing gold rock; flash on "nugget", red SOLD tag on "sold") | **Story: a family, one small mistake, a fortune lost** (playbook 30 Dec, instructions 1 to 3; the #162 Henderson shape in slot 8): Conrad Reed's 17 lb nugget used as a doorstop for about three years, sold in 1802 for the $3.50 the family asked; statement opening, no money figure in frame 1, one figure later ($3.50); twist "that creek is the first documented gold find in the United States"; caption ends with a save line plus a question | 104 / **34.8 s** (inside the 35 to 38 s target, A47) | **12.0 h** (31 Dec 01:44Z; posted 19:45 Dhaka = 13:45Z) | **1** (0 likes) | **148** (reach 126, 0 likes, 0 saves, 0 shares; **skip 33.1%, the lowest of any slot 8 reel**, avg 12 s) | not posted | not listed | 1.5 / 221.1 (YT n6: #159 0.0, #161 3.6, #163 1.1, #164 1.0, #166 3.4, #167 2.0 at 10.7 h; #165 no YouTube stats; IG n3: #163 165.4, #165 282.1, #166 221.1) | **0.65x / 0.67x** | channel 50.0% / 22 s on the newest day (31 Dec 01:44Z pull; date uncertain) |
 | 2026-12-30 | 169 | | | | | **21.1 h** (31 Dec 10:50Z) | **1** (flat since 12 h) | **149** (reach 127, 1 like, 0 saves; skip 32.8%, avg 12 s) | not posted | not listed | 2.8 / 223.0 (YT n6: #159 0.9, #161 6.0, #163 1.7, #164 1.0, #166 5.5, #167 4.0; IG n3: #163 168.4, #165 343.0, #166 223.0) | **0.35x / 0.67x** | channel only |
 | 2026-12-30 | 169 | | | | | **36.2 h** (1 Jan 01:52Z) | **2** | **152** (reach 130, 1 like, 0 saves, 0 shares; skip 32.8%) | not posted | not listed | 5.5 / 224.4 (YT n6: #159 3.0, #161 8.8, #163 5.0, #164 0.7, #166 6.0, #167 17.0; IG n3: #163 170.1, #165 372.9, #166 224.4) | **0.36x / 0.68x** | channel 45.0% / 22 s on the newest day (date uncertain) |
-| 2026-12-30 | 169 | | | | | 60 h and 69 h (2 Jan 01:45Z and 10:50Z pulls; read 2 Jan) | pending | pending | | | pending | pending | |
+| 2026-12-30 | 169 | | | | | **60.0 h** (2 Jan 01:42Z) | **5** (0 likes) | **152** (flat since 36 h; reach 130, 1 like, 0 saves; skip 32.8%) | not posted | not listed | 5.2 / 225.0 (YT n5: #159 3.0, #161 11.8, #163 5.2, #164 0.0, #166 7.4; IG n3: #163 171, #165 375, #166 225) | **0.96x / 0.68x** | channel 51.5% / 24 s on the newest day (2 Jan 01:42Z pull; date uncertain) |
+| 2026-12-30 | 169 | | | | | 69 h (2 Jan 10:50Z pull; read 3 Jan; final) | pending | pending | | | pending | pending | |
 | 2026-12-31 | 178 | 14KP isn't plated. The P means plumb | "14KP isn't plated. P means plumb." (14KP under a loupe, red PLATED? tag on "plated" knocked away on "plumb" as the P turns green) | **Practical, a reassuring reversal** (playbook 31 Dec, instructions 1 to 3): a US karat stamp letter that means full karat (plumb), not plated; twist: 10KP holds far more gold than 18K GP; US law once allowed half a karat short, since 1981 three thousandths; check line on the letter after the karat; caption ends with a save line plus a question | 105 / **38.1 s** (render 3) | **12.1 h** (1 Jan 01:52Z; posted 19:48 Dhaka = 13:48Z) | **3** (0 likes) | **134** (reach 130, 0 likes, 0 saves, 0 shares; skip 37.7%, avg 10 s, 23 minutes watched) | not posted | not listed | 1.6 / 124.9 (YT n6: #168 0.0, #170 0.0, #172 4.9, #173 1.8, #175 1.4, #176 3.0; IG n3: #172 124.9, #174 252.3, #175 9.7) | **1.9x / 1.07x** | channel 45.0% / 22 s on the newest day (1 Jan 01:52Z pull; date uncertain) |
-| 2026-12-31 | 178 | | | | | 21 h and 36 h (1 Jan 10:50Z and 2 Jan pulls; read 2 Jan) | pending | pending | | | pending | pending | |
+| 2026-12-31 | 178 | | | | | **21.0 h** (1 Jan 10:49Z) | **4** (0 likes) | **135** (reach 131, 0 likes, 0 saves, 0 shares; skip 38.2%, avg 10 s) | not posted | not listed | 3.0 / 132.1 (YT n6: #168 0.3, #170 0.0, #172 11.4, #173 3.6, #175 2.5, #176 8.2; IG n3: #172 132.1, #174 293.7, #175 11.9) | **1.33x / 1.02x** | channel only |
+| 2026-12-31 | 178 | | | | | **35.9 h** (2 Jan 01:42Z) | **10** (0 likes) | **136** (flat since 12 h; reach 132, 0 saves, 0 shares; skip 37.9%) | not posted | not listed | 3.7 / 136.0 (YT n5: #168 1.5, #170 0.0, #172 17.3, #173 4.0, #175 3.7; IG n3: #172 136, #174 320, #175 13) | **2.7x / 1.00x** | channel 51.5% / 24 s on the newest day (date uncertain) |
+| 2026-12-31 | 178 | | | | | 69 h (3 Jan 10:50Z pull; read 4 Jan; final) | pending | pending | | | pending | pending | |
+| 2027-01-01 | 186 | '20 YR' in your gold watch means not solid | "'20 YR' means not solid gold." (open pocket watch case back, 14K over a red 20 YR; NOT SOLID GOLD tag slams on "solid"; loop returns to the same lid) | **Practical alarm reversal on an heirloom piece** (playbook 1 Jan, instructions 1 to 3): a year guarantee in a watch case means gold filled, the 14K is only the skin; twist: US case makers asked the FTC to end year promises, none stamped from 1 Jan 1924; check line on the case back; caption ends with the save line and a question | 105 / **38.3 s** (render 3) | **11.9 h** (2 Jan 01:42Z; posted 19:46 Dhaka = 13:46Z) | **4** (0 likes) | **145** (reach 131, 0 likes, 0 saves, 0 shares; skip 39.1%, avg 11 s) | not posted | not listed | 1.9 / 156.3 (YT n4: #177 3.0, #179 0.8, #181 9.8, #183 0.0; IG n3: #181 156.3, #182 164.5, #183 33.7) | **2.1x / 0.93x** | channel 51.5% / 24 s on the newest day (date uncertain) |
+| 2027-01-01 | 186 | | | | | 21 h and 36 h (2 Jan 10:50Z and 3 Jan pulls; read 3 Jan) | pending | pending | | | pending | pending | |
 
 ### Instagram skip rate and seconds watched (first seen in the 28 Dec 10:55Z pull; lifetime figures per reel)
 
@@ -111,14 +116,31 @@ YT, IG and TikTok are views; Pinterest is impressions. "Normal median" is the me
 | #169 Reed doorstop | 8 story, one mistake | 148 (12 h) | **33.1%** | 12 | 34.8 s |
 | #162 Henderson, one insult | 9 story | 179 | 32.9% | 10 | planned 53 s |
 | #171 Mel Fisher | 9 story | 9 (33 h) | **66.7%** | 2 | 65.2 s |
-| #178 14KP = plumb | 8 practical, reassuring | 134 (12 h) | 37.7% | 10 | |
-| #180 D'Arcy, gold to oil | 9 story | 45 (9 h) | 35.7% | 11 | planned 54 s |
-| #174 US 14K stamp alone | 6 practical | 291 (20 h) | 35.0% | 16 | |
-| #181 Portuguese 800 | 4 practical, reassuring | 136 (2 h) | 48.4% | 9 | |
+| #178 14KP = plumb | 8 practical, reassuring | 136 (36 h) | 37.9% | 10 | 38.1 s |
+| #186 20 YR = not solid | 8 practical, alarm (watch) | 145 (12 h) | 39.1% | 11 | 38.3 s |
+| #182 sovereign head | 6 practical, trivia | 165 (20 h) | 47.1% | 8 | |
+| #188 Hargraves | 9 story | 2 (9 h) | 50.0% | 24 | |
+| #180 D'Arcy, gold to oil | 9 story | 115 (33 h) | 42.7% | 10 | planned 54 s |
+| #174 US 14K stamp alone | 6 practical, alarm | 329 (44 h) | 34.1% | 16 | |
+| #181 Portuguese 800 | 4 practical, reassuring | 160 (26 h) | 50.0% | 9 | |
 | #165 your gold says 足金 | 6 practical | **375** (44 h; 3 saves, 1 share) | **45.5%** | 21 | |
 | #166 police squad since 1907 | 6 | 223 (17 h) | 35.2% | 13 | |
 
 Across all 65 reels with 10 or more Instagram views, the median skip rate falls as views rise: **500+ views 37.7% (n5), 200 to 499 38.2% (n8), 100 to 199 42.4% (n20), 30 to 99 48.4% (n11), 10 to 29 50.0% (n21)**. Correlation, not proof of cause, but it fits how Instagram ranks reels. Average seconds watched does not track views (#127 29 s at 241, #118 12 s at 589), so we read skip rate, not seconds.
+
+**2 Jan 07:23 run (pulls 1 Jan 10:49Z and 2 Jan 01:42Z).**
+
+**Reel 186 "'20 YR' in your gold watch means not solid" at 11.9 h: mid-band on Instagram, fine on YouTube.** IG 145 (reach 131, 0 likes, 0 saves), skip 39.1%, avg 11 s on 38.3 s; 0.93x the day's median of 156.3 (n3). YT 4 (2.1x of 1.9, n4). Against the slot 8 reels at 12 h: 0.64x #118 (225), 0.70x #136 (206), 0.80x #160 (181), 0.90x #127 (161), 0.98x #169 (148), 1.00x #109 (145), 1.05x #142 (138), 1.08x #178 (134), 1.14x #151 (127). An alarm reversal as the playbook asked, but on a pocket watch, a piece far fewer people own than a ring or chain. Day two decides: the 250 at 21 h bar comes from the 2 Jan 10:50Z pull.
+
+**Reel 178 14KP at 21.0 h and 35.9 h: flat, the reassuring reversal fails.** IG 134, 135, 136 (1.07x, 1.02x, 1.00x), 0 saves, skip 37.9%. YT 3, 4, 10 (2.7x at 36 h): practical YouTube grows late again. Reassuring reversals (#178, #181 Portuguese 800 160 at 26 h, skip 50.0%) now trail alarm ones (#174 US 14K stamp 329 at 44 h, #165 足金 375) by about 2x.
+
+**Reel 160 final (69.0 h): YT 7 (0.88x of 8.0), IG 188 (1.48x of 127.0).** Total 195. **Reel 169 at 60.0 h: YT 5 (0.96x), IG 152 (0.68x), flat since 36 h.**
+
+**Story #180 at 24 h (D112): 0.76x / 0.86x, under on both.** Story #188 at 9.2 h: IG 2 (reach 2), like #171 (reach 1): two of the last three 22:30 Dhaka story posts got almost no Instagram distribution.
+
+**Channel YouTube average view percentage:** the 2 Jan 01:42Z pull added **51.5% / 24 s** (18 minutes watched); 5-day average 48.4%. Newest six: 32.9, 42.2, 55.2, 50.0, 45.0, 51.5. Dates uncertain; channel only, never per reel.
+
+**Instagram 7 days: 5,645 views, 7 saves, 5 shares** (2 Jan 01:42Z), down from 7,816 views on 31 Dec as #145's week leaves the window.
 
 **31 Dec 07:23 run (pulls 30 Dec 10:48Z and 31 Dec 01:44Z).**
 
@@ -336,9 +358,15 @@ First story reel posts 22 Dec at 22:30 Dhaka (16:30Z). Its first reading is the 
 | 2026-12-30 | 171 | | | | **24 h (D112 style reading, interpolated between 18.3 h and 33.4 h)** | **1.1** | **7.1** | not posted | 0 | **3.8 / 223.0** (YT n6: #159 1.4, #161 6.7, #163 1.9, #164 1.0, #166 5.8, #167 7.6; IG n3: #163 169.4, #165 353.5, #166 223.0) | **0.29x / 0.03x** |
 | 2026-12-30 | 171 | | | | 33.4 h (1 Jan 01:52Z) | 3 | 9 (reach 9; skip 66.7%) | not posted | 0 | 5.3 / 224.0 | 0.57x / 0.04x |
 | 2026-12-31 | 180 | He bet his gold mine fortune on desert sand | "He bet a gold fortune on sand." | 140 / planned 54 s, twist at word 78 | **9.4 h** (1 Jan 01:52Z; posted 22:30 Dhaka = 16:30Z) | **3** | **45** (reach 43, 0 likes; skip 35.7%, avg 11 s) | not posted | 0 | 1.2 / 122.9 (YT n6: #168 0.0, #170 0.0, #172 3.5, #173 1.3, #175 1.0, #176 2.6; IG n3: #172 122.9, #174 239.5, #175 9.0) | **2.6x / 0.37x** |
-| 2026-12-31 | 180 | | | | 24 h (1 Jan 10:50Z and 2 Jan pulls; A40 reads it at 23:31 Dhaka) | pending | pending | | | pending | pending |
+| 2026-12-31 | 180 | | | | 18.3 h (1 Jan 10:49Z) | 3 | 115 (reach 110, 0 likes; skip 42.7%, avg 10 s) | not posted | 0 | 2.6 / 132.1 (YT n6, IG n3) | 1.2x / 0.87x |
+| 2026-12-31 | 180 | | | | **24 h (D112 reading, interpolated between 18.3 h and 33.2 h)** | **2.6** | **115** | not posted | 0 | **3.4 / 134.5** (YT n6: #168 0.5, #170 0.0, #172 13.6, #173 4.0, #175 2.8, #176 8.6; IG n3: #172 134.5, #174 300.7, #175 12.6) | **0.76x / 0.86x: under the median on both; D112 0 of 1** |
+| 2026-12-31 | 180 | | | | 33.2 h (2 Jan 01:42Z) | 2 (YouTube took back 1) | 115 (flat since 18 h; reach 111) | not posted | 0 | 3.7 / 136.0 | 0.54x / 0.85x |
+| 2027-01-01 | 188 | Australia paid him for finding gold. The men he taught found it | see reels/scripts/samples/188.json | see 188.json | **9.2 h** (2 Jan 01:42Z; posted 22:30 Dhaka = 16:30Z) | **3** | **2** (reach 2; skip 50.0%) | not posted | 0 | 1.7 / 152.4 (YT n5: #177 3.0, #179 0.5, #181 7.4, #183 0.0, #184 1.7; IG n3: #181 152.4, #182 164.3, #183 27.9) | **1.8x / 0.01x** |
+| 2027-01-01 | 188 | | | | 24 h (2 Jan 10:50Z and 3 Jan pulls; A40 reads it at 23:31 Dhaka 2 Jan from the 10:50Z pull) | pending | pending | | | pending | pending |
 
-**24 h story rows for A40 (order 8 of 1 Jan): #171 (30 Dec Mel Fisher) YT 1.1 vs 3.8 = 0.29x, IG 7.1 vs 223.0 = 0.03x: under the median on both (not in the D112 count, which starts 31 Dec). #180 (31 Dec D'Arcy, the first D112 reel) at 9.4 h: YT 3 vs 1.2 (2.6x), IG 45 vs 122.9 (0.37x); its 24 h reading needs the 1 Jan 10:50Z pull.**
+**24 h story rows for A40 (order 8 of 2 Jan): #180 (31 Dec D'Arcy, the first D112 reel) YT 2.6 vs 3.4 = 0.76x, IG 115 vs 134.5 = 0.86x: under the median on both, so D112 stands at 0 of 1. #188 (1 Jan gold rush) at 9.2 h: YT 3 vs 1.7 (1.8x), IG 2 vs 152.4 (0.01x, reach 2); the second slot 9 reel in three days that Instagram barely showed (#171 reach 1 at 9 h). Its 24 h reading needs the 2 Jan 10:50Z pull.**
+
+Earlier, **24 h story rows for A40 (order 8 of 1 Jan): #171 (30 Dec Mel Fisher) YT 1.1 vs 3.8 = 0.29x, IG 7.1 vs 223.0 = 0.03x: under the median on both (not in the D112 count, which starts 31 Dec). #180 (31 Dec D'Arcy, the first D112 reel) at 9.4 h: YT 3 vs 1.2 (2.6x), IG 45 vs 122.9 (0.37x); its 24 h reading needs the 1 Jan 10:50Z pull.**
 
 **Earlier, 24 h story rows for A40 (order 6 of 31 Dec): #162 (29 Dec Henderson) YT 16.3 vs 4.6 = 3.5x, IG 179 vs 126.9 = 1.41x: over the median on both. #171 (30 Dec Mel Fisher) has only its 9.2 h reading: YT 0 vs 1.4 (0x), IG 2 vs 220.0 (0.01x); its 24 h row comes on 1 Jan.** D112 counts slot 9 reels of 31 Dec to 6 Jan only, so neither counts toward the 4 of 7.
 
@@ -378,10 +406,11 @@ Story #102 at 9.3 h: YT 2, IG 9, 0 likes, 0 comments, 0 saves on both. Day media
 | 26 Dec | **3.5** (n6) | **4.6** (n7) | **9.0** (69.4 h, n7) | **172.1** (n3: #130, #132, #133) | **186.8** (n3) | **195.0** (69.4 h, n3) | 7 normal, 3 of them 25 Dec deliveries (slots 4 to 6 lost to billing; IG 3) + viral #136 + story #138 |
 | 27 Dec | **0.7** (n3 at 12.3 h; #140 posted 21:00) | **3.9** (n4) | **8.3** (69.2 h, n4) | **22.4** (n1: #139 only) | **40.2** (n1) | **44.0** (69.2 h, n1) | 4 normal (135, 137, 139, 140; none between 03:00 and 15:00 Dhaka after the 26 Dec billing block; IG 1) + viral #142 + story #144. Too thin to judge a ratio |
 | 28 Dec | **2.3** (n7) | **6.0** (n7) | **6.0** (n7) | **150.6** (n3: #145, #147, #148) | **154.0** (n3) | **154.0** (n3) | 7 normal (141, 143, 145 to 149; IG 3) + viral #151 + story #153. IG median is #147; #145 is 10x it |
-| 29 Dec | **1.8** (n5; #155 and #156 have no YouTube stats) | **4.6** (n5) | 2 Jan | **126.1** (n3: #154, #156, #157) | **126.9** (n3) | 2 Jan | 7 normal (150, 152, 154 to 158; IG 3) + viral #160 + story #162 |
+| 29 Dec | **1.8** (n5; #155 and #156 have no YouTube stats) | **4.6** (n5) | **8.0** (69 h, n5) | **126.1** (n3: #154, #156, #157) | **126.9** (n3) | **127.0** (69 h, n3) | 7 normal (150, 152, 154 to 158; IG 3) + viral #160 + story #162 |
 | 30 Dec | **1.5** (n6; #165 has no YouTube stats) | **3.8** (n6) | 3 Jan (36.2 h: 5.5) | **221.1** (n3: #163, #165, #166) | **223.0** (n3) | 3 Jan (36.2 h: 224.4) | 7 normal (159, 161, 163 to 167; IG 3) + viral #169 + story #171. #165 足金 282 at 12 h, 338 at 20 h |
 
-| 31 Dec | **1.6** (n6; #174 has no YouTube stats) | 2 Jan | 4 Jan | **124.9** (n3: #172, #174, #175) | 2 Jan | 4 Jan | 7 normal (168, 170, 172 to 176; IG 3) + viral #178 + story #180. #174 US 14K stamp 291 at 20 h |
+| 31 Dec | **1.6** (n6; #174 has no YouTube stats) | **3.4** (n6) | 4 Jan (35.9 h: 3.7, n5) | **124.9** (n3: #172, #174, #175) | **134.5** (n3) | 4 Jan (35.9 h: 136.0) | 7 normal (168, 170, 172 to 176; IG 3) + viral #178 + story #180. #174 US 14K stamp 291 at 20 h |
+| 1 Jan | **1.9** (n4 at 11.9 h: #177, #179, #181, #183; #182 has no YouTube stats, #184 posted 21:00) | 3 Jan | 5 Jan | **156.3** (n3: #181, #182, #183) | 3 Jan | 5 Jan | 7 normal (177, 179, 181 to 185; IG 3) + viral #186 + story #188. #181 800 and #182 sovereign head skip 50.0% and 47.1% |
 
 (Method changed on 20 Dec from raw nearest readings to interpolation, so 13 to 17 Dec differ slightly from the 19 Dec table.)
 
