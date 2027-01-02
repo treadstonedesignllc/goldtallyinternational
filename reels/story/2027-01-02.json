@@ -1,0 +1,446 @@
+{
+ "id": "story-2027-01-02",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2027-01-02",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: a cold wind and a low cello in Oslo; a hard hit on 'invades', a ticking pulse under 'minutes before'",
+  "2": "rise: low drums and a train rhythm through the mountains, a bright sting on 'It's empty', then brass and strings swelling under the bombs and burning Molde",
+  "3": "release then quiet: strings drop away before 'On a British warship', a warm swell under 'never gets a single coin'"
+ },
+ "title": "He hid Norway's gold from Hitler's army",
+ "title_options": [
+  {
+   "text": "He hid Norway's gold from Hitler's army",
+   "pick": true
+  },
+  {
+   "text": "Hitler's army opened the vault. The gold was gone",
+   "pick": false
+  },
+  {
+   "text": "50 tonnes of gold, one engineer, and a war",
+   "pick": false
+  }
+ ],
+ "on_screen_hook": "He hid a nation's gold from Hitler.",
+ "lesson": "On 9 April 1940, the day Germany invaded Norway, 26 trucks carried about 50 tonnes of Norges Bank's gold out of Oslo, the last as German troops arrived. Fredrik Haslund, a 41-year-old engineer and secretary of the Labour Party's parliamentary group, led the operation: by train from Lillehammer to Åndalsnes after German paratroopers near Dombås were beaten, by truck through bombing to Molde, onto HMS Glasgow as Molde burned, and north in fishing boats to Tromsø, then on HMS Enterprise to Britain. The Germans found an empty vault at Lillehammer. Only 297 coins were lost, from a barrel damaged aboard a British ship.",
+ "surprise": "The gold got past paratroopers, bombers and a burning town, and the only coins Norway lost went missing aboard a British warship sent to carry it.",
+ "acts": {
+  "1": "scenes 1 to 3: the hook, the trucks leaving Oslo as the Germans march in, Haslund the engineer",
+  "2": "scenes 4 to 8: the paratroopers and the night train, the empty vault (turn at word 63), bombs and craters to Molde, the burning harbour and the cruiser, the fishing boats",
+  "3": "scenes 9 to 11: the 297 coins lost on a British warship (second turn, ends at word 134), Hitler got nothing, sign-off"
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "city",
+   "camera": "punch",
+   "title": "He hid a nation's gold from Hitler.",
+   "highlight": [
+    "gold",
+    "Hitler."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hides",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "army.",
+     "s": "impact"
+    }
+   ],
+   "say": "One man hides a whole nation's gold from Hitler's army.",
+   "visual_note": "Night on a snowy mountain road in Norway, 1940. A lean man in a winter coat and hat (Fredrik Haslund, shown, never voiced) stands beside a truck piled with wooden crates stamped NORGES BANK, one lid cracked open to show gold bars. Far behind, searchlights and the shapes of German troops. Tally points at the crates."
+  },
+  {
+   "type": "number",
+   "act": 1,
+   "label": "tonnes of gold leave Oslo",
+   "value": 50,
+   "prefix": "about ",
+   "suffix": "",
+   "sub": "in 26 trucks",
+   "cue": "fifty",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1940.",
+     "s": "ding"
+    },
+    {
+     "at": "invades",
+     "s": "impact"
+    },
+    {
+     "at": "fifty",
+     "s": "coin"
+    },
+    {
+     "at": "minutes",
+     "s": "whoosh"
+    }
+   ],
+   "say": "April 1940. Germany invades Norway. About fifty tonnes of gold leave Oslo in trucks, minutes ahead of the troops.",
+   "visual_note": "Oslo, 9 April 1940. Bank clerks in suits carry crates and barrels out of the Norges Bank building into a line of civilian trucks, two clerks with rifles on each truck. The last truck pulls away as a German column in grey helmets marches round the corner. The counter climbs to about 50 tonnes. Tally looks back, worried."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "railroad",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Haslund,",
+     "s": "whoosh"
+    },
+    {
+     "at": "engineer,",
+     "s": "pop"
+    },
+    {
+     "at": "soldier.",
+     "s": "ding"
+    }
+   ],
+   "say": "Its guardian is Fredrik Haslund, an engineer, not a soldier.",
+   "visual_note": "A small-town station at Lillehammer. Fredrik Haslund, 41, in spectacles and a dark overcoat, checks a list against crates being lifted into goods wagons by bank staff. Tally stands beside him, reading the list."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "railroad",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Paratroopers",
+     "s": "impact"
+    },
+    {
+     "at": "line.",
+     "s": "pop"
+    },
+    {
+     "at": "creeps",
+     "s": "whoosh"
+    },
+    {
+     "at": "night.",
+     "s": "ding"
+    }
+   ],
+   "say": "Paratroopers block the line. When they're beaten, his train creeps to the coast by night.",
+   "visual_note": "Parachutes drift down over snowy valleys near Dombås. Then a dark goods train with no lights crawls through mountain tunnels toward the fjords, Haslund at a wagon door watching the sky. Tally rides on the wagon roof, peering ahead."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "Lillehammer, days later",
+   "text": "The vault is empty.",
+   "highlight": [
+    "empty."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "vault",
+     "s": "whoosh"
+    },
+    {
+     "at": "empty.",
+     "s": "impact"
+    }
+   ],
+   "say": "The Germans reach the vault in Lillehammer. It's empty.",
+   "hold": 0.6,
+   "visual_note": "German officers swing open a heavy steel vault door at the Lillehammer bank and shine a torch inside: bare shelves, a few scraps of packing straw. Tally grins from behind the door."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "mountain",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Bombs",
+     "s": "impact"
+    },
+    {
+     "at": "Molde,",
+     "s": "pop"
+    },
+    {
+     "at": "craters,",
+     "s": "whoosh"
+    },
+    {
+     "at": "fire.",
+     "s": "impact"
+    }
+   ],
+   "say": "Bombs hit the station. He drives the gold to Molde, through craters, under machine-gun fire.",
+   "visual_note": "Åndalsnes in ruins and smoke. Haslund waves trucks loaded with crates onto a small ferry, two at a time, then the convoy bumps along a cratered fjord road while a German plane strafes the road and the drivers duck. Tally clings to a crate."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "bay",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "burning.",
+     "s": "impact"
+    },
+    {
+     "at": "cruiser",
+     "s": "whoosh"
+    },
+    {
+     "at": "king",
+     "s": "ding"
+    },
+    {
+     "at": "masts.",
+     "s": "impact"
+    }
+   ],
+   "say": "Molde is burning. A British cruiser takes the king and crates of gold, as a German bomber skims its masts.",
+   "visual_note": "The harbour of Molde at night, the town on fire behind. Sailors pass crates up a gangway onto a grey British cruiser (HMS Glasgow) while an old king in a long coat boards; a German bomber roars just over the masts. Haslund directs the loading on the quay. Tally ducks."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "arctic",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fishing",
+     "s": "pop"
+    },
+    {
+     "at": "bomb.",
+     "s": "whoosh"
+    },
+    {
+     "at": "warship",
+     "s": "ding"
+    }
+   ],
+   "say": "The rest goes north in fishing boats, too small to be worth a bomb. Then a warship to Britain.",
+   "visual_note": "Five small wooden fishing boats chug up a grey Arctic coast, crates hidden under nets and tarpaulins, fishermen at the wheel. Then in Tromsø the crates swing aboard a British warship, HMS Enterprise, with Haslund on deck. Tally sits on a pile of nets."
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "The twist",
+   "text": "297 gold coins vanish.",
+   "highlight": [
+    "297"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "crate",
+     "s": "coin"
+    },
+    {
+     "at": "297",
+     "s": "impact"
+    },
+    {
+     "at": "warship.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Every crate makes it. But 297 gold coins vanish from a broken barrel. On a British warship.",
+   "hold": 0.8,
+   "visual_note": "Below deck on a British cruiser, a wooden barrel split open, gold coins spilled across the steel floor and into the shadows. A sailor's boot stands beside them. Tally stares at the gap in the pile."
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "The ending",
+   "text": "Hitler got nothing.",
+   "highlight": [
+    "nothing."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Hitler",
+     "s": "whoosh"
+    },
+    {
+     "at": "coin.",
+     "s": "coin"
+    },
+    {
+     "at": "friends.",
+     "s": "impact"
+    }
+   ],
+   "say": "Hitler never gets a coin. The only gold Norway loses goes missing among friends.",
+   "hold": 1.2,
+   "visual_note": "London, 1940. Haslund, tired and unshaven, watches crates roll into the Bank of England on a cart. Split frame: a German officer in Lillehammer with empty hands. Tally stands between them, smiling."
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "Hitler never got a coin.",
+   "cta": "A new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves."
+  }
+ ],
+ "caption": "One engineer moved 50 tonnes of gold through a war, and Hitler's army never got a coin.\n\nOn 9 April 1940 Germany invaded Norway. That day 26 trucks carried about 50 tonnes of Norway's gold out of Oslo, the last leaving as the first German troops arrived. Fredrik Haslund, a 41-year-old engineer and secretary of the Labour Party's group in parliament, was put in charge of it. German paratroopers cut the line near Dombås; once they were beaten, the gold went by train from Lillehammer to Åndalsnes, and when the Germans took Lillehammer they found an empty vault. Åndalsnes was bombed, so the gold went by truck to Molde, through craters and machine-gun fire. As Molde burned, the British cruiser HMS Glasgow took the king and hundreds of crates of gold. The rest went north in small fishing boats to Tromsø, then on HMS Enterprise to Britain. Every crate arrived. The only loss: 297 coins from a barrel broken aboard a British ship.\n\nWould you have taken the job?\n\nFollow for a new gold story every day.",
+ "caption_options": [
+  {
+   "text": "One engineer moved 50 tonnes of gold through a war, and Hitler's army never got a coin.\n\nOn 9 April 1940 Germany invaded Norway. That day 26 trucks carried about 50 tonnes of Norway's gold out of Oslo, the last leaving as the first German troops arrived. Fredrik Haslund, a 41-year-old engineer and secretary of the Labour Party's group in parliament, was put in charge of it. German paratroopers cut the line near Dombås; once they were beaten, the gold went by train from Lillehammer to Åndalsnes, and when the Germans took Lillehammer they found an empty vault. Åndalsnes was bombed, so the gold went by truck to Molde, through craters and machine-gun fire. As Molde burned, the British cruiser HMS Glasgow took the king and hundreds of crates of gold. The rest went north in small fishing boats to Tromsø, then on HMS Enterprise to Britain. Every crate arrived. The only loss: 297 coins from a barrel broken aboard a British ship.\n\nWould you have taken the job?\n\nFollow for a new gold story every day.",
+   "pick": true
+  },
+  {
+   "text": "The Germans opened the vault. The gold had left hours before.\n\nIn April 1940 Fredrik Haslund, an engineer, moved about 50 tonnes of Norway's gold from Oslo to Lillehammer, across the mountains by train, through bombed Åndalsnes and burning Molde, and up the coast in fishing boats, while German planes hunted for it. It reached Britain in late May. Hitler's army never got a coin; 297 coins went missing from a broken barrel aboard a British warship.\n\nWould you have risked your life for a nation's gold?",
+   "pick": false
+  },
+  {
+   "text": "Bombs, paratroopers and a burning town. The gold got through all of them.\n\nNorway's gold, about 50 tonnes, left Oslo in 26 trucks on 9 April 1940, the day Germany invaded. Fredrik Haslund led it by train, truck, cruiser and fishing boat to Tromsø and then to Britain. Only 297 coins were lost, from a barrel broken on a British ship.\n\nWhat would you have done with the gold?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truestory",
+  "#ww2",
+  "#norway",
+  "#history",
+  "#storytime"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truestory",
+    "#ww2",
+    "#norway",
+    "#history",
+    "#storytime"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#ww2history",
+    "#norwegianhistory",
+    "#goldreserve",
+    "#escape"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#history",
+    "#1940",
+    "#survival",
+    "#heist",
+    "#storytelling"
+   ],
+   "pick": false
+  }
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=story-norway-gold-1940",
+ "sources": [
+  "Wikipedia, Flight of the Norwegian National Treasury (https://en.wikipedia.org/wiki/Flight_of_the_Norwegian_National_Treasury): 26 civilian lorries from Oslo; 818 crates of 40 kg, 685 of 25 kg and 39 barrels, about 53 tonnes; train from Lillehammer 19 April guarded by troops; Molde 'was being bombed when they arrived'; 756 crates and 39 barrels onto HMS Glasgow; five fishing boats, then Alfhild II and Stølvåg to Tromsø; HMS Enterprise attacked twice by aircraft; 297 coins lost",
+  "HistoryNet, Timothy J. Boyce, Rescuing Norway's Gold (https://historynet.com/rescuing-norways-gold/): last truck left 'just minutes before the first German column finally marched into town'; Haslund aged 41, trained as an engineer, secretary of the Labour Party's Storting group; Germans at Lillehammer 'once again found an empty vault'; convoy to Molde strafed on a cratered road; a Heinkel He-111 passed 'so low that it seemed certain to hit our masts'; fishing boats 'too small to be bombed under most circumstances'; Germans got none of the gold; 297 coins lost from a barrel damaged on a British vessel",
+  "Store norske leksikon, Gulltransporten (https://snl.no/gulltransporten): about 49 tonnes in about 1,500 crates and 39 barrels; 26 lorries, the last leaving Bankplassen about 13:30 as the first German column arrived; Haslund the leader; paratroopers south of Dombås blocked road and rail from 14 April; train waited at Otta for darkness; Åndalsnes bombed; Glasgow loaded amid smoke and flames; about 300 coins missing after a barrel broke during loading",
+  "Norges Bank, 1940 Gulltransporten (https://www.norges-bank.no/tema/Om-Norges-Bank/historie/norges-banks-historie/e4-artikkel2/1940-1945-oversikt-gullet-reddes-unna-tyskerne/1940-Gulltransporten/): about 50 tonnes; Haslund led the transport; head office to London from 10 June 1940"
+ ],
+ "notes": "A49 2 Jan 2027. Playbook 2 Jan: one named person (Haslund), one act (carrying the gold out), gold is what is won. Frame 1 states the win and its cause in 7 words, no money figure, no death, no second name. Numbers where sources differ: 'about fifty tonnes' (Norges Bank), 26 trucks (Wikipedia, SNL), 297 coins (Wikipedia, HistoryNet). The king on Glasgow: HistoryNet and SNL. 'Among friends' rests on the coins lost aboard a British ship (all three sources); SNL adds a marine hid a sack of coins. Haslund's role at the Glasgow loading not claimed in voice.",
+ "words": 155,
+ "planned_seconds": 61,
+ "twist_at_word": 63
+}
