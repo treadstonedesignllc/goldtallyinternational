@@ -98,7 +98,7 @@
     "expr": "confident",
     "pose": "explain"
    },
-   "say": "The unit is called cây, which is also the word for a tree. It's also called lượng, or tael."
+   "say": "It's called cây, which is also the word for a tree. Its other name is the tael."
   },
   {
    "type": "number",
@@ -181,7 +181,7 @@
      "s": "impact"
     },
     {
-     "at": "15,",
+     "at": "15",
      "s": "pop"
     },
     {
@@ -195,7 +195,7 @@
     "expr": "surprised",
     "pose": "point"
    },
-   "say": "And one kind of 37.5 gram bar even comes as a set of three smaller bars: 15, 15 and 7.5 grams."
+   "say": "And one kind of 37.5 gram bar even comes as a set of three: two of 15 grams and one of 7.5."
   },
   {
    "type": "statement",
@@ -266,7 +266,7 @@
     "pose": "point",
     "emote": "idea"
    },
-   "say": "So grab your receipt. Multiply the chỉ by 3.75, and that's your grams. Ten chỉ make one cây."
+   "say": "So grab your receipt. Multiply the number of chỉ by 3.75, and that's your weight in grams. Ten chỉ make one cây."
   },
   {
    "type": "end",

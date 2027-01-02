@@ -1,0 +1,2 @@
+A38 voice pass on draft #214 Vietnam cây (reels/drafts/2027-01-02-vietnam-gold-tree-cay.json, READY 8.4): three lines made easier to hear (scenes 3, 6, 8), 134 words, check.py ok.
+Risk: the words cây and chỉ are spoken 6 times, and reels/voice/voice.json has no respelling for them (it has tael: tail). Eleven Flash may say cây as "see" or "kai-ee". I am not allowed to change voice.json, so I ask the owner (Needs the owner) to approve two one-word respellings: "cây": "kay", "chỉ": "chee". Until then the builder listens to the render and re-renders if either word is wrong.
