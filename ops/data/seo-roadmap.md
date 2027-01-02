@@ -1,6 +1,6 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-30T01:30Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2027-01-02T01:30Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
@@ -14,7 +14,31 @@ Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-3
 4. Zero cannibalisation: one page per main query, recorded in ops/data/keywords.md.
 5. Cited by answer engines for at least 10 unit, karat and zakat questions (A25).
 
-## This month's focus (December 2026)
+## This month's focus (January 2027)
+Decided 2 Jan (A31) from latest.json 1 Jan 22:32Z (82 clicks in 28 days, 41 pages with a click, 7 days 15) and the cluster read below. **Win clicks on pages Google already shows; new URLs only where data shows demand (D129) and only in the clusters that return clicks.**
+
+Cluster return, 28 days to 1 Jan (top_pages_28d, site classifier in build/content_guides.py):
+| Cluster | Clicks | Impressions | Pages | Clicks per page | Avg position |
+|---|---|---|---|---|---|
+| Price pages (without BRL) | 30 | 16,824 | 49 | 0.61 | 40.3 |
+| Travelling with gold | 21 (+1 bn) | 2,700 | 18 | 1.17 | 13.7 |
+| Buying | 9 | 3,576 | 36 | 0.25 | 37.2 |
+| City and country rate guides | 6 | 1,048 | 24 | 0.25 | 23.8 |
+| Storing | 4 | 1,513 | 7 | 0.57 | 51.2 |
+| Selling | 3 | 2,772 | 14 | 0.21 | 63.0 |
+| Karats 2, testing 2, units 1, market 1 | 6 | 4,149 | 32 | 0.19 | 37 to 53 |
+| Investing, jewellery, zakat, tools | 0 | 3,265 | 32 | 0 | 32 to 70 |
+| Silver price pages (8 with 40+ impressions) | 0 | 2,289 | 8 | 0 | 14.7 to 86.8 |
+| /gold-price/brl/ | 0 | 26,996 | 1 | 0 | 7.4 (desktop Brazil, D80) |
+
+Order of effort for January:
+1. Freeze ends 4 Jan. From 5 Jan one title test a day from A41's list (D129), pre-screened by the 20 Dec zero-click gate: /gold-price/usd/ (99% desktop, top query "gold rate today washington" 336 at 6.0, a tracker pattern like Tucson), /gold-price/php/ (94% desktop), /silver-price/ (98% desktop Brazil, "silver rate today grt" 380 at 6.4, a jeweller's brand query) and /guides/gold-rate-in-kolkata-today/ (94% desktop) are out; /gold-price/jpy/ (24% mobile) is borderline and waits for a second pull.
+2. Body answers on pages at positions 5 to 20 (device split not in the pull for these; A41 checks country and device before any head change), through the A33 and A32 tasks on the board: Bangladesh buying 132 at 8.6, Chattogram 113 at 8.5, /bn/ zakat 161 at 8.2, Vietnam 126 at 11.2, Chennai 140 at 16.7.
+3. New pages: travel first (1.17 clicks per page, D114 lifts 7 Jan), then city pages with named markets; zakat pages from 8 Jan for Ramadan (about 8 February 2027, confirm), with demand cited (D129). No new buying, investing, jewellery, selling or silver page in January unless a query with 30+ impressions in 28 days has no owner in ops/data/keywords.md.
+4. Silver: 0 clicks from 2,289 impressions; the hub's are 98% desktop and the currency pages sit at positions 37 to 87. Hold: no new silver page and no silver retitle in January; silver stays out of every gold cluster hub (28 Dec rule). Re-read 1 Feb.
+5. Stale index copies (action 26): /bn/gold-price/bdt/ recrawled 31 Dec; /gold-price/, /php/, /sgd/ still 6 Dec, /jpy/ 7 Dec, /brl/ 10 Dec (inspection.json 1 Jan 10:45Z). Lever stays Request Indexing by the CEO for live pages only (PROTOCOL 1b), not page edits.
+
+## December 2026 focus (closed 1 Jan)
 Architecture before volume: pillars for every cluster, one owner page per query, currency price pages turned from templates into the best country pages, and no thin or near-duplicate pages.
 
 Decided 15 Dec (A31, accepting A20's proposal with one change): new pages for the rest of December go first to units and karat meaning pages (CONTENT_PLAN.md order kept: 585, 14K stamp, sovereign and pawn, 10 tola, vori), because units is the thinnest cluster (4 guides) and karat meaning queries already show (916 gold 44 at 11.6). How-to guides: the bank locker guide next (storing at 6, the hub opens at 8), then the country buying guides in A20's order. Zakat pages from mid January, ahead of Ramadan (about 8 February 2027, confirm). Buying stays last for new pages: 28 guides and none in the Search Console top 10.
@@ -54,6 +78,7 @@ Decided 15 Dec (A31, accepting A20's proposal with one change): new pages for th
 | 28 | /guides/ topic lists keep the oldest HUB_CAP guides per cluster, not the newest (1 Jan, task 202612310523 from A34): newest first had dropped 22 guides from /guides/, among them the core buying guides (bars, coins, online) and 12 country buying guides with 7 clicks and 1,643 impressions in 28 days (Saudi 2 of 441, Turkey 2 of 132, UK 1 of 251, India 1 of 108) plus Mumbai 2 and Karachi 1 city guides. Oldest first: buying drops 7 newer guides (1 click, 254 impressions; Sri Lanka 1 of 12 is the only click), prices cluster drops none that are not in the card rows. /guides/ link count unchanged (192 guide links). Cap kept at 24 so /guides/ stays under 300 links as clusters grow; every guide stays within 3 clicks through its hub. No title, description or H1 changed | A31 (rule, built), A34 (depth and link count next pass) | decided and built 1 Jan; judge 15 Jan (impressions of the 16 restored guides vs 30 Dec pull) |
 
 Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec); BAJUS 2026 rate history page live in the country cluster (A27, A31, 9 Dec); NPR country section (A31, 9 Dec); cluster hub design and first 2 hubs (A31, 9 Dec); travel cluster split, declare guide queued as its pillar, hub "By country" list fixed for in-instalments and in-an-ira slugs (A31, 10 Dec). Fourth plan sweep: 6 owner scopes on unwritten lines (Lagos vs live Nigeria buying guide, Jeddah and Riyadh vs live Saudi buying guide and SAR page, why prices differ vs is-gold-cheaper-in-dubai, Egyptian gold pound, Thai baht weight) and a cbp.gov US row on the declare pillar (A31, 10 Dec 07:25Z). Nisab today: zakat calculator renders the gold nisab (85 g and 87.48 g) in 20 currencies in its HTML, title and description aimed at "zakat on gold calculator" and "nisab today", page treated as a live page for lastmod and IndexNow (A31, 10 Dec 13:30Z). Fifth sweep, 15 pages of 11 Dec: no cannibalisation; travel pillar live; three hubs live; cleaning guides moved to Storing; CONTENT_PLAN.md top five reordered by Search Console evidence (A31, 11 Dec). Head-term rule per country (decision 22), 8 countries mapped, /gold-price/ table links by country name, Cairo page scoped off the Egypt head term (A31, 12 Dec). Price history family scoped, cluster code files "gold-price-20NN" slugs under How the gold price works, history page linked under every price chart (37 pages), chart guide scoped (A31, 13 Dec).
+| 29 | January focus (2 Jan): cluster return table and order of effort in "This month's focus (January 2027)"; title-test pre-screen for A41 (USD, PHP, silver hub, Kolkata fail the device gate; JPY waits); silver cluster on hold to 1 Feb | A31 (rule), A41 (list by 4 Jan), A33, A32 (bodies), A43, A44 (from 7 Jan) | decided 2 Jan; message to A41 |
 
 ## Topic clusters and pillars
 Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug; the first pillar candidate that exists is used. Every unchecked plan slug was checked against TOPICS on 9 December: none falls into "More gold guides".
@@ -71,6 +96,7 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 | Zakat and Islamic rules | zakat-on-gold-explained (topic); /tools/zakat-on-gold-calculator/ owns "nisab today" and "nisab value" with a dated 20-currency table (10 Dec) | 5 + mithqal-to-grams planned |
 | Buying gold | how-to-buy-physical-gold | 25 (hub live); largest cluster with no page in the Search Console top 10, so no buying page goes ahead of a karat, unit or zakat page |
 | Travelling with gold (split 10 Dec) | how-to-declare-gold-at-customs (live 11 Dec, pillar) | 8 (Nepal 17, Sri Lanka 18, Philippines 19 Dec); hub /guides/topics/travelling-with-gold/ live at the 19 Dec noon deploy; 9 clicks from 5 pages at 8.3, the best cluster |
+| Silver prices (not a gold cluster) | /silver-price/ and each /silver-price/<currency>/ | price pages, 0 clicks from 2,289 impressions in 28 days; sterling-silver-value sits under Selling; on hold to 1 Feb (A31, 2 Jan) |
 
 ## Rules against cannibalisation (every writer and A20)
 - "Gold price in <country>" and "gold price per gram <country>" belong to /gold-price/<currency>/. No separate "gold price in <country> explained" guides: that content goes into the currency page.
