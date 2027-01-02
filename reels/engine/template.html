@@ -13650,7 +13650,7 @@ function drawHuid(o, sc, lt) {
   if (o.mode === "laser") {
     const w0 = cueT(sc, sc.twist_cue || "twist", .1), f0 = cueT(sc, sc.fake_cue || "faked", w0 + 1), y0 = cueT(sc, sc.yr_cue || "2026", f0 + .8), s0 = cueT(sc, sc.seal_cue || "sealed", y0 + 1), l0 = cueT(sc, sc.logo_cue || "logos", s0 + 1);
     const sealed = lt > s0;
-    const period = .55, ph = ((lt - .1) / period), idx = Math.floor(ph) % 3, fr = ph - Math.floor(ph);
+    const period = .55, ph = Math.max(0, (lt - .1) / period), idx = Math.floor(ph) % 3, fr = ph - Math.floor(ph);
     const stop = Math.floor(clamp((s0 - .1) / period, 0, 1e4));
     const cur = sealed ? stop % 3 : idx;
     const tx = o.tags[cur]._x;
