@@ -191,4 +191,4 @@
 - The first global manhunt was for one pirate. Nobody caught him (190.json, delivered 2027-01-01 slot 5)
 - Your gold says 875. Britain has no hallmark for it (191.json, delivered 2027-01-01 slot 6)
 - A Roman general's gold vanished on the road (192.json, delivered 2027-01-01 slot 7)
-- IN PROGRESS 2027-01-02 slot 1: Two men dug up a Viking king's gold (pitch #249)
+- Two men dug up Viking gold. Then they hid it (193.json, delivered 2027-01-02 slot 1)
