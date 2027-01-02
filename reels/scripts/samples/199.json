@@ -1,1 +1,366 @@
-{}
+{
+ "id": "sample-199",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 5,
+ "music": "hype",
+ "title": "Three boxes of gold vanished from London's airport",
+ "on_screen_hook": "Three boxes of gold vanished from London's airport.",
+ "lesson": "In March 1935 three boxes of gold (6,000 sovereigns, gold bars and American gold dollars) bound for Paris and Belgium were stolen from the Imperial Airways strongroom at Croydon Aerodrome, then London's main airport. The one guard on duty went out to meet a plane just after 4 a.m. while the strongroom was locked; at seven a clerk found the iron doors unlocked and the room empty. The thieves had copies of the strongroom keys, which a 1937 police interview said came from the chief unloader. Cecil Swanland was sentenced to seven years; two other men went free. The gold was never found.",
+ "surprise": "The clerk found the iron doors already unlocked: the thieves had copies of the strongroom keys.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "prop": {
+    "type": "croyhook",
+    "pos": "left",
+    "size": 620,
+    "gone_cue": "vanished",
+    "never_cue": "Nobody"
+   },
+   "title": "Three boxes of gold vanished from London's airport.",
+   "highlight": [
+    "Three",
+    "boxes",
+    "vanished"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "three",
+     "s": "pop"
+    },
+    {
+     "at": "vanished",
+     "s": "whoosh"
+    },
+    {
+     "at": "Nobody",
+     "s": "impact"
+    }
+   ],
+   "say": "In 1935, three boxes of gold vanished from London's main airport. Nobody ever found them."
+  },
+  {
+   "type": "croydon",
+   "mode": "ask",
+   "title": "Croydon Aerodrome, 1935",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "q_cue": "rob",
+   "place_cue": "Croydon,",
+   "year_cue": "1935,",
+   "main_cue": "main",
+   "room_cue": "strongroom",
+   "hold": 0.3,
+   "source": "Wikipedia, Croydon Aerodrome robbery: 'During the interwar years, Croydon Aerodrome was London's main airport.'; gold 'transferred to the strong room of Imperial Airways'.",
+   "sfx": [
+    {
+     "at": "rob",
+     "s": "pop"
+    },
+    {
+     "at": "Croydon,",
+     "s": "whoosh"
+    },
+    {
+     "at": "1935,",
+     "s": "ding"
+    },
+    {
+     "at": "main",
+     "s": "pop"
+    },
+    {
+     "at": "strongroom",
+     "s": "coin"
+    }
+   ],
+   "say": "So how do you rob an airport? Croydon, 1935, London's main airport. Its strongroom holds gold."
+  },
+  {
+   "type": "croydon",
+   "mode": "boxes",
+   "title": "Three boxes go in",
+   "with": {
+    "who": "tally",
+    "expr": "excited",
+    "pose": "explain"
+   },
+   "box_cue": "three",
+   "to_cue": "Paris",
+   "sov_cue": "sovereigns.",
+   "bars_cue": "bars.",
+   "dol_cue": "dollars.",
+   "hold": 0.3,
+   "source": "Wikipedia, Croydon Aerodrome robbery: 'Three boxes of gold, bound for Paris and Belgium, had been transferred to the strong room of Imperial Airways earlier that day.' Hawera Star, 7 Mar 1935: 'The first contained 6000 sovereigns, the second gold bars and the third American gold dollars.'",
+   "sfx": [
+    {
+     "at": "three",
+     "s": "whoosh"
+    },
+    {
+     "at": "Paris",
+     "s": "pop"
+    },
+    {
+     "at": "sovereigns.",
+     "s": "coin"
+    },
+    {
+     "at": "bars.",
+     "s": "impact"
+    },
+    {
+     "at": "dollars.",
+     "s": "coin"
+    }
+   ],
+   "say": "One day in March, three boxes go in, bound for Paris and Belgium. Six thousand gold sovereigns. Gold bars. American gold dollars."
+  },
+  {
+   "type": "croydon",
+   "mode": "guard",
+   "title": "That night",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "one_cue": "one",
+   "four_cue": "four",
+   "plane_cue": "plane",
+   "meet_cue": "meet",
+   "lock_cue": "locked.",
+   "hold": 0.3,
+   "source": "Wikipedia, Croydon Aerodrome robbery: Francis Johnson 'was the sole security guard at the aerodrome'; 'He was asleep until shortly after 4 am, when a German aircraft arrived. He then left the terminal to receive the flight. At that time, the vault was locked.'",
+   "sfx": [
+    {
+     "at": "one",
+     "s": "pop"
+    },
+    {
+     "at": "four",
+     "s": "ding"
+    },
+    {
+     "at": "plane",
+     "s": "whoosh"
+    },
+    {
+     "at": "meet",
+     "s": "pop"
+    },
+    {
+     "at": "locked.",
+     "s": "impact"
+    }
+   ],
+   "say": "That night, one guard is on duty. Just after four in the morning, a plane lands, and he goes out to meet it. The strongroom is locked."
+  },
+  {
+   "type": "croydon",
+   "mode": "empty",
+   "title": "Seven in the morning",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "exclaim"
+   },
+   "seven_cue": "seven,",
+   "clerk_cue": "clerk",
+   "un_cue": "already",
+   "empty_cue": "empty.",
+   "hold": 0.3,
+   "source": "Wikipedia, Croydon Aerodrome robbery (prosecutor Graham Brooks): 'At seven in the morning a clerk named Ashton went into the strong room. He went to unlock the iron doors but to his surprise found they were unlocked and the room was empty.'",
+   "sfx": [
+    {
+     "at": "seven,",
+     "s": "ding"
+    },
+    {
+     "at": "clerk",
+     "s": "pop"
+    },
+    {
+     "at": "already",
+     "s": "whoosh"
+    },
+    {
+     "at": "empty.",
+     "s": "impact"
+    }
+   ],
+   "say": "At seven, a clerk goes to unlock the iron doors. They're already unlocked. The room is empty."
+  },
+  {
+   "type": "croydon",
+   "mode": "keys",
+   "title": "How did they get in?",
+   "camera": "punch",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "no_cue": "twist.",
+   "no_label": "how did they get in?",
+   "copy_cue": "copies",
+   "pol_cue": "police",
+   "unl_cue": "unloader.",
+   "hold": 0.4,
+   "source": "Wikipedia, Croydon Aerodrome robbery: 'According to a police interview of Mazzarda in 1937, replicas of the strong room keys were obtained from the chief unloader, Burtwell Peters.' Historic Croydon Airport, Gold bullion robbery 1935 part II: 'copies of the strong room keys from Burtwell Peters, the chief unloader at the Aerodrome'.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "copies",
+     "s": "impact"
+    },
+    {
+     "at": "keys.",
+     "s": "ding"
+    },
+    {
+     "at": "police",
+     "s": "pop"
+    },
+    {
+     "at": "unloader.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Here's the twist. The thieves had copies of the strongroom keys. A police interview in 1937 said they came from the airport's chief unloader."
+  },
+  {
+   "type": "croydon",
+   "mode": "trial",
+   "title": "The trial",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "trial_cue": "trial.",
+   "free_cue": "free.",
+   "seven_cue": "seven",
+   "never_cue": "Never",
+   "hold": 0.4,
+   "source": "Wikipedia, Croydon Aerodrome robbery: 'Mazzarda and O'Brien were acquitted.'; 'Swanland was sentenced to seven years imprisonment for his crime.'; 'the gold was never found.' Historic Croydon Airport: 'Cecil Swanland ... was sentenced to seven years' penal servitude'; 'Two other men originally charged had been discharged'. Londonist: 'The gold was never found and only one suspect was ever jailed.'",
+   "sfx": [
+    {
+     "at": "trial.",
+     "s": "pop"
+    },
+    {
+     "at": "free.",
+     "s": "whoosh"
+    },
+    {
+     "at": "seven",
+     "s": "impact"
+    },
+    {
+     "at": "gold?",
+     "s": "riser"
+    },
+    {
+     "at": "Never",
+     "s": "impact"
+    }
+   ],
+   "say": "Three men went on trial. Two walked free. One, Cecil Swanland, got seven years. And the gold? Never found."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "prop": {
+    "type": "croyhook",
+    "pos": "left",
+    "size": 540,
+    "lit": true,
+    "look_cue": "copy",
+    "top": 880
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "lock",
+     "s": "pop"
+    },
+    {
+     "at": "copy",
+     "s": "ding"
+    }
+   ],
+   "say": "So a lock is only as safe as every copy of its key."
+  },
+  {
+   "type": "end",
+   "line": "A lock is only as safe as every copy of its key",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Three boxes of gold vanished from London's main airport in 1935. Nobody ever found them.\n\nIn March 1935 three boxes of gold waited in the Imperial Airways strongroom at Croydon Aerodrome, bound for Paris and Belgium: 6,000 gold sovereigns, gold bars and American gold dollars.\n\nThat night one guard was on duty. Just after 4 a.m. a plane arrived and he went out to meet it. The strongroom was locked.\n\nAt seven in the morning a clerk went to unlock the iron doors. They were already unlocked, and the room was empty.\n\nThe thieves had copies of the strongroom keys. A police interview in 1937 said they came from the airport's chief unloader.\n\nThree men went on trial. Two walked free. Cecil Swanland got seven years. The gold was never found.\n\nA lock is only as safe as every copy of its key.\n\nWho do you think had the gold?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldheist",
+  "#history",
+  "#truecrime",
+  "#london",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/sovereign-gold-weight/?utm_source=instagram&utm_medium=social&utm_campaign=tally-croydon-gold-1935",
+ "sources": [
+  "Wikipedia, Croydon Aerodrome robbery, opened 2 Jan 2027 (slot 5 builder, search then fetch): 'During the interwar years, Croydon Aerodrome was London's main airport.'; 'Three boxes of gold, bound for Paris and Belgium, had been transferred to the strong room of Imperial Airways earlier that day.'; Francis Johnson 'was the sole security guard at the aerodrome'; 'He was asleep until shortly after 4 am, when a German aircraft arrived. He then left the terminal to receive the flight. At that time, the vault was locked.'; 'At seven in the morning a clerk named Ashton went into the strong room ... found they were unlocked and the room was empty.'; 'replicas of the strong room keys were obtained from the chief unloader, Burtwell Peters' (police interview of Mazzarda, 1937); 'Mazzarda and O'Brien were acquitted.'; 'Swanland was sentenced to seven years imprisonment'; 'the gold was never found.' https://en.wikipedia.org/wiki/Croydon_Aerodrome_robbery",
+  "Hawera Star (Papers Past), 7 March 1935, Gold worth £20,000 stolen, opened 2 Jan 2027: 'Three boxes were stolen. The first contained 6000 sovereigns, the second gold bars and the third American gold dollars.' https://paperspast.natlib.govt.nz/newspapers/HAWST19350307.2.53",
+  "Historic Croydon Airport Trust, Gold bullion robbery 1935 part II, opened 2 Jan 2027: 'copies of the strong room keys from Burtwell Peters, the chief unloader at the Aerodrome'; 'Cecil Swanland, a forty-seven years old artist ... was sentenced to seven years' penal servitude by the Recorder of Croydon'; 'Two other men originally charged had been discharged at different stages of the trial.' https://www.historiccroydonairport.org.uk/?p=1536",
+  "Londonist, Croydon Airport (Jan 2016), opened 2 Jan 2027: 'it only had one guard then, and he was busy elsewhere.'; 'The gold was never found and only one suspect was ever jailed.' https://londonist.com/2016/01/croydonairport"
+ ]
+}

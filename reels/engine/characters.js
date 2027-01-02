@@ -3387,6 +3387,24 @@ function prop(type, label) {
         `<g class="gbnot" opacity="0"><rect x="22" y="330" width="356" height="70" rx="16" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="378" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF" textLength="310" lengthAdjust="spacingAndGlyphs">ONLY THE CORNERS</text></g>` +
         `<g class="gblook" opacity="0"><rect x="32" y="330" width="336" height="70" rx="35" fill="#F0C75A" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="378" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C" textLength="280" lengthAdjust="spacingAndGlyphs">ONE TEST, ONE SPOT</text></g>`;
     })(),
+    croyhook: (() => {
+      // hook and loop prop (199.json): see the croydon block in template.html. From frame 1: an open iron strongroom with three GOLD bullion boxes glowing inside; on gone_cue the boxes whoosh out of the room and leave dashed outlines; on never_cue a flash, a shake and a red NEVER FOUND stamp. lit (the loop): the iron doors shut with a key in the lock; on look_cue a second key (a copy) slides out of it and an EVERY COPY OF THE KEY pill pops. Generic drawing, no airline name or logo
+      const ok = typeof cyCrate === "function" && typeof cyKey === "function";
+      return `<defs><radialGradient id="pcyh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><linearGradient id="pcyd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A626E"/><stop offset=".5" stop-color="#8A929E"/><stop offset="1" stop-color="#4A525E"/></linearGradient><clipPath id="pcyc"><rect x="70" y="70" width="300" height="260"/></clipPath></defs>` +
+        `<g class="cyhall">` +
+        `<rect x="40" y="40" width="360" height="310" rx="10" fill="#3A3E46" stroke="#1B1E24" stroke-width="6"/>` +
+        `<rect x="70" y="70" width="300" height="260" fill="#1A1C22"/><path d="M70 300 L370 300" stroke="#2A2E36" stroke-width="4"/>` +
+        `<ellipse class="cyhglow" cx="220" cy="230" rx="150" ry="110" fill="url(#pcyh)" opacity=".6"/>` +
+        `<g class="cyhdash" opacity="0">` + [[160, 270], [280, 270], [220, 200]].map(([x, y]) => `<rect x="${x - 52}" y="${y - 36}" width="104" height="72" fill="none" stroke="#F0C75A" stroke-width="4" stroke-dasharray="12 9"/>`).join("") + `</g>` +
+        `<g clip-path="url(#pcyc)">` + [[160, 270], [280, 270], [220, 200]].map(([x, y], k) => `<g class="cyhc" data-x="${x}" data-y="${y}" transform="translate(${x} ${y})">${ok ? cyCrate(104, "GOLD", k === 2) : ""}</g>`).join("") + `</g>` +
+        `<g class="cyhopen"><path d="M70 70 L20 40 L20 380 L70 330 Z" fill="url(#pcyd)" stroke="#1B1E24" stroke-width="6" stroke-linejoin="round"/>` + [110, 200, 290].map(y => `<circle cx="34" cy="${y}" r="6" fill="#2A2E36"/>`).join("") + `</g>` +
+        `<g class="cyhclosed" opacity="0"><rect x="70" y="70" width="150" height="260" fill="url(#pcyd)" stroke="#1B1E24" stroke-width="6"/><rect x="220" y="70" width="150" height="260" fill="url(#pcyd)" stroke="#1B1E24" stroke-width="6"/>` + [110, 200, 290].map(y => `<circle cx="90" cy="${y}" r="6" fill="#2A2E36"/><circle cx="350" cy="${y}" r="6" fill="#2A2E36"/>`).join("") +
+        `<circle cx="220" cy="200" r="30" fill="#2A2E36" stroke="#F0C75A" stroke-width="4"/><path d="M214 192 a6 6 0 1 1 12 0 l4 22 h-20z" fill="#0E1014"/>` +
+        `<g class="cyhkey" transform="translate(300 200)">${ok ? cyKey("#C9CFD8", 170) : ""}</g><g class="cyhcopy" opacity="0">${ok ? cyKey("#F0C75A", 170) : ""}</g></g>` +
+        `<rect class="cyhflash" x="20" y="40" width="380" height="340" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="cyhst" opacity="0"><g transform="rotate(-8)"><rect x="-150" y="-46" width="300" height="92" rx="14" fill="#FBF7EE" opacity=".95"/><rect x="-142" y="-38" width="284" height="76" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/><text y="17" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#D63A32" textLength="250" lengthAdjust="spacingAndGlyphs">NEVER FOUND</text></g></g>` +
+        `<g class="cyhpill" opacity="0"><rect x="10" y="240" width="400" height="70" rx="35" fill="#F0C75A" stroke="#FFFFFF" stroke-width="6"/><text x="210" y="288" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C" textLength="350" lengthAdjust="spacingAndGlyphs">EVERY COPY OF THE KEY</text></g>`;
+    })(),
     yakhook: (() => {
       // hook and loop prop (194.json): see the yakgold block in template.html. From frame 1: a grey cargo plane lifts off a winter runway with its rear door hanging open and gold bars already tumbling out; on open_cue the door swings wide with a flash; on gold_cue the falling bars flare; on out_cue the bars hit the runway and a red FELL OUT stamp thumps down. lit: the plane is gone and the bars lie on the runway (payoff). Generic drawing, no airline name or logo
       const G = "url(#pykg)", ok = typeof ykPlane === "function" && typeof ykBar === "function";
@@ -3981,4 +3999,34 @@ function vkHoardPic(G, w, h) { // the hoard in a freshly dug hole, as a photo; c
     '<ellipse cx="0" cy="30" rx="170" ry="100" fill="#7A5230"/><ellipse cx="0" cy="40" rx="130" ry="70" fill="#3A2414"/>' +
     [[-70, 50], [-30, 70], [20, 64], [60, 44], [-50, 20], [40, 80], [0, 40], [80, 70], [-90, 70]].map(([x, y]) => '<g transform="translate(' + x + ' ' + y + ')">' + vkCoin(14, "", true) + '</g>').join("") +
     '<g transform="translate(-20 10) scale(.45)">' + vkRing(G) + '</g><g transform="translate(60 0) scale(.42)">' + vkBracelet(G) + '</g><g transform="translate(-86 0) scale(.3)">' + vkIngot() + '</g></g>';
+}
+function cyCrate(w, lab, lit) { // 1930s wooden bullion box, front face centred on 0,0, about w wide; lab: stencil text (GOLD)
+  w = w || 120; const h = w * .68, sw = Math.max(2, w * .035).toFixed(1), a = -w / 2, t = -h / 2, d = w * .16;
+  return '<g>' + (lit ? '<ellipse rx="' + (w * .85) + '" ry="' + (w * .6) + '" fill="#FFE27A" opacity=".25"/>' : '') +
+    '<path d="M' + a + ' ' + t + ' L' + (a + d) + ' ' + (t - d * .7) + ' L' + (-a + d) + ' ' + (t - d * .7) + ' L' + (-a) + ' ' + t + 'Z" fill="#C89A5A" stroke="#4A2E14" stroke-width="' + sw + '" stroke-linejoin="round"/>' +
+    '<path d="M' + (-a) + ' ' + t + ' L' + (-a + d) + ' ' + (t - d * .7) + ' L' + (-a + d) + ' ' + (-t - d * .7) + ' L' + (-a) + ' ' + (-t) + 'Z" fill="#7A5230" stroke="#4A2E14" stroke-width="' + sw + '" stroke-linejoin="round"/>' +
+    '<rect x="' + a + '" y="' + t + '" width="' + w + '" height="' + h + '" fill="#A8743C" stroke="#4A2E14" stroke-width="' + sw + '"/>' +
+    [1, 2].map(k => '<path d="M' + a + ' ' + (t + h * k / 3).toFixed(1) + ' L' + (-a) + ' ' + (t + h * k / 3).toFixed(1) + '" stroke="#6A4420" stroke-width="' + (w * .02).toFixed(1) + '"/>').join("") +
+    '<rect x="' + (a + w * .06) + '" y="' + t + '" width="' + (w * .07) + '" height="' + h + '" fill="#3A3E46"/><rect x="' + (-a - w * .13) + '" y="' + t + '" width="' + (w * .07) + '" height="' + h + '" fill="#3A3E46"/>' +
+    (lab ? '<text x="0" y="' + (h * .12).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (w * .24).toFixed(1) + '" fill="#2A1A0A" letter-spacing="' + (w * .02).toFixed(1) + '">' + lab + '</text>' : '') + '</g>';
+}
+function cyKey(col, w) { // old strongroom key, horizontal, bow on the left, centre 0,0, about w wide
+  w = w || 200; const c = col || "#9AA2AE", k = w / 200, sw = (4 * k).toFixed(1);
+  return '<g transform="scale(' + k.toFixed(3) + ')"><circle cx="-66" cy="0" r="34" fill="none" stroke="' + c + '" stroke-width="18"/><circle cx="-66" cy="0" r="34" fill="none" stroke="#2A2E36" stroke-width="3" opacity=".6"/>' +
+    '<rect x="-34" y="-8" width="130" height="16" rx="6" fill="' + c + '" stroke="#2A2E36" stroke-width="' + (4).toFixed(1) + '"/>' +
+    '<path d="M60 8 L60 34 L74 34 L74 20 L84 20 L84 38 L98 38 L98 8 Z" fill="' + c + '" stroke="#2A2E36" stroke-width="4" stroke-linejoin="round"/></g>';
+}
+function cyPlane(s) { // generic 1930s four-engine biplane airliner, side view facing right, centre 0,0, about 440 wide at s=1. No airline name or logo
+  s = s || 1;
+  return '<g transform="scale(' + s + ')">' +
+    '<path d="M-200 -10 L-232 -96 L-200 -96 L-150 -20 Z" fill="#C9CFD8" stroke="#2A3444" stroke-width="6" stroke-linejoin="round"/>' +
+    '<path d="M-150 -86 L210 -86 L214 -74 L-150 -74 Z" fill="#B8C0CC" stroke="#2A3444" stroke-width="5" stroke-linejoin="round"/>' +
+    [-100, 0, 110].map(x => '<path d="M' + x + ' -74 L' + (x + 10) + ' -20" stroke="#2A3444" stroke-width="5"/>').join("") +
+    '<path d="M-214 -10 Q-190 -34 -110 -34 L160 -34 Q214 -32 226 -6 Q232 14 214 24 L-120 24 Q-200 18 -214 -10 Z" fill="#E4E8EE" stroke="#2A3444" stroke-width="6" stroke-linejoin="round"/>' +
+    [-60, -20, 20, 60, 100].map(x => '<rect x="' + x + '" y="-24" width="24" height="18" rx="4" fill="#2A3A52"/>').join("") +
+    '<path d="M-120 10 L220 10" stroke="#1F3A68" stroke-width="7" opacity=".8"/>' +
+    '<path d="M-130 -4 L200 -4 L204 8 L-130 8 Z" fill="#B8C0CC" stroke="#2A3444" stroke-width="5" stroke-linejoin="round"/>' +
+    [-40, 140].map(x => '<g transform="translate(' + x + ' -46)"><rect x="-26" y="-12" width="56" height="24" rx="12" fill="#8A94A2" stroke="#2A3444" stroke-width="4"/><ellipse class="cyprop" cx="34" cy="0" rx="4" ry="30" fill="#C9CFD8" opacity=".6"/></g>').join("") +
+    '<path d="M-10 24 L-20 60 M40 24 L30 60" stroke="#2A3444" stroke-width="6"/><circle cx="-20" cy="66" r="14" fill="#1B1E24"/><circle cx="30" cy="66" r="14" fill="#1B1E24"/>' +
+    '<circle cx="-196" cy="30" r="8" fill="#1B1E24"/></g>';
 }
