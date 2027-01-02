@@ -296,3 +296,14 @@ Still waiting for a photo from the 30 Dec rejects: how-much-gold-can-you-keep-at
 
 ## Review 25, 2027-01-01T05:14Z
 New since review 24: 0. Every entry in build/data/article_images.json has alt_seen equal to its photo_id (145 entries). Today's "Article images" run (slot 11:17 Dhaka, 05:17Z) had not committed when this review ran; its replacements for bringing-gold-to-nepal, gold-rate-in-jaipur-today, how-to-buy-gold-in-ghana and the four 30 Dec slugs (how-much-gold-can-you-keep-at-home-in-india, how-to-buy-gold-bars, how-to-buy-gold-in-qatar, how-to-buy-krugerrands) go to review 26.
+
+## Review 26, 2027-01-02T05:20Z
+New since review 25: 3 photos from the 1 Jan "Article images" run (commit 374239c). Contact sheet of all 3 viewed.
+Kept 2, alt rewritten from what the photo shows and alt_seen set: bringing-gold-to-nepal (Pixabay 5043248, gold chains, ring and bangles on lace with leaves), how-to-buy-gold-in-ghana (Pixabay 618179, one raw nugget on blue cloth).
+Rejected 1 (file and entry deleted, id in image_rejects.json):
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| gold-price-2026 | Pixabay 1175531 | three rings with green, turquoise and red glass stones: coloured-stone jewellery, nothing to do with a gold price page | gold jewelry closeup (fallback) -> gold bars on dark table |
+
+Still waiting for a photo: gold-rate-in-jaipur-today, how-much-gold-can-you-keep-at-home-in-india, how-to-buy-gold-bars, how-to-buy-gold-in-qatar, how-to-buy-krugerrands (no photo found in the 1 Jan run). Today's 05:17Z run goes to review 27.
