@@ -1,1 +1,286 @@
-{}
+{
+ "id": "sample-198",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "rise",
+ "title": "Korean babies get pure gold on their first birthday",
+ "lesson": "In Korea a pure gold ring has long been a traditional gift on a baby's first birthday, given by family or friends to wish the baby good health and fortune. Each ring typically holds 1 don of 24 karat gold; the don is Korea's unit for weighing gold, 3.75 grams, and it originated in Japan. The custom traces back to Chinese immigrants who gave gold and silver rings as gifts. The ring is also a financial safety net, something to sell in times of hardship. These days most people give a half-don ring (about 1.9 grams). Rule: a one-don ring should weigh about 3.75 grams.",
+ "surprise": "A Korean baby's first-birthday ring is 24 karat gold weighed in a unit from Japan, the don of 3.75 grams, and it doubles as a safety net for hard times.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.3,
+   "wall": false,
+   "prop": {
+    "type": "dolhook",
+    "pos": "left",
+    "size": 600,
+    "cake_cue": "birthday",
+    "gold_cue": "gold!"
+   },
+   "title": "A first birthday gift of pure gold.",
+   "highlight": [
+    "pure",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Korea,",
+     "s": "whoosh"
+    },
+    {
+     "at": "birthday",
+     "s": "pop"
+    },
+    {
+     "at": "gold!",
+     "s": "impact"
+    }
+   ],
+   "say": "In Korea, the classic first birthday gift for a baby is a ring of pure gold!"
+  },
+  {
+   "type": "dolring",
+   "mode": "ask",
+   "title": "Why gold?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "why_cue": "why",
+   "much_cue": "much",
+   "sfx": [
+    {
+     "at": "why",
+     "s": "ding"
+    },
+    {
+     "at": "much",
+     "s": "pop"
+    }
+   ],
+   "say": "But why give a baby gold? And how much gold is in that tiny ring?"
+  },
+  {
+   "type": "dolring",
+   "mode": "party",
+   "title": "The first birthday gift",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "ring_cue": "give",
+   "health_cue": "health",
+   "fortune_cue": "fortune.",
+   "sfx": [
+    {
+     "at": "give",
+     "s": "whoosh"
+    },
+    {
+     "at": "health",
+     "s": "pop"
+    },
+    {
+     "at": "fortune.",
+     "s": "coin"
+    }
+   ],
+   "say": "Family or friends give it on the first birthday, to wish the baby good health and fortune."
+  },
+  {
+   "type": "dolring",
+   "mode": "pure",
+   "title": "How pure",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "k_cue": "24",
+   "purest_cue": "purest",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "24",
+     "s": "impact"
+    },
+    {
+     "at": "purest",
+     "s": "ding"
+    }
+   ],
+   "say": "It's 24 karat, the purest gold used in jewellery."
+  },
+  {
+   "type": "dolring",
+   "mode": "don",
+   "title": "Weighed in don",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "item_cue": "ring",
+   "g_cue": "3.75",
+   "japan_cue": "Japan.",
+   "sfx": [
+    {
+     "at": "ring",
+     "s": "whoosh"
+    },
+    {
+     "at": "3.75",
+     "s": "impact"
+    },
+    {
+     "at": "Japan.",
+     "s": "pop"
+    }
+   ],
+   "say": "Each ring usually holds one don. That's Korea's unit for weighing gold: 3.75 grams. It came from Japan."
+  },
+  {
+   "type": "dolring",
+   "mode": "origin",
+   "title": "Where the custom began",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "imm_cue": "Chinese",
+   "rings_cue": "silver",
+   "sfx": [
+    {
+     "at": "Chinese",
+     "s": "whoosh"
+    },
+    {
+     "at": "silver",
+     "s": "coin"
+    }
+   ],
+   "say": "And the ring custom? It traces back to Chinese immigrants, who gave gold and silver rings as gifts."
+  },
+  {
+   "type": "dolring",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "bless_cue": "blessing.",
+   "net_cue": "safety",
+   "hard_cue": "hard",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "blessing.",
+     "s": "ding"
+    },
+    {
+     "at": "safety",
+     "s": "impact"
+    },
+    {
+     "at": "hard",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist: it's not only a blessing. It's a safety net, gold to sell in hard times later in life."
+  },
+  {
+   "type": "dolring",
+   "mode": "check",
+   "title": "Check the weight",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "half_cue": "half-don",
+   "h_cue": "1.9",
+   "one_cue": "full",
+   "g_cue": "3.75",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "half-don",
+     "s": "whoosh"
+    },
+    {
+     "at": "1.9",
+     "s": "pop"
+    },
+    {
+     "at": "full",
+     "s": "whoosh"
+    },
+    {
+     "at": "3.75",
+     "s": "ding"
+    }
+   ],
+   "say": "These days, most people give a half-don ring instead. That's about 1.9 grams. A full one-don ring should weigh 3.75 grams."
+  },
+  {
+   "type": "end",
+   "line": "1 don of gold = 3.75 grams",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In Korea, a classic first birthday gift for a baby is a ring of pure gold.\n\nFamily or friends give it to wish the baby good health and fortune. Each ring usually holds one don of 24 karat gold. The don is Korea's unit for weighing gold, 3.75 grams, and it came from Japan. The custom traces back to Chinese immigrants who gave gold and silver rings as gifts. And the ring is more than a blessing: it is a safety net, gold to sell in hard times later in life.\n\nSave this: these days most people give a half-don ring, about 1.9 grams. A full one-don ring should weigh 3.75 grams.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#koreangold",
+  "#goldring",
+  "#firstbirthday",
+  "#korea",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-korea-dol-ring-don",
+ "sources": [
+  "Korea Herald, 'Golden chance to liquidate babies' gold rings?' (2 May 2024; searched, then fetched by the slot 4 builder 2027-01-02): 'Each ring typically contains 1 \"don\" (3.75 grams) of 24-karat gold.'; 'Don is the unit used for measuring gold in Korea, originating from Japan.'; 'The tradition began in the early 20th century after Chinese immigrants to Korea gave gold and silver rings or bracelets as gifts.'; 'symbolizing prosperity and providing a financial safety net for the baby in case of emergency'; slimmer rings of half a don. https://www.koreaherald.com/article/3382859",
+  "Korea Times, 'Soaring price makes traditional gold ring gift for babies more difficult' (6 Nov 2023; fetched 2027-01-02): 'A pure gold ring has long been a traditional gift in Korea, given on the occasion of a baby's first birthday, a blessing of health and security for the infant.'; '24-karat, the purest form of gold used in jewelry'; 'an average baby ring weighs 3.75 grams'. https://www.koreatimes.co.kr/economy/20231106/soaring-price-makes-traditional-gold-ring-gift-for-babies-more-difficult",
+  "Korea Times, 'Soaring gold prices threaten Korea's first birthday ring tradition' (24 Apr 2025; fetched 2027-01-02): 'Traditionally, it has been given by family or friends to wish a baby good health and fortune on their first birthday.'; 'It also serves as a financial safety net later in life, something to sell in times of hardship.'; 'The custom of giving gold rings on a baby's first birthday traces back to Chinese immigrants'; 'one don (a traditional unit of gold weighing 3.75 grams)'; 'These days, most people opt for a half-don gold ring instead of a full one.' https://www.koreatimes.co.kr/economy/others/20250424/soaring-gold-prices-threaten-koreas-first-birthday-ring-tradition",
+  "Arithmetic: half of 3.75 g = 1.875 g, said as 'about 1.9 grams'. The sources disagree on when the custom began (early 20th century vs the Joseon Dynasty), so the reel gives no date. No prices used."
+ ]
+}

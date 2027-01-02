@@ -3364,6 +3364,17 @@ function prop(type, label) {
         `<g class="twdust">` + Array.from({ length: 5 }, (_, j) => `<circle cx="${40 + j * 26}" cy="${318 - (j % 2) * 14}" r="${12 + j * 3}" fill="#E9D3A8" opacity="0"/>`).join("") + `</g>` +
         `<g class="twtab" opacity="0">${typeof tlTablet === "function" ? tlTablet(200, 130, [["AURUM", 30], ["TOLOSANUM", 22]]) : ""}</g>`;
     })(),
+    dolhook: (() => {
+      // hook prop (198.json): a birthday cake with a numeral 1 candle beside a red cushion holding a plain gold baby ring, from frame 1; on cake_cue the candle flame flares and the cake bounces; on gold_cue the ring flashes, sparkles burst and a 24K PURE GOLD pill lands
+      const ok = typeof drRing === "function";
+      return `<defs><linearGradient id="pdrg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pdrh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="drglow" cx="250" cy="230" rx="170" ry="150" fill="url(#pdrh)" opacity=".55"/>` +
+        `<g class="drcake"><g transform="translate(96 250)">${ok ? drCake(.62) : ""}</g></g>` +
+        `<g class="drall"><ellipse cx="262" cy="300" rx="112" ry="30" fill="#7A1A14"/><ellipse cx="262" cy="290" rx="112" ry="34" fill="#B3261E" stroke="#5A1410" stroke-width="5"/>` +
+        `<g class="drring"><g transform="translate(262 236)">${ok ? drRing("url(#pdrg)", 70, 24) : ""}</g></g>` +
+        `<g class="drspark" opacity="0">` + [[180, 160], [350, 170], [262, 130], [330, 250], [190, 250]].map(p => `<path transform="translate(${p[0]} ${p[1]})" d="M0 -16 l5 11 l11 5 l-11 5 l-5 11 l-5 -11 l-11 -5 l11 -5z" fill="#FFFFFF"/>`).join("") + `</g></g>` +
+        `<g class="drpill" opacity="0"><rect x="60" y="334" width="280" height="62" rx="31" fill="#F0C75A" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="376" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1B120C">24K PURE GOLD</text></g>`;
+    })(),
     gbrickhook: (() => {
       // hook and loop prop (196.json): a big gold brick glowing from frame 1 with a $10,000 price tag swinging in on price_cue; on corner_cue the body turns grey (worthless), only the corners stay gold, with a flash, a shake and a red ONLY THE CORNERS stamp; lit: grey body from frame 1, corners pulse on look_cue and a ONE TEST, ONE SPOT pill pops (the loop)
       const ok = typeof gbBrick === "function";
@@ -3869,6 +3880,23 @@ function tlBoat() { // small sailing boat facing right, waterline centre 0,0, ab
 }
 
 /* ---------- yakgold (194.json): 15 March 2018, a cargo plane's door flew open on take-off from Yakutsk and gold bars fell out. Generic drawings only: a plain grey four-engine cargo plane with no airline name, no logo and no registration; plain gold bars with no refiner's stamp; no police insignia ---------- */
+function drRing(G, r, w, op) { // a plain gold baby ring seen at an angle, centred on 0,0, r = outer half width, w = band width (198.json dol ring)
+  const ry = r * .62;
+  return '<g' + (op != null ? ' opacity="' + op + '"' : '') + '><ellipse rx="' + r + '" ry="' + ry + '" fill="none" stroke="#5E3F0A" stroke-width="' + (w + 10) + '"/><ellipse rx="' + r + '" ry="' + ry + '" fill="none" stroke="' + G + '" stroke-width="' + w + '"/>' +
+    '<path d="M' + (-r * .86) + ' ' + (ry * .44) + ' Q0 ' + (ry * 1.18) + ' ' + (r * .86) + ' ' + (ry * .44) + '" fill="none" stroke="#8A5E12" stroke-width="' + (w * .32) + '" opacity=".55" stroke-linecap="round"/>' +
+    '<path d="M' + (-r * .82) + ' ' + (-ry * .5) + ' Q' + (-r * .3) + ' ' + (-ry * 1.08) + ' ' + (r * .32) + ' ' + (-ry * 1.02) + '" fill="none" stroke="#FFFFFF" stroke-width="' + (w * .26) + '" opacity=".7" stroke-linecap="round"/></g>';
+}
+function drCake(k) { // a plain birthday cake with a blue numeral 1 candle; <g class="drflame"> is the flame (198.json)
+  return '<g transform="scale(' + (k || 1) + ')"><ellipse cx="0" cy="62" rx="120" ry="16" fill="#1B120C" opacity=".3"/><rect x="-100" y="-36" width="200" height="96" rx="16" fill="#FFF2E0" stroke="#2A2118" stroke-width="6"/>' +
+    '<path d="M-100 -12 Q-84 14 -66 -8 Q-50 16 -33 -8 Q-16 16 0 -8 Q16 16 33 -8 Q50 16 66 -8 Q84 14 100 -12 L100 -20 Q100 -36 84 -36 L-84 -36 Q-100 -36 -100 -20 Z" fill="#F4A6B8" stroke="#2A2118" stroke-width="5" stroke-linejoin="round"/>' +
+    '<circle cx="-60" cy="26" r="7" fill="#E5534B"/><circle cx="0" cy="34" r="7" fill="#2FA36B"/><circle cx="60" cy="26" r="7" fill="#3A7BD5"/>' +
+    '<text x="0" y="-44" text-anchor="middle" font-family="Inter" font-weight="900" font-size="96" fill="#3A7BD5" stroke="#1F3A68" stroke-width="5" paint-order="stroke">1</text>' +
+    '<g class="drflame"><path d="M0 -168 Q16 -146 10 -132 Q0 -122 -10 -132 Q-16 -146 0 -168 Z" fill="#FFB020" stroke="#C2410C" stroke-width="3"/><path d="M0 -152 Q6 -142 3 -136 Q0 -132 -3 -136 Q-6 -142 0 -152 Z" fill="#FFF2B0"/></g></g>';
+}
+function drBox(G, k) { // a small red ring box with a gold ring sitting in it (198.json)
+  return '<g transform="scale(' + (k || 1) + ')"><rect x="-56" y="-6" width="112" height="60" rx="10" fill="#B3261E" stroke="#5A1410" stroke-width="5"/><rect x="-44" y="-2" width="88" height="20" rx="8" fill="#7A1A14"/>' +
+    '<g transform="translate(0 -12)">' + drRing(G, 30, 11) + '</g></g>';
+}
 function gbBrick(G, w, txt) { // 3D gold brick, front face centred on 0,0, about w wide; <g class="gblead"> is the grey worthless body that leaves only the corners gold (196.json)
   w = w || 200; const h = w * .45, d = w * .2, e = w * .16, c = w * .17, cy = c * .8, a = -w / 2, b = w / 2, t = -h / 2, u = h / 2, sw = Math.max(2, w * .018).toFixed(1);
   const P = (pts) => pts.map(p => p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" L");
