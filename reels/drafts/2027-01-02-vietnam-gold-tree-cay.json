@@ -104,6 +104,7 @@
    "type": "number",
    "label": "One cây, one lượng, one tael",
    "value": 37.5,
+   "decimals": 1,
    "suffix": " g",
    "sub": "of gold. About 1.2 troy ounces.",
    "cue": "37.5",
