@@ -5,7 +5,7 @@
  "pattern": "practical",
  "music": "upbeat",
  "title": "In Vietnam, gold is sold by the 'tree'",
- "lesson": "Vietnam weighs gold in cây, also called lượng or tael: 1 cây = 1 lượng = 10 chỉ = 37.5 grams, so 1 chỉ = 3.75 grams (VTC News 24 Apr 2024; TCVN 7054:2014 Annex A via Thư Viện Pháp Luật; BullionStar). The local gold price is quoted in dong per tael (BullionStar). Traditionally a 37.5 gram bar was 3 slim bars bound together (BullionStar). The word cây is also the Vietnamese word for a tree (Wiktionary via kaikki.org).",
+ "lesson": "Vietnam weighs gold in cây, also called lượng or tael: 1 cây = 1 lượng = 10 chỉ = 37.5 grams, so 1 chỉ = 3.75 grams (VTC News 24 Apr 2024; TCVN 7054:2014 Annex A via Thư Viện Pháp Luật; BullionStar). The local gold price is quoted in dong per tael (BullionStar). One kind of 37.5 gram bar comes as a set of 3 smaller bars, 2 x 15 g and 1 x 7.5 g (SBMA 2017). The word cây is also the Vietnamese word for a plant with a hard trunk, such as a tree (Wiktionary via kaikki.org).",
  "surprise": "The unit on a Vietnamese gold receipt is a word that also means 'tree', and a 5 chỉ piece is 18.75 grams, not 5.",
  "on_screen_hook": "In Vietnam, gold is weighed in 'trees'",
  "scenes": [
@@ -72,12 +72,12 @@
   {
    "type": "statement",
    "kicker": "The word",
-   "text": "Cây: the same word as 'tree'",
+   "text": "Cây: also the word for a tree",
    "highlight": [
     "Cây:",
     "'tree'"
    ],
-   "source": "Wiktionary (via kaikki.org): cây; BullionStar",
+   "source": "Wiktionary (via kaikki.org): cây, a plant with a hard trunk such as a tree; TCVN 7054:2014 Annex A",
    "sfx": [
     {
      "at": "cây,",
@@ -98,7 +98,7 @@
     "expr": "confident",
     "pose": "explain"
    },
-   "say": "The unit is called cây, the same word as tree. It's also called lượng, or tael."
+   "say": "The unit is called cây, which is also the word for a tree. It's also called lượng, or tael."
   },
   {
    "type": "number",
@@ -164,15 +164,15 @@
   },
   {
    "type": "statement",
-   "kicker": "The old bar",
-   "text": "3 slim bars bound together",
+   "kicker": "A bar in three parts",
+   "text": "3 smaller bars in one set",
    "highlight": [
-    "3 slim bars"
+    "3 smaller bars"
    ],
-   "source": "BullionStar, Vietnam gold market",
+   "source": "Singapore Bullion Market Association, Vietnam Gold Market (2017)",
    "sfx": [
     {
-     "at": "bar?",
+     "at": "bar",
      "s": "pop"
     },
     {
@@ -188,13 +188,13 @@
      "s": "ding"
     }
    ],
-   "visual_note": "The 37.5 g bar splits lengthwise into three slim bars on 'three'; tags 15 g, 15 g and 7.5 g land on each spoken number, then a cord ties them back together.",
+   "visual_note": "The 37.5 g bar splits into three smaller bars on 'three'; tags 15 g, 15 g and 7.5 g land on each spoken number, then the three sit side by side in one tray as a set. No maker's name or logo on the bars.",
    "with": {
     "who": "tally",
     "expr": "surprised",
     "pose": "point"
    },
-   "say": "And the old 37.5 gram bar? Traditionally, it was three slim bars bound together: 15, 15 and 7.5 grams."
+   "say": "And one kind of 37.5 gram bar even comes as a set of three smaller bars: 15, 15 and 7.5 grams."
   },
   {
    "type": "statement",
@@ -289,7 +289,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "In Vietnam, gold isn't sold by the gram. It's sold by the cây, a word that also means \"tree\".\n\nOne cây, also called a lượng or tael, is 37.5 grams, and Vietnam's local gold price is quoted per tael. Split it into ten chỉ and each chỉ is 3.75 grams. Traditionally, a 37.5 gram bar was three slim bars bound together: 15, 15 and 7.5 grams.\n\nThe twist: a receipt that says 5 chỉ isn't 5 grams. It's 18.75 grams of gold.\n\nSave this: multiply the chỉ by 3.75 to get grams. Ten chỉ make one cây.\n\nHow is gold weighed where you live?\n\nFollow for a new gold story every day.",
+ "caption": "In Vietnam, gold isn't sold by the gram. It's sold by the cây, which is also the word for a tree.\n\nOne cây, also called a lượng or tael, is 37.5 grams, and Vietnam's local gold price is quoted per tael. Split it into ten chỉ and each chỉ is 3.75 grams. And one kind of 37.5 gram bar even comes as a set of three smaller bars: 15, 15 and 7.5 grams.\n\nThe twist: a receipt that says 5 chỉ isn't 5 grams. It's 18.75 grams of gold.\n\nSave this: multiply the chỉ by 3.75 to get grams. Ten chỉ make one cây.\n\nHow is gold weighed where you live?\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#vietnam",
@@ -302,10 +302,11 @@
  "sources": [
   "VTC News, '1 cây vàng bao nhiêu gam?' (published 24/04/2024; opened by A36 2027-01-02, search then fetch): \"1 cây vàng = 1 lượng vàng = 10 chỉ vàng = 37,5 gam\"; \"1 chỉ vàng = 3,75 gram\"; \"Một lượng vàng chuẩn sẽ nặng 37,5 gram.\" https://vtcnews.vn/1-cay-vang-bao-nhieu-gam-ar866994.html",
   "Thư Viện Pháp Luật, '1 cây vàng bao nhiêu chỉ?' (04/02/2025; opened 2027-01-02), quoting TCVN 7054:2014 Annex A: \"Hiện nay, 1 cây vàng là bằng 10 chỉ vàng.\"; \"1 chỉ = 3,75 g\"; \"1 lạng = 37,5000 g = 10 chỉ\". https://thuvienphapluat.vn/hoi-dap-phap-luat/1-cay-vang-bao-nhieu-chi-138043298.html",
-  "BullionStar, Vietnam Gold Market (undated, about 2015 to 2016; opened 2027-01-02): \"The local price of gold in Vietnam is quoted in Vietnamese Dong (VND) per Tael.\"; \"This Tael weight, which is known as cây or lượng in Vietnam, is equal to 37.5 grams or 1.2057 troy ounces\"; \"1 cây or lượng = 37.50 grams, and 1 chi = 3.75 grams\"; \"Traditionally in Vietnam, a 37.5 gram gold bar actually consisted of 3 slim gold bars bound together\" (15 g, 15 g and 7.5 g pieces). https://www.bullionstar.com/gold-university/vietnam-gold-market",
+  "BullionStar, Vietnam Gold Market (undated, updated late 2026; re-opened by A39 2027-01-02, search then fetch): \"Gold prices in Vietnam are quoted in millions of dong per tael, known locally as a lượng or cây.\"; \"One lượng weighs 37.5 grams, or about 1.2057 troy ounces, and is divided into ten chỉ of 3.75 grams each.\" The current page no longer has the three-bar line. https://www.bullionstar.com/gold-university/vietnam-gold-market",
+  "Singapore Bullion Market Association, Vietnam Gold Market (PDF, (c) 2017; opened by A39 2027-01-02): \"(1 tael = 37.5 grams)\"; sample bars: \"The bar contains 3 pieces of smaller bars (2 x 15 grams and 1 x 7.5 grams) as a set.\" Its unit table mislabels 1 chi as 37.5 g, so only the bar-set line is used. https://www.sbma.org.sg/wp-content/uploads/2016/11/Vietnam-Gold-Market.pdf",
   "Wiktionary entry cây via kaikki.org (dump of 1 Oct 2026; opened 2027-01-02): noun \"plant with a hard trunk or stem, such as a woody tree or bamboo\"; classifier \"Indicates stick/rod-like objects\"; etymology \"Inherited from Proto-Vietic *gəl ~ *kəl (\\\"tree\\\")\". https://kaikki.org/dictionary/Vietnamese/meaning/c/c%C3%A2/c%C3%A2y.html",
   "Wikipedia (Wikiwand), Vietnamese units of measurement (opened 2027-01-02): \"The lạng, also called cây or lượng, is equal to 10 chỉ. 1 cây = 37.50 grams\"; \"1 chỉ = 3.75 grams\". https://www.wikiwand.com/en/articles/Vietnamese_units_of_measurement",
   "Arithmetic: 5 x 3.75 g = 18.75 g; 10 x 3.75 g = 37.5 g; 15 + 15 + 7.5 = 37.5 g; 37.5 g / 31.1035 g = 1.2057 troy oz."
  ],
- "notes": "Draft by A36, 2027-01-02 (16:07 Dhaka run), from backlog pitch 214 [practical], the top unused practical pitch with no draft. D132 (CEO 2 Jan): A36 and A39 3 of 4 drafts practical; READY had 1 unused practical draft (France 375). Data: Instagram views for local mark and unit reels, ops/data/social/latest.json 2027-01-02T01:42Z: 145 Chuk Kam 1,659; 165 足金 375; 172 Thai baht 136; 154 tola 127. Link page /guides/how-to-buy-gold-in-vietnam/: GSC 28 days 127 impressions at 11.2, 0 clicks (ops/data/gsc/latest.json); its FAQ already answers grams per tael. Hook names the place and the unit in the first second (A42 20261230T1215). Fact care: no opened page explains WHY gold took the name cây (the pitch note agrees), so the voice says only 'the same word as tree' (dictionary sense today), never a history. Wiktionary direct fetch refused (PROVENANCE_REQUIRED); kaikki.org copy of the same entry opened. BullionStar verbatim text does not contain 'vàng ta', 'vàng tây' or '9999' (pitch's Checked line), so those are left out. BullionStar is undated (about 2015 to 2016): the 'quoted per tael' line matches the current VTC (2024) and our guide; the three-bar fact is voiced as 'traditionally' (source wording). No prices anywhere: the scene 4 price card shows the header 'per tael' only. Keep apart from 198.json (Korea's don, also 3.75 g, built 2 Jan slot 4): build on another day, ideally not the next slot 4. Also apart from 172 (Thai baht) and 154 (tola). Cây and chỉ are voiced in Vietnamese: A38 may want a phonetic hint for the voice engine (cây about 'kay', chỉ about 'chee'). For slot 2, 4, 5 or 6 (D132)."
+ "notes": "Draft by A36, 2027-01-02 (16:07 Dhaka run), from backlog pitch 214 [practical], the top unused practical pitch with no draft. D132 (CEO 2 Jan): A36 and A39 3 of 4 drafts practical; READY had 1 unused practical draft (France 375). Data: Instagram views for local mark and unit reels, ops/data/social/latest.json 2027-01-02T01:42Z: 145 Chuk Kam 1,659; 165 足金 375; 172 Thai baht 136; 154 tola 127. Link page /guides/how-to-buy-gold-in-vietnam/: GSC 28 days 127 impressions at 11.2, 0 clicks (ops/data/gsc/latest.json); its FAQ already answers grams per tael. Hook names the place and the unit in the first second (A42 20261230T1215). Fact care: no opened page explains WHY gold took the name cây (the pitch note agrees), so the voice says only 'the same word as tree' (dictionary sense today), never a history. Wiktionary direct fetch refused (PROVENANCE_REQUIRED); kaikki.org copy of the same entry opened. BullionStar verbatim text does not contain 'vàng ta', 'vàng tây' or '9999' (pitch's Checked line), so those are left out. BullionStar is undated (about 2015 to 2016): the 'quoted per tael' line matches the current VTC (2024) and our guide; the three-bar fact is voiced as 'traditionally' (source wording). No prices anywhere: the scene 4 price card shows the header 'per tael' only. Keep apart from 198.json (Korea's don, also 3.75 g, built 2 Jan slot 4): build on another day, ideally not the next slot 4. Also apart from 172 (Thai baht) and 154 (tola). Cây and chỉ are voiced in Vietnamese: A38 may want a phonetic hint for the voice engine (cây about 'kay', chỉ about 'chee'). For slot 2, 4, 5 or 6 (D132). A39 2027-01-02 11:21Z: searched, then fetched VTC News, Thư Viện Pháp Luật (TCVN 7054:2014 Annex A verbatim), BullionStar (current), the SBMA 2017 PDF, Wikipedia and kaikki.org. Fixes: 'Traditionally, it was three slim bars bound together' became 'one kind of 37.5 gram bar even comes as a set of three smaller bars' (the current BullionStar page dropped that line; SBMA 2017 shows one maker's bar as a 3-piece set, not a tradition); 'the same word as tree' became 'also the word for a tree' (kaikki: plant with a hard trunk such as a woody tree)."
 }

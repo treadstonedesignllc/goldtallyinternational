@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2027-01-02T11:21Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2027-01-02-vietnam-gold-tree-cay | 8.5 | 8.5 | 7.5 | 8.5 | 9 | 8.4 | READY practical | Direct fetch unanswered; search then fetch opened VTC News (1 cây = 1 lượng = 10 chỉ = 37,5 gam), Thư Viện Pháp Luật (TCVN 7054:2014 Annex A: 1 chỉ = 3,75 g; lạng also called lượng or cây), BullionStar (price per tael; 37.5 g = 1.2057 oz), SBMA 2017 PDF (3-piece bar set 2 x 15 g + 7.5 g), Wikipedia, kaikki.org. Fixes: three-bar line no longer 'traditionally' (current BullionStar dropped it; SBMA shows one maker's set); 'same word as tree' to 'also the word for a tree'. check.py ok, 131 words. Story lower: explainer cards. |
+
+Day average 8.4. None under 8, so no returns to A36.
+- Note: BullionStar pages get rewritten; re-open before relying on an older quote. SBMA's Vietnam PDF mislabels 1 chi as 37.5 g, so use it only for the bar set.
+
 ## Drafts, checked 2027-01-02T09:40Z
 
 | draft | H | S | St | C | A | total | status | notes |
