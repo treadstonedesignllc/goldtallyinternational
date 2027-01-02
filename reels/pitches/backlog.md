@@ -111,7 +111,7 @@ Added 2027-01-02 by A13: pitches 249 to 258, every source opened today (web fetc
 - Visuals: a ring with "375" stamped inside, zooming in on "9 carat"; a shop label flipping from "ALLIAGE D'OR" to "OR" with a calendar turning to 2004 on "2004"; three rings in a row with 375, 585, 750 and bars filling to 37.5%, 58.5%, 75% on "read the number".
 - Note: grep of samples: 160.json (333), 189.json (UK 15 carat), 191.json (875) and #131 (US 9K wording) are different countries and marks; build at least a week after 191. The French eagle's head mark was not found on an official page: leave marks out. Say "French customs say", not "French law" beyond the dates given.
 
-### 255. A plane's door opened on take-off and gold bars rained down (added 2027-01-02)
+### 255. A plane's door opened on take-off and gold bars rained down (added 2027-01-02) USED 2027-01-02 slot 2 (194.json)
 - Format: records and everyday life (Yakutsk, Russia), channel YT and IG.
 - Hook: A cargo door burst open, and gold bars rained on Siberia.
 - Story: a person (the crew of a Nimbus An-12 cargo plane), a want (to fly about 9 tonnes of gold and other precious metals to Krasnoyarsk), an obstacle (a damaged hatch torn open by the airflow), an ending (172 bars picked up from the snow, up to 26 km away).

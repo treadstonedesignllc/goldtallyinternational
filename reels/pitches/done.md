@@ -192,3 +192,4 @@
 - Your gold says 875. Britain has no hallmark for it (191.json, delivered 2027-01-01 slot 6)
 - A Roman general's gold vanished on the road (192.json, delivered 2027-01-01 slot 7)
 - Two men dug up Viking gold. Then they hid it (193.json, delivered 2027-01-02 slot 1)
+- IN PROGRESS 2027-01-02 slot 2: Gold bars rained from a plane over Siberia (pitch #255)
