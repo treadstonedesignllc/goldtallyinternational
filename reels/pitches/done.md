@@ -193,3 +193,4 @@
 - A Roman general's gold vanished on the road (192.json, delivered 2027-01-01 slot 7)
 - Two men dug up Viking gold. Then they hid it (193.json, delivered 2027-01-02 slot 1)
 - A plane's door flew open. Gold bars fell out (194.json, delivered 2027-01-02 slot 2)
+- IN PROGRESS 2027-01-02 slot 8: 916 on your gold isn't the hallmark (195.json)
