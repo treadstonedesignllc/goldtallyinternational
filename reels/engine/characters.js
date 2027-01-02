@@ -3347,6 +3347,18 @@ function prop(type, label) {
         `<g class="twdust">` + Array.from({ length: 5 }, (_, j) => `<circle cx="${40 + j * 26}" cy="${318 - (j % 2) * 14}" r="${12 + j * 3}" fill="#E9D3A8" opacity="0"/>`).join("") + `</g>` +
         `<g class="twtab" opacity="0">${typeof tlTablet === "function" ? tlTablet(200, 130, [["AURUM", 30], ["TOLOSANUM", 22]]) : ""}</g>`;
     })(),
+    gbrickhook: (() => {
+      // hook and loop prop (196.json): a big gold brick glowing from frame 1 with a $10,000 price tag swinging in on price_cue; on corner_cue the body turns grey (worthless), only the corners stay gold, with a flash, a shake and a red ONLY THE CORNERS stamp; lit: grey body from frame 1, corners pulse on look_cue and a ONE TEST, ONE SPOT pill pops (the loop)
+      const ok = typeof gbBrick === "function";
+      return `<defs><linearGradient id="pgbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pgbh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="gbglow" cx="200" cy="230" rx="205" ry="170" fill="url(#pgbh)" opacity=".6"/>` +
+        `<g class="gball"><ellipse cx="200" cy="318" rx="170" ry="20" fill="#1B120C" opacity=".35"/><g transform="translate(184 246)">${ok ? gbBrick("url(#pgbg)", 300, "") : ""}</g>` +
+        `<g class="gbcg" opacity="0">` + [[34, 178], [334, 178], [34, 314], [334, 314]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="34" fill="none" stroke="#FFF2B0" stroke-width="7"/>`).join("") + `</g>` +
+        `<rect class="gbflash" x="30" y="150" width="340" height="170" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="gbtag" opacity="0"><path d="M0 -70 L0 -8" stroke="#5E3F0A" stroke-width="5"/><rect x="-96" y="-10" width="192" height="70" rx="12" fill="#FBF3DE" stroke="#1B120C" stroke-width="5"/><circle cx="-74" cy="25" r="8" fill="#1B120C"/><text x="12" y="40" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#1B120C">$10,000</text></g>` +
+        `<g class="gbnot" opacity="0"><rect x="22" y="330" width="356" height="70" rx="16" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="378" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF" textLength="310" lengthAdjust="spacingAndGlyphs">ONLY THE CORNERS</text></g>` +
+        `<g class="gblook" opacity="0"><rect x="32" y="330" width="336" height="70" rx="35" fill="#F0C75A" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="378" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C" textLength="280" lengthAdjust="spacingAndGlyphs">ONE TEST, ONE SPOT</text></g>`;
+    })(),
     yakhook: (() => {
       // hook and loop prop (194.json): see the yakgold block in template.html. From frame 1: a grey cargo plane lifts off a winter runway with its rear door hanging open and gold bars already tumbling out; on open_cue the door swings wide with a flash; on gold_cue the falling bars flare; on out_cue the bars hit the runway and a red FELL OUT stamp thumps down. lit: the plane is gone and the bars lie on the runway (payoff). Generic drawing, no airline name or logo
       const G = "url(#pykg)", ok = typeof ykPlane === "function" && typeof ykBar === "function";
@@ -3840,6 +3852,22 @@ function tlBoat() { // small sailing boat facing right, waterline centre 0,0, ab
 }
 
 /* ---------- yakgold (194.json): 15 March 2018, a cargo plane's door flew open on take-off from Yakutsk and gold bars fell out. Generic drawings only: a plain grey four-engine cargo plane with no airline name, no logo and no registration; plain gold bars with no refiner's stamp; no police insignia ---------- */
+function gbBrick(G, w, txt) { // 3D gold brick, front face centred on 0,0, about w wide; <g class="gblead"> is the grey worthless body that leaves only the corners gold (196.json)
+  w = w || 200; const h = w * .45, d = w * .2, e = w * .16, c = w * .17, cy = c * .8, a = -w / 2, b = w / 2, t = -h / 2, u = h / 2, sw = Math.max(2, w * .018).toFixed(1);
+  const P = (pts) => pts.map(p => p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" L");
+  const L = "#8C9098", LT = "#A8ACB4", LS = "#6E727A";
+  return '<g>' +
+    '<path d="M' + P([[a, t], [b, t], [b + d, t - e], [a + d, t - e]]) + 'Z" fill="#FFE9A8" stroke="#8A5E12" stroke-width="' + sw + '" stroke-linejoin="round"/>' +
+    '<path d="M' + P([[b, t], [b + d, t - e], [b + d, u - e], [b, u]]) + 'Z" fill="#B07D22" stroke="#8A5E12" stroke-width="' + sw + '" stroke-linejoin="round"/>' +
+    '<path d="M' + P([[a, t], [b, t], [b, u], [a, u]]) + 'Z" fill="' + G + '" stroke="#8A5E12" stroke-width="' + sw + '" stroke-linejoin="round"/>' +
+    '<path d="M' + (a + w * .1).toFixed(1) + ' ' + (t + h * .2).toFixed(1) + ' L' + (b - w * .3).toFixed(1) + ' ' + (t + h * .2).toFixed(1) + '" stroke="#FFF6D0" stroke-width="' + (w * .03).toFixed(1) + '" stroke-linecap="round" opacity=".8"/>' +
+    '<g class="gblead" opacity="0">' +
+    '<path d="M' + P([[a + c, t], [b - c, t], [b - c + d, t - e], [a + c + d, t - e]]) + 'Z" fill="' + LT + '"/>' +
+    '<path d="M' + P([[b, t + cy], [b + d, t - e + cy], [b + d, u - e - cy], [b, u - cy]]) + 'Z" fill="' + LS + '"/>' +
+    '<path d="M' + P([[a + c, t], [b - c, t], [b, t + cy], [b, u - cy], [b - c, u], [a + c, u], [a, u - cy], [a, t + cy]]) + 'Z" fill="' + L + '" stroke="#5A5E66" stroke-width="' + sw + '" stroke-linejoin="round"/>' +
+    [[-.25, -.1], [.05, .15], [.28, -.18], [-.05, -.22]].map(([x, y]) => '<circle cx="' + (x * w).toFixed(1) + '" cy="' + (y * h * 1.6).toFixed(1) + '" r="' + (w * .018).toFixed(1) + '" fill="#6E727A"/>').join("") + '</g>' +
+    (txt ? '<text x="0" y="' + (h * .14).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (w * .15).toFixed(1) + '" fill="#6A4A0E" class="gbtxt">' + txt + '</text>' : '') + '</g>';
+}
 function ykBar(G, w, lit) { // plain gold bar seen from the side, centre 0,0, about w wide
   w = w || 60; const h = w * .42;
   return '<g>' + (lit ? '<ellipse rx="' + (w * .9) + '" ry="' + (w * .6) + '" fill="#FFE27A" opacity=".22"/>' : '') +
