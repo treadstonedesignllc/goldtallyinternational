@@ -38,7 +38,7 @@ guide("how-to-pay-zakat-on-gold-step-by-step", "How to pay zakat on gold: a step
 <li><strong>Gold you own.</strong> According to NZF, zakat is due only on wealth you own. Gold you keep safe for a relative is zakatable for its owner, not for you.</li>
 <li><strong>Stones.</strong> NZF says most scholars hold that no zakat is due on precious stones such as diamonds. Where jewellery is zakatable, count the gold weight only.</li>
 <li><strong>Gold plated items.</strong> NZF states that gold plated jewellery is not gold jewellery.</li>
-<li><strong>Jewellery you wear.</strong> The Hanafi school counts it. The majority view in the other schools is that jewellery worn for permissible personal use is exempt within customary limits. MUIS in Singapore, for example, treats worn jewellery as exempt unless it exceeds a customary amount of 860 g or was bought as an investment.</li>
+<li><strong>Jewellery you wear.</strong> The Hanafi school counts it. The majority view in the other schools is that jewellery worn for permissible personal use is exempt within customary limits. MUIS in Singapore, for example, treats worn jewellery as exempt unless it reaches a customary amount ('urf) of 860 g or is kept as an investment, in which case zakat is worked out on the total weight (fatwa last updated 21 February 2025).</li>
 <li><strong>Gold held for sale.</strong> Gold a jeweller or trader keeps as stock is zakatable trade goods, valued differently from personal gold. Our guide to <a href="/guides/how-to-pay-zakat-on-gold-business-stock/">zakat on jewellery shop stock</a> covers that case.</li>
 <li><strong>Savings in a bank in Pakistan.</strong> Banks in Pakistan deduct zakat at source on the first day of Ramadan from savings and PLS accounts holding the official nisab or more. That test looks at one account, not at all your wealth, so your own calculation still counts your gold and cash together. <a href="/guides/zakat-deduction-from-bank-accounts-in-pakistan/">Zakat deduction from bank accounts in Pakistan</a> gives the yearly figures.</li>
 </ul>
@@ -56,7 +56,7 @@ guide("how-to-pay-zakat-on-gold-step-by-step", "How to pay zakat on gold: a step
     ["MUIS (Singapore), investment gold", "86 g", "Not stated on the page used"],
     ["Gold Tally International calculator", "85 g", "595 g"],
 ], "Nisab figures used by zakat bodies")}
-<p>Sources: <a href="https://www.nzf.org.uk/nisab" rel="noopener" target="_blank">NZF nisab</a>, <a href="https://islamic-relief.org/nisab/" rel="noopener" target="_blank">Islamic Relief</a>, <a href="https://zakat.org/is-there-zakat-on-jewelry" rel="noopener" target="_blank">Zakat Foundation of America</a> and the <a href="https://www.muis.gov.sg/officeofthemufti/Fatwa/Zakat-On-Gold-Jewellery" rel="noopener" target="_blank">MUIS fatwa</a>. NZF notes the 85 g and 595 g opinion and suggests the silver nisab as the usual benchmark when gold is held with cash and other assets. Ask your scholar which to follow.</p>
+<p>Sources: <a href="https://www.nzf.org.uk/nisab" rel="noopener" target="_blank">NZF nisab</a>, <a href="https://islamic-relief.org/nisab/" rel="noopener" target="_blank">Islamic Relief</a>, <a href="https://zakat.org/is-there-zakat-on-jewelry" rel="noopener" target="_blank">Zakat Foundation of America</a> and the <a href="https://www.muis.gov.sg/officeofthemufti/Fatwa/Zakat-On-Gold-Jewellery" rel="noopener" target="_blank">MUIS fatwa</a>. NZF's nisab page advises using the silver nisab unless gold is your only asset. On 2 January 2027 it gave the gold nisab as £7,142.57, at £81.65 per gram, and the silver nisab as £589.71, at £0.96 per gram; these values change every day. Ask your scholar which nisab to follow.</p>
 
 <h2>Step 7: worked examples</h2>
 <p>These use our example price of {money(_pz)} per gram of pure gold, the 85 g gold nisab of {money(85 * _pz)}, and the 595 g silver nisab of {money(595 * SILVER / OZT)} at our example silver price of {money(SILVER)} per ounce. For the silver nisab on your own zakat date, use the <a href="/silver-price/">silver price today</a> per gram of pure silver.</p>
@@ -73,8 +73,9 @@ guide("how-to-pay-zakat-on-gold-step-by-step", "How to pay zakat on gold: a step
             ("Do I pay zakat on gold I am keeping for my daughter?", "Zakat is due on wealth you own. If the gold already belongs to your daughter, it is her wealth, not yours. Ask your scholar about gifts that have not yet been handed over.")],
       tools=[("/tools/zakat-on-gold-calculator/", "Zakat on Gold calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("Rate (lunar year)", "2.5%"), ("Rate (solar year, AAOIFI)", "2.577%"), ("Lunar year", "354 days")],
-      howto=_zk_steps, date="2026-12-09", cat="howto",
+      howto=_zk_steps, date="2026-12-09", updated="2027-01-02", cat="howto",
       sources=[('National Zakat Foundation (UK): nisab', 'https://www.nzf.org.uk/nisab'),
                ('Islamic Relief: nisab', 'https://islamic-relief.org/nisab/'),
                ('Zakat Foundation of America: is there zakat on jewelry?', 'https://zakat.org/is-there-zakat-on-jewelry'),
-               ('MUIS (Islamic Religious Council of Singapore), Office of the Mufti: fatwa on zakat on gold jewellery', 'https://www.muis.gov.sg/officeofthemufti/Fatwa/Zakat-On-Gold-Jewellery')])
+               ('MUIS (Islamic Religious Council of Singapore), Office of the Mufti: fatwa on zakat on gold jewellery', 'https://www.muis.gov.sg/officeofthemufti/Fatwa/Zakat-On-Gold-Jewellery'),
+               ('MUIS on Ask.gov: zakat on gold jewellery for use (uruf 860 g, nisab 86 g)', 'https://ask.gov.sg/muis/questions/clks0tqgp0085l90fedvjjcyx?from=topics')])

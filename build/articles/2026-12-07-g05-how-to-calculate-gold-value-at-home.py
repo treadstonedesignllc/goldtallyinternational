@@ -51,7 +51,7 @@ guide("how-to-calculate-gold-value-at-home", "How to Calculate Gold Value at Hom
     ["1 pennyweight (dwt)", "1.55517384 g", money(melt(1.55517384, 18))],
     ["1 grain (gr)", "0.06479891 g", money(melt(0.06479891, 18))],
 ], "Gold weight units in grams, with example values for 18K gold")}
-<p>In the United States, some buyers quote prices per pennyweight. A pennyweight is a twentieth of a troy ounce, so a price per pennyweight is the price per gram times 1.55517384. A 14K chain that weighs 7.5 dwt weighs 11.66 g (7.5 × 1.55517384), and holds 6.82 g of pure gold. At the example price, that is {money(melt(7.5 * 1.55517384, 14))}.</p>
+<p>In the United States, some buyers quote prices per pennyweight. A pennyweight is a twentieth of a troy ounce, or 24 grains, according to the NIST conversion chart, so a price per pennyweight is the price per gram times 1.55517384. A 14K chain that weighs 7.5 dwt weighs 11.66 g (7.5 × 1.55517384), and holds 6.82 g of pure gold. At the example price, that is {money(melt(7.5 * 1.55517384, 14))}.</p>
 
 <h2>Worked example: a ring with a stone</h2>
 <p>A stone counts in the scale reading but not in the gold value. Suppose an 18K ring weighs 6.2 g and a jeweller estimates the stone and its setting at 0.7 g. The gold weighs 5.5 g, and 5.5 × 0.75 = 4.125 g of pure gold. At the example price, the gold is worth {money(melt(5.5, 18))}, against {money(melt(6.2, 18))} if you had used the full 6.2 g. These figures are for illustration only. A buyer will make its own estimate, so ask what weight it deducted.</p>
@@ -70,7 +70,7 @@ guide("how-to-calculate-gold-value-at-home", "How to Calculate Gold Value at Hom
             ("How do I calculate gold value per pennyweight?", "Multiply the weight in pennyweight by 1.55517384 to get grams, then use the normal formula. One pennyweight is a twentieth of a troy ounce, according to NIST.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/gold-price/18k/", "18K gold price today")],
       keyfigs=[("Formula", "g × purity × price"), ("1 troy ounce", "31.1035 g"), ("1 tola", "11.6638 g")],
-      howto=_cv_steps, date="2026-12-07", cat="howto",
+      howto=_cv_steps, date="2026-12-07", updated="2027-01-02", cat="howto",
       sources=[("NIST Office of Weights and Measures: Conversion Factors for Precious Metal Sales (troy ounce, pennyweight, grain; 24K is 99.9% gold, 18K is 75%)", "https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf"),
                ("NIST Handbook 44 (2027), Appendix C: General Tables of Units of Measurement (avoirdupois ounce, grain)", "https://www.nist.gov/document/2027-hb-44-appendix-c"),
                ("UK Hallmarking Act 1973, Schedule 2: standards of fineness (375, 585, 750, 916, 990, 999)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules")])
