@@ -2281,6 +2281,23 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    nghook: (() => { // hook prop (197.json): see the norgold block in template.html. From frame 1: a snowy mountain road at night in 1940; a man in a fedora and spectacles (Haslund, faceless, no likeness) stands by a lorry piled with crates, one open crate glowing with gold bars; far behind, searchlights and a line of grey helmets; 1940 tag from frame 1; on gold_cue the bars flare; on hitler_cue the searchlights sweep past the lorry and a red HIDDEN stamp lands
+      const ok = typeof ngDefs === "function" && typeof dcMan === "function";
+      const fig = (who, arms, x, y, k, flip) => ok ? `<g transform="translate(${x} ${y}) scale(${flip ? -k : k} ${k})">${dcMan({ who, arms })}</g>` : "";
+      const bars = ok ? [[-30, 0], [0, 0], [30, 0], [-15, -12], [15, -12]].map(([x, y]) => `<g transform="translate(${x} ${y})">${dcBar(30)}</g>`).join("") : "";
+      return `<defs>${ok ? ngDefs("ngh") : ""}<clipPath id="nghc"><rect x="10" y="80" width="380" height="310" rx="36"/></clipPath></defs>` +
+        `<g clip-path="url(#nghc)"><rect x="10" y="80" width="380" height="310" fill="url(#ngnightngh)"/>` +
+        `<path d="M10 260 L70 170 L120 220 L190 140 L260 215 L320 160 L390 210 L390 300 L10 300Z" fill="#3A4660"/><path d="M60 185 L70 170 L82 186Z M178 158 L190 140 L204 160Z M308 176 L320 160 L334 178Z" fill="#E8EEF4"/>` +
+        `<g class="nghsl"><path d="M40 300 L120 110 L150 112Z" fill="#FFF6C8" opacity=".22"/><path d="M60 300 L10 120 L40 116Z" fill="#FFF6C8" opacity=".18"/></g>` +
+        `<g opacity=".9">${[30, 50, 70, 90, 110].map(x => `<g transform="translate(${x} 300)"><path d="M-7 0 L-6 -22 L6 -22 L7 0Z" fill="#2A2E36"/><path d="M-8 -22 Q0 -34 8 -22Z" fill="#4A4E54"/></g>`).join("")}</g>` +
+        `<rect x="10" y="300" width="380" height="100" fill="#DCE4EA"/><path d="M10 330 Q200 310 390 336" stroke="#A8B4C0" stroke-width="6" fill="none"/>` +
+        `<g transform="translate(270 362) scale(.5)">${ok ? ngTruck(5, 0) : ""}</g>` +
+        `<g class="nghg" transform="translate(230 300)"><circle r="46" fill="url(#dchngh)" class="nghglow"/><g transform="translate(0 10)">${ok ? ngCrate(80, 30) : ""}</g><g transform="translate(0 -26)">${bars}</g></g>` +
+        fig("hasl", "point", 150, 384, .78) +
+        `<rect x="10" y="80" width="380" height="310" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/></g>` +
+        `<g class="nghtag" opacity="0"><rect x="110" y="8" width="180" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">1940</text></g>` +
+        `<g class="nghst" opacity="0"><rect x="90" y="104" width="220" height="74" rx="12" fill="#FFFFFF" fill-opacity=".92" stroke="#E5534B" stroke-width="9"/><text x="200" y="156" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#E5534B">HIDDEN</text></g>`;
+    })(),
     ophook: (() => { // hook prop (188.json): see the ophir block in template.html. From frame 1: a bush creek in 1851; a man in a top hat (Hargraves, faceless, no likeness) holds a glowing gold nugget high in a spotlight, while two young diggers stand in shadow with empty hands; 1851 tag from frame 1; on gold_cue the nugget flares; on taught_cue the shadow lifts off the two diggers, a gold arrow points to them and a red THEY FOUND IT stamp lands
       const ok = typeof opDefs === "function" && typeof dcMan === "function";
       const fig = (who, arms, x, y, k, flip) => ok ? `<g transform="translate(${x} ${y}) scale(${flip ? -k : k} ${k})">${dcMan({ who, arms })}</g>` : "";
