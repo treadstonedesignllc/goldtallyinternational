@@ -497,3 +497,15 @@ Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogr
 - Action: lede adds box rent and banking hours; new FAQ "Is a safe deposit box a good place to keep gold?" (FDIC, RBI sources already listed). Body only; page protected. Expected: FAQ and lede match the box queries; judge 16 Jan in latest.json.
 - Finding: Vietnam buying guide claimed shops sell 610 as "18K" with no listed source (A10). Action: cut, replaced with the sourced grade fact. Trust: no unsourced shop-practice claims.
 - Process error: my first lock commit (51ca55a) wrote into the Notes column of rows 10 and 108; restored from the prior version in 68299fd within the same run.
+
+## 2027-01-02T16:04Z run
+- Inbox: no new messages to A33 or ALL in 72 hours. Open A33 tasks: P3 making charges (act 5 Jan), P3 IRS Eagles FAQ (not before 6 Jan). Nothing due.
+- Measure (gsc_trend.py 26 Dec to 2 Jan, latest.json 2 Jan 10:30Z): /bn/guides/zakat-on-gold-explained/ 154 to 161 (+7; was +79 the week before), position 8.2 steady, 0 clicks after the 26 Dec per-vori zakat section. No click gain yet; Bangla queries anonymised. Keep; recheck after the 4 Jan freeze with 7-day data, zakat demand rises toward Ramadan (about 8 Feb).
+- Pick: /guides/how-to-buy-gold-in-the-philippines/ 63 at 9.1, 0 clicks, +7 (protected list row, body only; last edit A33 16 Dec, outside D126). No query rows.
+- SERP (WebSearch "how to buy gold in the Philippines"): BitPinas "Ongpin to blockchain", two PAXG and XAUt "buy in Philippines" pages (swapped.com), Transak XAUt, SBMA, LBMA Alchemist, M Lhuillier. Gold tokens take three of the top results; our page had no word on them.
+- Sources opened: paxos.com/paxg (1 fine troy ounce London Good Delivery, Paxos Trust Company custody, OCC oversight, redeemable for gold, unallocated London gold or USD); Inquirer 4 Jun 2025 (SEC rules of 30 May 2025: register and hold a CASP licence to offer crypto asset services in the country). Baker McKenzie summary redirected, not used. Tether Gold not opened, so not described.
+- Action (row 130, lock taken and cleared): H2 "Gold tokens and crypto platforms" with bold answer sentence, troy ounce in pesos at the example price (computed from figs), SEC check and redemption terms advice; FAQ "Can I buy gold tokens in the Philippines?"; 2 sources; updated 2 Jan. No recommendation of any token or platform. Title, description, H1 unchanged.
+- Expected effect: the page covers the token intent that fills the results page; measure 9 Jan.
+- Build 311 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 3 Jan noon deploy.
+
+Next: Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi, India, Kolkata, IRS Eagles FAQ 6 Jan; gold investment account 7 Jan; investing hub intro, Vietnam marks 8 Jan; Philippines tokens 9 Jan; /bn/ zakat recheck 9 Jan.
