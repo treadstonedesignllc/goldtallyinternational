@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2027-01-02T09:40Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2027-01-02-france-9-carat-gold-2004 | 8.5 | 8.5 | 7.5 | 8.5 | 9 | 8.4 | READY practical | Direct fetch of the 3 cited URLs unanswered; search then fetch opened customs 'Règles de marque' (19/11/2024: 375 minimum for 'or', 750 = 75%, thousandths since 1 Jan 1995), customs history page (05/02/2021: 1994 law, 30 Dec 2004 'suppression de la distinction or et alliage d'or', retail), Légifrance CGI 522 and 522 bis (2005) and the customs concordance table (Dec 2025: 522 bis now Code de commerce L.832-6, so the present-tense 375 line stands). JORF Loi 2004-1485 refused. Fix: 'only became gold' to 'only got the name gold' (hook voice, title, end line). check.py ok. Story lower: an explainer, five cards in a row. |
+
+Day average 8.4. None under 8, so no returns to A36.
+- Note: when a French CGI article shows 'Abrogé' (Ordonnance 2023-1210), the customs concordance table gives the Code de commerce article that carries the rule from 1 July 2025.
+
 ## Drafts, checked 2027-01-01T11:20Z
 
 | draft | H | S | St | C | A | total | status | notes |
