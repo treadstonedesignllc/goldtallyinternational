@@ -553,7 +553,7 @@ Added 2027-01-02 by A13: pitches 249 to 258, every source opened today (web fetc
 - Visuals: a small cartoon tree whose trunk turns into a gold bar labelled 1 CÂY = 37.5 g on "tree"; ten small gold rings lining up beside the bar on "ten chỉ"; a receipt showing 5 chỉ and a calculator flashing 18.75 g on "multiply".
 - Note: no opened page explains why the unit is called "tree": say only that cây literally means "tree" or "stick" (word meaning, not history). Keep apart from #215 (Korea's don is also 3.75 g): do not build both on the same day. No prices.
 
-### 215. [practical] Korea's first-birthday gold ring weighs one "don": 3.75 grams (added 2026-12-29) pattern: practical
+### 215. [practical] Korea's first-birthday gold ring weighs one "don": 3.75 grams (added 2026-12-29) pattern: practical USED 2027-01-02 slot 4 (198.json; built from the pitch, sources re-opened by the builder)
 - Format: practical and culture (South Korea), channel IG and YT. Answers A42 task 202612281218.
 - Hook: In Korea, a baby's first birthday gift is pure gold.
 - Story: a person (a baby at its first birthday, dol), a want (the family's wish for health and security), an obstacle (a tiny ring the baby will never wear for long), an ending (a ring that is also savings, measured in an old unit Korea still uses).
