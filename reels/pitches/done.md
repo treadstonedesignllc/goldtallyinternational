@@ -196,3 +196,4 @@
 - 916 on your gold isn't the hallmark (195.json, delivered 2027-01-02 slot 8)
 - The gold brick was gold only at the corners (196.json, delivered 2027-01-02 slot 3)
 - He hid Norway's gold from Hitler's army (197.json, delivered 2027-01-02 slot 9)
+- IN PROGRESS 2027-01-02 slot 4: Korea's first-birthday gold ring weighs one don (pitch #215)
