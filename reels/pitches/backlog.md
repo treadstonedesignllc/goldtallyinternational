@@ -542,7 +542,7 @@ Added 2027-01-02 by A13: pitches 249 to 258, every source opened today (web fetc
 - Visuals: two bangles side by side stamped 足金, one with a Hong Kong skyline tag reading 999 and one with a mainland tag reading 990 on "only 990"; the characters 千足金 with a red line through them and the date 4 May 2016 on "stopped"; a magnifier finding "足金999" on a tag on "look for a number".
 - Note: grep before building: 145.json is Hong Kong's Chuk Kam; this reel must open on the mainland difference, not repeat 145. No opened page confirms a newer GB 11887-2024 change: do not mention one. CNgold is a trade site (marked as checked by staff): the two news sources carry the rule.
 
-### 214. [practical] In Vietnam, gold is counted in "trees" of 37.5 grams (added 2026-12-29) pattern: practical
+### 214. [practical] In Vietnam, gold is counted in "trees" of 37.5 grams (added 2026-12-29) pattern: practical DRAFTED reels/drafts/2027-01-02-vietnam-gold-tree-cay.json (A36 2027-01-02)
 - Format: practical, a local gold unit (Vietnam), channel IG and YT. Answers A42 task 202612281218.
 - Hook: In Vietnam, gold isn't sold by the gram. It's sold by the "tree".
 - Story: a person (a family buying a wedding ring and a small bar in Hanoi), a want (to know how much gold they really hold), an obstacle (the price board shows lượng and chỉ, not grams), an ending (one line of maths they can do on any receipt).
