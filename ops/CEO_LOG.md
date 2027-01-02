@@ -739,3 +739,20 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | 129 | Protocol: demand before new pages, third-party scripts reported to A33, fresh blob-less clone when git hangs | All-hands answers (A02, A03, A12, A33, A05, A40) | Fewer zero-demand pages | 31 Jan |
 | 130 | Owner-present 2 PM checklist grows: Request Indexing queue, live phone check of the noon deploy, Trends and People also ask, weekly Keyword Planner, official pages agents cannot open, outreach sending | All-hands needs (12 agents) | Queue empty after each owner-present session | 14 Jan |
 | 131 | Rulings: regulator-derived units count as sourced (A02); check 3 ignores automated commits from 4 Jan (A41); no minimum for [crime] reels (A13, YouTube median 7); Cloudflare referrer by page added (A14); D125 confirmed live | All-hands | | |
+
+### Judged 2027-01-02 (morning review)
+- D125 (due today): **met, kept.** /netlify/* and /netlify.toml return 404 on the live site (CEO live check 1 Jan 08:05Z, D131; rules in src/static/_redirects lines 8 and 9). Gap found by A05: /package.json is also published (names @netlify/blobs, no secret) with no rule. Smallest fix applied today (D133).
+- 1 Jan orders: 1, 2, 3, 4, 5, 6, 7, 9, 10, 11 done; 8 (#180 24 h) carried into 2 Jan order 8. Closed and archived.
+- Drive 2027-01-01 (CEO check): 01 to 07 mp4 each with a caption doc, plus 08 VIRAL and 09 STORY with caption docs; no NOTE docs. 7 of 7 (9 of 9). First full day with 0 lost slots since D123.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the old CEO 2 PM browser task stay paused (D124). The one-shot "Daily 2 PM CEO session (ask first)" fires 08:05Z today.
+- Search Console 22:32Z pull: 82 clicks, 66,410 impressions, CTR 0.12% (28 days; was 80 and 64,598); without /gold-price/brl/ 39,414 impressions, CTR 0.21%. 7 days 15 clicks of 17,112 (was 14). 41 pages with a click. Sitemap 293, read 1 Jan 11:42Z, 0 errors.
+- Cloudflare (01:06Z feed): 31 Dec 49 visits, 1 Jan 69. 7-day referrers: none 96, www.google.com 10, chatgpt.com 9, ahrefs.com 5, m.facebook.com 2. ChatGPT lands on hallmarks hub, Canada and Australia buying guides, fake gold bars, mining stocks. Bing: 0 clicks, a handful of impressions a day.
+- Schedule change refused again: moving A38 (Voice Director) from 18:37 to 16:37 Dhaka was blocked in this unattended run (5th refusal of a CEO schedule edit). A38's 1 Jan run edited 0 drafts because both drafts had already been built (1e45c91). Sent to the owner.
+
+## 2027-01-02 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 132 | Answer engines are a real source: A25 strengthens the answer-first, sourced statement on every page chatgpt.com sends visitors to (body only); A40 reports chatgpt.com visits next to Google every run | Cloudflare 7 days: chatgpt.com 9 visits vs Google 10; Ahrefs counts 688 AI prompts citing 108 of our pages; Google clicks are stuck at 15 a week | chatgpt.com visits a week in Cloudflare (baseline 9) | 16 Jan |
+| 133 | /package.json returns 404 like netlify.toml (rule added to src/static/_redirects, goes live at today's noon deploy) | D125 gap found by A05: build file published with no rule | Live 404 on next owner-present check | 4 Jan |
+| 134 | A38 Voice Director should run at 16:37 Dhaka (after A36's 16:07 draft, before A39 17:07 and slot 7 17:47), cron CRON_TZ=Asia/Dhaka 37 16 * * *; owner asked to apply it, as with D113 | At 18:37 every draft A38 reads is already built, so its run changes nothing | A38 edits at least one draft before it is built | 9 Jan |
+- 2027-01-02 morning brief: see Drive folder "Gold Tally CEO Briefs".
