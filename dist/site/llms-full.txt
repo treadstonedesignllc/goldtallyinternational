@@ -189,6 +189,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [14K Gold Price Today: Per Gram, Pennyweight and Ounce](https://www.goldtallyinternational.com/gold-price/14k/): 14K gold price today: live 14 karat (585) price per gram, pennyweight and troy ounce in USD and 36 currencies, with a worked 14K chain example.
 - [10K Gold Price Today: 417 Gold per Gram, Pennyweight, Ounce](https://www.goldtallyinternational.com/gold-price/10k/): 10K gold price today: live 10 karat (417) price per gram, pennyweight and troy ounce in USD, CAD and 36 currencies, with a worked class ring example.
 - [9ct Gold Price per Gram Today: 9K (375) in GBP, AUD, USD](https://www.goldtallyinternational.com/gold-price/9k/): 9ct gold price today: live 9K (375) price per gram, 10 grams and ounce in pounds, Australian dollars and 36 currencies, with a worked 9ct chain example.
+- [Gold Price December 2026: Daily Closes in USD and GBP](https://www.goldtallyinternational.com/gold-price/december-2026/): Gold closed December 2026 at $3,578.18 an ounce. Every daily close in USD, GBP, CAD and AUD, per ounce and per gram, with the high, low and average.
 
 ## Live silver prices
 - [Silver Price Today: Silver Rate Per Ounce, Gram and Kilo](https://www.goldtallyinternational.com/silver-price/): 2 Jan: spot silver $42.26 an ounce, $1.36 a gram, $1,359 a kilo. Silver rate today in 36 currencies, 999 and 925 per gram, with source and time.

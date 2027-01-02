@@ -371,7 +371,7 @@ def real_lastmod(path, doc, prev_mod, prev_key):
 
 
 def build():
-    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter, content_silver  # noqa: registers pages
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_data, content_partners, content_local, content_newsletter, content_silver  # noqa: registers pages
     prev_mod, prev_key, prev_live = previous_lastmods()
     live_changed = {}
     ESB = shutil.which("esbuild") or next((p for p in ("/opt/npm-tools/node_modules/esbuild/bin/esbuild", os.path.join(ROOT, "..", "node_modules", ".bin", "esbuild")) if os.path.exists(p)), None)

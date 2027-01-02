@@ -521,8 +521,22 @@ def ondate_recent():
             '<thead><tr><th scope="col">Date</th><th scope="col">Per troy ounce</th><th scope="col">24K per gram</th><th scope="col">22K per gram</th>'
             f'<th scope="col">21K per gram</th><th scope="col">18K per gram</th></tr></thead><tbody>{rows}</tbody></table></div>\n'
             '<p class="small">Daily closing spot prices from <a href="https://xaus.com" rel="noopener">xaus.com</a>. Per gram = price per ounce ÷ 31.1035 × purity '
-            '(22K 91.67%, 21K 87.5%, 18K 75%). Spot value only, before dealer premium, making charges and tax. Use the tool above for older dates and other currencies.</p>\n'
+            '(22K 91.67%, 21K 87.5%, 18K 75%). Spot value only, before dealer premium, making charges and tax. Use the tool above for older dates and other currencies.</p'
+            + _month_pages_line() + '\n'
             '</div></div></section>\n')
+
+
+def _month_pages_line():
+    """Links to the monthly data pages (A54, build/content_data.py), when any are built."""
+    try:
+        import content_data
+        ls = content_data.month_links()
+    except Exception:
+        ls = []
+    if not ls:
+        return ""
+    return ('<p>Every close of a finished month, in US dollars, pounds, Canadian and Australian dollars: '
+            + ", ".join(f'<a href="{p}">{n}</a>' for p, n in ls[:6]) + '.</p>')
 
 
 ONDATE_HOW = '''<h2>How the price on a date is worked out</h2>
