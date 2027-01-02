@@ -299,3 +299,10 @@ Method: every commit touching dist/site/bn/gold-price/bdt/index.html from 9 Dec 
 - Action (body only, head untouched): /gold-price/hkd/ chuk kam paragraph now names the 足金飾金 price per tael, gives the dated shop sell and buy figures and the bar figure with the source, and says to compare a shop's posted 飾金 price with the 24K tael row. Title, description, H1 identical in dist.
 - Expected effect: the page answers the searcher's own term at position 7; measure 今日飾金價 clicks and CTR on /gold-price/hkd/ 15 Jan (baseline 0 of 20 at 7.2).
 - Build 307 pages, ALL CHECKS PASS, calc ALL PASS. P3 202612301131 closed.
+
+## 2027-01-02T02:44Z (run 31)
+- Inbox: P3 202701011731 (10 tola, /pkr/, due 5 Jan); P3 202701011135 (Saudi /sar/ body, from 5 Jan, due 6 Jan: left for the 5 Jan run per its own terms); no new message to A32 since run 30.
+- Data (latest.json queries_7d): "10 tola gold price" 5 at 63.4, "gold price 10 tola" 5 at 56.2, "1 tola gold price in pakistan" 10 at 60.6, "current gold rate in pakistan per tola" 6 at 54.7; Saudi cluster 7 days: "buying gold in saudi arabia" 12 at 44.5, "saudi arabia gold price" 10 at 69.1, "saudi gold price" 10 at 76.6, "gold rate in saudi arabia" 5 at 72.8.
+- Action (body only): /gold-price/pkr/ national-rate block gains a 10 tola line after the dated table: 10 tola = 116.638 g, 24K Rs 3,801,349 and 22K Rs 3,484,677 at the 1 Jan APGJSA rates, before sales tax and making charges, computed from local-rates.json so it moves with A04's updates. No unsourced claim about bar sizes. Title, description, H1 unchanged. Rides the 2 Jan noon deploy if pushed before 06:00Z.
+- Expected effect: the page answers the exact 10 tola query; measure both 10 tola queries on /pkr/ 12 Jan (baseline 0 clicks, positions 63.4 and 56.2).
+- Build 310 pages, ALL CHECKS PASS, calc ALL PASS. P3 202701011731 closed.

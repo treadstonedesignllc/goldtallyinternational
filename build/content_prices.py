@@ -558,6 +558,13 @@ def _national_block(slug):
             calc = (f"<h3>Other karats per tola, calculated from the {when} 24K rate</h3>"
                    f"<p>These figures are not announced rates: each is the association's 24K rate multiplied by the karat's gold share (22K 22/24, 21K 0.875, 18K 0.75). Jewellers may quote a little differently, so ask for the shop's own rate for the karat you buy.</p>"
                    f'<div class="tbl-wrap"><table class="tbl"><caption>Calculated sarafa rates by karat, {when}</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per tola</th><th scope="col">Per 10 grams</th></tr></thead><tbody>{crow}</tbody></table></div>')
+    ten = ""
+    if slug == "pkr" and "24" in g:
+        # 10 tola figure for "10 tola gold price" searches (A32, 2 Jan 2027, task 202701011731; 7-day 5 impressions at 63.4 and 5 at 56.2)
+        tl = [(lab, g[k] * 11.6638 * 10) for k, lab in cfg["grades"] if k in g]
+        ten = (f'<p id="10-tola"><strong>Price of 10 tola of gold.</strong> 10 tola is 116.638 grams. At the association\'s {when} rates, 10 tola of '
+               + " and ".join(f"{lab} gold is {_money(sym, v)}" for lab, v in tl)
+               + ", before sales tax and making charges. A dealer's price for a 10 tola bar adds its own margin to this figure, so ask for the price of the bar itself.</p>")
     if slug == "pkr" and "22" in g:
         t = g["22"] * 11.6638
         ex = ("<h2>Worked example: one tola of 22K jewellery</h2>"
@@ -579,7 +586,7 @@ def _national_block(slug):
     return (f'<h2 id="{"ibja-rate" if slug == "inr" else "national-rate"}">{cfg["head"]}</h2>'
             f'<p>Rates for {when}. {cfg["basis"]} Source: <a href="{src}" rel="noopener" target="_blank">{body}</a>.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>{cfg["short"]} gold rates, {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per gram</th><th scope="col">{ulab}</th></tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{lag}{calc}{ex}')
+            f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{ten}{lag}{calc}{ex}')
 
 
 _TR_COINS = [("Çeyrek (quarter)", 1.804, 1.754), ("Yarım (half)", 3.608, 3.508), ("Birlik (tam, Ata, gold lira)", 7.216, 7.016),
