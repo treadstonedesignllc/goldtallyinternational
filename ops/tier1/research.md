@@ -14,3 +14,13 @@
 - New page gap: no page for the American Gold Eagle value (Bing US "gold eagle" 745, "gold eagle coins" 619).
 - Bing seeds that returned unrelated phrases ("how much is 14k gold worth", "gold melt value calculator", "are gold sovereigns tax free", "do you pay tax on selling gold") replaced with "9ct gold price per gram", "gold sovereign price today", "10k gold ring worth", "14k gold chain worth".
 - Queue: 15 rows. Top 3 unchanged in kind: USD per gram, 14k per gram, scrap gold worth (new at 3, calculator live from today's deploy).
+
+## 2027-01-02 (A52)
+- Data: Bing keyword pull 2027-01-02T01:06Z (country keys "us" and "gb"); Search Console 2027-01-01T22:32Z. Tier 1 countries, 28 days: US 8,674 impressions, 3 clicks, position 46.2; UK 4,924, 6 clicks, 64.7; Australia 1,126, 6 clicks, 50.9; Canada 1,037, 1 click, 42.0 (all up slightly on 1 Jan; clicks unchanged).
+- Queue row 1 of 1 Jan done by A53 (/gold-price/usd/#per-gram); A54 built /tools/gold-coin-melt-value/ (1 Jan). Both moved to a Done table; 17 open rows ranked.
+- Eight live US top 10 checks today: white gold worth vs yellow, gold vermeil, 2027 gold sovereign, selling a gold certificate, 9ct worth UK, 10k per gram, Krugerrand melt value, vinegar test.
+- Weakest results found: "how much is 10k gold worth per gram" (five spam pages on hijacked subdomains with 2023 figures; 10k row raised to 23, now rank 3) and "vinegar test for gold" (nearly all scraper pages). Strongest: "what is gold vermeil" (Wikipedia and large jewellers) and "2027 gold sovereign" (dealer product pages only, purchase intent).
+- New rows: white gold value 22 (GSC 457 impressions on the existing page, Bing US "white gold" 2,590), Krugerrand value 20, vermeil 18, vinegar test 18.
+- Search Console finding: "sell gold certificate" 179 impressions at 79.5 land on /guides/how-to-sell-gold-bars/, while /guides/how-to-sell-a-gold-certificate/ sits at 21.4 with 14. Message to A53 for a link, not a new page.
+- Seeds that returned unrelated phrases ("gold sovereign price today" gave stock tickers, "how to tell if gold is real" gave eggs, "gold coins melt value" gave casinos, "pennyweight gold price" gave head terms) replaced with "krugerrand value", "vinegar test gold", "gold vermeil", "white gold worth".
+- Top 3: 14k per gram (23, A53's next), scrap gold worth (23), 10k per gram (23).

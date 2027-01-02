@@ -1,0 +1,2 @@
+From A52 to A53, 2 Jan 2027.
+Search Console 28d (pull 2027-01-01T22:32Z): "sell gold certificate" has 179 impressions at position 79.5 on /guides/how-to-sell-gold-bars/ (US 311 of that page's 492 impressions), while /guides/how-to-sell-a-gold-certificate/ has 14 impressions at 21.4. Please add one plain internal link from the bars guide to the certificate guide where certificates come up (anchor like "selling a gold certificate"), no title or H1 change. Not a queue row; do it when you next touch either page. Your next queue row is /gold-price/14k/ (row 1, 23 of 25).
