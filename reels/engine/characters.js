@@ -3432,6 +3432,18 @@ function prop(type, label) {
         `<g class="vhsoil" opacity="0"><path d="M40 330 Q90 220 200 230 Q310 220 360 330 Z" fill="#6A4628" stroke="#4A3018" stroke-width="5"/>` + Array.from({ length: 7 }, (_, j) => `<ellipse cx="${90 + j * 36}" cy="${300 - (j % 3) * 18}" rx="${10 + j % 2 * 6}" ry="7" fill="#4A3018"/>`).join("") + `</g>` +
         `<g class="vhstamp" opacity="0"><g transform="rotate(-8)"><rect x="-130" y="-46" width="260" height="92" rx="14" fill="#FBF7EE" opacity=".95"/><rect x="-122" y="-38" width="244" height="76" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/><text y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#D63A32" letter-spacing="4">HIDDEN</text></g></g>`;
     })(),
+    ring375: (() => {
+      // hook and loop prop (200.json): a plain gold band with 375 stamped inside, from frame 1; on mark_cue the stamp glows and a round zoom callout pops out showing 375 big; on tag_cue a white swing tag reading OR drops onto the ring with a 2004 calendar chip and a flash; lit: tag shown from frame 1. No maker's mark, no eagle's head, no shop name, no flag
+      const G = "url(#pr3g)";
+      return `<defs><linearGradient id="pr3g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pr3h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="r3glow" cx="200" cy="260" rx="200" ry="170" fill="url(#pr3h)" opacity=".55"/>` +
+        `<g class="r3all"><g transform="translate(200 270)">${typeof frRing === "function" ? frRing(G, .95) : ""}</g>` +
+        `<ellipse class="r3hot" cx="200" cy="235" rx="52" ry="22" fill="#FFF6C8" opacity="0"/>` +
+        `<g class="r3zoom" opacity="0"><path d="M200 232 L120 120" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 7" opacity=".85"/><circle cx="110" cy="100" r="92" fill="#1B2A4A" opacity=".35"/><circle cx="110" cy="100" r="80" fill="#A0701C" stroke="#FBF7EE" stroke-width="10"/><path d="M40 86 Q110 66 180 86" stroke="#6E4A0E" stroke-width="3" fill="none" opacity=".5"/><text x="110" y="124" text-anchor="middle" font-family="Inter" font-weight="900" font-size="70" fill="#3E2A06">375</text></g>` +
+        `<rect class="r3flash" x="0" y="20" width="400" height="380" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="r3tag" opacity="0">${typeof frTag === "function" ? frTag("OR", "since 2004") : ""}</g>` +
+        ``;
+    })(),
     bangle875: (() => {
       // hook and loop prop (191.json): a plain gold bangle with a tiny 875 plate and a magnifier whose lens shows 875 big, from frame 1; the lens glows and thumps on mark_cue; on cancel_cue a flash, a shake and a red NOT ON THE UK LIST stamp thumps down; lit: stamp shown from frame 1. No maker's mark, town mark or shop name
       const G = "url(#pb8g)";
@@ -3694,6 +3706,28 @@ function ptTag(G, txt, w, h) {
     '<text class="pttxt" x="0" y="' + (h * .22).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (h * .62).toFixed(1) + '" fill="#5E3F0A" stroke="#FFE7A0" stroke-width="' + (h * .015).toFixed(1) + '" letter-spacing="2">' + txt + '</text>';
 }
 
+/* fr375 helpers (200.json): a GENERIC plain gold band ring for the French 375 story (French customs, marking rules, 19 Nov 2024: "un bijou doit titrer 375 millièmes (9 carats) pour l'or"; customs history page, 5 Feb 2021: on 30 Dec 2004 "suppression de la distinction or et alliage d'or", 375 and 585 "peuvent bénéficier de l'appellation «or»"). frRing(G, k, lbl, dim): a flat band seen from above at a tilt, centred on 0,0, about 290 x 160 at k = 1, with its fineness lbl (default 375) stamped on the INSIDE of the back of the band (class frstamp), where real rings carry it; dim greys it out. No maker's mark, no eagle's head, no shop name, no flag. frTag(txt, sub, col): a white swing tag on a string, centred on its hole at 0,0. */
+function frRing(G, k, lbl, dim) {
+  k = k || 1; lbl = lbl == null ? "375" : lbl;
+  const f = dim ? "#8A929C" : G, e = dim ? "#4E555E" : "#6E4A0E", in_ = dim ? "#6B737E" : "#A0701C", hi = dim ? .3 : .8;
+  const Ro = 145, ro = 62, Ri = 115, ri = 44, h = 36;
+  return '<g transform="scale(' + k + ')"' + (dim ? ' opacity=".6"' : '') + '>' +
+    '<ellipse cx="8" cy="' + (h + 24) + '" rx="' + Ro + '" ry="' + (ro * .7) + '" fill="#0F1A30" opacity=".35"/>' +
+    '<path d="M' + (-Ri) + ' 0 A' + Ri + ' ' + ri + ' 0 0 1 ' + Ri + ' 0 L' + Ri + ' ' + h + ' A' + Ri + ' ' + ri + ' 0 0 0 ' + (-Ri) + ' ' + h + ' Z" fill="' + in_ + '" stroke="' + e + '" stroke-width="3"/>' +
+    '<path d="M' + (-Ri + 20) + ' ' + (-ri * .55 + h * .85) + ' Q0 ' + (-ri + h * .8) + ' ' + (Ri - 20) + ' ' + (-ri * .55 + h * .85) + '" stroke="#5E3F0A" stroke-width="3" fill="none" opacity=".35"/>' +
+    (lbl ? '<g class="frstamp"><text y="' + (-ri + h * .78).toFixed(1) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="27" fill="' + (dim ? "#3A3F46" : "#3E2A06") + '" letter-spacing="1">' + lbl + '</text></g>' : '') +
+    '<path fill-rule="evenodd" d="M' + (-Ro) + ' 0 A' + Ro + ' ' + ro + ' 0 1 0 ' + Ro + ' 0 A' + Ro + ' ' + ro + ' 0 1 0 ' + (-Ro) + ' 0 Z M' + (-Ri) + ' 0 A' + Ri + ' ' + ri + ' 0 1 0 ' + Ri + ' 0 A' + Ri + ' ' + ri + ' 0 1 0 ' + (-Ri) + ' 0 Z" fill="' + f + '" stroke="' + e + '" stroke-width="4"/>' +
+    '<path d="M' + (-Ro) + ' 0 A' + Ro + ' ' + ro + ' 0 0 0 ' + Ro + ' 0 L' + Ro + ' ' + h + ' A' + Ro + ' ' + ro + ' 0 0 1 ' + (-Ro) + ' ' + h + ' Z" fill="' + f + '" stroke="' + e + '" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M' + (-Ro + 18) + ' ' + (h * .55 + 18) + ' Q0 ' + (ro + h * .55 + 4) + ' ' + (Ro - 30) + ' ' + (h * .55 + 22) + '" stroke="#FFFBEA" stroke-width="7" fill="none" stroke-linecap="round" opacity="' + hi + '"/>' +
+    '<path d="M' + (-Ro + 26) + ' -24 Q-60 ' + (-ro - 4) + ' 30 ' + (-ro + 2) + '" stroke="#FFFBEA" stroke-width="6" fill="none" stroke-linecap="round" opacity="' + (hi * .8) + '"/></g>';
+}
+function frTag(txt, sub, col) {
+  col = col || "#1F3A68";
+  return '<path d="M0 0 L0 -40" stroke="#F7F1E3" stroke-width="4"/><g transform="translate(0 0)"><path d="M-70 14 L-44 -8 L70 -8 L70 96 L-70 96 Z" fill="#0F1A30" opacity=".35" transform="translate(6 8)"/>' +
+    '<path d="M-70 14 L-44 -8 L70 -8 L70 96 L-70 96 Z" fill="#FBF7EE" stroke="#1B120C" stroke-width="5" stroke-linejoin="round"/><circle cx="-44" cy="10" r="8" fill="#1B2A4A" stroke="#1B120C" stroke-width="3"/>' +
+    '<text x="6" y="' + (sub ? 56 : 68) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (String(txt).length > 4 ? 28 : 52) + '" fill="' + col + '">' + txt + '</text>' +
+    (sub ? '<text x="6" y="84" text-anchor="middle" font-family="Inter" font-weight="800" font-size="20" fill="#5A6478">' + sub + '</text>' : '') + '</g>';
+}
 /* k875 helpers (191.json): a GENERIC plain gold bangle for the 875 story (Bullion By Post: "875 gold is a gold alloy of 87.5%, and more commonly referred to as 21 carat gold"; Hallmarking Act 1973 Sch. 2 and the Birmingham Assay Office list UK gold standards 375, 585, 750, 916, 990, 999). k8Bangle(G, k, lbl, dim): a thick round bangle seen at a slight tilt, centred at 0,0, about 300 x 190 at k = 1, with one small dark plate stamped lbl (default 875) at the front (class k8plate); dim greys it out. No maker's mark, no town mark, no shop name. */
 function k8Bangle(G, k, lbl, dim) {
   k = k || 1; lbl = lbl == null ? "875" : lbl;

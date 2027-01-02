@@ -1,1 +1,334 @@
-{}
+{
+ "id": "sample-200",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "Your 375 ring only got the name gold in France in 2004",
+ "lesson": "French customs (marking rules, updated 19 Nov 2024): to be called 'or' (gold), a jewel must be at least 375 thousandths (9 carat); 750 thousandths (18 carat) is 75% pure gold; since 1 January 1995 the fineness is expressed in thousandths, not carats. French customs history page (updated 5 Feb 2021): the law of 4 January 1994 kept the tradition of 22 and 18 carat (916 and 750) and opened the market to 585 and 375 (14 and 9 carat); on 30 December 2004 the distinction between 'or' and 'alliage d'or' was removed, so 375 and 585 pieces may carry the name 'or' at retail. The CGI article 522 (in force from 1 Jan 2005) lists 999, 916, 750, 585 and 375 for gold; article 522 bis: only gold of at least 375 thousandths may be called 'or'.",
+ "surprise": "A 9 carat ring bought in France today is 'gold', but before the end of 2004 France separated 'gold' from 'gold alloy'; the metal never changed, only the word.",
+ "on_screen_hook": "375 on your ring. 'Gold' in France only since 2004",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "375 on your ring. 'Gold' in France only since 2004",
+   "highlight": [
+    "375",
+    "2004"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "375?",
+     "s": "impact"
+    },
+    {
+     "at": "2004!",
+     "s": "ding"
+    }
+   ],
+   "say": "Your ring says 375? In France, it only got the name gold in 2004!",
+   "prop": {
+    "type": "ring375",
+    "pos": "left",
+    "size": 600,
+    "mark_cue": "375",
+    "tag_cue": "2004"
+   },
+   "wall": false
+  },
+  {
+   "type": "fr375",
+   "mode": "ask",
+   "title": "Called what, before?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "before_cue": "before,",
+   "changed_cue": "changed?",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "before,",
+     "s": "pop"
+    },
+    {
+     "at": "changed?",
+     "s": "whoosh"
+    }
+   ],
+   "say": "So what was it called before, and what changed?"
+  },
+  {
+   "type": "fr375",
+   "mode": "law",
+   "title": "A French law, 1994",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "year_cue": "1994,",
+   "law_cue": "law",
+   "trad_cue": "tradition",
+   "a_cue": "22",
+   "b_cue": "18",
+   "t1_cue": "916",
+   "t2_cue": "750.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "1994,",
+     "s": "whoosh"
+    },
+    {
+     "at": "law",
+     "s": "pop"
+    },
+    {
+     "at": "916",
+     "s": "pop"
+    },
+    {
+     "at": "750.",
+     "s": "ding"
+    }
+   ],
+   "say": "In 1994, a French law kept France's tradition of high-purity gold: 22 and 18 carat, 916 and 750."
+  },
+  {
+   "type": "fr375",
+   "mode": "open",
+   "title": "The same law",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "open_cue": "opened",
+   "t3_cue": "585",
+   "t4_cue": "375.",
+   "a_cue": "14",
+   "b_cue": "9",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "opened",
+     "s": "whoosh"
+    },
+    {
+     "at": "585",
+     "s": "pop"
+    },
+    {
+     "at": "375.",
+     "s": "pop"
+    },
+    {
+     "at": "carat.",
+     "s": "ding"
+    }
+   ],
+   "say": "The same law opened the market to 585 and 375. That's 14 and 9 carat."
+  },
+  {
+   "type": "fr375",
+   "mode": "thou",
+   "title": "Since 1995",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "year_cue": "1995,",
+   "thou_cue": "thousandths,",
+   "carats_cue": "carats.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "1995,",
+     "s": "whoosh"
+    },
+    {
+     "at": "thousandths,",
+     "s": "pop"
+    },
+    {
+     "at": "carats.",
+     "s": "impact"
+    }
+   ],
+   "say": "And since 1995, France writes gold purity in thousandths, not carats."
+  },
+  {
+   "type": "fr375",
+   "mode": "shelves",
+   "title": "The twist",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "year_cue": "2004,",
+   "line_cue": "line",
+   "or_cue": "gold",
+   "alloy_cue": "alloy.",
+   "removed_cue": "removed,",
+   "sold_cue": "gold!",
+   "hold": 0.5,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "gold",
+     "s": "pop"
+    },
+    {
+     "at": "alloy.",
+     "s": "pop"
+    },
+    {
+     "at": "removed,",
+     "s": "impact"
+    },
+    {
+     "at": "gold!",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. Until the end of 2004, France drew a line between gold and gold alloy. Then the line was removed, and 375 and 585 could be sold as gold!"
+  },
+  {
+   "type": "fr375",
+   "mode": "under",
+   "title": "Same ring, new word",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "metal_cue": "metal,",
+   "word_cue": "word!",
+   "under_cue": "under",
+   "all_cue": "all.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "metal,",
+     "s": "pop"
+    },
+    {
+     "at": "word!",
+     "s": "ding"
+    },
+    {
+     "at": "under",
+     "s": "whoosh"
+    },
+    {
+     "at": "all.",
+     "s": "impact"
+    }
+   ],
+   "say": "Same ring, same metal, just a new word! And under 375? It can't be called gold in France at all."
+  },
+  {
+   "type": "fr375",
+   "mode": "check",
+   "title": "Check yours",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "num_cue": "number,",
+   "find_cue": "piece.",
+   "a_cue": "375",
+   "b_cue": "585",
+   "c_cue": "750",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "number,",
+     "s": "whoosh"
+    },
+    {
+     "at": "piece.",
+     "s": "pop"
+    },
+    {
+     "at": "375",
+     "s": "ding"
+    },
+    {
+     "at": "585",
+     "s": "ding"
+    },
+    {
+     "at": "750",
+     "s": "ding"
+    }
+   ],
+   "say": "So read the number, not the word. Find it on your piece. 375 means 37.5% gold, 585 is 58.5, and 750 is 75."
+  },
+  {
+   "type": "end",
+   "line": "375 is called gold in France. Since 2004",
+   "cta": "Follow Tally for a new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your ring says 375? In France, it only got the name \"gold\" at the end of 2004.\n\nA 1994 French law kept France's tradition of 22 and 18 carat (916 and 750) and opened the market to 585 and 375, 14 and 9 carat. Since 1995, France writes gold purity in thousandths, not carats.\n\nThe twist: until the end of 2004, France drew a line between \"or\" (gold) and \"alliage d'or\" (gold alloy). Then the line was removed, and 375 and 585 could be sold as gold. Under 375, a piece can't be called gold in France at all.\n\nSave this: find the number on your piece. 375 means 37.5% gold, 585 is 58.5%, 750 is 75%.\n\nWhat number is on yours?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#9ctgold",
+  "#hallmark",
+  "#goldjewellery",
+  "#goldring",
+  "#karat"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-france-375",
+ "sources": [
+  "French customs (douane.gouv.fr), Règles de marque pour la garantie des métaux précieux (updated 19/11/2024; opened by A36 2027-01-02, search then fetch): \"Pour pouvoir bénéficier de l'appellation « or » ... un bijou doit titrer 375 millièmes (9 carats) pour l'or\"; \"un ouvrage en or 750 millièmes (18 carats) est constitué à 75 % d'or pur\"; \"Depuis le 1er janvier 1995, ce titre doit être exprimé en millièmes, et non plus en carats.\" https://www.douane.gouv.fr/articles/a10980-regles-de-marque-pour-la-garantie-des-metaux-precieux",
+  "French customs (douane.gouv.fr), Garantie des métaux précieux à travers l'Histoire, de 1260 à nos jours (updated 05/02/2021; opened 2027-01-02): \"La loi du 4 janvier 1994 maintient la tradition des ouvrages à haut titre de 22 et 18 carats (916 et 750 millièmes)\" and \"ouvre le marché à une nouvelle gamme de produits contenant 585 et 375 millièmes d'or (14 et 9 carats)\"; 30 décembre 2004: \"suppression de la distinction or et alliage d'or\": \"les ouvrages d'or titrant 375 millièmes et 585 millièmes peuvent bénéficier de l'appellation «or» lors de leur commercialisation au stade du détail auprès des particuliers\". https://www.douane.gouv.fr/fiche/garantie-des-metaux-precieux-travers-lhistoire-de-1260-nos-jours",
+  "Légifrance, Code général des impôts, version in force 1 Jan 2005 (opened 2027-01-02): art. 522 \"999 millièmes, 916 millièmes, 750 millièmes, 585 millièmes et 375 millièmes pour les ouvrages en or\"; art. 522 bis \"Seuls les ouvrages d'or dont le titre est supérieur ou égal à 375 millièmes peuvent bénéficier de l'appellation \\\"or\\\"\"; modified by Loi n°2004-1485 du 30 décembre 2004. https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006304878/2005-01-01",
+  "French customs (douane.gouv.fr), Tableau de concordance CGI / Code de commerce (Dec 2025; linked from 'Champ d'application de la garantie des métaux précieux', updated 11/12/2025; opened by A39 2027-01-02, search then fetch): former CGI art. 522 bis is now Code de commerce art. L.832-6: \"Seuls peuvent bénéficier de l'appellation « or » lors de leur commercialisation au stade du détail auprès des particuliers les ouvrages d'or dont le titre est supérieur ou égal à 375 millièmes.\" https://www.douane.gouv.fr/sites/default/files/2025-12/10/table%20de%20concordance%20partie%20l%C3%A9gislative%20d%C3%A9taill%C3%A9e.pdf",
+  "Arithmetic: 375 / 1,000 = 37.5%; 585 / 1,000 = 58.5%; 750 / 1,000 = 75%.",
+  "Re-checked by the slot 6 builder 2027-01-02 (search then fetch): customs history page (Mise à jour 05/02/2021) 1994 and 30 Dec 2004 entries; customs marking rules (19/11/2024) 375 rule, 1 Jan 1995 millièmes, 750 = 75%; Légifrance CGI 522 and 522 bis (2005 version)."
+ ]
+}
