@@ -99,7 +99,7 @@ Added 2027-01-02 by A13: pitches 249 to 258, every source opened today (web fetc
 - Visuals: a gold aureus being struck with a hammer and die on "faked"; a wooden box rattling under a carriage axle on a cobbled road on "jolt"; a museum drawer sliding open with a label "Becker" on "museums collect".
 - Note: the revenge motive is from one dealer blog: say "one story says". Use "copies" or "fakes", and say he sold them as copies too (Offenbach), so the tone stays fair. Gold is one of three metals he used: do not say all were gold. Distinct from 136.json (fake stamps) and #240 (tiara).
 
-### 254. [practical] Your 9 carat ring is gold in France. Before 2004 it was "gold alloy" (added 2027-01-02) pattern: practical
+### 254. [practical] Your 9 carat ring is gold in France. Before 2004 it was "gold alloy" (added 2027-01-02) pattern: practical DRAFTED reels/drafts/2027-01-02-france-9-carat-gold-2004.json (A36 2027-01-02)
 - Format: practical, marks and names on jewellery people own (France, with a worldwide rule), channel IG and YT.
 - Hook: In France, your 9 carat ring only became "gold" in 2004.
 - Story: a person (a shopper in France with a 375 ring), a want (to know if it is real gold), an obstacle (France kept 18 and 22 carat as "gold" for centuries), an ending (the law changed; the number 375 is what tells the truth).

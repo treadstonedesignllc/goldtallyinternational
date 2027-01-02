@@ -1,0 +1,336 @@
+{
+ "id": "draft-2027-01-02-france-9-carat-gold-2004",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "rise",
+ "title": "Your 375 ring only became gold in France in 2004",
+ "lesson": "French customs (marking rules, updated 19 Nov 2024): to be called 'or' (gold), a jewel must be at least 375 thousandths (9 carat); 750 thousandths (18 carat) is 75% pure gold; since 1 January 1995 the fineness is expressed in thousandths, not carats. French customs history page (updated 5 Feb 2021): the law of 4 January 1994 kept the tradition of 22 and 18 carat (916 and 750) and opened the market to 585 and 375 (14 and 9 carat); on 30 December 2004 the distinction between 'or' and 'alliage d'or' was removed, so 375 and 585 pieces may carry the name 'or' at retail. The CGI article 522 (in force from 1 Jan 2005) lists 999, 916, 750, 585 and 375 for gold; article 522 bis: only gold of at least 375 thousandths may be called 'or'.",
+ "surprise": "A 9 carat ring bought in France today is 'gold', but before the end of 2004 France separated 'gold' from 'gold alloy'; the metal never changed, only the word.",
+ "on_screen_hook": "375 on your ring. 'Gold' in France only since 2004",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "375 on your ring. 'Gold' in France only since 2004",
+   "highlight": [
+    "375",
+    "2004"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "375?",
+     "s": "impact"
+    },
+    {
+     "at": "2004!",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Hook prop (new, like 189.json's brooch15): a plain gold ring fills the left half from frame 1, turned so a small stamped 375 faces the camera; on '375?' the stamp glows and zooms; on '2004!' a small tag beside it reads OR with a calendar flipping to 2004. No shop names, no flag.",
+   "say": "Your ring says 375? In France, that only became gold in 2004!"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "before,",
+     "s": "pop"
+    },
+    {
+     "at": "changed?",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "The 375 ring floats beside Tally; a question mark tag swings on 'before,'.",
+   "say": "So what was it called before, and what changed?"
+  },
+  {
+   "type": "statement",
+   "kicker": "A French law, 1994",
+   "text": "22 and 18 carat: 916 and 750",
+   "highlight": [
+    "916",
+    "750"
+   ],
+   "source": "French customs, precious metals through history",
+   "sfx": [
+    {
+     "at": "1994,",
+     "s": "whoosh"
+    },
+    {
+     "at": "916",
+     "s": "pop"
+    },
+    {
+     "at": "750.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A simple 1994 calendar page drops in on '1994,'; two tall gold rings labelled 916 and 750 rise on the spoken numbers. No flag, no map.",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "say": "In 1994, a French law kept France's tradition of high-purity gold: 22 and 18 carat, 916 and 750."
+  },
+  {
+   "type": "statement",
+   "kicker": "The same law",
+   "text": "Opened the market to 585 and 375",
+   "highlight": [
+    "585",
+    "375"
+   ],
+   "source": "French customs, precious metals through history",
+   "sfx": [
+    {
+     "at": "opened",
+     "s": "whoosh"
+    },
+    {
+     "at": "585",
+     "s": "pop"
+    },
+    {
+     "at": "375.",
+     "s": "pop"
+    },
+    {
+     "at": "carat.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A shop door swings open on 'opened'; two smaller rings tagged 585 and 375 slide in beside the 916 and 750 rings on their numbers.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "say": "The same law opened the market to 585 and 375. That's 14 and 9 carat."
+  },
+  {
+   "type": "statement",
+   "kicker": "Since 1995",
+   "text": "Purity in thousandths, not carats",
+   "highlight": [
+    "thousandths"
+   ],
+   "source": "French customs, marking rules",
+   "sfx": [
+    {
+     "at": "1995,",
+     "s": "whoosh"
+    },
+    {
+     "at": "thousandths,",
+     "s": "pop"
+    },
+    {
+     "at": "carats.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A '9 CARATS' label is crossed out on 'carats.' and the ring tag reads 375 / 1,000 on 'thousandths,'.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "say": "And since 1995, France writes gold purity in thousandths, not carats."
+  },
+  {
+   "type": "rows",
+   "title": "Until the end of 2004",
+   "rows": [
+    [
+     "Or",
+     "gold"
+    ],
+    [
+     "Alliage d'or",
+     "gold alloy"
+    ]
+   ],
+   "row_cues": [
+    "gold",
+    "alloy."
+   ],
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "gold",
+     "s": "pop"
+    },
+    {
+     "at": "alloy.",
+     "s": "pop"
+    },
+    {
+     "at": "removed,",
+     "s": "impact"
+    },
+    {
+     "at": "gold!",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Two shelf labels, OR and ALLIAGE D'OR, appear on their cue words with a dividing line between them; on 'removed,' the line snaps away and the 585 and 375 rings slide onto the OR shelf on 'gold!'.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "say": "Here's the twist. Until the end of 2004, France drew a line between gold and gold alloy. Then the line was removed, and 375 and 585 could be sold as gold!"
+  },
+  {
+   "type": "statement",
+   "kicker": "Same ring, same metal",
+   "text": "Under 375? Not 'gold' in France",
+   "highlight": [
+    "Under 375"
+   ],
+   "source": "French customs, marking rules",
+   "sfx": [
+    {
+     "at": "word!",
+     "s": "pop"
+    },
+    {
+     "at": "375?",
+     "s": "whoosh"
+    },
+    {
+     "at": "all.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "The 375 ring sits still while its tag flips from ALLIAGE D'OR to OR on 'word!'; then a thinner ring tagged 333 tries the OR shelf on '375?' and bounces off on 'all.'.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "Same ring, same metal, just a new word! And under 375? It can't be called gold in France at all."
+  },
+  {
+   "type": "rows",
+   "title": "Read the number, not the word",
+   "rows": [
+    [
+     "375",
+     "37.5% gold"
+    ],
+    [
+     "585",
+     "58.5% gold"
+    ],
+    [
+     "750",
+     "75% gold"
+    ]
+   ],
+   "row_cues": [
+    "375",
+    "585",
+    "750"
+   ],
+   "sfx": [
+    {
+     "at": "piece.",
+     "s": "pop"
+    },
+    {
+     "at": "375",
+     "s": "ding"
+    },
+    {
+     "at": "585",
+     "s": "ding"
+    },
+    {
+     "at": "750",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The hook ring returns so the reel ends on its object; a magnifier passes over it and lands on 375 on 'piece.'; three bars fill to 37.5%, 58.5% and 75% as each row lands.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "say": "So read the number, not the word. Find it on your piece. 375 means 37.5% gold, 585 is 58.5, and 750 is 75."
+  },
+  {
+   "type": "end",
+   "line": "375 is gold in France. Since 2004",
+   "cta": "Follow Tally for a new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your ring says 375? In France, that only became \"gold\" at the end of 2004.\n\nA 1994 French law kept France's tradition of 22 and 18 carat (916 and 750) and opened the market to 585 and 375, 14 and 9 carat. Since 1995, France writes gold purity in thousandths, not carats.\n\nThe twist: until the end of 2004, France drew a line between \"or\" (gold) and \"alliage d'or\" (gold alloy). Then the line was removed, and 375 and 585 could be sold as gold. Under 375, a piece can't be called gold in France at all.\n\nSave this: find the number on your piece. 375 means 37.5% gold, 585 is 58.5%, 750 is 75%.\n\nWhat number is on yours?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#9ctgold",
+  "#hallmark",
+  "#goldjewellery",
+  "#goldring",
+  "#karat"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-france-375",
+ "sources": [
+  "French customs (douane.gouv.fr), Règles de marque pour la garantie des métaux précieux (updated 19/11/2024; opened by A36 2027-01-02, search then fetch): \"Pour pouvoir bénéficier de l'appellation « or » ... un bijou doit titrer 375 millièmes (9 carats) pour l'or\"; \"un ouvrage en or 750 millièmes (18 carats) est constitué à 75 % d'or pur\"; \"Depuis le 1er janvier 1995, ce titre doit être exprimé en millièmes, et non plus en carats.\" https://www.douane.gouv.fr/articles/a10980-regles-de-marque-pour-la-garantie-des-metaux-precieux",
+  "French customs (douane.gouv.fr), Garantie des métaux précieux à travers l'Histoire, de 1260 à nos jours (updated 05/02/2021; opened 2027-01-02): \"La loi du 4 janvier 1994 maintient la tradition des ouvrages à haut titre de 22 et 18 carats (916 et 750 millièmes)\" and \"ouvre le marché à une nouvelle gamme de produits contenant 585 et 375 millièmes d'or (14 et 9 carats)\"; 30 décembre 2004: \"suppression de la distinction or et alliage d'or\": \"les ouvrages d'or titrant 375 millièmes et 585 millièmes peuvent bénéficier de l'appellation «or» lors de leur commercialisation au stade du détail auprès des particuliers\". https://www.douane.gouv.fr/fiche/garantie-des-metaux-precieux-travers-lhistoire-de-1260-nos-jours",
+  "Légifrance, Code général des impôts, version in force 1 Jan 2005 (opened 2027-01-02): art. 522 \"999 millièmes, 916 millièmes, 750 millièmes, 585 millièmes et 375 millièmes pour les ouvrages en or\"; art. 522 bis \"Seuls les ouvrages d'or dont le titre est supérieur ou égal à 375 millièmes peuvent bénéficier de l'appellation \\\"or\\\"\"; modified by Loi n°2004-1485 du 30 décembre 2004. https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006304878/2005-01-01",
+  "Arithmetic: 375 / 1,000 = 37.5%; 585 / 1,000 = 58.5%; 750 / 1,000 = 75%."
+ ],
+ "notes": "Draft by A36, 2027-01-02 (14:07 Dhaka run, practical first per DAILY.md), from backlog pitch 254 [practical]. Data: Instagram views for 'your gold says' mark reels, ops/data/social/latest.json 2027-01-02T01:42Z: 145 Chuk Kam 1,659; 118 925 589; 165 足金 375; 94 14K 330; 174 US 14K 329; 160 333 188; 181 Portugal 800 160; 189 UK 15 carat 99 (posted 06:00 the same day). A42 20261230T1215: name the mark in the first second (hook opens 'Your ring says 375?'); A42 20261231T1218: save line names the number to find. Fact care: no opened page states the pre-2004 rule in full; the voice says only what customs says ('drew a line between gold and gold alloy', then 'removed', and 375 and 585 'could be sold as gold', customs: at retail to private buyers). 'Gold' in voice means the French appellation 'or'. The voice does not say where on the piece the number sits (no opened source places it). CGI arts 521, 522, 522 bis were abrogated by Ordonnance 2023-1210 (recodified from 1 Jul 2025); the customs marking page (19 Nov 2024) still states the 375 rule, so 'today' is not voiced. Left out: the eagle's head mark (no official page opened names it), 'for centuries' (not sourced), no negative tolerance (art. 522; room to add if a beat is cut). DGCCRF jewellery labelling page refused (4xx). Keep apart from 160 (333), 181 (Portugal 800), 189 (UK 15 carat), 191 (875). Link: /guides/gold-karats-explained/ (no France page). For slot 4 or 6 (D94)."
+}
