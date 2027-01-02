@@ -19,7 +19,7 @@ guide("how-to-spot-fake-gold-coins", "How to Spot Fake Gold Coins: 6 Checks With
 <h2>Official specifications for common bullion coins</h2>
 <p>These figures come from each mint's own product pages, except where noted. Where a mint does not publish a figure, the cell says so.</p>
 {tbl(["Coin", "Fineness", "Gross weight", "Diameter", "Fine gold"], [
-    ["American Gold Eagle 1 oz", "91.67% (22 carat)", "Not stated by the US Mint; about 33.93 g by calculation", "32.70 mm", "1 troy oz"],
+    ["American Gold Eagle 1 oz", "91.67% (22 carat)", "33.931 g (1.0909 troy oz)", "32.70 mm", "1 troy oz"],
     ["American Gold Buffalo 1 oz", "99.99% (24 carat)", "Not stated by the US Mint", "32.70 mm", "1 troy oz"],
     ["Canadian Gold Maple Leaf 1 oz", "99.99%", "31.11 g", "30 mm", "1 troy oz"],
     ["South African Krugerrand 1 oz", "91.67% (22 carat)", "33.930 g", "32.77 mm", "1 troy oz"],
@@ -28,7 +28,7 @@ guide("how-to-spot-fake-gold-coins", "How to Spot Fake Gold Coins: 6 Checks With
     ["Vienna Philharmonic 1 oz", "99.99%", "Not stated by the Austrian Mint", "37.00 mm", "31.10 g"],
     ["Australian Kangaroo 1 oz", "99.99%", "31.107 g minimum", "32.60 mm maximum", "1 troy oz"],
 ], "Official specifications of eight gold bullion coins")}
-<p>The Krugerrand figures come from a Royal Mint listing of the coin; in South Africa the coin is sold by the South African Mint and authorised coin dealers, as our guide to <a href="/guides/how-to-buy-gold-in-south-africa/">buying gold in South Africa</a> explains. The calculated weights divide the fine gold content by the fineness: 31.1035 g ÷ 0.9167 is about 33.93 g, and 7.98 g × 0.9167 is about 7.32 g. The Perth Mint also gives a maximum thickness of 2.95 mm for the 1 oz Kangaroo. A troy ounce is 31.1035 g; see <a href="/guides/troy-ounce-vs-ounce/">troy ounce vs ounce</a> and convert other units with the <a href="/tools/gold-unit-converter/">unit converter</a>.</p>
+<p>The Krugerrand figures come from a Royal Mint listing of the coin; in South Africa the coin is sold by the South African Mint and authorised coin dealers, as our guide to <a href="/guides/how-to-buy-gold-in-south-africa/">buying gold in South Africa</a> explains. The US Mint gives the gross weight of the 1 oz American Eagle as 1.0909 troy ounces (33.931 g), one troy ounce of gold plus the silver and copper alloy. The Sovereign's fine gold is calculated from its weight and fineness: 7.98 g × 0.9167 is about 7.32 g. The Perth Mint also gives a maximum thickness of 2.95 mm for the 1 oz Kangaroo. A troy ounce is 31.1035 g; see <a href="/guides/troy-ounce-vs-ounce/">troy ounce vs ounce</a> and convert other units with the <a href="/tools/gold-unit-converter/">unit converter</a>.</p>
 
 <h2>Why weight and size catch most fakes</h2>
 <p>According to the LBMA, pure gold has a density of 19.32 g per cubic centimetre, and alloying lowers it: 18 carat gold is about 15.4. Most base metals used in fakes, such as brass or copper, are much lighter. A brass coin made to the right weight has to be noticeably thicker or wider than the real coin, and one made to the right size weighs too little. That is why a scale and a pair of callipers catch most counterfeits.</p>
@@ -57,8 +57,10 @@ guide("how-to-spot-fake-gold-coins", "How to Spot Fake Gold Coins: 6 Checks With
             ("Where can I get a gold coin tested?", "Bullion and coin dealers often test with conductivity or X-ray fluorescence equipment, and assay offices offer formal testing. For a suspected tungsten core, a drilled sample or fire assay is conclusive.")],
       tools=[("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price")],
       keyfigs=[("Gold density", "19.32 g/cm³"), ("Tungsten density", "19.3 g/cm³"), ("Sovereign", "7.98 g, 22.05 mm")],
-      howto=_fc_steps, date="2026-12-11", updated="2026-12-14", cat="howto",
-      sources=[("U.S. Mint: American Eagle 2025 one ounce gold uncirculated coin", "https://www.usmint.gov/american-eagle-2025-one-ounce-gold-uncirculated-coin-25EH.html"),
+      howto=_fc_steps, date="2026-12-11", updated="2027-01-02", cat="howto",
+      corrections=[("2027-01-02", "The specifications table said the US Mint does not state the gross weight of the 1 oz American Gold Eagle and gave about 33.93 g by calculation. The US Mint states it: 1.0909 troy ounces (33.931 g). The table and the note below it now give the published figure.")],
+      sources=[("U.S. Mint: American Eagle gold proof coin specifications", "https://www.usmint.gov/learn/coins-and-medals/collectible-coins/american-eagle/gold-proof"),
+               ("U.S. Mint: American Eagle 2025 one ounce gold uncirculated coin", "https://www.usmint.gov/american-eagle-2025-one-ounce-gold-uncirculated-coin-25EH.html"),
                ("U.S. Mint: American Buffalo 2025 one ounce gold proof coin", "https://www.usmint.gov/american-buffalo-2025-one-ounce-gold-proof-coin-25EL.html"),
                ("Royal Canadian Mint: 2025 1 oz Gold Maple Leaf", "https://www.mint.ca/en/shop/coins/2025/2025-gml-1-oz-9999-pure-gold-coin-bullion"),
                ("Royal Canadian Mint: Bullion DNA", "https://mint.ca/en/bullion/bullion-dna"),
