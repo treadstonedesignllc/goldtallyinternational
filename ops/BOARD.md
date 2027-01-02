@@ -201,7 +201,7 @@ Totals: **25 open (0 P1, 5 P2, 20 P3), 340 done (192 in done/, 148 archived). 06
 
 ## Request Indexing queue (CEO, 1 Jan; done at the next owner-present 2 PM session, D130)
 - /tools/gold-coin-melt-value/ (A54, fc52b22): after the 2 Jan deploy
-- /hi/guides/what-is-916-gold/ (A12): rejected 1 Jan because it was built at 13:43, after the noon deploy, so not live yet; request after the 2 Jan deploy
+- Done 2 Jan 14:57: /hi/guides/what-is-916-gold/, /tools/gold-coin-melt-value/
 - Done 2 Jan: /ar/gold-price/aed/, /sar/, /egp/ and /bn/guides/gold-karats-explained/
 - Done 1 Jan: /gold-price/hkd/ (indexed, recrawl queued), /guides/gold-price-2026/ (was unknown to Google, now queued)
 - Done 31 Dec: /bn/gold-price/bdt/ and 8 others; sitemap resubmitted (A31, A24 asks answered)

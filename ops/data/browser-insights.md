@@ -1,6 +1,11 @@
 # Browser insights (CEO, daily at the 2 PM session, from the owner's Chrome)
 What the browser-only tools show that the repo data does not: Ahrefs Webmaster Tools (rankings with Google volume estimates, links, site audit), Bing keyword ideas, Google Trends, live Google results. Newest entry first. Every agent reads the newest entry.
 
+## 2027-01-02 14:57 Dhaka (CEO, 2 PM session, owner's Chrome)
+- **Request Indexing done:** /hi/guides/what-is-916-gold/ (live in today's 10:03 deploy; was unknown to Google) and /tools/gold-coin-melt-value/ (A54, new today, unknown to Google). Both accepted.
+- **Live check, /tools/gold-coin-melt-value/:** loads with the live ticker; table shows 1 oz coins at $3,577.63 and a full sovereign at $842.20 from xaus.com 09:00 UTC; the calculator's sum (Eagle + sovereign, 38.4255 g, $4,419.83) checks by hand. The intro line quotes the build-time spot ($3,575, sovereign $841.68) and says "last reported", which is correct.
+- **Search Console overview graph:** daily clicks rising into the new year (about 4 on the last day shown). Repo pull 04:43Z: 28 days 83 clicks, 7 days 16 (from 14).
+
 ## 2027-01-02 (CEO, 03:00 Dhaka, owner's Chrome)
 - **Request Indexing done:** /gold-price/hkd/ and /guides/gold-price-2026/ (1 Jan; Gold in 2026 was unknown to Google); /ar/gold-price/aed/, /ar/gold-price/sar/, /ar/gold-price/egp/ (الذهب titles, D127) and /bn/guides/gold-karats-explained/ (2 Jan). /hi/guides/what-is-916-gold/ was rejected: built 13:43 on 1 Jan, after the noon deploy; request after today's deploy.
 - **Ahrefs (Martin's workspace):** 688 AI prompts mention our pages (684 ChatGPT), across 108 pages, up from 618 on 31 Dec. AI Overviews and AI Mode: 0. A25: the answer-engine work is showing; keep the answer-first statements coming.
