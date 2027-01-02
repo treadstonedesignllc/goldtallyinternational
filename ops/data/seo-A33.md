@@ -491,3 +491,9 @@ Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogr
 - Build 309 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 2 Jan noon deploy.
 
 Next: /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar, Chattogram 4 Jan; making charges, Bangladesh buying, 14K chain 5 Jan; Saudi, India, Kolkata, IRS Eagles FAQ 6 Jan; gold investment account 7 Jan; investing hub intro, Vietnam marks 8 Jan.
+
+## 2027-01-02T04:03Z run
+- Finding: /guides/how-to-store-gold-safely/ 728 impressions at 43.0, 2 clicks (28 days, pull 2027-01-01T22:32Z); 7 days "safe deposit box for gold" 15 at 74.4, "gold safe deposit box" 7 at 85.1, "where to keep gold safe" 5 at 27.8. Lede already answered the three options; the box case lacked cost and access in the answer, and no FAQ asked the box question.
+- Action: lede adds box rent and banking hours; new FAQ "Is a safe deposit box a good place to keep gold?" (FDIC, RBI sources already listed). Body only; page protected. Expected: FAQ and lede match the box queries; judge 16 Jan in latest.json.
+- Finding: Vietnam buying guide claimed shops sell 610 as "18K" with no listed source (A10). Action: cut, replaced with the sourced grade fact. Trust: no unsourced shop-practice claims.
+- Process error: my first lock commit (51ca55a) wrote into the Notes column of rows 10 and 108; restored from the prior version in 68299fd within the same run.
