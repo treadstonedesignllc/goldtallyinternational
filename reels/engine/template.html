@@ -13589,7 +13589,7 @@ function buildPhiale(el, sc) {
       '<rect x="300" y="260" width="80" height="100" fill="#3A2A1A" stroke="#F2E6D0" stroke-width="8"/><rect x="310" y="400" width="120" height="150" fill="#2A1A10" stroke="#F2E6D0" stroke-width="8"/><circle cx="410" cy="480" r="7" fill="#F0C75A"/><rect x="290" y="536" width="160" height="14" fill="#6A6E76"/>');
     o.win = g('<ellipse cx="0" cy="0" rx="60" ry="50" fill="url(#phh' + n + ')"/>' + B3(30), cl);
     o.agents = [0, 1].map(k => g(man(k ? "#10131C" : "#1B1E2A"), cl, 0));
-    o.sign = g('<rect x="-4" y="0" width="8" height="200" fill="#2A2E36"/><rect x="-110" y="-40" width="220" height="56" rx="6" fill="#2F7A4A" stroke="#FFFFFF" stroke-width="4"/><text y="-2" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF" letter-spacing="2">FIFTH AVENUE</text>', cl, 0);
+    o.sign = g('<rect x="-4" y="0" width="8" height="200" fill="#2A2E36"/><rect x="-130" y="-40" width="260" height="56" rx="6" fill="#2F7A4A" stroke="#FFFFFF" stroke-width="4"/><text y="-2" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF" textLength="226" lengthAdjust="spacingAndGlyphs">FIFTH AVENUE</text>', cl, 0);
     o.tYr = g(tag("NOVEMBER 1995", "#F0C75A", "#1B120C", 36), s, 0);
     o.st = g(stamp("SEIZED", 80), s, 0);
     return o;
@@ -13668,7 +13668,7 @@ function drawPhiale(o, sc, lt) {
     const zq = eo(prog(lt, z0 - .1, .5));
     o.win.setAttribute("opacity", (1 - zq).toFixed(2)); mcPut(o.win, 340, 310, 1 + .1 * Math.sin(lt * 4), 0);
     o.agents.forEach((m, k) => { const q = eo(prog(lt, a0 - .2 + k * .2, 1.4)); m.setAttribute("opacity", clamp(q * 4, 0, 1).toFixed(2)); mcPut(m, 900 - 470 * q + k * 70, 560 - (q > 0 && q < 1 ? Math.abs(Math.sin(lt * 9 + k)) * 6 : 0), 1, 0); });
-    const sq = eb(prog(lt, h0 - .1, .4)); mcPop(o.sign, sq, 760, 360, 1); if (lt < h0 - .1) o.sign.setAttribute("opacity", 0);
+    const sq = eb(prog(lt, h0 - .1, .4)); mcPop(o.sign, sq, 740, 360, 1); if (lt < h0 - .1) o.sign.setAttribute("opacity", 0);
     mcPop(o.tYr, eb(prog(lt, y0 - .1, .4)), 468, 60 + bob(2), 1); if (lt < y0 - .1) o.tYr.setAttribute("opacity", 0);
     const st = eo(prog(lt, z0 - .1, .2)); o.st.setAttribute("opacity", clamp(st * 1.6, 0, 1).toFixed(2)); o.st.setAttribute("transform", "translate(" + (468 + 8 * H(z0 + .1, .3) * Math.sin(lt * 70)).toFixed(1) + " 330) scale(" + (1.9 - .9 * st).toFixed(3) + ")");
     o.glow.setAttribute("opacity", (.1 + .3 * H(z0)).toFixed(2));
