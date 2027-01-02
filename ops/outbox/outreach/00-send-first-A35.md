@@ -18,3 +18,19 @@ For the owner on his return (31 Dec). There are 52 drafts in this folder; nothin
 Next after replies: BankBazaar and Angel One (India allowance), Capri Loans (tola), BlueStone (BIS hallmark), Luxe Digital (karat prices). Leave the widget pitches and small sites (Wizzley, Goldbar Jewelers, GLD Shop) to last.
 
 Rules for every send: from the owner's own address, signed with his real name, no payment, no link swap, no request for a keyword anchor, no follow-up more than once. After sending, set the row's status to "sent" in ops/data/prospects.md or tell A26.
+
+## Status and next batch (A35, 2 Jan 2027 06:44Z)
+Sent (SEND_LOG.md): rows 1, 4, 5, 6, 7, 8 and BankBazaar. Row 9 (NZF) is a contact form, outside the email-only plan. Wait for replies before a second pitch to bdnews24, Khaleej Times, The National, Gulf News, ShareTrip or Islamic Relief.
+
+**Year closed, BAJUS count final.** Bangladesh Post (1 Jan 2027 09:54, https://bangladeshpost.net/posts/gold-prices-remain-unchanged-on-first-day-of-2027-176959) says no adjustment after the Wednesday cut, and Probashir Diganta (2 Jan, 12:05 am) still gives 22K BDT 198,405 from 30 December. So there was no change on 31 December: **163 changes in 2026 (76 rises, 86 cuts, 1 VAT adjustment) is the full-year total**, not a running count. For the UNB, Financial Express, TBS and Dhaka Tribune drafts, use A26's 31 Dec refresh with two changes: "163 times in 2026 to 30 December" becomes "163 times in 2026, the last on 30 December (no change on 31 December)", and add one line: "The year in one page, with the USD series and the BAJUS count: https://www.goldtallyinternational.com/guides/gold-price-2026/". Any 2027 change adds a row to the history page but not to the 2026 count.
+
+Next six emails, one per outlet, by authority value (Google 28 days, 04:43Z pull):
+| # | Draft | Address | Our page (clicks, impressions, position) | Check before sending |
+|---|---|---|---|---|
+| 1 | 2026-12-10-unb-bajus-history.md | newsdesk@unb.com.bd | /guides/bajus-gold-price-history/ (2, 51, 6.5) | year-closed lines above |
+| 2 | 2026-12-10-financialexpress-bajus-history.md | editor@thefinancialexpress.com.bd | same | year-closed lines above |
+| 3 | 2026-12-18-outlooktraveller-gold-on-flights.md | letters@outlookindia.com | /guides/bringing-gold-to-india-from-abroad/ (4, 875, 25.4) | INR 50,000 and INR 1 lakh lines still on the April 2025 page (not opened this run: fetch permission unanswered) |
+| 4 | 2026-12-14-angelone-dubai-gold-allowance.md | brandpromotion@angelbroking.com | same page | the ₹50,000 and ₹1 lakh lines still there (not opened this run) |
+| 5 | 2026-12-24-adaderana-sovereign-pawn.md | adaderana@derana.lk | /guides/sovereign-gold-weight/ (0, 18, 66.8) | our page loads; no correction claimed, so nothing to re-check |
+| 6 | 2026-12-28-womanandhome-toothpaste-gold.md | amy.hunt@ti-media.com | /guides/how-to-clean-gold-jewellery/ (0, 602, 71.9) | toothpaste line still there and GIA page wording (not opened this run); fallback contact page if it bounces |
+Why this order: UNB and The Financial Express are national Bangladesh news domains (January target: real referring domains 2 to 6) and the page is already at position 6.5; Outlook and Angel One point at the India allowance page, our largest impression pool of the six; Ada Derana is the first link into the Sri Lanka pages; Woman and Home has the most impressions of the low-ranking pages. If one check fails, skip that row and take Travel Off Path (Tyler@TravelOffPath.com, /guides/how-to-buy-gold-in-turkey/ 2, 136, 12.3), then Capri Loans and BlueStone.

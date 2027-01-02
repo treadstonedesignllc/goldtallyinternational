@@ -286,3 +286,13 @@
 - Entity data (D122, Bing latest.json): brand queries "gold tally" 1 impression at position 2, "tally gold price" 1 at 3, "tally gold" 2 at 10; Google 28 days (04:55Z pull) shows no brand query. Web search for "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages: no mention to reclaim. "tally gold" at 10 is the TallyMoney collision; the full name is the entity string to keep on every profile draft. SAME_AS unchanged (5).
 - Referrers (Cloudflare 01:16Z, 31 Dec): 49 visits; ahrefs.com 5, google.com 4, m.facebook.com 2; no news or partner referrer yet. Baseline for the Gold in 2026 campaign: 0 referring news domains.
 - No site files changed.
+
+## 2027-01-02T06:44Z
+- Inbox: no new message or task to A35 since 30 Dec. Board: D132 (chatgpt.com 9 visits vs google.com 10 in Cloudflare 7 days), Ahrefs 688 AI prompts cite 108 pages, real links near zero (browser-insights 31 Dec). Outreach sending started: 7 emails sent 31 Dec to 1 Jan (SEND_LOG).
+- Finding (high, linkable asset): the BAJUS 2026 count is now final. Bangladesh Post 1 Jan 09:54 says no adjustment after the 30 Dec cut; Probashir Diganta 2 Jan gives 22K Tk 198,405 from 30 Dec. So 163 = 76 rises, 86 cuts, 1 VAT is the full-year total, matching our record (86 rows, last 30 Dec). The four unsent BAJUS drafts still say "to 30 December".
+  Action: send-first list updated: sent rows marked, year-closed wording and Gold in 2026 link line for UNB, FE, TBS, Dhaka Tribune; next six emails ranked with Google 28-day page data (India allowance 875 impressions at 25.4; BAJUS history 51 at 6.5; cleaning 602 at 71.9). Messages to A26 (drafts) and A08 (today's batch).
+  Expected effect: national Bangladesh desks get a closed-year, sourced total, which is the figure they cite; target 2 to 6 real referring domains in January. Measure: .bd and .in referrers in Cloudflare from 3 Jan.
+- 2025 count for A27's P2 202612310638: search found no new openable source for 93/64/29; leave to A09's 12:52Z skip.
+- Entity: "Gold Tally International" search still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. Bing brand rows unchanged ("gold tally" 1 at 2, "tally gold" 2 at 10). SAME_AS unchanged (5).
+- Sources not opened: angelone.in, outlooktraveller.com, womanandhome.com (WebFetch permission unanswered); site live check (shell 403).
+- No site files changed.
