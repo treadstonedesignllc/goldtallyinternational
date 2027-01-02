@@ -13549,6 +13549,7 @@ function buildHuid(el, sc) {
   }
   if (o.mode === "three" || o.mode === "rule") {
     o.T = hdTag(n, cl, 468, 360, 820, 360);
+    o.slots = [[210, 300, 190, 170], [580, 310, 430, 130], [468, 460, 400, 110]].map(([x, y, w, h]) => svgEl("rect", { x: x - w / 2, y: y - h / 2, width: w, height: h, rx: 16, fill: "none", stroke: "#6A4A0E", "stroke-width": 6, "stroke-dasharray": "16 12", opacity: 0 }, o.T));
     o.tri = hdTri(o.T, 210, 310, 84, "none", "#6A4A0E"); o.triIn = hdTri(o.T, 210, 310, 40, "#6A4A0E", "#6A4A0E");
     o.triG = svgEl("g", {}, o.T); o.triG.appendChild(o.tri); o.triG.appendChild(o.triIn);
     o.pur = pkTxt(o.T, 580, 348, 120, "22K916");
@@ -13624,6 +13625,7 @@ function drawHuid(o, sc, lt) {
     o.triG.setAttribute("opacity", clamp(tq * 2, 0, 1).toFixed(2)); o.triG.setAttribute("transform", "translate(210 310) scale(" + (1.8 - .8 * tq + .12 * th) + ") translate(-210 -310)");
     o.pur.setAttribute("opacity", uq.toFixed(2)); o.pur.setAttribute("transform", "translate(" + (300 * (1 - uq)).toFixed(1) + " 0)");
     const k = Math.round(6 * clamp((lt - c0 + .05) / .9, 0, 1)); o.code._t.textContent = o.code._full.slice(0, k); o.code.setAttribute("opacity", lt > c0 - .1 ? 1 : 0);
+    [t0, u0, c0].forEach((c, j) => { o.slots[j].setAttribute("opacity", ((1 - eo(prog(lt, c - .1, .2))) * (.55 + .35 * Math.sin(lt * 7))).toFixed(2)); o.slots[j].setAttribute("stroke-dashoffset", (-lt * 40).toFixed(1)); });
     o.T.setAttribute("transform", "translate(" + (6 * Math.max(th, hh) * Math.sin(lt * 70)).toFixed(1) + " " + (4 * Math.sin(lt * 2)).toFixed(1) + ")");
     [t0, u0, c0].forEach((c, j) => { const b = o.badges[j], q = eb(prog(lt, c - .05, .3)); b.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); b.setAttribute("transform", "translate(" + b._x + " " + b._y + ") scale(" + (.4 + .6 * q + .15 * pkHit(lt, c)) + ")"); });
     o.flash.setAttribute("opacity", (Math.max(th, uh, ch) * .25).toFixed(2));

@@ -98,7 +98,7 @@
   {
    "type": "huid",
    "mode": "three",
-   "title": "The real hallmark",
+   "title": "Today's hallmark",
    "with": {
     "who": "tally",
     "expr": "happy",
