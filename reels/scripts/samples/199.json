@@ -323,7 +323,8 @@
      "s": "ding"
     }
    ],
-   "say": "So a lock is only as safe as every copy of its key."
+   "say": "So a lock is only as safe as every copy of its key.",
+   "hold": 0.7
   },
   {
    "type": "end",
