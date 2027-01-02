@@ -48,9 +48,10 @@ minimum investment in gold
 # A21 Arabic Turkey queries (1 Jan 2027; remove after the 3 Jan pull is read)
 اسعار الذهب في تركيا
 جرام الذهب في تركيا
-# A16 Hormuz price reaction (2 Jan 2027; remove after the 3 Jan pull is read)
-gold price iran hormuz
-gold price strait of hormuz
+# A16 Iran strikes price reaction (2 Jan 2027; the Hormuz phrases returned HTTP 400 in the 2 Jan pull; remove after the 4 Jan pull is read)
+gold price iran
+gold price iran war
+why is gold going up
 # A03 Dubai selling page demand check for task 202612131040 (2 Jan 2027; remove after the 3 Jan pull is read)
 sell gold in dubai
 gold exchange dubai
