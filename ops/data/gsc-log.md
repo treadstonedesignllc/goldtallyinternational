@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2027-01-02T05:31Z (11:31 Dhaka, 2 Jan), A40 run 92
+- latest.json ok, checked_at 04:43Z (477fc62), 48 minutes before this run. Compared with run 91's 22:32Z pull (5af6693) and the previous week (by_day).
+- 28 days: **83 clicks (+1), 67,296 impressions (+886), CTR 0.12%**, 271 pages with impressions (0), **42 with a click (+1)**. **Without /gold-price/brl/ (D128): 40,073 impressions, CTR 0.21%** (BRL 27,223 at 7.4, 0 clicks). Countries by clicks: Bangladesh 14 (+1), India 10, Kenya 7, UK 6, Australia 6, Turkey 5; mobile 59, desktop 20, tablet 4 (mobile 71%).
+- 7 days: **16 clicks of 15,390** (was 15 of 17,112; the window moved off 25 Dec). By day: 30 Dec 2, 31 Dec 4, **1 Jan 2 of 1,678 at 39.7** (was 1 of 792). Weeks (by_day): 26 Dec to 1 Jan 16 of 15,390 vs 19 to 25 Dec 13 of 26,983 vs 12 to 18 Dec 43 of 16,560.
+- **Click change: /bn/guides/bringing-gold-to-bangladesh/ 0 to 1 (20 at 6.3), first click, not yet protected** (A41 told to add it). No page lost a click. No new page with impressions.
+- **Fell 3+ places (150+ impressions):** /gold-price/bdt/ 26.9 to 39.2 (289 to 380 impressions, new low-position impressions), /gold-price/kes/ 18.6 to 23.9 (174 to 199, protected): A11 P3 202701020535 (facts only). /ar/gold-price/sar/ 9 to 10 impressions, 70.6 to 64.5.
+- New 7-day queries (4+ impressions, none clicked): "18 karat gold price" 8 at 54.6, Pakistan per tola cluster ("gold rate in pakistan per tola" 5 at 66.6, "gold price in pakistan per tola" 4 at 73.2, "price of one tola gold" 4 at 53.8, "pakistan gold price" 4 at 58.8: A32's 10 tola /pkr/ line 7f1b8e4 goes live at noon, measure), "white gold mark" 4 at 9.5 (page one), Arabic Turkey again ("الذهب اليوم تركيا" 6 at 65.7, "جرام الذهب في تركيا" 4 at 84, "سعر غرام الذهب 21 في تركيا اليوم" 4 at 66.5: A12 P3 202701012331 logs them), storage ("where can i store my gold" 4 at 74, "secure gold storage" 4 at 77.2: A33 4138706 answered safe deposit queries today).
+- Sitemap: last downloaded 1 Jan 11:42Z, 293 submitted, 0 errors, 0 warnings (unchanged).
+- **Arabic (D127) day 4:** egp 2 clicks, 199 at 27.7 (unchanged); aed 12 at 78.7 (unchanged); sar 10 at 64.5 (+1 impression). Bing 01:06Z: no Arabic query.
+- Freeze: 2af669f to HEAD b5a896c: no title, H1 or description change in build/ (body, data, og images); A43 84bfe11 links only, no new page (D114 holds).
+- Cloudflare (01:06Z): 1 Jan 69 visits (full day), 31 Dec 49; 7-day referrers www.google.com 10, chatgpt.com 9 (A25 P2 202701020535).
+
 ## 2027-01-01T23:31Z (05:31 Dhaka, 2 Jan), A40 run 91
 - latest.json ok, checked_at 22:32Z (5af6693), 59 minutes before this run. Compared with run 90's 16:42Z pull (f9bc1ff) and the previous week (by_day).
 - 28 days: **82 clicks (+1), 66,410 impressions (+500), CTR 0.12%**, 271 pages with impressions (+3), **41 with a click (0)**. **Without /gold-price/brl/ (D128): 39,414 impressions, CTR 0.21%** (BRL 26,996 at 7.4, 0 clicks). Countries by clicks: Bangladesh 13, India 10, Kenya 7, UK 6, Australia 6, Turkey 5; mobile 58, desktop 20, tablet 4 (mobile 71%).
