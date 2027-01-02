@@ -55,7 +55,7 @@ guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Wort
 <p>Bars are never counted as scrap in these statistics, because reformatting bullion is not recycling. Gold plated and gold filled items carry only a thin layer of gold over base metal, so their scrap value is small; our guide to <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">plated, filled and vermeil</a> explains the marks.</p>
 
 <h2>Scrap gold value per gram by karat</h2>
-<p>The figures below are the full metal value at our <strong>example</strong> price, before any buyer's deduction. For today's numbers, use the karat price pages such as <a href="/gold-price/22k/">22K</a>, <a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K</a>.</p>
+<p>The figures below are the full metal value at our <strong>example</strong> price, before any buyer's deduction. For today's numbers, use the karat price pages such as <a href="/gold-price/22k/">22K</a>, <a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K</a>; US buyers who quote per pennyweight can be checked against the <a href="/gold-price/14k/#per-gram">14K price per pennyweight and gram</a>.</p>
 {tbl(["Karat", "Fineness mark", "Gold content", "Example metal value per gram", "Example metal value of 10 g"], _rows, "Scrap gold metal value by karat at an example price")}
 
 <h2>Per gram, per pennyweight or per ounce?</h2>

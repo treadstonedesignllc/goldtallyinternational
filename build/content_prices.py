@@ -2097,7 +2097,7 @@ KARAT_PAGES = [
       "14K is durable, which makes it a good choice for rings and chains worn every day."],
      [("What is 585 gold?", "14K gold: 58.5% pure."),
       ("How much is 14K gold per pennyweight today?", "Multiply the 14K price per gram by 1.5552, because one pennyweight (dwt) is 1.5552 grams. The section on this page shows the figure at the last reported price; convert other units with the <a href='/tools/gold-unit-converter/'>gold unit converter</a>."),
-      ("Is 14K gold 58.3% or 58.5% gold?", "14 parts in 24 is 58.33%. The 585 hallmark sets the minimum at 58.5%, so this page values 14K at 0.585 of the 24K price."),
+      ("Is 14K gold 58.3% or 58.5% gold?", "14 parts in 24 is 58.33%, and the international 14K fineness mark is 585 (58.5%). This page values 14K at 0.585 of the 24K price; the section above prices 585, 583.3 and the lowest finenesses US rules allow on a 14K stamp."),
       ("How much is a 14K gold chain worth?", "Multiply its weight in grams by the 14K price per gram. Our guide to <a href='/guides/how-much-is-a-14k-gold-chain-worth/'>how much a 14K gold chain is worth</a> explains what buyers deduct.")]),
     (10, "417", "41.7%", "10K Gold Price Today: 417 Gold per Gram, Pennyweight, Ounce", "10K gold price today: 417 gold per gram, pennyweight and ounce",
      "10K gold price per gram and per ounce in 36 currencies, with a value calculator.",
@@ -2210,23 +2210,81 @@ def _k14_lede():
             f" from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
 
 
+_ECFR_233 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3"
+_NIST_PM = "https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf"
+
+
 def _k14_units():
-    """Dated 14K figures in the units US and European buyers quote, from the reference price (A41, 11 Dec)."""
+    """14K gold price per gram, pennyweight and ounce in USD, GBP, CAD and AUD; what a 14K stamp guarantees, priced; a worked
+    per-pennyweight offer; common mistakes (A41, 11 Dec; upgraded by A53, 2 Jan 2027, tier 1 queue row 1: Bing US "14k gold
+    price per gram" 2,371 in 90 days, GSC /gold-price/14k/ 271 impressions at 39.6). Sources opened 2 Jan 2027: eCFR 16 CFR 23.3
+    (up to date as of 30 Dec 2026) with footnote 32 on tolerances; NIST precious metals conversion chart. Live US top 10 on 2 Jan:
+    three pages still quote 2025 prices, none prices the stamp tolerance, none gives GBP, CAD or AUD."""
     if not REF:
         return ""
     d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g24 = REF["oz"] / OZT_G
     g = ref_karat_g(14)
-    rows = [("1 gram", 1), ("1 pennyweight (dwt, 1.5552 g)", DWT_G), ("10 grams", 10), ("1 troy ounce (31.1035 g)", OZT_G)]
-    eur = ref_has("EUR")
-    tr = "".join(f'<tr><th scope="row">{lab}</th><td>{money_ref(g * w)}</td>' + (f'<td>{money_ref(g * w, "EUR")}</td>' if eur else "") + "</tr>" for lab, w in rows)
-    ex = 10 * g
-    return (f'<h2>14K gold price per pennyweight, gram and ounce</h2>'
-            f'<p>US scrap buyers often quote 14K per pennyweight and European buyers per gram of 585 gold. These figures use the last reported price ({d}) and are the gold value only, before any buyer\'s margin.</p>'
-            f'<div class="tbl-wrap"><table class="tbl"><caption>14K (585) gold value at the last reported price</caption><thead><tr><th scope="col">Weight</th><th scope="col">US dollars</th>'
-            + ('<th scope="col">Euros</th>' if eur else "") + f'</tr></thead><tbody>{tr}</tbody></table></div>'
-            f'<p>Example figure only: a 10 g 14K chain holds 10 × 0.585 = 5.85 g of pure gold, worth {money_ref(ex)} at that price. A buyer\'s offer is a share of this figure, so divide the offer by it to see the percentage you are being paid. '
-            f'Weigh the piece in grams, read the 585 or 14K stamp, and compare offers with <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K gold chain is worth</a>. '
+    curs = [c for c in ("USD", "GBP", "CAD", "AUD") if ref_has(c)]
+    names = {"USD": "US dollars", "GBP": "Pounds", "CAD": "Canadian dollars", "AUD": "Australian dollars"}
+    rows = [("1 gram", 1), ("1 pennyweight (dwt, 1.5552 g)", DWT_G), ("10 grams", 10), ("1 troy ounce of 14K (31.1035 g)", OZT_G)]
+    tr = "".join(f'<tr><th scope="row">{lab}</th>' + "".join(f"<td>{money_ref(g * w, c)}</td>" for c in curs) + "</tr>" for lab, w in rows)
+    fin = [("585 (the international 14K mark; used on this page)", 585.0),
+           ("583.3 (exactly 14 parts in 24)", 583.3),
+           ("580.3 (lowest for a 14K stamp, no solder: 3 parts below)", 580.3),
+           ("576.3 (lowest for a 14K stamp, part tested contains solder: 7 parts below)", 576.3)]
+    ftr = "".join(f'<tr><th scope="row">{lab}</th><td>{money_ref(g24 * f / 1000)}</td><td>{money_ref(g24 * f / 1000 * 10)}</td></tr>' for lab, f in fin)
+    w = 15.0
+    dwt = w / DWT_G
+    val = g * w
+    per_dwt = g * DWT_G
+    offer = round(per_dwt * 0.75)
+    share = offer / per_dwt * 100
+    cfr = f'<a href="{_ECFR_233}" rel="noopener" target="_blank">16 CFR 23.3, eCFR, up to date as of 30 December 2026</a>'
+    nist = f'<a href="{_NIST_PM}" rel="noopener" target="_blank">NIST precious metals conversion chart</a>'
+    return (f'<h2 id="per-gram">14K gold price per gram, pennyweight and ounce in dollars and pounds</h2>'
+            f'<p><strong>At the last reported price ({d}), one gram of 14K gold held {money_ref(g)} of gold, and one pennyweight held {money_ref(per_dwt)}.</strong> '
+            f'US scrap buyers often quote 14K per pennyweight, UK and Australian buyers per gram of 585 gold. The figures are the gold value only, before sales tax, VAT, GST or any buyer\'s margin.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>14K (585) gold value at the last reported price ({d})</caption><thead><tr><th scope="col">Weight</th>'
+            + "".join(f'<th scope="col">{names[c]}</th>' for c in curs) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
+            f'<p>One troy ounce is 31.103 476 8 g and one pennyweight is 1.555 173 84 g, 20 to the troy ounce ({nist}, checked 2 January 2027). The last row is a troy ounce of 14K metal, which holds 0.585 troy ounces of gold; it is not the spot price, which is for an ounce of pure gold.</p>'
+            f'<h3 id="stamp-tolerance">58.5% or 58.33%: what a 14K stamp is worth per gram</h3>'
+            f'<p>Price pages disagree because 14 ÷ 24 is 58.33%, while the 14K fineness mark is 585. In the United States the stamp allows a small shortfall: the FTC Jewelry Guides apply the tolerances of the National Stamping Act, under which "articles or parts made of gold or of gold alloy that contain no solder have a permissible tolerance of three parts per thousand", and the tolerance is "seven parts per thousand" if the part tested contains solder ({cfr}, footnote 32). '
+            f'The table prices each reading of 14K at the same spot price. <a href="/guides/14k-gold-stamp-meaning/">What a 14K stamp means</a> sets out the rule in full.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value of 14K at four finenesses ({d}, our arithmetic)</caption><thead><tr><th scope="col">Fineness (parts per 1,000)</th><th scope="col">Per gram</th><th scope="col">Per 10 g</th></tr></thead><tbody>{ftr}</tbody></table></div>'
+            f'<p>The whole range is about 1.5% of the value, smaller than any buyer\'s margin. This page and our calculators use 585, so a piece tested at 583 is worth about 0.3% less than the figures here. Only a test tells you the real content, which is why a buyer may pay on the tested fineness rather than on the stamp.</p>'
+            f'<h3>Worked example: a 15 g lot of 14K priced per pennyweight</h3>'
+            f'<ol><li><strong>Weigh it in grams.</strong> A broken chain and two rings, all stamped 14K, weigh {w:.1f} g, which is {w:.1f} ÷ 1.5552 = {dwt:.2f} dwt.</li>'
+            f'<li><strong>Find the pure gold.</strong> {w:.1f} g × 0.585 = {w * 0.585:.3f} g of pure gold.</li>'
+            f'<li><strong>Price it.</strong> {money_ref(REF["oz"])} ÷ 31.1035 = {money_ref(g24)} per gram of pure gold, so {w * 0.585:.3f} g × {money_ref(g24)} = <strong>{money_ref(val)}</strong> ({d}).</li>'
+            f'<li><strong>Turn the buyer\'s quote into a share.</strong> Suppose a buyer offers ${offer:,} per dwt of 14K. The gold in a dwt of 14K is worth {money_ref(per_dwt)}, so the offer is {share:.0f}% of the gold value, or {money_ref(offer * dwt)} for the lot.</li>'
+            f'<li><strong>Compare offers the same way.</strong> A quote per gram divides by {money_ref(g)}; a quote per dwt divides by {money_ref(per_dwt)}. The higher share is the better offer, whatever unit it came in.</li></ol>'
+            f'<p>The ${offer:,} offer is an example to show the arithmetic, not a typical rate; every buyer sets its own. The <a href="/tools/scrap-gold-calculator/">scrap gold calculator</a> values a lot in dwt, grams or ounces in all four currencies at once, and <a href="/guides/scrap-gold-explained/">scrap gold explained</a> covers what buyers deduct.</p>'
+            f'<h3>Common mistakes with the 14K price per gram</h3>'
+            f'<ul><li><strong>Pricing gold filled or plated pieces as 14K.</strong> 14K GF, 14K GP, HGE and RGP mean a thin gold layer over base metal. The price per gram on this page applies only to solid 14K.</li>'
+            f'<li><strong>Comparing a pennyweight quote with a gram price.</strong> {money_ref(per_dwt, dp=0)} per dwt and {money_ref(g, dp=0)} per gram are the same price. Convert before you compare.</li>'
+            f'<li><strong>Dividing by 28.35.</strong> That is the everyday ounce. Gold is priced per <a href="/guides/troy-ounce-vs-ounce/">troy ounce</a> of 31.1035 g, so dividing by 28.35 overstates the price per gram by about 9.7%.</li>'
+            f'<li><strong>Weighing on a kitchen scale.</strong> A scale that reads in whole grams can be half a gram out, which on a 15 g lot is more than 3% of the value. Use one that reads to 0.01 g, and watch the buyer\'s scale.</li>'
+            f'<li><strong>Weighing stones, pearls or a clasp of another karat with the gold.</strong> Only the 14K metal counts. Ask for stones to be removed or deducted.</li>'
+            f'<li><strong>Trusting an old figure.</strong> Several pages that rank for this search still show 2025 prices. Check the time on any per gram figure, including ours.</li></ul>'
+            f'<p>Weigh the piece, read the 585 or 14K stamp, and for chains see <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K gold chain is worth</a>. '
             f'If you are choosing between karats, <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> compares price and wear, and the <a href="/gold-price/usd/#per-gram">gold price per gram by karat in US dollars</a> sets 14K beside 24K, 22K, 18K and 10K.</p>')
+
+
+def _k14_faq():
+    """Dated 14K answers for the FAQ (A53, 2 Jan 2027): "14k gold price per gram today" and per ounce searches (Bing US 2 Jan)."""
+    out = []
+    if REF:
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        g = ref_karat_g(14)
+        loc = ", ".join(money_ref(g, c) for c in ("GBP", "CAD", "AUD") if ref_has(c))
+        out.append(("How much is 1 gram of 14K gold worth today?",
+                    f"At the last reported price ({d}), 1 gram of 14K gold held {money_ref(g)} of gold" + (f" ({loc})" if loc else "") +
+                    ". A buyer pays a share of that figure. The table at the top of this page updates it live in 36 currencies."))
+        out.append(("How much is 14K gold per ounce?",
+                    f"A troy ounce of 14K metal holds 0.585 troy ounces of gold, worth {money_ref(g * OZT_G)} at the last reported price ({d}), against {money_ref(REF['oz'])} for an ounce of pure gold. "
+                    "Gold is weighed in troy ounces of 31.1035 g, not the 28.35 g ounce used for food."))
+    return out
 
 
 def _k10_lede():
@@ -2595,6 +2653,8 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
         local += f'<section class="band"><div class="wrap prose">{_karat_method(k)}</div></section>'
     if k == 24:
         faqs = [faqs[0], _k24_kilo_faq()] + list(faqs[1:])
+    if k == 14:
+        faqs = _k14_faq() + list(faqs)
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     others = "".join(f'<a class="chip" href="/gold-price/{x[0]}k/">{x[0]}K</a>' for x in KARAT_PAGES if x[0] != k)
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p>

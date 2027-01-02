@@ -35,7 +35,7 @@ guide("14k-gold-stamp-meaning", "14K Stamp Meaning: What 14K, 14KT and 585 Mean 
 </ul>
 <p>Applied to 14 karat, those tolerances give the lowest gold content a US piece stamped 14K may have. The figures are our arithmetic from the FTC rule:</p>
 {tbl(["Measure", "Parts per thousand", "Gold content"], _tol, "Gold content of a piece stamped 14K under US rules")}
-<p>The hallmark standard of 585 sits a little above the exact fraction of 14 ÷ 24. So a UK or European piece hallmarked 585 must hold at least 58.5% gold, while a US piece stamped 14K may hold slightly less. <a href="/guides/what-is-585-gold/">What is 585 gold</a> covers the 585 mark and the Hallmarking Convention in full.</p>
+<p>The hallmark standard of 585 sits a little above the exact fraction of 14 ÷ 24. So a UK or European piece hallmarked 585 must hold at least 58.5% gold, while a US piece stamped 14K may hold slightly less. <a href="/guides/what-is-585-gold/">What is 585 gold</a> covers the 585 mark and the Hallmarking Convention in full. The <a href="/gold-price/14k/#stamp-tolerance">14K gold price per gram at each fineness</a> puts today's dollar value on every row of this table.</p>
 
 <h3>Is 10K still the lowest karat in the US?</h3>
 <p>Many guides still say that nothing under 10 karat may be sold as gold in the US. That changed in 2018. In the revised Jewelry Guides published in the Federal Register on 16 August 2018, the FTC removed the thresholds for gold and silver alloys, so solid gold below 10 karat may now be called gold if an accurate karat fineness is shown just as clearly. The 10 karat minimum still applies to the gold layer on plated and gold filled pieces. For what a low karat piece is worth, see <a href="/guides/10k-gold-worth/">how much 10K gold is worth</a>.</p>
