@@ -195,3 +195,4 @@
 - A plane's door flew open. Gold bars fell out (194.json, delivered 2027-01-02 slot 2)
 - 916 on your gold isn't the hallmark (195.json, delivered 2027-01-02 slot 8)
 - The gold brick was gold only at the corners (196.json, delivered 2027-01-02 slot 3)
+- IN PROGRESS 2027-01-02 slot 9: He hid Norway's gold from Hitler's army
