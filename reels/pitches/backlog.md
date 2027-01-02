@@ -66,7 +66,7 @@ Added 2027-01-02 by A13: pitches 249 to 258, every source opened today (web fetc
 - Visuals: a shiny brick on a scale with "52 lb" on "brick"; a drill going into one corner and gold shavings falling, then a cutaway showing grey lead inside on "lead"; a dictionary page flipping to "goldbrick" with a soldier napping on "word".
 - Note: keep Waddell as "often credited"; no death details needed. Say "plated with gold", not "painted" (Keyes differs). Keep apart from #236 (pinchbeck, also a word for fake): build on different weeks.
 
-### 251. [crime] Thieves walked out of an airport strongroom with three boxes of gold (added 2027-01-02) victim: gold
+### 251. [crime] Thieves walked out of an airport strongroom with three boxes of gold (added 2027-01-02) victim: gold USED 2027-01-02 slot 5 (199.json)
 - Format: crime, heist (Croydon Airport, London), channel YT. [crime]; victim: gold (bars, sovereigns and US gold coins).
 - Hook: Three boxes of gold left London's airport. Nobody ever found them.
 - Story: a person (the gang who got copies of the strongroom keys), a want (the gold waiting for a flight at Croydon, then London's airport), an obstacle (a locked strongroom of Imperial Airways), an ending (one man jailed for seven years, the gold never seen again).

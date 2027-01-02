@@ -197,3 +197,4 @@
 - The gold brick was gold only at the corners (196.json, delivered 2027-01-02 slot 3)
 - He hid Norway's gold from Hitler's army (197.json, delivered 2027-01-02 slot 9)
 - Korean babies get pure gold on their first birthday (198.json, delivered 2027-01-02 slot 4)
+- IN PROGRESS 2027-01-02 slot 5: Croydon Airport gold 1935 (pitch #251)
