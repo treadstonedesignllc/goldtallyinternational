@@ -1499,6 +1499,15 @@ page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, sourc
 
 
 
+# A22 2027-01-02: topic hubs had no link to My Gold Vault or price alerts in the body (header only), although
+# chatgpt.com sends visitors straight to them (hallmarks-and-testing hub, 2 of 9 chatgpt.com visits, cf 26 Dec to 2 Jan).
+# After the guide lists, so the guides stay first. An <aside>: the sitemap content key ignores it, no lastmod moves.
+HUB_NEXT = ('<aside class="prose mt2" aria-label="What next"><div class="callout whatnext"><p><strong>Keep track of your own gold</strong></p><ul>'
+            '<li><a href="/my-gold/">My Gold Vault</a>: add the gold you own once, by weight and karat, and see what it is worth at each day\'s price.</li>'
+            '<li><a href="/alerts/">Price alerts</a>: one free email when 24K gold reaches a price per gram you choose.</li>'
+            '</ul></div></aside>')
+
+
 def _hub_pages():
     import registry as _r
     by_path = {}
@@ -1529,7 +1538,7 @@ def _hub_pages():
         body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
 <p class="muted small">{len(items)} guides, newest first, each with a calculator that does the maths at today's price.</p></div>
 <div class="art">{art.art_karat()}</div></div></section>
-<section class="band"><div class="wrap">{start}{secs}{_hub_note(t[0])}</div></section>
+<section class="band"><div class="wrap">{start}{secs}{_hub_note(t[0])}{HUB_NEXT}</div></section>
 <section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Other topics</h2></div></div><div class="chipgrid">{others}</div></div></section>'''
         page(hub[0], title, desc, body,
              schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": DOMAIN + hub[0], "description": desc,
