@@ -15159,7 +15159,7 @@ function drawViking(o, sc, lt) {
   }
   // court
   const y0 = C(sc.year_cue || "2019", .2), a0 = C(sc.ten_cue || "ten", y0 + 1.2), b0 = C(sc.half_cue || "half", a0 + 1.5), k0 = C(sc.back_cue || "thirty", b0 + 1), n0 = C(sc.ninety_cue || "ninety", k0 + 2);
-  const out = eo(prog(lt, k0 - .6, .4));
+  const out = eo(prog(lt, k0 - .3, .35));
   const swing = prog(lt, y0 - .3, .3), hit = H(y0, .3);
   o.gavel.style.opacity = clamp(prog(lt, 0, .3) * 2, 0, 1) * (1 - out);
   o.gavel.setAttribute("transform", "translate(180 160) rotate(" + (-40 + 40 * eo(swing) - 14 * eo(prog(lt, y0 + .2, .4))).toFixed(1) + " 0 150) translate(0 " + (-6 * hit).toFixed(1) + ")");

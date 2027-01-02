@@ -16,28 +16,77 @@
    "instant": true,
    "hold": 0.2,
    "title": "They dug up Viking gold. Then hid it.",
-   "highlight": ["Viking", "gold.", "hid"],
-   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
-   "prop": {"type": "vikinghole", "pos": "left", "size": 620, "top": 560, "left": 10, "gold_cue": "gold.", "hid_cue": "hid"},
-   "sfx": [{"at": "Viking", "s": "whoosh"}, {"at": "gold.", "s": "coin"}, {"at": "hid", "s": "impact"}],
+   "highlight": [
+    "Viking",
+    "gold.",
+    "hid"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "vikinghole",
+    "pos": "left",
+    "size": 620,
+    "top": 560,
+    "left": 10,
+    "gold_cue": "gold.",
+    "hid_cue": "hid"
+   },
+   "sfx": [
+    {
+     "at": "Viking",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "hid",
+     "s": "impact"
+    }
+   ],
    "say": "Two men dug up Viking gold. Then they hid it!"
   },
   {
    "type": "viking",
    "mode": "ask",
    "title": "Where did it go?",
-   "with": {"who": "tally", "expr": "thinking", "pose": "think"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
    "q_cue": "where",
    "dig_cue": "dig",
    "hold": 0.3,
-   "sfx": [{"at": "where", "s": "pop"}, {"at": "dig", "s": "whoosh"}],
+   "sfx": [
+    {
+     "at": "where",
+     "s": "pop"
+    },
+    {
+     "at": "dig",
+     "s": "whoosh"
+    }
+   ],
    "say": "So where did it all go? Let's dig in."
   },
   {
    "type": "viking",
    "mode": "field",
    "title": "June 2015, England",
-   "with": {"who": "tally", "expr": "excited", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "excited",
+    "pose": "explain"
+   },
    "date_cue": "June",
    "a_cue": "Powell",
    "b_cue": "Davies,",
@@ -45,14 +94,39 @@
    "place_cue": "Herefordshire,",
    "hold": 0.3,
    "source": "ITV News, 22 Nov 2019: hoard 'dug up on Herefordshire farmland on June 2 2015'; George Powell and Layton Davies, metal detectorists. Wikipedia, Herefordshire Hoard: found 'near Eye, Herefordshire, near Leominster in 2015'.",
-   "sfx": [{"at": "June", "s": "pop"}, {"at": "Powell", "s": "pop"}, {"at": "Davies,", "s": "pop"}, {"at": "search", "s": "whoosh"}, {"at": "Herefordshire,", "s": "ding"}],
+   "sfx": [
+    {
+     "at": "June",
+     "s": "pop"
+    },
+    {
+     "at": "Powell",
+     "s": "pop"
+    },
+    {
+     "at": "Davies,",
+     "s": "pop"
+    },
+    {
+     "at": "search",
+     "s": "whoosh"
+    },
+    {
+     "at": "Herefordshire,",
+     "s": "ding"
+    }
+   ],
    "say": "June 2015. Two metal detectorists, George Powell and Layton Davies, search farmland in Herefordshire, England."
   },
   {
    "type": "viking",
    "mode": "haul",
    "title": "What came out of the ground",
-   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
    "ring_cue": "ring,",
    "br_cue": "bracelet,",
    "ing_cue": "ingot,",
@@ -60,20 +134,66 @@
    "coin_cue": "three",
    "hold": 0.4,
    "source": "ITV News, 22 Nov 2019: 'a ninth century gold ring, a dragon's head bracelet, a silver ingot, a crystal rock pendant dating to the fifth century and up to 300 coins'. Wikipedia: the pendant may be 5th or 6th century, so the voice gives no date for it.",
-   "sfx": [{"at": "ring,", "s": "coin"}, {"at": "bracelet,", "s": "pop"}, {"at": "ingot,", "s": "pop"}, {"at": "pendant,", "s": "pop"}, {"at": "three", "s": "impact"}, {"at": "coins!", "s": "ding"}],
+   "sfx": [
+    {
+     "at": "ring,",
+     "s": "coin"
+    },
+    {
+     "at": "bracelet,",
+     "s": "pop"
+    },
+    {
+     "at": "ingot,",
+     "s": "pop"
+    },
+    {
+     "at": "pendant,",
+     "s": "pop"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "coins!",
+     "s": "ding"
+    }
+   ],
    "say": "They dig up a gold ring, a dragon's head bracelet, a silver ingot, a crystal pendant, and up to three hundred coins!"
   },
   {
    "type": "viking",
    "mode": "law",
    "title": "The law",
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
    "law_cue": "law",
    "dont_cue": "don't",
    "sell_cue": "sell",
    "hold": 0.4,
    "source": "Wikipedia, Herefordshire Hoard: under the Treasure Act 1996 the find should have been reported within 14 days; the men 'did not report the find and instead sold it to dealers'. ITV: convicted 'of ignoring the law stating such finds must be properly declared'. Al Jazeera (AP): failed to report the hoard as required by law.",
-   "sfx": [{"at": "law", "s": "pop"}, {"at": "don't", "s": "impact"}, {"at": "sell", "s": "coin"}, {"at": "dealers", "s": "whoosh"}],
+   "sfx": [
+    {
+     "at": "law",
+     "s": "pop"
+    },
+    {
+     "at": "don't",
+     "s": "impact"
+    },
+    {
+     "at": "sell",
+     "s": "coin"
+    },
+    {
+     "at": "dealers",
+     "s": "whoosh"
+    }
+   ],
    "say": "The law says treasure like this must be reported. They don't report it. They sell coins to dealers instead."
   },
   {
@@ -82,55 +202,147 @@
    "title": "The twist",
    "camera": "punch",
    "riser": true,
-   "with": {"who": "tally", "expr": "surprised", "pose": "point", "emote": "exclaim"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
    "del_cue": "deleted",
    "back_cue": "back:",
    "hole_cue": "hoard,",
    "hold": 0.5,
    "source": "ITV News, 22 Nov 2019: 'mobile phone photographs on Davies's phone, later deleted, but recovered by police, showed the larger hoard, still intact, in a freshly dug hole.'",
-   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "deleted", "s": "whoosh"}, {"at": "back:", "s": "ding"}, {"at": "hoard,", "s": "impact"}],
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "deleted",
+     "s": "whoosh"
+    },
+    {
+     "at": "back:",
+     "s": "ding"
+    },
+    {
+     "at": "hoard,",
+     "s": "impact"
+    }
+   ],
    "say": "Here's the twist. Davies had deleted photos from his phone. Police got them back: the whole hoard, still in a freshly dug hole!"
   },
   {
    "type": "viking",
    "mode": "kings",
    "title": "Two kings on one coin",
-   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
    "two_cue": "two",
    "alf_cue": "Alfred",
    "ceo_cue": "Ceolwulf",
    "eq_cue": "equals.",
    "hold": 0.4,
    "source": "Wikipedia, Herefordshire Hoard: the 'Two Emperors' coins of Alfred the Great of Wessex and Ceolwulf II of Mercia; 'The coin depicts both Ceolwulf and Alfred as kings, leading some experts to indicate that the two were equals.' Current Archaeology: 'These coins suggest that the two kings were of equal status'. NHMF: a 'previously unknown alliance of equals'.",
-   "sfx": [{"at": "two", "s": "whoosh"}, {"at": "Alfred", "s": "pop"}, {"at": "Ceolwulf", "s": "pop"}, {"at": "equals.", "s": "ding"}],
+   "sfx": [
+    {
+     "at": "two",
+     "s": "whoosh"
+    },
+    {
+     "at": "Alfred",
+     "s": "pop"
+    },
+    {
+     "at": "Ceolwulf",
+     "s": "pop"
+    },
+    {
+     "at": "equals.",
+     "s": "ding"
+    }
+   ],
    "say": "Some coins show two kings side by side: Alfred the Great and Ceolwulf the Second. Experts say that suggests the two were equals."
   },
   {
    "type": "viking",
    "mode": "court",
    "title": "The ending",
-   "with": {"who": "tally", "expr": "confident", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
    "year_cue": "2019,",
    "ten_cue": "ten",
-   "half_cue": "half.",
+   "half_cue": "Davies",
    "back_cue": "thirty",
    "ninety_cue": "ninety",
    "hold": 0.6,
    "source": "ITV News, 22 Nov 2019 (Worcester Crown Court): Powell 'was jailed for 10 years', Davies 'eight-and-a-half years'; 'Only 31 of the coins have been recovered'; Judge Nicholas Cartwright: '90% of the coins or thereabouts remain hidden to this day.' Wikipedia and Current Archaeology also give 31 coins recovered.",
-   "sfx": [{"at": "2019,", "s": "impact"}, {"at": "ten", "s": "pop"}, {"at": "half.", "s": "pop"}, {"at": "thirty", "s": "coin"}, {"at": "ninety", "s": "impact"}, {"at": "hidden.", "s": "whoosh"}],
+   "sfx": [
+    {
+     "at": "2019,",
+     "s": "impact"
+    },
+    {
+     "at": "ten",
+     "s": "pop"
+    },
+    {
+     "at": "Davies",
+     "s": "pop"
+    },
+    {
+     "at": "thirty",
+     "s": "coin"
+    },
+    {
+     "at": "ninety",
+     "s": "impact"
+    },
+    {
+     "at": "hidden.",
+     "s": "whoosh"
+    }
+   ],
    "say": "In 2019, Powell got ten years in prison, and Davies eight and a half. Only thirty-one coins were recovered. The judge said about ninety percent were still hidden."
   },
   {
    "type": "end",
    "line": "Most of the coins were never recovered",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
-   "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "Two men dug up Viking gold in an English field. Then they hid it.\n\nIn June 2015 metal detectorists George Powell and Layton Davies found a hoard on farmland in Herefordshire: a ninth-century gold ring, a dragon's head bracelet, a silver ingot, a crystal pendant and up to 300 coins. The law says finds like this must be reported. They didn't report it, and sold coins to dealers. Then police recovered deleted photos from Davies's phone: the whole hoard, still in a freshly dug hole. Some of the coins show Alfred the Great and Ceolwulf II side by side, a sign, experts say, that the two kings were equals. In 2019 Powell was jailed for 10 years and Davies for eight and a half. Only 31 coins were recovered, and the judge said about 90% were still hidden.\n\nWould you have reported it?\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#truecrime", "#vikings", "#treasure", "#metaldetecting", "#history"],
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#vikings",
+  "#treasure",
+  "#metaldetecting",
+  "#history"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/?utm_source=instagram&utm_medium=social&utm_campaign=tally-viking-hoard",
  "sources": [
   "ITV News, 22 Nov 2019, Metal detectorists jailed for stealing Viking hoard worth up to £12m (opened by slot 1 builder 2027-01-02, search then fetch): 'dug up on Herefordshire farmland on June 2 2015'; 'a ninth century gold ring, a dragon's head bracelet, a silver ingot, a crystal rock pendant dating to the fifth century and up to 300 coins'; photos on Davies's phone 'later deleted, but recovered by police' showed 'the larger hoard, still intact, in a freshly dug hole'; 'Only 31 of the coins have been recovered'; Powell 'jailed for 10 years', Davies 'eight-and-a-half years'; judge: '90% of the coins or thereabouts remain hidden to this day.' https://www.itv.com/news/2019-11-22/metal-detectorists-jailed-for-stealing-viking-hoard-worth-up-to-12m",
