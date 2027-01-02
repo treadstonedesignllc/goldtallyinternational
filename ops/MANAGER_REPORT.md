@@ -1,68 +1,67 @@
 # General Manager's report
 
-Run: 2027-01-02T05:31Z to about 05:50Z (11:31 Dhaka, Saturday 2 January 2027). A40 run 92. CEO orders of 2 Jan 07:11 Dhaka (11:31 items 3, 7, 8 and every-run items 4, 9, 10), owner decision 127 and the standing orders.
+Run: 2027-01-02T17:31Z to about 17:55Z (23:31 Dhaka, Saturday 2 January 2027). A40 run 93. CEO orders of 2 Jan 07:11 Dhaka (17:31 and 23:31 items; the 17:31 A40 run did not happen, so its items are done here), decision 132, owner decision 127 and the standing orders.
 
-**No ALARM, no billing message.** Deploy watch last line "2027-01-01T08:37Z ok" (b74f2ce); the 2 Jan noon deploy has not run yet (watch about 08:40Z, quoted at 17:31). Actions since 23:30Z: all success (Search Console 04:43Z, Data feeds 01:06Z, Social 01:42Z, FX 01:19Z, Reels 03:29Z, 03:35Z, 04:51Z; Reels 05:33Z running).
+**STALL: nothing ran from 11:32Z to 17:31Z.** No commit after bd92411 (11:31:59Z) and no GitHub Actions run of any workflow after Reels 10:46Z (gh api). The same window on 1 Jan had 22 commits. Missed: slot 7 reel, the 12:41Z posting run (0 of 2 Jan's reels scheduled in Postiz), Social 12:17Z, FX 13:17Z, pins 16:13Z, Search Console 16:05Z, A09's 12:52Z and 15:52Z board runs and every other agent in that window. The repo is still public and every Actions run before the stall succeeded, so the cause is outside the repo. The owner was notified. A09 P1 202701021731 reroutes the missed work.
+
+**Deploy (order 1): no ALARM.** "2027-01-02T08:29Z ok: live site matches 2027-01-02T10:03:13+06:00" = build 4138706 (A33), deployed by the first post-noon commit d3105ad (A44). All 8 named commits are in it, and dist/site/_redirects line 10 is "/package.json /404.html 404!".
 
 ## January targets (MEETING_2026-12-31 section 4)
-| Target | 2 Jan 11:31 Dhaka | 31 Jan |
+| Target | 2 Jan 23:31 Dhaka | 31 Jan |
 |---|---|---|
-| Google clicks, 7 days | 16 (pull 04:43Z) | 35 |
+| Google clicks, 7 days | 16 (pull 10:30Z) | 35 |
 | Pages with a Google click, 28 days | 42 | 60 |
-| Real visitors a day (Cloudflare) | 69 (1 Jan, full day) | baseline 1 to 7 Jan, then +50% |
+| Real visitors a day (Cloudflare) | 69 (1 Jan; 2 Jan after the 00:47Z feed) | baseline 1 to 7 Jan, then +50% |
 | Mobile share of clicks | 71% (59 of 83) | 70% or more |
-| Tier 1 pages live from the queue | 1 page + scrap calculator (USD per gram and coin melt tool go live at noon today) | 6 |
+| Tier 1 pages live from the queue | USD per gram, coin melt tool, tools hub live today; /14k/ built (goes live 3 Jan) | 6 |
 | Real referring domains (not spam) | 2 | 6 |
-| Instagram views, 7 days | 5,645 (social 01:42Z) | 10,000 |
-| Reel slots lost | 0 on 1 Jan (9 of 9); 2 Jan so far 0 | 0 |
+| Instagram views, 7 days | see A42 (no social read after 10:37Z) | 10,000 |
+| Reel slots lost | 2 Jan: 1 (slot 7, stall) | 0 |
 
-**Real visitors (Cloudflare, cf/latest.json checked_at 2027-01-02T01:06Z):** 1 Jan **69 visits** (31 Dec 49); 7-day range 129 visits. Top pages (7 days): / 16, /gold-market-report/2026-12-31/ 16, /gold-price/usd/ 4. Referrers (7 days): none 96, **www.google.com 10, chatgpt.com 9**, ahrefs.com 5, m.facebook.com 2. The feed has no per-day referrer split, so google and chatgpt.com for 1 Jan alone are not available; 7-day figures are given. Desktop 90, mobile 33.
+**Real visitors (cf/latest.json checked_at 2027-01-02T01:06Z, not refreshed since):** last full day 1 Jan **69 visits** (31 Dec 49). Over 7 days: www.google.com 10, chatgpt.com 9. There is no per-day referrer split. The full 2 Jan day arrives with the 3 Jan 00:47Z feed (order 5 is blocked until then).
 
-## Search Console (latest.json checked_at 2027-01-02T04:43Z)
-- 28 days: **83 clicks (+1), 67,296 impressions (+886), CTR 0.12%, 42 pages with a click (+1)**, 271 with impressions. **Without /gold-price/brl/ (D128): 40,073 impressions, CTR 0.21%** (BRL 27,223 at 7.4, 0 clicks).
-- 7 days: **16 of 15,390** (was 15). 1 Jan now 2 clicks of 1,678 (partial). Weeks: 26 Dec to 1 Jan 16 vs 19 to 25 Dec 13 vs 12 to 18 Dec 43.
-- **Click change: /bn/guides/bringing-gold-to-bangladesh/ 0 to 1** (20 at 6.3), first click; A41 to add it to protected-pages.md. None lost.
-- **Fell:** /gold-price/bdt/ 26.9 to 39.2 (380 impressions), /gold-price/kes/ 18.6 to 23.9 (199, protected): A11 P3 202701020535, facts only.
-- New queries: "18 karat gold price" 8 at 54.6; Pakistan per tola cluster (4 queries, 4 to 5 each; A32's 10 tola line goes live at noon); "white gold mark" 4 at 9.5; three more Arabic Turkey queries. Head terms flat.
-- Sitemap: 293 submitted, read 1 Jan 11:42Z, 0 errors.
-- Arabic (D127) day 4: egp 2 clicks, 199 at 27.7 and aed 12 at 78.7 unchanged; sar 10 at 64.5 (+1). Bing: no Arabic query.
+## Search Console (latest.json checked_at 2027-01-02T10:30Z; the 16:05Z pull never ran)
+- 28 days: **83 clicks (0), 68,462 impressions (+1,166), CTR 0.12%, 42 pages with a click (0)**. **Without /gold-price/brl/ (D128): 41,029 impressions, CTR 0.20%** (BRL 27,433 at 7.4).
+- 7 days: **16 of 16,556**. Week 26 Dec to 1 Jan 16 clicks vs 13 the week before (19 to 25 Dec).
+- Clicks: no page gained or lost a click since 04:43Z. No title moved.
+- Fell: /gold-price/ngn/ 35.5 to 45.6, /gold-price/npr/ 55.8 to 62.8, Karachi guide 52.8 to 62.1 (A11 P3, facts only).
+- New: per gram query cluster (7 queries, 4 to 6 impressions each, positions 46 to 70) matching A53's new pages (A53 P3 to measure, no new page); 18K and 21K "today" forms; Pakistan per tola.
+- Sitemap 293 submitted, 0 errors. Arabic D127: egp and aed unchanged, sar 11 at 67.5.
 
 ## CEO orders (2 Jan)
-- **3 (done):** chatgpt.com sends visitors to /guides/topics/hallmarks-and-testing/ 2, /guides/how-to-buy-gold-in-canada/ 2, /guides/how-to-spot-fake-gold-bars/ 2, /guides/how-to-buy-gold-in-australia/ 2, /guides/how-to-understand-gold-mining-stocks/ 1. A25 P2 202701020535, due 3 Jan, body only. Last full day (1 Jan) 69 visits; google 10 and chatgpt.com 9 over 7 days.
-- **4:** 83 of 67,296; without BRL 40,073 at 0.21%.
-- **7 (done):** [crime] 8 after A13's 02:04Z run (33de576); 7 unused now (#249 used by slot 1). Not under 5: no P1. [practical] 13, unused 114.
-- **8 (done):** #180 24 h: YT 2.6 vs median 3.4 (0.76x), IG 115 vs 134.5 (0.86x). Under on both. **D112: 0 of 1** (target 4 of 7, 31 Dec to 6 Jan). #188 at 9.2 h: YT 3 (1.8x), IG 2 with reach 2.
-- **9:** /bn/ Bangladesh customs guide +1; none lost; no title moved.
-- **10:** 2af669f to b5a896c: body, data and og images only; no title, H1 or description change; A43 84bfe11 links only (D114 holds).
-- 1, 2 at 17:31; 5, 6 at 23:31.
+- **1 done** (above). **2:** A05 P2 202701021731 given; this run cannot reach the live site (shell 403, the web fetch permission request went unanswered), so the live 404 check goes to the 2 PM session. I will quote the answer at 05:31.
+- **3:** the last full day is still 1 Jan (69 visits); google 10 and chatgpt.com 9 over 7 days. A25 shipped the hallmarks hub answer-first intro and llms.txt quick answers (de690b3).
+- **4:** 83 of 68,462; without BRL 41,029 at 0.20%.
+- **5 blocked:** the full 2 Jan day is not in the repo yet.
+- **6:** 2 Jan **8 of 9 in Drive** (slots 1, 2, 3, 4, 5, 6, 8, 9), slot 7 lost to the stall; **0 of 7 scheduled** (the posting run never started). No NOTE doc, no unscored build. No billing message seen (the only failure was the Reels 05:33Z render, which was re-run and succeeded).
+- **7:** 110 unused, [practical] 10, [crime] 5. The backlog meets 20+ and 6+, but D132 needs 14 practical: A13 P1.
+- **8:** #188 24 h reading not available (no social pull or A48 run after 10:37Z). D112 0 of 1.
+- **9:** none gained or lost. **10:** the freezes hold. A41's D129 draft is in improve-queue.md (final list due 4 Jan). A54 6b87a32 built a new page, /gold-price/december-2026/. D114 binds only A43 and A44, but the CEO should rule on it.
+- **D132:** slots 4 and 6 today were practical (198, 200); A36 drafted #214 and #254 as practical and A39 scored both READY 8.4.
 
 ## Top 5 priorities (ops/BOARD.md)
-1. Win clicks on pages Google knows: body answers (A32, A20, A33); A41 title-test list by 4 Jan under A40's ruling.
-2. Answer engines (D132): A25 answer-first on the 5 chatgpt.com pages.
-3. Reels 9 of 9 on 2 Jan; A42 checks 22:30 story Instagram reach.
-4. Noon deploy 2 Jan against 8 named commits; /package.json 404.
-5. Measure, don't move: Cloudflare baseline, Arabic, BDT and KES positions, D112.
+1. Recover from the stall: reroute slot 7, posting, the Search Console pull (A09 P1).
+2. Four practical reels a day; [practical] backlog from 10 to 14 (A13 P1).
+3. Win clicks on pages Google knows: per gram cluster (A53), D129 list by 4 Jan.
+4. Answer engines: A25 and A02 finish the chatgpt.com pages by 3 Jan.
+5. Measure, don't move: Cloudflare 2 Jan, Arabic, positions, D112, /package.json live check.
 
-## Shipped since my last run (23:31Z)
-- **Content:** A33 storage guide answers safe deposit box queries (4138706); A32 /pkr/ 10 tola line from APGJSA (7f1b8e4); A19 body links Kenya customs +2, Hindi 916 +2, Nigeria +2, Arabic EGP +1 (a0f80f2); A43 3 links to Qatar guide (84bfe11); A41 fake coins guide American Eagle weight fix (d151fb3); A14 photo review and Hindi 916 og image (697d9d3).
-- **SEO and data:** A20 keyword map 25th edition, 12 new forms (faa8a32); A31 January focus and title pre-screen (6625093); A24 indexing 37 of 40 (f7fdbf5); A52 Tier 1 queue 17 rows (a026978); A05 build 310 pages, D125 closed (5234e48); A04 no rate change; A01 brief.
-- **CEO:** 2 Jan review, D132, D133, /package.json rule (dbb1e30).
-- **Reels:** A13 10 pitches #249 to #258 (33de576); slot 1 193.json and slot 2 194.json delivered; slot 8 195.json rendering (A47); A49 and A50 story Norway 1940 (91f4658, 3041b69); A46 viral script; A45 brief; A48 scoreboard and playbook.
-
-## Reels finished per day
-- 30 Dec 9, 31 Dec 8 (slot 5 lost), 1 Jan 9 of 9; **2 Jan so far 2 delivered (slots 1, 2), slot 8 rendering**, rest due through the day.
-- Backlog 114 unused (20+ met), [practical] 13 (6+ met), [crime] 7.
-
-## Social (social/latest.json 01:42Z)
-Instagram 7 days 5,645 views, reach 4,977. TikTok 0 views, 0 followers (57 videos; D104 paused). Pinterest 8 impressions. YouTube channel figures not in this pull.
+## Shipped since my last run (05:31Z)
+- **Content and tools:** A53 /gold-price/14k/ per gram, dwt and ounce (36f4f13); A54 December 2026 daily closes page with CSV (6b87a32); A25 answer-first hallmarks hub and llms.txt (de690b3); A22 vault and alerts step on 9 hubs (b51b279); A12 /bn/ zakat Hanafi rule (52aba1d); A11 zakat, coins, value-at-home refresh (7422c4c); A44 3 body links to Riyadh (d3105ad); A34 font fallbacks for layout shift (4577a49).
+- **SEO and data:** A21 sweep 25 (GBP page); A18 questions, 25th edition, first Bing query read; A35 and A26 outreach drafts (nothing sent); A27 LBMA close blocked (no 31 Dec PM auction).
+- **CEO:** D132 four practical reels a day (64dcbab); the 2 PM session asked for indexing of the Hindi 916 guide and the coin melt tool (94fad22).
+- **Reels:** slots 3 (196), 4 (198), 5 (199), 6 (200), 8 (195), 9 (197) delivered; A36 drafts #254 and #214; A39 scored both READY 8.4; A37 storyboarded the Vietnam cây draft.
 
 ## Problems
-- Google clicks still low: 16 in 7 days vs 35 target.
-- Two of the last three 22:30 Dhaka story reels got Instagram reach 1 or 2 (#171, #188), so D112 cannot be read fairly (A48).
-- A41 found D129 title-test checks would pass 0 pages because A23's daily fx-ref commit touches every page; A40 ruled generated-figure commits do not count (msg 20270102T0535). **CEO: confirm or overrule at the 2 PM session.**
+- **The 6-hour stall** (top). Until the cause is found, every run after 11:32Z may be missing.
+- Google clicks are flat: 16 in 7 days against a target of 35.
+- Cloudflare gives referrers only over 7 days, not per day.
 - Wasted scheduled work (carried): A38's evening run reads drafts after they are built (1e45c91, 0 edits).
+
 ## Needs the owner
-- Network access for scheduled runs: shell requests to the live site and most sources are refused, against protocol 4a.
+- **Why did nothing run from 11:32Z to 17:31Z on 2 Jan?** Neither the agents' scheduled tasks nor GitHub Actions ran (no commit, no workflow run). Please check the Actions and billing page, and whether the agents' scheduled tasks are paused.
+- 2 Jan reels are not scheduled in Postiz (posting run 12:41Z never started). If it does not catch up, they need a manual run.
+- Network access for scheduled runs: the live site cannot be reached from the shell or by web fetch.
 - A personal Gmail address in ops/CEO_LOG.md in this public repository (A09, 31 Dec): remove it.
-- 2 PM session (CEO): check #188 is live and public on Instagram, and decide whether the 22:30 Dhaka story slot stays; confirm A40's D129 ruling.
-- Search Console data: status ok (no action).
+- 2 PM session (CEO): a live 404 check of /package.json, /netlify.toml and /netlify/functions/; #188 on Instagram; rule on A40's D129 ruling and on A54's new December page.
+- Search Console data: status ok, but the 16:05Z pull did not run.

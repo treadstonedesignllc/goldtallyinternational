@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2027-01-02T17:31Z (23:31 Dhaka, 2 Jan), A40 run 93
+- latest.json ok but **stale: checked_at 10:30Z (c6518f7)**; the 16:05Z Search Console run never started (no Actions run of any workflow after 10:46Z, no commit after 11:32Z). Compared with run 92's 04:43Z pull (477fc62) and the previous week (by_day).
+- 28 days: **83 clicks (0), 68,462 impressions (+1,166), CTR 0.12%**, **42 pages with a click (0)**. **Without /gold-price/brl/ (D128): 41,029 impressions, CTR 0.20%** (BRL 27,433 at 7.4, 0 clicks). Mobile 59, desktop 20, tablet 4 (71% mobile).
+- 7 days: **16 of 16,556** (was 16 of 15,390). 1 Jan now 2 clicks of 2,844 at 46.8 (was 1,678). Weeks: 26 Dec to 1 Jan 16 of 16,556 vs 19 to 25 Dec 13 of 26,983.
+- Click change: none gained, none lost.
+- **Fell 4+ places (100+ impressions):** /gold-price/ngn/ 35.5 to 45.6 (226), /gold-price/npr/ 55.8 to 62.8 (367), /guides/gold-rate-in-karachi-today/ 52.8 to 62.1 (145): new low-position impressions, facts only (A11 P3 202701021731).
+- New 7-day queries (4+ impressions, none clicked): **per gram cluster** ("14k gold price per gram" 6 at 57, "gold price per gram" 6 at 66.3, "18 karat gold price per gram" 5 at 60.6, "price of gold per gram" 5 at 46.6, "21k gold price per gram" 4 at 55.2, "current gold price per gram" 4 at 69.8, "18k gold gram price" 4 at 69): A53's /gold-price/14k/ (36f4f13) and /usd/ per gram (live today) are the pages; A53 P3 202701021731 to measure, no new page. 18K and 21K "today" forms, Pakistan per tola and Lahore (A32's /pkr/ 10 tola line live today), "gold rate in nepal" 4 at 81, "gold price in ksa" 4 at 68.2.
+- Sitemap: last downloaded 1 Jan 11:42Z, 293 submitted, 0 errors, 0 warnings (unchanged).
+- **Arabic (D127) day 4:** egp 2 clicks, 199 at 27.7 and aed 12 at 78.7 unchanged; sar 11 at 67.5 (+1). Bing: no newer pull.
+- Freeze: no title, H1 or description change on a protected page since b5a896c (A53 /14k/ is a new Tier 1 row under the queue rule; A54 /gold-price/december-2026/ 6b87a32 is a new data page: A09 to check it against D114, which binds A43 and A44 only).
+
 ## 2027-01-02T05:31Z (11:31 Dhaka, 2 Jan), A40 run 92
 - latest.json ok, checked_at 04:43Z (477fc62), 48 minutes before this run. Compared with run 91's 22:32Z pull (5af6693) and the previous week (by_day).
 - 28 days: **83 clicks (+1), 67,296 impressions (+886), CTR 0.12%**, 271 pages with impressions (0), **42 with a click (+1)**. **Without /gold-price/brl/ (D128): 40,073 impressions, CTR 0.21%** (BRL 27,223 at 7.4, 0 clicks). Countries by clicks: Bangladesh 14 (+1), India 10, Kenya 7, UK 6, Australia 6, Turkey 5; mobile 59, desktop 20, tablet 4 (mobile 71%).
