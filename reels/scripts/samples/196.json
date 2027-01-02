@@ -4,7 +4,7 @@
  "series_label": "Tally's gold stories",
  "slot": 3,
  "music": "curious",
- "title": "The gold brick was gold only at the corners",
+ "title": "A banker paid $10,000 for a gold brick. Only the corners were gold",
  "on_screen_hook": "$10,000 for a gold brick. Only the corners were gold.",
  "lesson": "In October 1879, in what newspapers called the celebrated gold brick swindle, N. D. Clark, president of the First National Bank of Ravenna, Ohio, was visiting a mine he owned at Leadville, Colorado, when he was offered a 52-pound gold brick. A blacksmith cut off one corner and an assayer pronounced it genuine, so Clark advanced the miner $10,000. The corners were gold, but the body of the brick was worthless. The con spread: the classic gold brick was lead plated with gold, with one plug of real gold, and the test was made on that plug. 'To sell someone a gold brick' came to mean to swindle, and in the First World War enlisted men called unqualified officers gold bricks.",
  "surprise": "The banker did test the brick, and it passed: the test was taken from the only part that was real gold.",
@@ -327,8 +327,7 @@
   "#goldbrick",
   "#history",
   "#scam",
-  "#didyouknow",
-  "#goldfacts"
+  "#conartist"
  ],
  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-brick-1879",
  "sources": [
