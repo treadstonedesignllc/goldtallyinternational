@@ -77,7 +77,7 @@ Added 2027-01-02 by A13: pitches 249 to 258, every source opened today (web fetc
 - Visuals: a 1930s biplane on the apron and three crates stencilled GOLD on "three boxes"; a key pressed into wax, then a copy cut on "copied keys"; an empty strongroom with a single swinging lamp on "never found".
 - Note: sources disagree on the day (Londonist 6 May, CoinWeek 6 March; Historic Croydon's court dates are in March): say only "in 1935". Name only Swanland (convicted); the key story is "according to later police papers". No modern value in the voice.
 
-### 252. [crime] A millionaire's ancient gold bowl was seized over one false word: Switzerland (added 2027-01-02) victim: gold (an ancient Sicilian gold libation bowl)
+### 252. [crime] A millionaire's ancient gold bowl was seized over one false word: Switzerland (added 2027-01-02) victim: gold (an ancient Sicilian gold libation bowl) USED 2027-01-02 slot 7 (201.json; built from the pitch, sources re-opened by the builder after search)
 - Format: crime, antiquities smuggling (Sicily and New York), channel YT and IG. [crime]; victim: gold (a 2,400-year-old gold phiale).
 - Hook: A gold bowl cost $1 million. One word on a form lost it.
 - Story: a person (Michael Steinhardt, a New York collector), a want (to own a rare ancient Greek gold bowl from Sicily), an obstacle (customs forms that said it came from Switzerland and was worth $250,000), an ending (US courts took it and it went home to Sicily).
