@@ -198,3 +198,4 @@
 - He hid Norway's gold from Hitler's army (197.json, delivered 2027-01-02 slot 9)
 - Korean babies get pure gold on their first birthday (198.json, delivered 2027-01-02 slot 4)
 - Three boxes of gold vanished from London's airport (199.json, delivered 2027-01-02 slot 5)
+- IN PROGRESS 2027-01-02 slot 6: Your 375 ring only got the name gold in France in 2004
