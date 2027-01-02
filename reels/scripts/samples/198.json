@@ -11,7 +11,6 @@
   {
    "type": "story",
    "setting": "home",
-   "camera": "punch",
    "instant": true,
    "hold": 0.3,
    "wall": false,
@@ -125,7 +124,7 @@
      "s": "ding"
     }
    ],
-   "say": "It's 24 karat, the purest gold used in jewellery."
+   "say": "It's 24 karat, the purest form of gold used in jewelry."
   },
   {
    "type": "dolring",
