@@ -1,1 +1,133 @@
-{}
+{
+  "id": "194",
+  "series": "tally",
+  "series_label": "Tally's gold stories",
+  "music": "hype",
+  "title": "A plane's door flew open. Gold bars fell out",
+  "lesson": "On 15 March 2018 a cargo plane took off from Yakutsk in Siberia for Krasnoyarsk carrying about nine tonnes of gold and other precious metals. Its cargo door flew open on take-off (damage to a door handle, according to Reuters and AP) and gold bars scattered across the runway; one report said some landed as far as 26 kilometres from the airport. The plane landed at an airfield nearby. Authorities recovered 172 gold bars weighing 3.4 tonnes, about 20 kilos a bar on average, and a police official said all had been found. Reports said the cargo may not have been properly secured.",
+  "surprise": "Gold really did fall from the sky: 172 bars, 3.4 tonnes, and a police official said every one was found.",
+  "on_screen_hook": "A plane's door flew open. Gold fell out.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "yakutsk",
+      "camera": "punch",
+      "instant": true,
+      "hold": 0.2,
+      "title": "A plane's door flew open. Gold fell out.",
+      "highlight": ["open.", "Gold", "out."],
+      "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+      "prop": {"type": "yakhook", "pos": "left", "size": 660, "top": 500, "left": 0, "open_cue": "open", "gold_cue": "gold", "out_cue": "out!"},
+      "sfx": [{"at": "open", "s": "whoosh"}, {"at": "gold", "s": "coin"}, {"at": "out!", "s": "impact"}],
+      "say": "A cargo plane's door flew open on take-off, and gold bars fell out!"
+    },
+    {
+      "type": "yakgold",
+      "mode": "ask",
+      "title": "How?",
+      "with": {"who": "tally", "expr": "thinking", "pose": "think"},
+      "q_cue": "how",
+      "show_cue": "show",
+      "hold": 0.3,
+      "sfx": [{"at": "how", "s": "pop"}, {"at": "show", "s": "whoosh"}],
+      "say": "So how do you drop tonnes of gold from a plane? Let me show you."
+    },
+    {
+      "type": "yakgold",
+      "mode": "load",
+      "title": "Siberia, 2018",
+      "with": {"who": "tally", "expr": "excited", "pose": "explain"},
+      "date_cue": "March",
+      "yak_cue": "Yakutsk,",
+      "kras_cue": "Krasnoyarsk",
+      "nine_cue": "nine",
+      "metals_cue": "metals.",
+      "hold": 0.3,
+      "source": "CNBC (Reuters) and Fox News (AP), 15 Mar 2018: 'An An-12 plane operated by the airline Nimbus took off for Krasnoyarsk carrying 9.3 tons of gold and other precious metals' 'at the airport in the far east city of Yakutsk'. NBC News: 'about nine tons of gold and other precious metals'. NPR: 'the Yakutsk airport in eastern Siberia'.",
+      "sfx": [{"at": "March", "s": "ding"}, {"at": "Yakutsk,", "s": "pop"}, {"at": "Krasnoyarsk", "s": "whoosh"}, {"at": "nine", "s": "impact"}, {"at": "metals.", "s": "coin"}],
+      "say": "15 March 2018. Yakutsk, in Siberia. A cargo plane is bound for Krasnoyarsk, carrying about nine tonnes of gold and other precious metals."
+    },
+    {
+      "type": "yakgold",
+      "mode": "door",
+      "title": "Take-off",
+      "camera": "punch",
+      "with": {"who": "tally", "expr": "surprised", "pose": "cheer", "emote": "exclaim"},
+      "open_cue": "open.",
+      "bars_cue": "bars",
+      "scatter_cue": "scatter",
+      "hold": 0.4,
+      "source": "CNBC and Fox News (Reuters/AP): 'Damage to a door handle caused it to fly open'; 'gold bars scattered across a runway'; 'scattering at least 3 tons of gold on the runway'. NPR (TASS): the 'cargo hatch was partially torn off by a strong flow of air during takeoff'. The voice says only that the door flew open (sources differ on why).",
+      "sfx": [{"at": "take-off,", "s": "riser"}, {"at": "open.", "s": "impact"}, {"at": "bars", "s": "coin"}, {"at": "scatter", "s": "whoosh"}, {"at": "runway.", "s": "coin"}],
+      "say": "On take-off, the cargo door flies open. Gold bars tumble out and scatter across the runway."
+    },
+    {
+      "type": "yakgold",
+      "mode": "far",
+      "title": "How far?",
+      "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+      "far_cue": "26",
+      "land_cue": "airfield",
+      "hold": 0.4,
+      "source": "NPR, 15 Mar 2018, citing The Siberian Times: gold bars found 'as far as 26 kilometers from the airport'. NBC News: 'The plane landed at an airfield about seven miles from where it took off.' RFE/RL: emergency landing at Magan, 'about 12 kilometers from Yakutsk'.",
+      "sfx": [{"at": "26", "s": "impact"}, {"at": "kilometres", "s": "whoosh"}, {"at": "airfield", "s": "ding"}],
+      "say": "One report said bars landed as far as 26 kilometres from the airport. The plane set down at an airfield nearby."
+    },
+    {
+      "type": "yakgold",
+      "mode": "found",
+      "title": "The twist",
+      "camera": "punch",
+      "riser": true,
+      "with": {"who": "tally", "expr": "excited", "pose": "cheer", "emote": "idea"},
+      "all_cue": "all",
+      "count_cue": "172",
+      "t_cue": "3.4",
+      "hold": 0.5,
+      "source": "NPR (TASS): 'a total of 172 gold bars weighing 3.4 tonnes' and 'a police official told the agency that all have been found.' CNBC, Fox News and RFE/RL: 'Authorities recovered 172 gold bars weighing 3.4 tons'. NBC: 'A total of 172 gold bars weighing 3.4 tons were later recovered from the area'.",
+      "sfx": [{"at": "twist.", "s": "riser"}, {"at": "all", "s": "ding"}, {"at": "172", "s": "coin"}, {"at": "3.4", "s": "impact"}],
+      "say": "Here's the twist. A police official said they were all found. 172 gold bars, 3.4 tonnes."
+    },
+    {
+      "type": "yakgold",
+      "mode": "maths",
+      "title": "Do the maths",
+      "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+      "div_cue": "about",
+      "kg_cue": "20",
+      "sec_cue": "secured.",
+      "hold": 0.5,
+      "source": "3.4 tonnes / 172 bars = 19.8 kg, said as 'about 20 kilos a bar, on average'. RFE/RL: the cargo 'was not properly secured and a portion of it tumbled out'. NPR: technicians 'could have failed to properly fix the gold cargo.'",
+      "sfx": [{"at": "about", "s": "pop"}, {"at": "20", "s": "impact"}, {"at": "Reports", "s": "whoosh"}, {"at": "secured.", "s": "impact"}],
+      "say": "That's about 20 kilos a bar, on average. Reports said the cargo may not have been properly secured."
+    },
+    {
+      "type": "story",
+      "setting": "yakutsk",
+      "prop": {"type": "yakhook", "pos": "left", "size": 600, "top": 540, "left": 20, "lit": true},
+      "characters": [{"who": "tally", "pos": "right", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+      "bubble": {"who": "tally"},
+      "sfx": [{"at": "sky.", "s": "coin"}, {"at": "shut.", "s": "pop"}],
+      "say": "So gold really can fall from the sky. It just takes a door that won't stay shut."
+    },
+    {
+      "type": "end",
+      "line": "172 gold bars fell. Police said all were found.",
+      "cta": "Follow Tally for a new gold story every day",
+      "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+      "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+      "say": "I'm Tally. Stay curious, and stay golden."
+    }
+  ],
+  "caption": "A cargo plane's door flew open on take-off, and gold bars fell out.\n\nOn 15 March 2018 a cargo plane left Yakutsk in Siberia for Krasnoyarsk with about nine tonnes of gold and other precious metals on board. As it took off, the cargo door flew open and gold bars scattered across the runway. One report said some landed as far as 26 kilometres from the airport. The plane set down at an airfield nearby. Authorities recovered 172 gold bars weighing 3.4 tonnes, about 20 kilos a bar on average, and a police official said they were all found. Reports said the cargo may not have been properly secured.\n\nWould you have gone out looking?\n\nFollow for a new gold story every day.",
+  "hashtags": ["#gold", "#goldbars", "#siberia", "#aviation", "#didyouknow", "#goldfacts"],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-bars/?utm_source=instagram&utm_medium=social&utm_campaign=tally-yakutsk-plane",
+  "sources": [
+    "CNBC (Reuters), 15 Mar 2018, Gold spills on Russian runway after plane door glitch (opened by slot 2 builder 2027-01-02, search then fetch): 'An An-12 plane operated by the airline Nimbus took off for Krasnoyarsk carrying 9.3 tons of gold and other precious metals'; 'Damage to a door handle caused it to fly open'; 'Authorities recovered 172 gold bars weighing 3.4 tons'. https://www.cnbc.com/2018/03/15/gold-spills-on-russian-runway-after-plane-door-glitch.html",
+    "NPR, 15 Mar 2018, Dozens Of Gold Bars Reportedly Fell From An Airplane In Siberia (opened 2027-01-02): 'the Yakutsk airport in eastern Siberia'; TASS: 'cargo hatch was partially torn off by a strong flow of air during takeoff'; 'a total of 172 gold bars weighing 3.4 tonnes'; 'a police official told the agency that all have been found'; The Siberian Times: 'as far as 26 kilometers from the airport'; technicians 'could have failed to properly fix the gold cargo.' https://www.npr.org/sections/thetwo-way/2018/03/15/594003407/dozens-of-gold-bars-reportedly-fell-from-an-airplane-in-siberia",
+    "NBC News, Gold bars worth millions fall from plane over Russia (opened 2027-01-02): 'about nine tons of gold and other precious metals'; 'The plane landed at an airfield about seven miles from where it took off.'; 'A total of 172 gold bars weighing 3.4 tons were later recovered from the area'. https://www.nbcnews.com/news/world/gold-bars-worth-millions-fall-plane-over-russia-n856941",
+    "RFE/RL, 16 Mar 2018, Russian Cargo Plane Spills 172 Gold Bars Onto Yakutsk Runway During Takeoff (opened 2027-01-02): the cargo 'was not properly secured and a portion of it tumbled out'; 'Authorities recovered 172 gold bars weighing 3.4 tons'; landing at Magan, 'about 12 kilometers from Yakutsk'. https://www.rferl.org/a/russian-cargo-plane-spills-172-gold-bars-onto-yakutsk-runway-during-takeoff/29103130.html",
+    "Fox News (AP), 15 Mar 2018, updated 16 Mar 2018 (opened 2027-01-02): 'took off for Krasnoyarsk carrying 9.3 tons of gold and other precious metals'; 'Damage to a door handle caused it to fly open'; 'gold bars scattered across a runway'. https://www.foxnews.com/travel/gold-spills-on-russian-runway-after-plane-door-flies-open-during-takeoff",
+    "Arithmetic: 3.4 tonnes / 172 bars = 19.8 kg, said as 'about 20 kilos a bar, on average'."
+  ]
+}

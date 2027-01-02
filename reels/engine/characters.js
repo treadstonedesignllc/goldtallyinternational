@@ -314,6 +314,17 @@ function setting(name) {
         `<ellipse cx="600" cy="790" rx="70" ry="14" fill="#FF7A2A"/><ellipse cx="600" cy="788" rx="44" ry="8" fill="#FFD27A"/>` +
         `<path d="M-40 1200 Q300 1150 560 1220 Q820 1170 1120 1210 L1120 1540 L-40 1540Z" fill="url(#anice)"/><path d="M-40 1330 Q360 1290 700 1340 Q900 1310 1120 1330" stroke="#FFFFFF" stroke-width="10" fill="none" opacity=".7"/>`) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#DCEAF4"/><path d="M-40 1544 Q540 1508 1120 1544" stroke="#FFFFFF" stroke-width="18" fill="none"/>` + Array.from({ length: 9 }, (_, i) => `<ellipse cx="${(i * 131) % 1080}" cy="${1620 + (i * 53) % 220}" rx="${30 + i % 3 * 14}" ry="8" fill="#B8D2E4"/>`).join(""));
+    case "yakutsk": return L("far", `<defs><linearGradient id="yksk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6F8FB4"/><stop offset=".55" stop-color="#B8CADC"/><stop offset=".85" stop-color="#E6EDF4"/><stop offset="1" stop-color="#F2F6FA"/></linearGradient><radialGradient id="yksn" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF8E4" stop-opacity=".9"/><stop offset="1" stop-color="#FFF8E4" stop-opacity="0"/></radialGradient></defs><rect x="-40" y="0" width="1160" height="1960" fill="url(#yksk)"/>` + /* yakutsk (194.json): a winter airport in daylight; a low generic terminal and control tower (no name, no logo), snowy ground and a runway running toward the viewer */
+        `<circle cx="820" cy="700" r="220" fill="url(#yksn)"/><circle cx="820" cy="700" r="60" fill="#FFF8E4" opacity=".9"/>` +
+        [[200, 420, 160], [640, 340, 200]].map(([x, y, w]) => `<g opacity=".7"><ellipse cx="${x}" cy="${y}" rx="${w}" ry="${w * .26}" fill="#FFFFFF"/><ellipse cx="${x + w * .35}" cy="${y - w * .1}" rx="${w * .5}" ry="${w * .26}" fill="#FFFFFF"/></g>`).join("") +
+        `<path d="M-40 1060 Q180 1010 380 1040 Q620 1000 860 1035 Q1000 1015 1120 1030 L1120 1110 L-40 1110Z" fill="#9AAEC2" opacity=".8"/>` +
+        `<rect x="80" y="1020" width="560" height="90" fill="#8A96A6" stroke="#4A5668" stroke-width="5"/><rect x="80" y="1010" width="560" height="16" fill="#5E6A7C"/>` + Array.from({ length: 12 }, (_, i) => `<rect x="${100 + i * 45}" y="1048" width="30" height="34" fill="#DCE8F4" opacity=".9"/>`).join("") +
+        `<rect x="780" y="900" width="44" height="210" fill="#8A96A6" stroke="#4A5668" stroke-width="5"/><path d="M752 900 L852 900 L838 850 L766 850Z" fill="#3A4A62" stroke="#4A5668" stroke-width="5"/><rect x="770" y="862" width="64" height="26" fill="#CFE2F2" opacity=".85"/>` +
+        `<rect x="-40" y="1108" width="1160" height="860" fill="#EEF3F8"/>` +
+        `<path d="M430 1108 L650 1108 L1180 1560 L-100 1560 Z" fill="#6E7682"/>` +
+        Array.from({ length: 5 }, (_, i) => { const y = 1130 + i * 90, w = 6 + i * 6, h = 20 + i * 14; return `<rect x="${540 - w / 2}" y="${y}" width="${w}" height="${h}" fill="#F4F6F8" opacity=".9"/>`; }).join("") +
+        Array.from({ length: 18 }, (_, i) => `<ellipse cx="${(i * 131) % 1080}" cy="${1140 + (i * 53) % 380}" rx="${18 + i % 4 * 8}" ry="6" fill="#FFFFFF" opacity=".7"/>`).join("")) +
+      L("near", `<path d="M-40 1540 L1120 1540 L1120 1960 L-40 1960Z" fill="#E4ECF4"/><path d="M-40 1540 Q540 1520 1120 1540" stroke="#FFFFFF" stroke-width="14" fill="none"/>` + Array.from({ length: 10 }, (_, i) => `<ellipse cx="${(i * 149) % 1080}" cy="${1600 + (i * 67) % 300}" rx="${26 + i % 3 * 10}" ry="8" fill="#C8D6E4" opacity=".7"/>`).join(""));
     case "farmland": return L("far", `<defs><linearGradient id="fmsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E96C4"/><stop offset=".5" stop-color="#B6CCE0"/><stop offset=".8" stop-color="#E4ECEE"/><stop offset="1" stop-color="#EEF0E4"/></linearGradient></defs><rect x="-40" y="0" width="1160" height="1960" fill="url(#fmsk)"/>` +
         [[180, 360, 150], [620, 300, 190], [900, 470, 130], [380, 560, 110]].map(([x, y, w]) => `<g opacity=".85"><ellipse cx="${x}" cy="${y}" rx="${w}" ry="${w * .32}" fill="#FFFFFF"/><ellipse cx="${x - w * .4}" cy="${y + 8}" rx="${w * .55}" ry="${w * .26}" fill="#F4F6F8"/><ellipse cx="${x + w * .35}" cy="${y - w * .12}" rx="${w * .5}" ry="${w * .3}" fill="#FFFFFF"/></g>`).join("") +
         `<path d="M-40 1080 Q200 990 430 1050 Q660 980 880 1040 Q1000 1010 1120 1030 L1120 1400 L-40 1400Z" fill="#8FB06A"/>` +
@@ -3323,6 +3334,20 @@ function prop(type, label) {
         `<g class="twdust">` + Array.from({ length: 5 }, (_, j) => `<circle cx="${40 + j * 26}" cy="${318 - (j % 2) * 14}" r="${12 + j * 3}" fill="#E9D3A8" opacity="0"/>`).join("") + `</g>` +
         `<g class="twtab" opacity="0">${typeof tlTablet === "function" ? tlTablet(200, 130, [["AURUM", 30], ["TOLOSANUM", 22]]) : ""}</g>`;
     })(),
+    yakhook: (() => {
+      // hook and loop prop (194.json): see the yakgold block in template.html. From frame 1: a grey cargo plane lifts off a winter runway with its rear door hanging open and gold bars already tumbling out; on open_cue the door swings wide with a flash; on gold_cue the falling bars flare; on out_cue the bars hit the runway and a red FELL OUT stamp thumps down. lit: the plane is gone and the bars lie on the runway (payoff). Generic drawing, no airline name or logo
+      const G = "url(#pykg)", ok = typeof ykPlane === "function" && typeof ykBar === "function";
+      return `<defs><linearGradient id="pykg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="pyks" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A98BC"/><stop offset="1" stop-color="#DCE6F0"/></linearGradient><clipPath id="pykc"><rect x="10" y="60" width="380" height="330" rx="36"/></clipPath></defs>` +
+        `<g clip-path="url(#pykc)"><rect x="10" y="60" width="380" height="330" fill="url(#pyks)"/>` +
+        `<rect x="10" y="300" width="380" height="90" fill="#EEF3F8"/><path d="M10 318 L390 306 L390 372 L10 390 Z" fill="#6E7682"/>` + [40, 120, 200, 280, 350].map(x => `<rect x="${x}" y="${345 - x * .03}" width="34" height="5" fill="#F4F6F8"/>`).join("") +
+        `<g class="ykgnd">` + [[70, 352, -8], [118, 360, 14], [170, 346, -20], [226, 356, 6], [292, 344, 18], [150, 372, 30]].map(([x, y, r]) => `<g class="ykgb" transform="translate(${x} ${y}) rotate(${r})" opacity="0">${ok ? ykBar(G, 30, true) : ""}</g>`).join("") + `</g>` +
+        `<ellipse class="ykglow" cx="200" cy="250" rx="160" ry="120" fill="#FFE27A" opacity=".18"/>` +
+        `<g class="ykfall">` + Array.from({ length: 7 }, (_, j) => `<g class="ykfb" opacity="0">${ok ? ykBar(G, 28, true) : ""}</g>`).join("") + `</g>` +
+        `<g class="ykpl">${ok ? ykPlane(.58) : ""}</g>` +
+        `<rect class="ykflash" x="10" y="60" width="380" height="330" fill="#FFFFFF" opacity="0"/></g>` +
+        `<rect x="10" y="60" width="380" height="330" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="ykst" opacity="0"><g transform="rotate(-8)"><rect x="-120" y="-42" width="240" height="84" rx="14" fill="#FBF7EE" opacity=".95"/><rect x="-112" y="-34" width="224" height="68" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/><text y="16" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#D63A32" letter-spacing="2">FELL OUT</text></g></g>`;
+    })(),
     vikinghole: (() => {
       // hook prop (193.json): a freshly dug hole in a field with the gold ring already rising out of it in frame 1; the ring glows on gold_cue; on hid_cue the ring drops back, soil slides over the hole and a HIDDEN stamp thumps down. Generic drawing
       const G = "url(#pvhg)";
@@ -3801,6 +3826,28 @@ function tlBoat() { // small sailing boat facing right, waterline centre 0,0, ab
     '<path d="M6 -144 Q70 -90 60 -20 L6 -20 Z" fill="#F4EEE0" stroke="#8A8270" stroke-width="4"/><path d="M-6 -130 Q-50 -80 -44 -20 L-6 -20 Z" fill="#E8DCC0" stroke="#8A8270" stroke-width="4"/>';
 }
 
+/* ---------- yakgold (194.json): 15 March 2018, a cargo plane's door flew open on take-off from Yakutsk and gold bars fell out. Generic drawings only: a plain grey four-engine cargo plane with no airline name, no logo and no registration; plain gold bars with no refiner's stamp; no police insignia ---------- */
+function ykBar(G, w, lit) { // plain gold bar seen from the side, centre 0,0, about w wide
+  w = w || 60; const h = w * .42;
+  return '<g>' + (lit ? '<ellipse rx="' + (w * .9) + '" ry="' + (w * .6) + '" fill="#FFE27A" opacity=".22"/>' : '') +
+    '<path d="M' + (-w / 2) + ' ' + (h / 2) + ' L' + (w / 2) + ' ' + (h / 2) + ' L' + (w * .36) + ' ' + (-h / 2) + ' L' + (-w * .36) + ' ' + (-h / 2) + 'Z" fill="' + G + '" stroke="#8A5E12" stroke-width="' + Math.max(2, w * .05).toFixed(1) + '" stroke-linejoin="round"/>' +
+    '<path d="M' + (-w * .3) + ' ' + (-h * .28) + ' L' + (w * .2) + ' ' + (-h * .28) + '" stroke="#FFF6D0" stroke-width="' + Math.max(2, w * .06).toFixed(1) + '" stroke-linecap="round" opacity=".85"/></g>';
+}
+function ykPlane(s) { // generic high-wing four-engine cargo plane, side view facing right, centre 0,0, about 460 wide at s=1; the rear cargo door is <g class="ykhatch"> hinged at (-96, 34)
+  s = s || 1;
+  return '<g transform="scale(' + s + ')">' +
+    '<path d="M-210 -8 L-250 -120 L-214 -120 L-150 -26 Z" fill="#B8C2CE" stroke="#3A4656" stroke-width="6" stroke-linejoin="round"/>' +
+    '<path d="M-236 -40 L-150 -40 L-150 -22 L-226 -26 Z" fill="#A8B2BE" stroke="#3A4656" stroke-width="5" stroke-linejoin="round"/>' +
+    '<g class="ykhatch"><path d="M-170 30 L-96 34 L-96 44 L-172 40 Z" fill="#8A96A6" stroke="#3A4656" stroke-width="5" stroke-linejoin="round"/></g>' +
+    '<path d="M-220 -14 Q-200 -40 -120 -38 L170 -38 Q222 -36 238 -6 Q246 14 228 30 Q214 40 170 40 L-96 40 L-170 30 Q-214 16 -220 -14 Z" fill="#D8DEE6" stroke="#3A4656" stroke-width="6" stroke-linejoin="round"/>' +
+    '<path d="M-190 4 L200 4" stroke="#1F3A68" stroke-width="8" opacity=".85"/>' +
+    '<path d="M196 -26 Q222 -24 232 -8 L204 -8 Z" fill="#2A3A52"/>' +
+    Array.from({ length: 7 }, (_, k) => '<circle cx="' + (-70 + k * 34) + '" cy="-16" r="5" fill="#4A5A72"/>').join("") +
+    '<path d="M-60 -44 L120 -44 L110 -52 L-50 -52 Z" fill="#9AA6B6" stroke="#3A4656" stroke-width="5" stroke-linejoin="round"/>' +
+    [-30, 20, 70, 110].map((x, k) => '<g transform="translate(' + x + ' -40)"><rect x="-8" y="-2" width="' + (44 - k * 3) + '" height="20" rx="9" fill="#7A8698" stroke="#3A4656" stroke-width="4"/><path d="M' + (38 - k * 3) + ' -12 L' + (38 - k * 3) + ' 30" stroke="#3A4656" stroke-width="4" opacity=".6"/></g>').join("") +
+    '<path d="M40 40 L40 58" stroke="#3A4656" stroke-width="6"/><circle cx="40" cy="62" r="9" fill="#2A2E36"/><path d="M-60 40 L-60 58" stroke="#3A4656" stroke-width="6"/><circle cx="-60" cy="62" r="9" fill="#2A2E36"/>' +
+    '</g>';
+}
 /* ---------- viking (193.json): the Herefordshire Viking-era hoard, found 2 June 2015. Generic drawings only: no real faces, no police insignia, no court crest, no real coin designs copied (the two-kings coin is a simple two-figure drawing) ---------- */
 function vkRing(G, s) { // thick gold ring with a dark inlaid band, centre 0,0, about 150 wide at s=1
   s = s || 1;
