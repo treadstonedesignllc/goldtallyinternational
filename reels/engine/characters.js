@@ -3405,6 +3405,20 @@ function prop(type, label) {
         `<g class="cyhst" opacity="0"><g transform="rotate(-8)"><rect x="-150" y="-46" width="300" height="92" rx="14" fill="#FBF7EE" opacity=".95"/><rect x="-142" y="-38" width="284" height="76" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/><text y="17" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#D63A32" textLength="250" lengthAdjust="spacingAndGlyphs">NEVER FOUND</text></g></g>` +
         `<g class="cyhpill" opacity="0"><rect x="10" y="240" width="400" height="70" rx="35" fill="#F0C75A" stroke="#FFFFFF" stroke-width="6"/><text x="210" y="288" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C" textLength="350" lengthAdjust="spacingAndGlyphs">EVERY COPY OF THE KEY</text></g>`;
     })(),
+    phialehook: (() => {
+      // hook and loop prop (201.json): see the phiale block in template.html. From frame 1: the gold phiale glows on a dark museum plinth, a customs form card below it. On word_cue a red ring draws round SWITZERLAND on the form with a flash; on lost_cue the bowl whooshes up and out, leaving a dashed outline, and a red LOST stamp thumps down. lit (the payoff): the bowl back on its plinth with a SICILY plaque; on look_cue a WHERE IT CAME FROM pill pops. Generic drawing, no logo or seal
+      const G = "url(#pphg)", ok = typeof phBowl3 === "function" && typeof phForm === "function";
+      return `<defs><linearGradient id="pphg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pphh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<g class="phall"><ellipse class="phglow" cx="200" cy="130" rx="200" ry="140" fill="url(#pphh)" opacity=".6"/>` +
+        `<path d="M110 196 L290 196 L274 250 L126 250 Z" fill="#2A2230" stroke="#120E16" stroke-width="5" stroke-linejoin="round"/><rect x="96" y="186" width="208" height="16" rx="6" fill="#3A3042" stroke="#120E16" stroke-width="4"/>` +
+        `<g class="phdash" opacity="0"><ellipse cx="200" cy="150" rx="140" ry="74" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="14 10"/></g>` +
+        `<g class="phbw" transform="translate(200 146)">${ok ? phBowl3(G, 136) : ""}</g>` +
+        `<g class="phplaque" opacity="0"><rect x="130" y="212" width="140" height="34" rx="6" fill="#F0C75A" stroke="#5E3F0A" stroke-width="3"/><text x="200" y="237" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#1B120C" letter-spacing="3">SICILY</text></g>` +
+        `<g class="phcard" transform="translate(180 305)">${ok ? phForm(250) : ""}</g>` +
+        `<ellipse class="phflash" cx="200" cy="200" rx="230" ry="210" fill="#FFFFFF" opacity="0"/></g>` +
+        `<g class="phst" opacity="0"><g transform="rotate(-8)"><rect x="-110" y="-46" width="220" height="92" rx="14" fill="#FBF7EE" opacity=".95"/><rect x="-102" y="-38" width="204" height="76" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/><text y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="56" fill="#D63A32" letter-spacing="4">LOST</text></g></g>` +
+        `<g class="phpill" opacity="0"><rect x="0" y="290" width="400" height="70" rx="35" fill="#F0C75A" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="338" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C" textLength="350" lengthAdjust="spacingAndGlyphs">WHERE IT CAME FROM</text></g>`;
+    })(),
     yakhook: (() => {
       // hook and loop prop (194.json): see the yakgold block in template.html. From frame 1: a grey cargo plane lifts off a winter runway with its rear door hanging open and gold bars already tumbling out; on open_cue the door swings wide with a flash; on gold_cue the falling bars flare; on out_cue the bars hit the runway and a red FELL OUT stamp thumps down. lit: the plane is gone and the bars lie on the runway (payoff). Generic drawing, no airline name or logo
       const G = "url(#pykg)", ok = typeof ykPlane === "function" && typeof ykBar === "function";
@@ -4063,4 +4077,48 @@ function cyPlane(s) { // generic 1930s four-engine biplane airliner, side view f
     [-40, 140].map(x => '<g transform="translate(' + x + ' -46)"><rect x="-26" y="-12" width="56" height="24" rx="12" fill="#8A94A2" stroke="#2A3444" stroke-width="4"/><ellipse class="cyprop" cx="34" cy="0" rx="4" ry="30" fill="#C9CFD8" opacity=".6"/></g>').join("") +
     '<path d="M-10 24 L-20 60 M40 24 L30 60" stroke="#2A3444" stroke-width="6"/><circle cx="-20" cy="66" r="14" fill="#1B1E24"/><circle cx="30" cy="66" r="14" fill="#1B1E24"/>' +
     '<circle cx="-196" cy="30" r="8" fill="#1B1E24"/></g>';
+}
+/* ---------- phiale (201.json): the Sicilian gold phiale seized in New York in 1995. Archaeology, 'The Phiale of Achyris' (1998): 'Three rings of 36 acorns and a fourth, inside, of beechnuts. Alternating with the acorns in the outermost ring are bees'; 'Diameter 23 cm, height 4 cm, weight 982 grams'; 'Gold, 99 percent pure'. Generic drawings: no real form layout, no agency seal or logo ---------- */
+function phAcorn(a) { // one acorn pointing up (outwards when rotated), base at 0,0, about a tall
+  return '<g class="phac"><ellipse cx="0" cy="' + (-a * .42).toFixed(1) + '" rx="' + (a * .3).toFixed(1) + '" ry="' + (a * .4).toFixed(1) + '" fill="#FFE9A8" stroke="#8A5E12" stroke-width="' + (a * .07).toFixed(1) + '"/>' +
+    '<path d="M' + (-a * .34).toFixed(1) + ' ' + (-a * .02).toFixed(1) + ' Q0 ' + (a * .24).toFixed(1) + ' ' + (a * .34).toFixed(1) + ' ' + (-a * .02).toFixed(1) + ' Q0 ' + (-a * .2).toFixed(1) + ' ' + (-a * .34).toFixed(1) + ' ' + (-a * .02).toFixed(1) + 'Z" fill="#C8952E" stroke="#8A5E12" stroke-width="' + (a * .06).toFixed(1) + '"/></g>';
+}
+function phBee(a) { // a small bee, head outwards, centre 0,0, about a long
+  return '<g class="phbee"><ellipse cx="' + (-a * .22).toFixed(1) + '" cy="' + (-a * .05).toFixed(1) + '" rx="' + (a * .22).toFixed(1) + '" ry="' + (a * .12).toFixed(1) + '" fill="#FFFFFF" opacity=".75" transform="rotate(-35)"/><ellipse cx="' + (a * .22).toFixed(1) + '" cy="' + (-a * .05).toFixed(1) + '" rx="' + (a * .22).toFixed(1) + '" ry="' + (a * .12).toFixed(1) + '" fill="#FFFFFF" opacity=".75" transform="rotate(35)"/>' +
+    '<ellipse cx="0" cy="' + (a * .12).toFixed(1) + '" rx="' + (a * .17).toFixed(1) + '" ry="' + (a * .32).toFixed(1) + '" fill="#E0A83A" stroke="#5E3F0A" stroke-width="' + (a * .06).toFixed(1) + '"/>' +
+    [0, 1].map(k => '<path d="M' + (-a * .16).toFixed(1) + ' ' + (a * (.08 + k * .16)).toFixed(1) + ' L' + (a * .16).toFixed(1) + ' ' + (a * (.08 + k * .16)).toFixed(1) + '" stroke="#5E3F0A" stroke-width="' + (a * .07).toFixed(1) + '"/>').join("") +
+    '<circle cx="0" cy="' + (-a * .28).toFixed(1) + '" r="' + (a * .12).toFixed(1) + '" fill="#8A5E12"/></g>';
+}
+function phBowl(G, r) { // the phiale seen from above, centre 0,0, radius r: rim, three rings of acorns (bees between the outer ones), a ring of beechnuts and the central boss
+  r = r || 200; const sw = Math.max(2, r * .018).toFixed(1);
+  const ring = (rad, n, a, bees, off) => Array.from({ length: n }, (_, k) => { const ang = (k + (off || 0)) * 360 / n; return '<g transform="rotate(' + ang.toFixed(2) + ') translate(0 ' + (-rad).toFixed(1) + ')">' + phAcorn(a) + '</g>' + (bees ? '<g transform="rotate(' + (ang + 180 / n).toFixed(2) + ') translate(0 ' + (-rad + a * .4).toFixed(1) + ')">' + phBee(a * .9) + '</g>' : ''); }).join("");
+  return '<g class="phbowl"><circle r="' + r + '" fill="' + G + '" stroke="#8A5E12" stroke-width="' + (r * .03).toFixed(1) + '"/><circle r="' + (r * .94) + '" fill="none" stroke="#FFF2C4" stroke-width="' + sw + '" opacity=".8"/>' +
+    '<circle r="' + (r * .9) + '" fill="#E8B84A" opacity=".35"/>' +
+    '<g class="phr1">' + ring(r * .8, 18, r * .12, true, 0) + '</g><g class="phr2">' + ring(r * .6, 15, r * .11, false, .5) + '</g><g class="phr3">' + ring(r * .42, 11, r * .1, false, 0) + '</g>' +
+    '<g class="phr4">' + Array.from({ length: 9 }, (_, k) => '<g transform="rotate(' + (k * 40) + ') translate(0 ' + (-r * .26).toFixed(1) + ')"><path d="M0 ' + (-r * .06).toFixed(1) + ' L' + (r * .04).toFixed(1) + ' ' + (r * .03).toFixed(1) + ' L' + (-r * .04).toFixed(1) + ' ' + (r * .03).toFixed(1) + 'Z" fill="#FFE9A8" stroke="#8A5E12" stroke-width="' + sw + '" stroke-linejoin="round"/></g>').join("") + '</g>' +
+    '<circle r="' + (r * .15) + '" fill="#FFE9A8" stroke="#8A5E12" stroke-width="' + sw + '"/><circle cx="' + (-r * .04) + '" cy="' + (-r * .05) + '" r="' + (r * .06) + '" fill="#FFFFFF" opacity=".7"/>' +
+    '<path class="phshine" d="M' + (-r * .7) + ' ' + (-r * .5) + ' Q' + (-r * .2) + ' ' + (-r * .95) + ' ' + (r * .4) + ' ' + (-r * .8) + '" stroke="#FFFFFF" stroke-width="' + (r * .05).toFixed(1) + '" stroke-linecap="round" fill="none" opacity=".45"/></g>';
+}
+function phBowl3(G, r) { // the phiale at three-quarter view, resting on 0,0 (its centre), radius r
+  return '<g><ellipse cx="0" cy="' + (r * .2).toFixed(1) + '" rx="' + (r * 1.02).toFixed(1) + '" ry="' + (r * .5).toFixed(1) + '" fill="#8A5E12"/><ellipse cx="0" cy="' + (r * .14).toFixed(1) + '" rx="' + r + '" ry="' + (r * .5).toFixed(1) + '" fill="#B07D22"/><g transform="scale(1 .5)">' + phBowl(G, r) + '</g></g>';
+}
+function phForm(w) { // a generic customs declaration card, centre 0,0, about w wide (w*.74 tall). Rows phrow0..2 (item, country of origin, value); red rings phring1/phring2 and strike lines phx1/phx2 start hidden
+  w = w || 520; const k = w / 520;
+  const row = (i, lab, val, y) => '<g class="phrow' + i + '"><text x="-220" y="' + y + '" font-family="Inter" font-weight="800" font-size="22" fill="#6A6254" letter-spacing="1">' + lab + '</text><text x="-220" y="' + (y + 40) + '" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">' + val + '</text><path d="M-220 ' + (y + 56) + ' L220 ' + (y + 56) + '" stroke="#B7AD98" stroke-width="3"/></g>';
+  return '<g transform="scale(' + k.toFixed(3) + ')"><rect x="-256" y="-186" width="512" height="380" rx="14" fill="#1B120C" opacity=".25" transform="translate(8 10)"/><rect x="-256" y="-190" width="512" height="380" rx="14" fill="#FBF7EE" stroke="#4A3E2A" stroke-width="5"/>' +
+    '<rect x="-256" y="-190" width="512" height="62" rx="14" fill="#1F3A68"/><rect x="-256" y="-150" width="512" height="22" fill="#1F3A68"/><text x="0" y="-147" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF" letter-spacing="5">CUSTOMS FORM</text>' +
+    row(0, "ITEM", "ONE GOLD BOWL", -92) + row(1, "COUNTRY OF ORIGIN", "SWITZERLAND", 2) + row(2, "VALUE", "$250,000", 96) +
+    '<ellipse class="phring1" cx="-90" cy="33" rx="150" ry="36" fill="none" stroke="#D63A32" stroke-width="8" opacity="0" transform="rotate(-3 -90 33)"/>' +
+    '<ellipse class="phring2" cx="-140" cy="127" rx="100" ry="36" fill="none" stroke="#D63A32" stroke-width="8" opacity="0" transform="rotate(-3 -140 127)"/>' +
+    '<path class="phx1" d="M-230 30 L60 30" stroke="#D63A32" stroke-width="10" stroke-linecap="round" opacity="0"/><path class="phx2" d="M-230 124 L-40 124" stroke="#D63A32" stroke-width="10" stroke-linecap="round" opacity="0"/></g>';
+}
+function phJet(s) { // a generic small jet, side view facing right, centre 0,0, about 300 wide at s=1. No airline name or logo
+  s = s || 1;
+  return '<g transform="scale(' + s + ')"><path d="M-150 -6 Q-140 -26 -90 -28 L110 -28 Q150 -26 160 -6 Q150 14 110 16 L-100 16 Q-140 12 -150 -6Z" fill="#EEF2F6" stroke="#2A3444" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M-130 -24 L-160 -74 L-128 -74 L-92 -26Z" fill="#1F3A68" stroke="#2A3444" stroke-width="5" stroke-linejoin="round"/><path d="M-20 0 L-70 56 L-36 56 L40 4Z" fill="#C9CFD8" stroke="#2A3444" stroke-width="5" stroke-linejoin="round"/>' +
+    [-60, -30, 0, 30, 60, 90].map(x => '<circle cx="' + x + '" cy="-10" r="6" fill="#2A3A52"/>').join("") + '<path d="M118 -20 Q140 -18 146 -8 L120 -8Z" fill="#2A3A52"/></g>';
+}
+function phGavel(w) { // a judge's gavel, head up-left, centre of the handle at 0,0, about w long
+  w = w || 220; const k = w / 220;
+  return '<g transform="scale(' + k.toFixed(3) + ')"><rect x="-10" y="-20" width="130" height="20" rx="8" fill="#8A5A30" stroke="#3A2414" stroke-width="5" transform="rotate(30)"/><g transform="rotate(30) translate(-20 -10)"><rect x="-44" y="-42" width="60" height="84" rx="12" fill="#A8743C" stroke="#3A2414" stroke-width="6"/><rect x="-50" y="-30" width="72" height="12" fill="#6A4420"/><rect x="-50" y="18" width="72" height="12" fill="#6A4420"/></g></g>';
 }

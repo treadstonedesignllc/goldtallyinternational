@@ -1,1 +1,135 @@
-{}
+{
+  "id": "sample-201",
+  "series": "tally",
+  "series_label": "Tally's gold stories",
+  "music": "curious",
+  "title": "One word on a form lost this gold bowl",
+  "lesson": "A gold phiale (a shallow bowl for pouring libations) from Sicily, 99 percent pure gold, 23 cm across and 982 grams, decorated with rings of acorns and beechnuts and with bees, was taken to Lugano, Switzerland, and flown from Geneva to New York on 15 December 1991. Michael Steinhardt agreed to pay about $1.2 million ($1 million plus a 15% commission). The customs forms gave Switzerland (CH) as the country of origin and a value of $250,000. US Customs agents seized it from his Fifth Avenue home on 9 November 1995. In 1999 the appeals court found that 'the designation of Switzerland as the Phiale's country of origin and the listing of its value of $250,000 were false' and limited its ruling to the customs violation; after the Supreme Court declined to hear an appeal, it was returned to Italy in 2000, to be shown in a museum in Sicily (the Paolo Orsi museum in Syracuse).",
+  "surprise": "A million-dollar ancient gold bowl was taken away not over who dug it up, but over two lines on a customs form: the country of origin and the value.",
+  "on_screen_hook": "One word on a form lost this gold bowl",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "museum",
+      "camera": "punch",
+      "instant": true,
+      "hold": 0.2,
+      "title": "One word on a form lost this gold bowl.",
+      "highlight": ["One", "word", "lost"],
+      "prop": {"type": "phialehook", "pos": "left", "size": 620, "word_cue": "One", "lost_cue": "lost"},
+      "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+      "sfx": [{"at": "million", "s": "coin"}, {"at": "One", "s": "impact"}, {"at": "lost", "s": "whoosh"}],
+      "say": "This gold bowl sold for over a million dollars. One word lost it."
+    },
+    {
+      "type": "phiale",
+      "mode": "ask",
+      "title": "Which word?",
+      "with": {"who": "tally", "expr": "thinking", "pose": "think", "emote": "question"},
+      "q_cue": "word",
+      "bowl_cue": "bowl.",
+      "hold": 0.3,
+      "sfx": [{"at": "word", "s": "pop"}, {"at": "bowl.", "s": "whoosh"}],
+      "say": "So which word? First, meet the bowl."
+    },
+    {
+      "type": "phiale",
+      "mode": "bowl",
+      "title": "A phiale from Sicily",
+      "with": {"who": "tally", "expr": "excited", "pose": "explain"},
+      "pour_cue": "pouring",
+      "sicily_cue": "Sicily,",
+      "years_cue": "2,000",
+      "gold_cue": "pure",
+      "acorn_cue": "acorns",
+      "bee_cue": "bees.",
+      "hold": 0.3,
+      "sfx": [{"at": "pouring", "s": "whoosh"}, {"at": "Sicily,", "s": "pop"}, {"at": "2,000", "s": "ding"}, {"at": "pure", "s": "coin"}, {"at": "acorns", "s": "pop"}, {"at": "bees.", "s": "pop"}],
+      "say": "It's a phiale, a shallow bowl for pouring offerings. Made in Sicily, over 2,000 years ago. Almost pure gold, covered in acorns and bees."
+    },
+    {
+      "type": "phiale",
+      "mode": "trip",
+      "title": "1991",
+      "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+      "year_cue": "1991,",
+      "swiss_cue": "Switzerland",
+      "ny_cue": "York.",
+      "paid_cue": "paid",
+      "hold": 0.3,
+      "sfx": [{"at": "1991,", "s": "whoosh"}, {"at": "Switzerland", "s": "pop"}, {"at": "flew", "s": "whoosh"}, {"at": "York.", "s": "ding"}, {"at": "paid", "s": "coin"}],
+      "say": "In 1991, a dealer picked it up in Switzerland and flew it to New York. A collector there paid over a million dollars."
+    },
+    {
+      "type": "phiale",
+      "mode": "form",
+      "title": "The customs form",
+      "with": {"who": "tally", "expr": "surprised", "pose": "point", "emote": "exclaim"},
+      "form_cue": "customs",
+      "origin_cue": "from",
+      "swiss_cue": "Switzerland.",
+      "value_cue": "worth",
+      "num_cue": "250,000",
+      "hold": 0.3,
+      "sfx": [{"at": "customs", "s": "pop"}, {"at": "Switzerland.", "s": "impact"}, {"at": "worth", "s": "whoosh"}, {"at": "250,000", "s": "impact"}],
+      "say": "But the customs form said the bowl came from Switzerland. And it said the bowl was worth 250,000 dollars."
+    },
+    {
+      "type": "phiale",
+      "mode": "seized",
+      "title": "November 1995",
+      "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+      "year_cue": "1995,",
+      "agents_cue": "agents",
+      "home_cue": "Fifth",
+      "seized_cue": "seized",
+      "hold": 0.3,
+      "sfx": [{"at": "1995,", "s": "whoosh"}, {"at": "agents", "s": "pop"}, {"at": "Fifth", "s": "pop"}, {"at": "seized", "s": "impact"}],
+      "say": "In 1995, customs agents walked into the collector's Fifth Avenue home and seized it."
+    },
+    {
+      "type": "phiale",
+      "mode": "twist",
+      "title": "The twist",
+      "camera": "punch",
+      "with": {"who": "tally", "expr": "surprised", "pose": "point", "emote": "exclaim"},
+      "court_cue": "court",
+      "paper_cue": "paperwork.",
+      "a_cue": "Switzerland,",
+      "b_cue": "250,000,",
+      "false_cue": "false.",
+      "home_cue": "Italy,",
+      "hold": 0.5,
+      "sfx": [{"at": "twist.", "s": "riser"}, {"at": "court", "s": "impact"}, {"at": "Switzerland,", "s": "pop"}, {"at": "250,000,", "s": "pop"}, {"at": "false.", "s": "impact"}, {"at": "2000,", "s": "whoosh"}, {"at": "Italy,", "s": "ding"}],
+      "say": "Here's the twist. The appeals court ruled on the paperwork. Switzerland, and 250,000, were both false. In 2000, the bowl went back to Italy, to be shown in Sicily."
+    },
+    {
+      "type": "story",
+      "setting": "museum",
+      "prop": {"type": "phialehook", "pos": "left", "size": 560, "lit": true, "look_cue": "came", "top": 860},
+      "characters": [{"who": "tally", "pos": "right", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+      "bubble": {"who": "tally"},
+      "sfx": [{"at": "treasure,", "s": "pop"}, {"at": "came", "s": "ding"}],
+      "say": "So with treasure, where it came from can matter as much as the gold.",
+      "hold": 0.7
+    },
+    {
+      "type": "end",
+      "line": "One word on a form lost a gold bowl",
+      "cta": "Follow Tally for a new gold story every day",
+      "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+      "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+      "say": "I'm Tally. Stay curious, and stay golden."
+    }
+  ],
+  "caption": "This ancient gold bowl sold for over a million dollars. One word on a form lost it.\n\nIt's a phiale, a shallow bowl for pouring offerings, made in Sicily over 2,000 years ago: almost pure gold, covered in rings of acorns and bees. In 1991 a dealer picked it up in Switzerland and flew it to New York, where a collector paid over $1 million.\n\nThe customs form said the bowl came from Switzerland, and that it was worth $250,000. In 1995 customs agents seized it from the collector's Fifth Avenue home.\n\nThe twist: the appeals court ruled on the paperwork. Switzerland and $250,000 were both false. In 2000 the bowl went back to Italy, to be shown in a museum in Sicily.\n\nWhere a treasure came from can matter as much as the gold.\n\nWould you have guessed the form, not the gold, decided it?\n\nFollow for a new gold story every day.",
+  "hashtags": ["#gold", "#history", "#archaeology", "#ancientgreece", "#sicily", "#goldstories"],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-declare-gold-at-customs/?utm_source=instagram&utm_medium=social&utm_campaign=tally-sicilian-gold-phiale",
+  "sources": [
+    "Archaeology (Archaeological Institute of America), '$1.2-Million Phiale Returned to Italy', 11 Feb 2000 (opened 2027-01-02 after search): 'In November 1995, U.S. Customs agents seized an ancient gold phiale ... from the Fifth Avenue residence of retired financier Michael Steinhardt'; 'a vessel used for pouring libations'; appeals panel: 'There can be no dispute that the designation of Switzerland as the Phiale's country of origin and the listing of its value of $250,000 were false'; 'the sale was for $1 million plus 15% commission'; 'the phiale will be placed in a museum in Sicily for permanent exhibition'. https://archive.archaeology.org/online/news/phiale.html",
+    "United States v. An Antique Platter of Gold, 991 F. Supp. 222 (S.D.N.Y. 1997), Justia (opened 2027-01-02): 'a 4th Century B.C. antique gold platter of Sicilian origin'; Haber took possession at Lugano, Switzerland; 'On December 15, 1991, Haber flew from Geneva to J.F.K. International Airport in New York carrying the Phiale'; country of origin 'CH', value '$250,000, despite the fact that it had just been sold for over $1 million'; 'On November 9, 1995, agents of the United States Customs Service ... seized the Phiale from Steinhardt's home'. https://law.justia.com/cases/federal/district-courts/FSupp/991/222/1806052/",
+    "The Art Newspaper, 'US court returns Steinhardt antiquity to Italy but fails to settle key restitution question', 1 Sep 1999 (opened 2027-01-02): 'sold Mr Steinhardt the gold cup in 1991 for over $1 million'; the appeals court 'limited its legal analysis to the customs violation'. https://www.theartnewspaper.com/1999/09/01/us-court-returns-steinhardt-antiquity-to-italy-but-fails-to-settle-key-restitution-question",
+    "Archaeology, 'The Phiale of Achyris', 1 May 1998 (opened 2027-01-02): 'Three rings of 36 acorns and a fourth, inside, of beechnuts. Alternating with the acorns in the outermost ring are bees'; 'Diameter 23 cm, height 4 cm, weight 982 grams'; 'Gold, 99 percent pure (almost 24-karat)'. https://archive.archaeology.org/online/features/phiale/index.html",
+    "Claremont Graduate University, Cultural Property Disputes Resource, Sicilian Gold Phiale Mesomphalos (opened 2027-01-02): 'Year of Object(s) Creation: 450 B.C.E. (approximate)'; 'The platter is exhibited at the Paolo Orsi Regional Archaeological Museum in Syracuse, Sicily, Italy.' https://research.cgu.edu/cultural-property-disputes-resource/cpdr/sicilian-gold-phiale-mesomphalos/"
+  ]
+}
