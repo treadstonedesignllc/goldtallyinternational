@@ -199,3 +199,4 @@
 - Korean babies get pure gold on their first birthday (198.json, delivered 2027-01-02 slot 4)
 - Three boxes of gold vanished from London's airport (199.json, delivered 2027-01-02 slot 5)
 - Your 375 ring only got the name gold in France in 2004 (200.json, delivered 2027-01-02 slot 6)
+- IN PROGRESS 2027-01-02 slot 7: A millionaire's ancient gold bowl was seized over one false word (pitch #252)
