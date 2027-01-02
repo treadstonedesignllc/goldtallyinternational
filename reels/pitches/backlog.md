@@ -55,7 +55,7 @@ Added 2027-01-02 by A13: pitches 249 to 258, every source opened today (web fetc
 - Visuals: a gold ring rising out of a muddy hole on "gold ring"; a phone screen with a trash can, then the photo restoring on "deleted photos"; a coin flipping to show two kings side by side on "sitting together".
 - Note: say "up to 300 coins" and "about 90% still hidden" (the judge's words). Value: "up to £12 million" only as the prosecutor's estimate, or leave money out. Do not say where the rest is. Distinct from #37 (hammer hoard) and #235 (Cheapside).
 
-### 250. [crime] A bank president paid $10,000 for a gold brick. It was lead (added 2027-01-02) victim: a buyer (gold that was only on the surface)
+### 250. USED 2027-01-02 slot 3 (196.json) [crime] A bank president paid $10,000 for a gold brick. It was lead (added 2027-01-02) victim: a buyer (gold that was only on the surface)
 - Format: crime, con trick (Leadville, Colorado, and New York), channel YT and IG. [crime]; victim: a buyer fooled by a real gold plug.
 - Hook: The test said solid gold. The brick was lead.
 - Story: a person (N. D. Clark, president of a bank in Ravenna, Ohio, visiting his mine in Leadville), a want (a bargain brick of gold), an obstacle (it was tested and passed), an ending (the con gave English a word: goldbricking).

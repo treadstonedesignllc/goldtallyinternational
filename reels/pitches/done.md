@@ -194,3 +194,4 @@
 - Two men dug up Viking gold. Then they hid it (193.json, delivered 2027-01-02 slot 1)
 - A plane's door flew open. Gold bars fell out (194.json, delivered 2027-01-02 slot 2)
 - 916 on your gold isn't the hallmark (195.json, delivered 2027-01-02 slot 8)
+- IN PROGRESS 2027-01-02 slot 3: A bank president paid $10,000 for a gold brick. It was lead (#250)
