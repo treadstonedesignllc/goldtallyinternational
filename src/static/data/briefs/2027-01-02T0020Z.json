@@ -1,0 +1,416 @@
+{
+  "updated": "2027-01-02T00:20:00Z",
+  "price_note": "Spot gold was bid at $3,575.40 an ounce at 5:33 p.m. Eastern on Friday 1 January, up $50.30 or 1.43% from the previous close, Kitco quoted, in thin holiday trading; the US and Israeli strikes on Iran began early on Saturday 2 January, after that session, and regular trading resumes on Monday 4 January.",
+  "fundamental": {
+    "score": -0.5,
+    "confidence": "Medium"
+  },
+  "headline": "US and Israel launch new strikes across Iran early on Saturday while gold markets are shut for the weekend",
+  "summary": "The US and Israel launched new air strikes across Iran early on Saturday 2 January, with explosions reported in Tehran, Mashhad and Isfahan, Euronews and Al Jazeera reported, and Trump warned Iran against attacking regional energy. The strikes came after Friday's thin holiday session, in which spot gold was bid at $3,575.40, up 1.43%, Kitco quoted, so regular markets have not yet traded on them. On the bearish side, all Fed voters backed the December rate rise, the US 10-year Treasury yield stood near 5.17% and the dollar index near 107.11 on 31 December, its highest since February 2025, Business Standard reported. Bearish weight is 3 + 2 + 2 = 7 and bullish weight 3 + 1 = 4, with 1 neutral, a total of 7 + 4 + 1 = 12, a reading of 2 x (4 - 7) / 12 = -0.50 with no adjustment, because the strikes are new and not yet priced; confidence is medium. The reading is -0.50, against -0.48 in the last brief.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Minutes of the Fed's 8 and 9 December meeting, released on 30 December, showed that all voters backed the quarter point rate increase, Business Standard reported. Higher rates raise the cost of holding gold, which pays no interest.",
+      "source": {
+        "title": "Business Standard: Gold vulnerable as dollar and yields rise (1 January 2027)",
+        "url": "https://www.business-standard.com/markets/commodities/gold-vulnerable-use-rallies-as-selling-opportunities-praveen-singh-mirae-asset-sharekhan-127010100230_1.html"
+      }
+    },
+    {
+      "name": "US Treasury yields above 5%",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US 10-year Treasury yield rose about 2% to 5.17% and the 2-year yield about 1.85% to 4.94% on 31 December, Business Standard reported. Higher bond yields usually weigh on gold.",
+      "source": {
+        "title": "Business Standard: Gold vulnerable as dollar and yields rise (1 January 2027)",
+        "url": "https://www.business-standard.com/markets/commodities/gold-vulnerable-use-rallies-as-selling-opportunities-praveen-singh-mirae-asset-sharekhan-127010100230_1.html"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US dollar index broke above 107 on 31 December and stood at about 107.11, its highest since February 2025, Business Standard reported. A stronger dollar makes dollar-priced gold more expensive for buyers who use other currencies.",
+      "source": {
+        "title": "Business Standard: Gold vulnerable as dollar and yields rise (1 January 2027)",
+        "url": "https://www.business-standard.com/markets/commodities/gold-vulnerable-use-rallies-as-selling-opportunities-praveen-singh-mirae-asset-sharekhan-127010100230_1.html"
+      }
+    },
+    {
+      "name": "New US and Israeli strikes on Iran",
+      "direction": "bullish",
+      "weight": 3,
+      "detail": "The US and Israel launched strikes across Iran early on Saturday 2 January, with explosions reported in Tehran, Mashhad and Isfahan; the Israeli military named the operation \"True Alliance\" and said it aims to degrade Iran's nuclear program, and Trump warned Iran against attacking regional energy, Euronews reported. Israel sounded sirens warning of possible missile fire. War risk usually supports demand for safe assets.",
+      "source": {
+        "title": "Euronews: US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
+        "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+      }
+    },
+    {
+      "name": "Iranian claims of tankers hitting mines near Hormuz",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Iran claimed that two oil tankers were hit by sea mines on the morning of 1 January in a restricted area it controls, Euronews reported, after Iranian state media said on 31 December that seven tankers had struck mines east of the strait; those reports have not been independently verified, investingLive reported. Risk to Gulf energy routes usually supports demand for safe assets.",
+      "source": {
+        "title": "Euronews: Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of misbehaving",
+        "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+      }
+    },
+    {
+      "name": "Oil prices",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "US WTI crude rose about 2.7% to around $79.50 on 31 December on concerns over supply disruption in the Strait of Hormuz, investingLive reported. Higher oil can support gold as an inflation hedge, but it also keeps inflation high, which supports further Fed rate rises.",
+      "source": {
+        "title": "investingLive: Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz",
+        "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2027-01-02",
+      "title": "The US and Israel launch new strikes across Iran, with explosions reported in Tehran, Mashhad and Isfahan",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+      "impact": "bullish",
+      "why": "A wider war raises risk to Gulf energy supply, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Iranian air defences are activated in Tehran after blasts in Mashhad; a senior military adviser warns of an \"unprecedented global economic crisis\"",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+      "impact": "bullish",
+      "why": "Threats of retaliation add to uncertainty over energy routes and the wider region."
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Spot gold is bid at $3,575.40, up 1.43%, in thin New Year's Day trading",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/charts/gold",
+      "impact": "neutral",
+      "why": "Holiday moves on low volume often say little once full trading resumes, and this session ended before the strikes."
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Iran claims two oil tankers were hit by sea mines near Hormuz; Iran and the US both deny military activity that morning",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+      "impact": "bullish",
+      "why": "Mines in the main Gulf oil route raise risk to energy supply; the claims are not independently confirmed."
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Iran says it will host the foreign ministers of Qatar, Saudi Arabia, Egypt, Turkiye and Pakistan for regional talks",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+      "impact": "neutral",
+      "why": "Regional talks could ease tensions, but the new strikes make their outcome less clear."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "The dollar index tops 107 and the US 10-year yield reaches about 5.17% on the last trading day of 2026",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/gold-vulnerable-use-rallies-as-selling-opportunities-praveen-singh-mirae-asset-sharekhan-127010100230_1.html",
+      "impact": "bearish",
+      "why": "A stronger dollar and higher yields usually weigh on gold."
+    },
+    {
+      "date": "2026-12-31",
+      "title": "WTI crude rises about 2.7% to around $79.50 as Iran claims tankers hit mines east of Hormuz",
+      "source": "investingLive",
+      "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/",
+      "impact": "neutral",
+      "why": "Higher oil lifts inflation risk, which can support gold but also supports further rate rises."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "US Employment Situation report for December",
+      "country": "US",
+      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "when": "2027-01-13T13:30:00Z",
+      "event": "US Consumer Price Index for December",
+      "country": "US",
+      "why": "Inflation figures shape expectations for further Fed rate rises, which affect yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "when": "2027-01-14T13:30:00Z",
+      "event": "US Producer Price Index for December",
+      "country": "US",
+      "why": "Producer prices show whether energy costs are still passing into inflation, which shapes Fed expectations.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "when": "2027-01-15T13:30:00Z",
+      "event": "US Import and Export Price Indexes for December",
+      "country": "US",
+      "why": "Import prices show how oil and the strong dollar are feeding into US inflation.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "How gold, oil, Treasury yields and the dollar trade when full markets reopen on Monday 4 January after the weekend strikes on Iran.",
+    "Whether Iran retaliates against Israel, US forces or regional energy sites, and any further reports of tankers hitting mines near Hormuz.",
+    "Whether the planned Tehran meeting of five regional foreign ministers still goes ahead.",
+    "Expectations for the Fed's 26 and 27 January decision after the December minutes.",
+    "US data in the next two weeks: JOLTS on 5 January, the December jobs report on 8 January, CPI on 13 January, PPI on 14 January and import prices on 15 January."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T00:26:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T06:25:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-28T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T18:15:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T00:25:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T06:22:00Z",
+      "fundamental": -0.35
+    },
+    {
+      "updated": "2026-12-29T12:20:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-29T18:25:00Z",
+      "fundamental": -0.66
+    },
+    {
+      "updated": "2026-12-30T00:22:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2026-12-30T06:15:00Z",
+      "fundamental": -0.75
+    },
+    {
+      "updated": "2026-12-30T12:15:00Z",
+      "fundamental": -0.92
+    },
+    {
+      "updated": "2026-12-30T18:20:00Z",
+      "fundamental": -0.66
+    },
+    {
+      "updated": "2026-12-31T00:21:00Z",
+      "fundamental": -0.58
+    },
+    {
+      "updated": "2026-12-31T06:20:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2026-12-31T12:18:00Z",
+      "fundamental": -0.25
+    },
+    {
+      "updated": "2026-12-31T18:24:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-01T00:26:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-01T06:17:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-01T12:15:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-01T18:21:00Z",
+      "fundamental": -0.48
+    },
+    {
+      "updated": "2027-01-02T00:20:00Z",
+      "fundamental": -0.5
+    }
+  ]
+}
