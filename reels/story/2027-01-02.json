@@ -9,7 +9,7 @@
  "music_acts": {
   "1": "cinematic: a cold wind and a low cello in Oslo; a hard hit on 'invades', a ticking pulse under 'minutes before'",
   "2": "rise: low drums and a train rhythm through the mountains, a bright sting on 'It's empty', then brass and strings swelling under the bombs and burning Molde",
-  "3": "release then quiet: strings drop away before 'On a British warship', a warm swell under 'never gets a single coin'"
+  "3": "release then quiet: strings drop away before 'On a British ship', a warm swell under 'never gets a single coin'"
  },
  "title": "He hid Norway's gold from Hitler's army",
  "title_options": [
@@ -28,11 +28,11 @@
  ],
  "on_screen_hook": "He hid a nation's gold from Hitler.",
  "lesson": "On 9 April 1940, the day Germany invaded Norway, 26 trucks carried about 50 tonnes of Norges Bank's gold out of Oslo, the last as German troops arrived. Fredrik Haslund, a 41-year-old engineer and secretary of the Labour Party's parliamentary group, led the operation: by train from Lillehammer to Åndalsnes after German paratroopers near Dombås were beaten, by truck through bombing to Molde, onto HMS Glasgow as Molde burned, and north in fishing boats to Tromsø, then on HMS Enterprise to Britain. The Germans found an empty vault at Lillehammer. Only 297 coins were lost, from a barrel damaged aboard a British ship.",
- "surprise": "The gold got past paratroopers, bombers and a burning town, and the only coins Norway lost went missing aboard a British warship sent to carry it.",
+ "surprise": "The gold got past paratroopers, bombers and a burning town, and the only coins Norway lost went missing aboard a British ship sent to carry it.",
  "acts": {
   "1": "scenes 1 to 3: the hook, the trucks leaving Oslo as the Germans march in, Haslund the engineer",
-  "2": "scenes 4 to 8: the paratroopers and the night train, the empty vault (turn at word 63), bombs and craters to Molde, the burning harbour and the cruiser, the fishing boats",
-  "3": "scenes 9 to 11: the 297 coins lost on a British warship (second turn, ends at word 134), Hitler got nothing, sign-off"
+  "2": "scenes 4 to 8: the paratroopers and the night train, the empty vault (turn at word 62), bombs and craters to Molde, the burning harbour and the cruiser, the fishing boats",
+  "3": "scenes 9 to 11: the 297 coins lost on a British ship (second turn, ends at word 119), Hitler got nothing, sign-off"
  },
  "scenes": [
   {
@@ -63,11 +63,11 @@
      "s": "coin"
     },
     {
-     "at": "army.",
+     "at": "Hitler.",
      "s": "impact"
     }
    ],
-   "say": "One man hides a whole nation's gold from Hitler's army.",
+   "say": "One man hides a nation's gold from Hitler.",
    "visual_note": "Night on a snowy mountain road in Norway, 1940. A lean man in a winter coat and hat (Fredrik Haslund, shown, never voiced) stands beside a truck piled with wooden crates stamped NORGES BANK, one lid cracked open to show gold bars. Far behind, searchlights and the shapes of German troops. Tally points at the crates."
   },
   {
@@ -98,11 +98,11 @@
      "s": "coin"
     },
     {
-     "at": "minutes",
+     "at": "ahead",
      "s": "whoosh"
     }
    ],
-   "say": "April 1940. Germany invades Norway. About fifty tonnes of gold leave Oslo in trucks, minutes ahead of the troops.",
+   "say": "April 1940. Germany invades Norway. About fifty tonnes of gold leave Oslo in trucks, just ahead of the troops.",
    "visual_note": "Oslo, 9 April 1940. Bank clerks in suits carry crates and barrels out of the Norges Bank building into a line of civilian trucks, two clerks with rifles on each truck. The last truck pulls away as a German column in grey helmets marches round the corner. The counter climbs to about 50 tonnes. Tally looks back, worried."
   },
   {
@@ -119,7 +119,7 @@
    ],
    "sfx": [
     {
-     "at": "Haslund,",
+     "at": "Haslund.",
      "s": "whoosh"
     },
     {
@@ -131,7 +131,7 @@
      "s": "ding"
     }
    ],
-   "say": "Its guardian is Fredrik Haslund, an engineer, not a soldier.",
+   "say": "Its guardian is Fredrik Haslund. An engineer, not a soldier.",
    "visual_note": "A small-town station at Lillehammer. Fredrik Haslund, 41, in spectacles and a dark overcoat, checks a list against crates being lifted into goods wagons by bank staff. Tally stands beside him, reading the list."
   },
   {
@@ -160,11 +160,11 @@
      "s": "whoosh"
     },
     {
-     "at": "night.",
+     "at": "dark.",
      "s": "ding"
     }
    ],
-   "say": "Paratroopers block the line. When they're beaten, his train creeps to the coast by night.",
+   "say": "Paratroopers cut the line. When they're beaten, his train creeps to the coast in the dark.",
    "visual_note": "Parachutes drift down over snowy valleys near Dombås. Then a dark goods train with no lights crawls through mountain tunnels toward the fjords, Haslund at a wagon door watching the sky. Tally rides on the wagon roof, peering ahead."
   },
   {
@@ -212,11 +212,11 @@
      "s": "impact"
     },
     {
-     "at": "Molde,",
+     "at": "port.",
      "s": "pop"
     },
     {
-     "at": "craters,",
+     "at": "race",
      "s": "whoosh"
     },
     {
@@ -224,8 +224,8 @@
      "s": "impact"
     }
    ],
-   "say": "Bombs hit the station. He drives the gold to Molde, through craters, under machine-gun fire.",
-   "visual_note": "Åndalsnes in ruins and smoke. Haslund waves trucks loaded with crates onto a small ferry, two at a time, then the convoy bumps along a cratered fjord road while a German plane strafes the road and the drivers duck. Tally clings to a crate."
+   "say": "Bombs fall on the port. His trucks race to Molde under fire.",
+   "visual_note": "Åndalsnes under smoke after a bombing raid. Haslund waves trucks loaded with crates onto a small ferry, two at a time, then the convoy bumps along a cratered fjord road while a German plane strafes it and the drivers duck. Tally clings to a crate."
   },
   {
    "type": "story",
@@ -249,16 +249,16 @@
      "s": "whoosh"
     },
     {
-     "at": "king",
+     "at": "king,",
      "s": "ding"
     },
     {
-     "at": "masts.",
-     "s": "impact"
+     "at": "gold.",
+     "s": "coin"
     }
    ],
-   "say": "Molde is burning. A British cruiser takes the king and crates of gold, as a German bomber skims its masts.",
-   "visual_note": "The harbour of Molde at night, the town on fire behind. Sailors pass crates up a gangway onto a grey British cruiser (HMS Glasgow) while an old king in a long coat boards; a German bomber roars just over the masts. Haslund directs the loading on the quay. Tally ducks."
+   "say": "Molde is burning. A British cruiser takes the king, and crates of gold.",
+   "visual_note": "The harbour of Molde at night, the town on fire behind, the sky red. Sailors pass crates up a gangway onto a grey British cruiser (HMS Glasgow) while an old king in a long coat boards. Haslund directs the loading on the quay. Tally ducks as sparks drift over the water."
   },
   {
    "type": "story",
@@ -278,16 +278,16 @@
      "s": "pop"
     },
     {
-     "at": "bomb.",
+     "at": "bomb,",
      "s": "whoosh"
     },
     {
-     "at": "warship",
+     "at": "Britain.",
      "s": "ding"
     }
    ],
-   "say": "The rest goes north in fishing boats, too small to be worth a bomb. Then a warship to Britain.",
-   "visual_note": "Five small wooden fishing boats chug up a grey Arctic coast, crates hidden under nets and tarpaulins, fishermen at the wheel. Then in Tromsø the crates swing aboard a British warship, HMS Enterprise, with Haslund on deck. Tally sits on a pile of nets."
+   "say": "The rest goes north in fishing boats, too small to bomb, then on to Britain.",
+   "visual_note": "Five small wooden fishing boats chug up a grey Arctic coast, crates hidden under nets and tarpaulins, fishermen at the wheel. Then in Tromsø the crates swing aboard a British ship, HMS Enterprise, with Haslund on deck. Tally sits on a pile of nets."
   },
   {
    "type": "statement",
@@ -312,13 +312,13 @@
      "s": "impact"
     },
     {
-     "at": "warship.",
+     "at": "ship.",
      "s": "whoosh"
     }
    ],
-   "say": "Every crate makes it. But 297 gold coins vanish from a broken barrel. On a British warship.",
+   "say": "Every crate makes it. But 297 gold coins vanish from a damaged barrel. On a British ship.",
    "hold": 0.8,
-   "visual_note": "Below deck on a British cruiser, a wooden barrel split open, gold coins spilled across the steel floor and into the shadows. A sailor's boot stands beside them. Tally stares at the gap in the pile."
+   "visual_note": "Below deck on a British ship, a wooden barrel split open, gold coins spilled across the steel floor and into the shadows. A sailor's boot stands beside them. Tally stares at the gap in the pile."
   },
   {
    "type": "statement",
@@ -382,7 +382,7 @@
    "pick": true
   },
   {
-   "text": "The Germans opened the vault. The gold had left hours before.\n\nIn April 1940 Fredrik Haslund, an engineer, moved about 50 tonnes of Norway's gold from Oslo to Lillehammer, across the mountains by train, through bombed Åndalsnes and burning Molde, and up the coast in fishing boats, while German planes hunted for it. It reached Britain in late May. Hitler's army never got a coin; 297 coins went missing from a broken barrel aboard a British warship.\n\nWould you have risked your life for a nation's gold?",
+   "text": "The Germans opened the vault. The gold had left hours before.\n\nIn April 1940 Fredrik Haslund, an engineer, moved about 50 tonnes of Norway's gold from Oslo to Lillehammer, across the mountains by train, through bombed Åndalsnes and burning Molde, and up the coast in fishing boats, while German planes hunted for it. It reached Britain in late May. Hitler's army never got a coin; 297 coins went missing from a broken barrel aboard a British ship.\n\nWould you have risked your life for a nation's gold?",
    "pick": false
   },
   {
@@ -439,8 +439,8 @@
   "Store norske leksikon, Gulltransporten (https://snl.no/gulltransporten): about 49 tonnes in about 1,500 crates and 39 barrels; 26 lorries, the last leaving Bankplassen about 13:30 as the first German column arrived; Haslund the leader; paratroopers south of Dombås blocked road and rail from 14 April; train waited at Otta for darkness; Åndalsnes bombed; Glasgow loaded amid smoke and flames; about 300 coins missing after a barrel broke during loading",
   "Norges Bank, 1940 Gulltransporten (https://www.norges-bank.no/tema/Om-Norges-Bank/historie/norges-banks-historie/e4-artikkel2/1940-1945-oversikt-gullet-reddes-unna-tyskerne/1940-Gulltransporten/): about 50 tonnes; Haslund led the transport; head office to London from 10 June 1940"
  ],
- "notes": "A49 2 Jan 2027. Playbook 2 Jan: one named person (Haslund), one act (carrying the gold out), gold is what is won. Frame 1 states the win and its cause in 7 words, no money figure, no death, no second name. Numbers where sources differ: 'about fifty tonnes' (Norges Bank), 26 trucks (Wikipedia, SNL), 297 coins (Wikipedia, HistoryNet). The king on Glasgow: HistoryNet and SNL. 'Among friends' rests on the coins lost aboard a British ship (all three sources); SNL adds a marine hid a sack of coins. Haslund's role at the Glasgow loading not claimed in voice.",
- "words": 155,
- "planned_seconds": 61,
- "twist_at_word": 63
+ "notes": "A49 2 Jan 2027. Playbook 2 Jan: one named person (Haslund), one act (carrying the gold out), gold is what is won. Frame 1 states the win and its cause in 7 words, no money figure, no death, no second name. Numbers where sources differ: 'about fifty tonnes' (Norges Bank), 26 trucks (Wikipedia, SNL), 297 coins (Wikipedia, HistoryNet). The king on Glasgow: HistoryNet and SNL. 'Among friends' rests on the coins lost aboard a British ship (all three sources); SNL adds a marine hid a sack of coins. Haslund's role at the Glasgow loading not claimed in voice. A50 2 Jan: cut to 140 words; 'Bombs hit the station' became 'Bombs fall on the port' (fandom mirror of Wikipedia: Åndalsnes bombed, train undamaged); bomber over the masts cut (HistoryNet would not open); 'warship' to 'ship' for the 297 coins (source: 'a British vessel'); 'minutes ahead' to 'just ahead' (sources differ: minutes vs hours).",
+ "words": 140,
+ "planned_seconds": 55,
+ "twist_at_word": 62
 }
