@@ -1436,6 +1436,13 @@ HUB_INTROS = {
                   "You can invest in gold through six main routes, physical bars and coins, vaulted gold, ETFs, mutual funds, mining shares and futures, "
                   'and our guide <a href="/guides/how-to-invest-in-gold/">how to invest in gold: the six ways compared on cost, regulation and risk</a> '
                   "explains each one; the guides below go deeper on one part each."),
+    # A25 2027-01-02 (task 202701020535, D132): chatgpt.com sends visitors to this hub (2 of 9 visits, cf 26 Dec to 2 Jan).
+    # Facts are those the two testing pillars already source (British Hallmarking Council guidance notes, Nov 2022).
+    "testing": ("To check gold, start with the hallmark: the number is the purity in parts per 1,000, so 585 is 14K, 750 is 18K and 916 is 22K. "
+                'In the United Kingdom, according to the <a href="https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf" rel="noopener" target="_blank">British Hallmarking Council</a>, '
+                "gold items of 1 gram or more must be hallmarked by one of the four assay offices before they can be described as gold. "
+                'No home test proves that gold is genuine, and our guide <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real: five home checks and when to get an XRF or fire assay</a> '
+                "sets them out in order; the guides below go deeper on one part each."),
 }
 
 
