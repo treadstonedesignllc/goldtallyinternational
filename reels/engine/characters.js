@@ -314,6 +314,15 @@ function setting(name) {
         `<ellipse cx="600" cy="790" rx="70" ry="14" fill="#FF7A2A"/><ellipse cx="600" cy="788" rx="44" ry="8" fill="#FFD27A"/>` +
         `<path d="M-40 1200 Q300 1150 560 1220 Q820 1170 1120 1210 L1120 1540 L-40 1540Z" fill="url(#anice)"/><path d="M-40 1330 Q360 1290 700 1340 Q900 1310 1120 1330" stroke="#FFFFFF" stroke-width="10" fill="none" opacity=".7"/>`) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#DCEAF4"/><path d="M-40 1544 Q540 1508 1120 1544" stroke="#FFFFFF" stroke-width="18" fill="none"/>` + Array.from({ length: 9 }, (_, i) => `<ellipse cx="${(i * 131) % 1080}" cy="${1620 + (i * 53) % 220}" rx="${30 + i % 3 * 14}" ry="8" fill="#B8D2E4"/>`).join(""));
+    case "farmland": return L("far", `<defs><linearGradient id="fmsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E96C4"/><stop offset=".5" stop-color="#B6CCE0"/><stop offset=".8" stop-color="#E4ECEE"/><stop offset="1" stop-color="#EEF0E4"/></linearGradient></defs><rect x="-40" y="0" width="1160" height="1960" fill="url(#fmsk)"/>` +
+        [[180, 360, 150], [620, 300, 190], [900, 470, 130], [380, 560, 110]].map(([x, y, w]) => `<g opacity=".85"><ellipse cx="${x}" cy="${y}" rx="${w}" ry="${w * .32}" fill="#FFFFFF"/><ellipse cx="${x - w * .4}" cy="${y + 8}" rx="${w * .55}" ry="${w * .26}" fill="#F4F6F8"/><ellipse cx="${x + w * .35}" cy="${y - w * .12}" rx="${w * .5}" ry="${w * .3}" fill="#FFFFFF"/></g>`).join("") +
+        `<path d="M-40 1080 Q200 990 430 1050 Q660 980 880 1040 Q1000 1010 1120 1030 L1120 1400 L-40 1400Z" fill="#8FB06A"/>` +
+        `<path d="M-40 1150 Q260 1080 540 1140 Q800 1090 1120 1130 L1120 1500 L-40 1500Z" fill="#74A04E"/>` +
+        Array.from({ length: 24 }, (_, i) => `<circle cx="${-30 + i * 50}" cy="${1136 - 14 * Math.sin(i * .7) + (i % 2) * 6}" r="${26 + (i * 7) % 12}" fill="#3E6A34"/>`).join("") +
+        [[120, 1120, 1], [760, 1100, 1.2], [980, 1124, .8]].map(([x, y, q]) => `<path d="M${x} ${y} L${x} ${y - 90 * q}" stroke="#4A3420" stroke-width="${14 * q}"/><circle cx="${x}" cy="${y - 130 * q}" r="${62 * q}" fill="#3A6230"/><circle cx="${x - 30 * q}" cy="${y - 104 * q}" r="${42 * q}" fill="#4A7A3C"/><circle cx="${x + 34 * q}" cy="${y - 112 * q}" r="${40 * q}" fill="#34582A"/>`).join("") +
+        `<path d="M-40 1250 Q300 1190 640 1240 Q880 1210 1120 1230 L1120 1620 L-40 1620Z" fill="#6A9444"/>` +
+        Array.from({ length: 12 }, (_, i) => `<path d="M${20 + i * 92} ${1290 + (i * 41) % 150} q10 -24 20 0 M${34 + i * 92} ${1296 + (i * 41) % 150} q8 -18 16 0" stroke="#4E7A30" stroke-width="5" fill="none" stroke-linecap="round"/>`).join("")) +
+      L("near", `<path d="M-40 1540 Q300 1510 600 1530 Q860 1550 1120 1524 L1120 1960 L-40 1960Z" fill="#7A5230"/><path d="M-40 1540 Q300 1510 600 1530 Q860 1550 1120 1524" stroke="#5E8A3A" stroke-width="16" fill="none"/>` + Array.from({ length: 5 }, (_, i) => `<path d="M-40 ${1610 + i * 70} Q540 ${1590 + i * 70} 1120 ${1614 + i * 70}" stroke="#5E3E22" stroke-width="8" fill="none" opacity=".7"/>`).join("") + Array.from({ length: 8 }, (_, i) => `<ellipse cx="${(i * 137) % 1080}" cy="${1640 + (i * 61) % 220}" rx="${8 + i % 3 * 5}" ry="6" fill="#4A3018"/>`).join(""));
     case "gaul": return L("far", `<defs><linearGradient id="glsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E8CC8"/><stop offset=".42" stop-color="#A6CBE6"/><stop offset=".72" stop-color="#F6DCA6"/><stop offset="1" stop-color="#F2C27A"/></linearGradient><radialGradient id="glsun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6D0" stop-opacity=".95"/><stop offset="1" stop-color="#FFE7A0" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#glsk)"/>` +
         `<circle cx="820" cy="640" r="240" fill="url(#glsun)"/><circle cx="820" cy="640" r="70" fill="#FFF6D0"/>` +
         Array.from({ length: 4 }, (_, k) => `<ellipse cx="${(k * 287) % 1000 + 60}" cy="${330 + k * 90}" rx="${110 + k * 14}" ry="24" fill="#FFFFFF" opacity=".5"/>`).join("") +
@@ -3314,6 +3323,19 @@ function prop(type, label) {
         `<g class="twdust">` + Array.from({ length: 5 }, (_, j) => `<circle cx="${40 + j * 26}" cy="${318 - (j % 2) * 14}" r="${12 + j * 3}" fill="#E9D3A8" opacity="0"/>`).join("") + `</g>` +
         `<g class="twtab" opacity="0">${typeof tlTablet === "function" ? tlTablet(200, 130, [["AURUM", 30], ["TOLOSANUM", 22]]) : ""}</g>`;
     })(),
+    vikinghole: (() => {
+      // hook prop (193.json): a freshly dug hole in a field with the gold ring already rising out of it in frame 1; the ring glows on gold_cue; on hid_cue the ring drops back, soil slides over the hole and a HIDDEN stamp thumps down. Generic drawing
+      const G = "url(#pvhg)";
+      return `<defs><linearGradient id="pvhg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pvhh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="pvhc"><rect x="0" y="-200" width="400" height="508"/></clipPath></defs>` +
+        `<ellipse class="vhglow" cx="200" cy="200" rx="200" ry="170" fill="url(#pvhh)" opacity=".6"/>` +
+        `<path d="M10 320 Q60 250 120 290 L280 290 Q340 250 390 320 Z" fill="#7A5230" stroke="#4A3018" stroke-width="5"/>` +
+        `<ellipse cx="200" cy="306" rx="130" ry="34" fill="#2A1A0E"/>` +
+        [[150, 306], [190, 314], [236, 304], [262, 312], [172, 298]].map(([x, y]) => `<g transform="translate(${x} ${y}) scale(1 .45)">${typeof vkCoin === "function" ? vkCoin(14, "", true) : ""}</g>`).join("") +
+        `<g clip-path="url(#pvhc)"><g class="vhring">${typeof vkRing === "function" ? vkRing(G, 1.05) : ""}</g></g>` +
+        `<path d="M70 306 Q200 350 330 306 L340 330 Q200 372 60 330 Z" fill="#7A5230"/>` +
+        `<g class="vhsoil" opacity="0"><path d="M40 330 Q90 220 200 230 Q310 220 360 330 Z" fill="#6A4628" stroke="#4A3018" stroke-width="5"/>` + Array.from({ length: 7 }, (_, j) => `<ellipse cx="${90 + j * 36}" cy="${300 - (j % 3) * 18}" rx="${10 + j % 2 * 6}" ry="7" fill="#4A3018"/>`).join("") + `</g>` +
+        `<g class="vhstamp" opacity="0"><g transform="rotate(-8)"><rect x="-130" y="-46" width="260" height="92" rx="14" fill="#FBF7EE" opacity=".95"/><rect x="-122" y="-38" width="244" height="76" rx="10" fill="none" stroke="#D63A32" stroke-width="8"/><text y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#D63A32" letter-spacing="4">HIDDEN</text></g></g>`;
+    })(),
     bangle875: (() => {
       // hook and loop prop (191.json): a plain gold bangle with a tiny 875 plate and a magnifier whose lens shows 875 big, from frame 1; the lens glows and thumps on mark_cue; on cancel_cue a flash, a shake and a red NOT ON THE UK LIST stamp thumps down; lit: stamp shown from frame 1. No maker's mark, town mark or shop name
       const G = "url(#pb8g)";
@@ -3777,4 +3799,53 @@ function tlStandard(rot) { // a plain standard (pole, crossbar, cloth, a simple 
 function tlBoat() { // small sailing boat facing right, waterline centre 0,0, about 200 wide
   return '<path d="M-96 -6 L96 -6 L70 26 L-74 26 Z" fill="#7A4A26" stroke="#2E1A0E" stroke-width="5" stroke-linejoin="round"/><path d="M0 -6 L0 -150" stroke="#3E2410" stroke-width="7"/>' +
     '<path d="M6 -144 Q70 -90 60 -20 L6 -20 Z" fill="#F4EEE0" stroke="#8A8270" stroke-width="4"/><path d="M-6 -130 Q-50 -80 -44 -20 L-6 -20 Z" fill="#E8DCC0" stroke="#8A8270" stroke-width="4"/>';
+}
+
+/* ---------- viking (193.json): the Herefordshire Viking-era hoard, found 2 June 2015. Generic drawings only: no real faces, no police insignia, no court crest, no real coin designs copied (the two-kings coin is a simple two-figure drawing) ---------- */
+function vkRing(G, s) { // thick gold ring with a dark inlaid band, centre 0,0, about 150 wide at s=1
+  s = s || 1;
+  return '<g transform="scale(' + s + ')"><ellipse rx="66" ry="58" fill="none" stroke="#6A4410" stroke-width="32"/><ellipse rx="66" ry="58" fill="none" stroke="' + G + '" stroke-width="26"/>' +
+    '<ellipse rx="66" ry="58" fill="none" stroke="#2A1C10" stroke-width="7" stroke-dasharray="7 9" opacity=".75"/>' +
+    '<path d="M-52 -44 A66 58 0 0 1 10 -66" stroke="#FFF6D0" stroke-width="6" fill="none" stroke-linecap="round" opacity=".85"/></g>';
+}
+function vkBracelet(G, s) { // open gold arm ring with a dragon's head at each end, centre 0,0, about 170 wide
+  s = s || 1;
+  const head = (x, f) => '<g transform="translate(' + x + ' 26) scale(' + f + ' 1)"><path d="M-14 -10 L20 6 L6 30 L-16 14 Z" fill="' + G + '" stroke="#6A4410" stroke-width="4" stroke-linejoin="round"/><circle cx="2" cy="8" r="4" fill="#2A1C10"/><path d="M10 22 L22 30" stroke="#6A4410" stroke-width="4" stroke-linecap="round"/></g>';
+  return '<g transform="scale(' + s + ')"><path d="M-66 22 A74 62 0 1 1 66 22" stroke="#6A4410" stroke-width="24" fill="none" stroke-linecap="round"/><path d="M-66 22 A74 62 0 1 1 66 22" stroke="' + G + '" stroke-width="18" fill="none" stroke-linecap="round"/>' +
+    '<path d="M-66 22 A74 62 0 1 1 66 22" stroke="#8A5E12" stroke-width="3" fill="none" stroke-dasharray="3 12" opacity=".8"/>' + head(-66, -1) + head(66, 1) + '</g>';
+}
+function vkIngot(s) { // plain silver ingot, centre 0,0, about 150 wide
+  s = s || 1;
+  return '<g transform="scale(' + s + ')"><path d="M-74 18 L-60 -20 L60 -20 L74 18 Z" fill="#C9D0D8" stroke="#4E5662" stroke-width="5" stroke-linejoin="round"/><path d="M-74 18 L74 18 L70 30 L-70 30 Z" fill="#8E97A4" stroke="#4E5662" stroke-width="5" stroke-linejoin="round"/><path d="M-50 -12 L40 -12" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".8"/></g>';
+}
+function vkPendant(G, s) { // clear rock crystal ball in a gold mount with a loop, centre 0,0
+  s = s || 1;
+  return '<g transform="scale(' + s + ')"><circle cy="-58" r="12" fill="none" stroke="' + G + '" stroke-width="7"/><circle r="46" fill="#DDF2FA" opacity=".92" stroke="' + G + '" stroke-width="9"/>' +
+    '<path d="M-46 0 L46 0 M0 -46 L0 46" stroke="' + G + '" stroke-width="6"/><ellipse cx="-16" cy="-18" rx="12" ry="8" fill="#FFFFFF" opacity=".9"/></g>';
+}
+function vkCoin(r, face, lit) { // silver penny, centre 0,0, radius r; face "two" draws two crowned seated figures side by side
+  const f = lit ? "#E6EAEE" : "#9AA2AC", e = lit ? "#5E6670" : "#4A5058";
+  let h = '<circle r="' + r + '" fill="' + f + '" stroke="' + e + '" stroke-width="' + (r * .09).toFixed(1) + '"/><circle r="' + (r * .8).toFixed(1) + '" fill="none" stroke="' + e + '" stroke-width="' + (r * .035).toFixed(1) + '" stroke-dasharray="' + (r * .06).toFixed(1) + ' ' + (r * .06).toFixed(1) + '" opacity=".8"/>';
+  if (face === "two") {
+    const k = r / 100, fig = (x, cls) => '<g class="' + cls + '" transform="translate(' + (x * k).toFixed(1) + ' 0) scale(' + k.toFixed(3) + ')"><circle cy="-30" r="15" fill="' + e + '"/><path d="M-14 -46 L-14 -58 L-7 -50 L0 -60 L7 -50 L14 -58 L14 -46 Z" fill="' + e + '"/><path d="M-20 -12 L20 -12 L26 40 L-26 40 Z" fill="' + e + '"/><path d="M-30 40 L30 40" stroke="' + e + '" stroke-width="6"/></g>';
+    h += fig(-30, "vkkA") + fig(30, "vkkB") + '<path d="M' + (-58 * k).toFixed(1) + ' ' + (54 * k).toFixed(1) + ' L' + (58 * k).toFixed(1) + ' ' + (54 * k).toFixed(1) + '" stroke="' + e + '" stroke-width="' + (5 * k).toFixed(1) + '"/>';
+  } else {
+    h += '<path d="M0 ' + (-r * .45).toFixed(1) + ' L0 ' + (r * .45).toFixed(1) + ' M' + (-r * .45).toFixed(1) + ' 0 L' + (r * .45).toFixed(1) + ' 0" stroke="' + e + '" stroke-width="' + (r * .1).toFixed(1) + '" stroke-linecap="round"/>';
+  }
+  return h + '<path d="M' + (-r * .6).toFixed(1) + ' ' + (-r * .5).toFixed(1) + ' A' + (r * .78).toFixed(1) + ' ' + (r * .78).toFixed(1) + ' 0 0 1 ' + (-r * .05).toFixed(1) + ' ' + (-r * .78).toFixed(1) + '" stroke="#FFFFFF" stroke-width="' + (r * .06).toFixed(1) + '" fill="none" stroke-linecap="round" opacity=".7"/>';
+}
+function vkDigger(col, hat) { // generic metal detectorist, feet at 0,0, about 250 tall, facing right; detector in a class "vkdet" group pivoting at the hand (26,-120)
+  return '<path d="M-14 -6 L-12 -86 M14 -6 L12 -86" stroke="#3A3E48" stroke-width="16" stroke-linecap="round"/><ellipse cx="-16" cy="-2" rx="18" ry="8" fill="#4A3020"/><ellipse cx="18" cy="-2" rx="18" ry="8" fill="#4A3020"/>' +
+    '<path d="M-34 -170 Q-40 -120 -28 -82 L28 -82 Q40 -120 34 -170 Q0 -186 -34 -170 Z" fill="' + col + '" stroke="#1E2228" stroke-width="4"/>' +
+    '<circle cx="0" cy="-204" r="30" fill="#E8B48A" stroke="#8A5A3A" stroke-width="4"/><circle cx="8" cy="-206" r="4" fill="#1B120C"/><circle cx="20" cy="-206" r="4" fill="#1B120C"/>' +
+    '<path d="M-31 -212 Q0 -250 31 -212 Z" fill="' + hat + '" stroke="#1E2228" stroke-width="4"/><circle cy="-240" r="8" fill="' + hat + '"/>' +
+    '<g class="vkdet"><path d="M26 -124 L96 -8" stroke="#2A2E36" stroke-width="8" stroke-linecap="round"/><rect x="36" y="-112" width="22" height="14" rx="4" fill="#E5534B" transform="rotate(58 47 -105)"/><ellipse cx="104" cy="0" rx="34" ry="9" fill="#2A2E36"/><ellipse cx="104" cy="-2" rx="24" ry="5" fill="#5A606C"/></g>' +
+    '<path d="M24 -160 Q40 -140 26 -124" stroke="' + col + '" stroke-width="14" fill="none" stroke-linecap="round"/><circle cx="26" cy="-124" r="9" fill="#E8B48A" stroke="#8A5A3A" stroke-width="3"/>';
+}
+function vkHoardPic(G, w, h) { // the hoard in a freshly dug hole, as a photo; centre 0,0, size w x h
+  const sx = w / 400, sy = h / 300;
+  return '<g transform="scale(' + sx.toFixed(3) + ' ' + sy.toFixed(3) + ')"><rect x="-200" y="-150" width="400" height="300" fill="#6E8A46"/><path d="M-200 -150 L200 -150 L200 -90 Q0 -110 -200 -90 Z" fill="#8AA85A"/>' +
+    '<ellipse cx="0" cy="30" rx="170" ry="100" fill="#7A5230"/><ellipse cx="0" cy="40" rx="130" ry="70" fill="#3A2414"/>' +
+    [[-70, 50], [-30, 70], [20, 64], [60, 44], [-50, 20], [40, 80], [0, 40], [80, 70], [-90, 70]].map(([x, y]) => '<g transform="translate(' + x + ' ' + y + ')">' + vkCoin(14, "", true) + '</g>').join("") +
+    '<g transform="translate(-20 10) scale(.45)">' + vkRing(G) + '</g><g transform="translate(60 0) scale(.42)">' + vkBracelet(G) + '</g><g transform="translate(-86 0) scale(.3)">' + vkIngot() + '</g></g>';
 }
