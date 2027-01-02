@@ -1,1 +1,516 @@
-{}
+{
+ "id": "sample-195",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "title": "916 on your gold isn't the hallmark",
+ "lesson": "916 is only the purity claim (22 karat, 91.6% gold) and a piece can carry it without ever being hallmarked. A current Indian BIS hallmark is three marks: the triangular BIS logo, the purity mark (22K916 for 22 karat) and a six-character alphanumeric HUID code assigned to that one piece. Fake BIS logos exist (in June 2026 BIS officials in Guwahati sealed a laser marking machine used to issue spurious hallmarks bearing fake BIS logos), so the code, checked in the BIS CARE app's Verify HUID, is the last word. Sale of hallmarked gold without HUID has been prohibited since 31 March 2023; older hallmarks remain valid.",
+ "surprise": "The number Indian gold owners trust most is not the hallmark; the proof is a triangle and a code only that piece has.",
+ "on_screen_hook": "916 on your gold isn't the hallmark.",
+ "caption": "The 916 on your gold chain isn't the hallmark.\n916 is the purity claim: 22 karat, 91.6% gold. A piece can carry 916 and never have been hallmarked.\nIn India a BIS hallmark is three marks: the BIS triangle, the purity (22K916) and a six-character HUID code made for that one piece.\nNo triangle, no hallmark. And in 2026 officials sealed a laser machine stamping fake BIS logos, so the code is the last word.\nBought in India after March 2023? Type the code into the BIS CARE app to see its purity. Older pieces carry older marks, which remain valid.\nSave this before you buy gold in India.\nWhat does the tag on your gold chain say?",
+ "hashtags": [
+  "#gold",
+  "#916gold",
+  "#hallmark",
+  "#goldjewellery",
+  "#BIShallmark"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/check-bis-hallmark-huid/?utm_source=instagram&utm_medium=social&utm_campaign=tally-916-hallmark",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "prop": {
+    "type": "tag916",
+    "pos": "left",
+    "size": 600,
+    "k_cue": "916",
+    "not_cue": "isn't",
+    "hot": true
+   },
+   "title": "916 on your gold isn't the hallmark.",
+   "highlight": [
+    "916",
+    "isn't"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "916",
+     "s": "impact"
+    },
+    {
+     "at": "isn't",
+     "s": "impact"
+    },
+    {
+     "at": "hallmark.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "The 916 on your gold chain isn't the hallmark."
+  },
+  {
+   "type": "huid",
+   "mode": "claim",
+   "title": "Only the purity claim",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "claims",
+     "s": "impact"
+    },
+    {
+     "at": "percent",
+     "s": "ding"
+    },
+    {
+     "at": "piece",
+     "s": "whoosh"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "say": "916 only claims 91.6 percent gold. A piece can say it and never be hallmarked.",
+   "claim_cue": "claims",
+   "pct_cue": "percent",
+   "piece_cue": "piece",
+   "never_cue": "never"
+  },
+  {
+   "type": "huid",
+   "mode": "three",
+   "title": "The real hallmark",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "triangle,",
+     "s": "pop"
+    },
+    {
+     "at": "22K916,",
+     "s": "pop"
+    },
+    {
+     "at": "code.",
+     "s": "ding"
+    }
+   ],
+   "say": "In India, today's hallmark is three marks: the BIS triangle, 22K916, and a six-character code.",
+   "three_cue": "three",
+   "tri_cue": "triangle",
+   "pur_cue": "22K916",
+   "code_cue": "six"
+  },
+  {
+   "type": "huid",
+   "mode": "rule",
+   "title": "No triangle?",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "No",
+     "s": "impact"
+    },
+    {
+     "at": "hallmark.",
+     "s": "impact"
+    }
+   ],
+   "say": "No triangle, no hallmark.",
+   "no_cue": "No",
+   "hall_cue": "hallmark"
+  },
+  {
+   "type": "huid",
+   "mode": "laser",
+   "title": "The twist",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "faked",
+     "s": "impact"
+    },
+    {
+     "at": "2026,",
+     "s": "pop"
+    },
+    {
+     "at": "sealed",
+     "s": "impact"
+    },
+    {
+     "at": "logos.",
+     "s": "pop"
+    }
+   ],
+   "say": "The twist: the triangle gets faked too. In 2026, officials sealed a laser machine stamping fake BIS logos.",
+   "twist_cue": "twist",
+   "fake_cue": "faked",
+   "yr_cue": "2026",
+   "seal_cue": "sealed",
+   "logo_cue": "logos"
+  },
+  {
+   "type": "huid",
+   "mode": "codes",
+   "title": "Made for one piece",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "code",
+     "s": "pop"
+    },
+    {
+     "at": "alone.",
+     "s": "ding"
+    }
+   ],
+   "say": "That code is made for your piece alone.",
+   "code_cue": "code",
+   "alone_cue": "alone"
+  },
+  {
+   "type": "huid",
+   "mode": "check",
+   "title": "Check yours",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Bought",
+     "s": "whoosh"
+    },
+    {
+     "at": "Type",
+     "s": "pop"
+    },
+    {
+     "at": "app:",
+     "s": "pop"
+    },
+    {
+     "at": "purity.",
+     "s": "ding"
+    }
+   ],
+   "say": "Bought in India after March 2023? Type your code into the BIS CARE app: it shows the purity.",
+   "bought_cue": "Bought",
+   "type_cue": "Type",
+   "pur_cue": "purity"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "prop": {
+    "type": "tag916",
+    "pos": "left",
+    "size": 600,
+    "lit": true,
+    "look_cue": "Save"
+   },
+   "title": "916 on your gold isn't the hallmark.",
+   "highlight": [
+    "916"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "happy",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Save",
+     "s": "whoosh"
+    },
+    {
+     "at": "India.",
+     "s": "ding"
+    }
+   ],
+   "say": "Save this before you buy gold in India."
+  },
+  {
+   "type": "end",
+   "line": "916 alone is not the hallmark",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "sources": [
+  "Aditya Birla Capital, What is 916 gold, opened 2 Jan 2027 (A47): '916 gold meaning is 91.6% pure gold, also known as 22 karats'; 916 'Describes the gold purity only, not whether it is BIS certified'; BIS logo 'a triangle-shaped mark'; HUID a 'six-digit alphanumeric code'; checked on the 'BIS Care' app. https://www.adityabirlacapital.com/abc-of-money/what-is-916-gold",
+  "India Today NE, 19 Jun 2026, opened 2 Jan 2027 (A47): a Guwahati centre was 'using a laser marking machine to mark jewellery without authorization' and 'issuing spurious gold hallmarks carrying fake BIS logos'; 'The laser marking machine used in the operation was sealed'. https://www.indiatodayne.in/assam/story/fake-hallmarking-centre-busted-in-guwahati-bis-seizes-equipment-and-spurious-gold-hallmarks-1410796-2026-06-19",
+  "Upstox, 3 marks on hallmarked gold you must know before buying jewellery (updated 1 Jun 2026), opened 2 Jan 2027: 'primarily three components or marks are integral to gold hallmarking in India, including BIS logo, purity and fineness, and HUID'; 'The triangular BIS standard logo'; '22 carat gold will be marked as 22K916 (signifying 91.6% purity)'; HUID 'is a 6-digit unique and trackable alphanumeric code assigned to each of the gold pieces'; 'The sale of hallmarked gold jewellery or artefact without the 6-digit HUID has been prohibited since March 31, 2023.'; BIS CARE app verifies 'by just entering or scanning the HUID'. https://upstox.com/news/personal-finance/commodities/3-marks-on-hallmarked-gold-you-must-know-before-buying-jewellery/article-194571/",
+  "Aditya Birla Capital, gold hallmark numbers meaning (updated 22 Oct 2026), opened 2 Jan 2027: '22K916 means 91.6% pure gold'; '916 gold may or may not be BIS hallmarked'; 'A piece of 916 gold can be hallmarked or not'; new format 'BIS logo + purity mark + 6-digit HUID'. https://www.adityabirlacapital.com/abc-of-money/gold-hallmark-numbers-meaning",
+  "The Sentinel (Assam), 20 Jun 2026, opened 2 Jan 2027: a Guwahati firm was 'using a laser marking machine to mark jewellery without authorisation and issuing spurious gold hallmarks bearing fake BIS logos. The laser marking machine was sealed'. https://www.sentinelassam.com/topheadlines/bis-busts-fake-gold-hallmarking-centre-seals-laser-marking-machine-in-guwahati",
+  "Angel One, how to check gold jewellery purity using the BIS CARE app (4 May 2025), opened 2 Jan 2027: 'Verify HUID'; 'Enter the HUID number printed on your gold jewellery.'; shows 'Purity of gold', 'Type of article (ring, chain, etc.)', jeweller, hallmarking centre, date. https://www.angelone.in/news/personal-finance/how-to-check-gold-jewellery-purity-using-the-bis-care-app",
+  "Ujjivan Small Finance Bank blog (4 Aug 2026), opened 2 Jan 2027: 'Verify HUID', enter the 6-character HUID; older four-mark hallmarks 'remain valid'; older pieces without HUID 'don't automatically become invalid to own'. https://www.ujjivansfb.bank.in/banking-blogs/gold-loan/how-to-check-gold-purity-verify-huid-bis-care-app"
+ ],
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "The 916 on your gold chain isn't the hallmark.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 29,
+   "usable": true,
+   "note": "Pick. The number owners trust most is only the purity claim; '916 gold may or may not be BIS hallmarked' (Aditya Birla Capital). Payoff shows the three marks and the code check.",
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "916 on your gold isn't the hallmark.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 29,
+   "usable": true,
+   "note": "Same claim in 7 words: the on-screen hook."
+  },
+  {
+   "n": 3,
+   "hook": "Your gold says 916. That's not proof.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "True; 'proof' is vaguer than 'hallmark'. Reserve."
+  },
+  {
+   "n": 4,
+   "hook": "No triangle on your gold? No hallmark.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "Question form, and the triangle needs context in 2 s. Kept as beat 4."
+  },
+  {
+   "n": 5,
+   "hook": "916 is only a claim. The hallmark is 3 marks.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": true,
+   "note": "True (Upstox: BIS logo, purity and fineness, HUID); two sentences, slower. Reserve."
+  },
+  {
+   "n": 6,
+   "hook": "Your 916 gold may never have been hallmarked.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "True (ABC: 'A piece of 916 gold can be hallmarked or not'); softer image than the stamp itself."
+  },
+  {
+   "n": 7,
+   "hook": "Your 916 gold is fake.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 1,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "False: a piece can be real 22K without a hallmark. Rejected."
+  },
+  {
+   "n": 8,
+   "hook": "Even the BIS triangle on gold gets faked.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 3,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "True (Sentinel Assam, June 2026: fake BIS logos, laser machine sealed); alarms without the fix; used as the twist."
+  },
+  {
+   "n": 9,
+   "hook": "A laser machine was stamping fake gold hallmarks.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 3,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "True; a raid, not the viewer's piece; the playbook says the viewer's own piece wins."
+  },
+  {
+   "n": 10,
+   "hook": "Six characters on your gold tell the truth.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 2,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 21,
+   "usable": false,
+   "note": "Vague; older pieces have no code, so 'your gold' overclaims. Truth 4."
+  },
+  {
+   "n": 11,
+   "hook": "Hundreds of millions trust 916. It proves nothing.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 2,
+   "total": 20,
+   "usable": false,
+   "note": "'Proves nothing' overstates (916 is the purity claim); the crowd figure was not opened this run. Rejected."
+  },
+  {
+   "n": 12,
+   "hook": "Check your gold's six-character code tonight.",
+   "shock": 2,
+   "curiosity": 3,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 19,
+   "usable": false,
+   "note": "An instruction, not a hook; older pieces lack a code. Truth 4."
+  },
+  {
+   "n": 13,
+   "hook": "916 means 22 karat. It doesn't mean hallmarked.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": true,
+   "note": "True and clear; longer to read than pick. Reserve."
+  },
+  {
+   "n": 14,
+   "hook": "Stamped 916. No triangle. Not a BIS hallmark.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 25,
+   "usable": true,
+   "note": "True; three beats take over 2 s."
+  },
+  {
+   "n": 15,
+   "hook": "Indian gold's most trusted number is half the story.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 4,
+   "worldwide": 3,
+   "visual": 2,
+   "total": 18,
+   "usable": false,
+   "note": "'Half' is loose arithmetic (it is one of three marks). Truth 4."
+  }
+ ],
+ "script_from": "reels/viral/2027-01-02.json (A46, hook n1, total 29, truth 5)"
+}
