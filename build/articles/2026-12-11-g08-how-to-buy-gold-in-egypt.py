@@ -23,7 +23,7 @@ guide("how-to-buy-gold-in-egypt", "How to buy gold in Egypt: karats, stamps and 
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _eg_steps)}</ol>
 
 <h2>Which karats are sold in Egypt?</h2>
-<p>Egyptian shops sell 24, 21 and 18 karat gold. Twenty one karat, which is 87.5% gold, is the most traded grade, and most local prices are quoted for it. Eighteen karat is 75% gold. Our guide to <a href="/guides/21k-gold-explained/">21K gold</a> explains why it is the standard in Egypt and the Gulf, and the live <a href="/gold-price/egp/">gold price in Egyptian pounds</a> shows today's rate for each karat.</p>
+<p>Egyptian shops sell 24, 21 and 18 karat gold. Twenty one karat, which is 87.5% gold, is the most traded grade, and most local prices are quoted for it. Eighteen karat is 75% gold. Our guide to <a href="/guides/21k-gold-explained/">21K gold</a> explains why it is the standard in Egypt and the Gulf, and the live <a href="/gold-price/egp/">gold price in Egyptian pounds</a> shows today's rate for each karat, and the same rates are on our <a href="/ar/gold-price/egp/" hreflang="ar">Arabic page for Egypt</a>.</p>
 <p>Local prices follow the international gold price and the exchange rate. Ahram Online has reported that any move in international prices directly affects the domestic market, and that after the pound was floated in November 2016, the price of 21 karat rose from LE245 to LE630 per gram.</p>
 
 <h2>How a gold bill is worked out</h2>
